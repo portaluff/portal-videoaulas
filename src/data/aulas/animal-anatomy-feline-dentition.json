@@ -7,12 +7,69 @@
   "data": "",
   "views": null,
   "duracao": 89,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula prática de anatomia veterinária que descreve a fórmula e a identificação dos dentes nas arcadas superior e inferior do gato adulto.",
+  "resumo": [
+    {
+      "rotulo": "Arcada superior",
+      "texto": "Na arcada superior, o gato adulto apresenta, de cada lado, três dentes incisivos, um canino, três pré-molares e um molar."
+    },
+    {
+      "rotulo": "Pré-molares superiores",
+      "texto": "Como o primeiro pré-molar superior está ausente nos felinos, os dentes presentes nessa região correspondem ao segundo, terceiro e quarto pré-molares."
+    },
+    {
+      "rotulo": "Molar superior",
+      "texto": "Na maxila, o gato apresenta um único dente molar a cada lado, correspondente ao primeiro molar, estando ausentes o segundo e o terceiro molares."
+    },
+    {
+      "rotulo": "Arcada inferior",
+      "texto": "Na arcada inferior, identificam-se a cada lado três dentes incisivos, um dente canino, dois pré-molares e um molar."
+    },
+    {
+      "rotulo": "Pré-molares e molar inferiores",
+      "texto": "Na mandíbula, o primeiro e o segundo pré-molares estão ausentes, de modo que os dentes presentes correspondem ao terceiro e quarto pré-molares e ao primeiro molar inferior."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Quais dentes pré-molares estão presentes na arcada superior de um gato adulto?",
+      "opcoes": [
+        "1º, 2º e 3º pré-molares",
+        "Apenas o 3º e o 4º pré-molares",
+        "1º, 3º e 4º pré-molares",
+        "2º, 3º e 4º pré-molares"
+      ],
+      "correta": 4,
+      "explicacao": "O gato não possui o primeiro pré-molar na arcada superior, portanto os três pré-molares superiores presentes correspondem numericamente ao 2º, 3º e 4º pré-molares."
+    },
+    {
+      "pergunta": "Quantos pré-molares estão presentes em cada lado da arcada inferior (mandíbula) do gato?",
+      "opcoes": [
+        "4 pré-molares",
+        "2 pré-molares",
+        "3 pré-molares",
+        "1 pré-molar"
+      ],
+      "correta": 2,
+      "explicacao": "Na arcada inferior, o gato possui apenas 2 pré-molares a cada lado, pois o primeiro e o segundo pré-molares estão ausentes."
+    },
+    {
+      "pergunta": "Quantos molares o gato adulto apresenta em cada hemiface da arcada superior e da arcada inferior?",
+      "opcoes": [
+        "Dois molares na arcada superior e um molar na arcada inferior",
+        "Um molar na arcada superior e um molar na arcada inferior",
+        "Dois molares em cada arcada",
+        "Um molar na arcada superior e dois molares na arcada inferior"
+      ],
+      "correta": 2,
+      "explicacao": "O gato apresenta apenas um único molar de cada lado na arcada superior (1º molar superior) e um único molar de cada lado na arcada inferior (1º molar inferior)."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
-  "idioma": "en"
+  "idioma": "en",
+  "iaGeradoEm": "2026-11-29",
+  "iaModelo": "gemini-3.6-flash"
 }

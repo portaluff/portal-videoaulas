@@ -1,17 +1,87 @@
 {
   "titulo": "Anestesia em serpentes",
-  "disciplina": "a-classificar",
+  "disciplina": "anestesiologia",
   "tema": "",
   "youtube": "DrS4k__AkYI",
   "professor": "",
   "data": "",
   "views": null,
   "duracao": 417,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Esta aula apresenta o procedimento passo a passo para a realização de anestesia e monitoramento anestésico seguro em serpentes.",
+  "resumo": [
+    {
+      "rotulo": "Introdução e princípios",
+      "texto": "A anestesia em serpentes requer paciência, planejamento e conhecimento da anatomia e fisiologia do réptil. Métodos como contenção física isolada ou hipotermia são inadequados ou contraindicados para procedimentos dolorosos por não promoverem analgesia."
+    },
+    {
+      "rotulo": "Medicação pré-anestésica",
+      "texto": "A administração da medicação pré-anestésica facilita o manejo e diminui a dose necessária do anestésico inalatório. A via intramuscular na musculatura paravertebral é a escolha recomendada, devendo ser executada com contenção física adequada."
+    },
+    {
+      "rotulo": "Indução e intubação",
+      "texto": "A indução é realizada com isoflurano ou sevoflurano a 4% em oxigênio dentro do tubo de contenção transparente. A intubação orotraqueal é facilitada pela ausência de epiglote, devendo ser usada sonda sem balonete inflado e um cartão de proteção para rebater as presas com segurança."
+    },
+    {
+      "rotulo": "Manutenção e monitoramento",
+      "texto": "Na manutenção, a concentração anestésica é reduzida e monitorada por parâmetros como frequência cardíaca, respiratória e reflexos. Utilizam-se equipamentos como eletrocardiograma por agulhas, oxímetro de pulso na comissura labial, doppler e estetoscópio esofágico."
+    },
+    {
+      "rotulo": "Avaliação e recuperação",
+      "texto": "O plano anestésico é avaliado por estímulos como o pinçamento da cauda e resposta motora. A recuperação exige suporte térmico contínuo e a extubação deve ocorrer apenas após o retorno da ventilação espontânea e do tônus muscular."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Por que a hipotermia é contraindicada como método anestésico em serpentes?",
+      "opcoes": [
+        "Porque impede totalmente a absorção de anestésicos inalatórios.",
+        "Porque promove imobilização sem fornecer analgesia, gerando sofrimento ao animal.",
+        "Porque causa paralisia irreversível na musculatura paravertebral.",
+        "Porque interfere de forma letal no ritmo cardíaco do réptil."
+      ],
+      "correta": 2,
+      "explicacao": "A hipotermia apenas imobiliza o réptil mas não reduz a dor, sendo contraindicada por causar sofrimento desnecessário."
+    },
+    {
+      "pergunta": "Qual é a recomendação adequada quanto à sonda orotraqueal para intubação em serpentes?",
+      "opcoes": [
+        "Realizar a intubação por via nasal para maior estabilidade.",
+        "Evitar a intubação e utilizar apenas máscara facial cirúrgica.",
+        "Utilizar sonda com balonete devidamente inflado para evitar vazamentos.",
+        "Utilizar sonda sem balonete (ou com balonete desinflado) devido aos anéis traqueais completos."
+      ],
+      "correta": 4,
+      "explicacao": "As serpentes possuem anéis traqueais completos; portanto, inflar o balonete pode causar laceração ou necrose traqueal."
+    },
+    {
+      "pergunta": "Que medida de segurança é indicada durante a intubação de serpentes peçonhentas para evitar acidentes?",
+      "opcoes": [
+        "Fixação das presas com fita cirúrgica antes de abrir a boca.",
+        "Aplicação de anestésico local nas glândulas de peçonha.",
+        "Uso de um cartão para rebater e afastar as presas para trás.",
+        "Extração temporária das presas inoculadoras."
+      ],
+      "correta": 3,
+      "explicacao": "O uso do cartão afasta as presas de forma segura, impedindo o contato das mãos do operador com os dentes inoculadores."
+    },
+    {
+      "pergunta": "Qual é a localização preferencial para a colocação do sensor do oxímetro de pulso na serpente?",
+      "opcoes": [
+        "No terço médio do corpo.",
+        "Na região ventral da cauda.",
+        "Diretamente sobre a glote.",
+        "Na comissura labial."
+      ],
+      "correta": 4,
+      "explicacao": "Conforme demonstrado na aula, a comissura labial é o local ideal para a fixação do sensor do oxímetro de pulso."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "disciplinaPelaIA": true,
+  "idioma": "pt",
+  "iaGeradoEm": "2026-11-29",
+  "iaModelo": "gemini-3.6-flash"
 }

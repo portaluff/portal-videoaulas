@@ -7,12 +7,84 @@
   "data": "",
   "views": null,
   "duracao": 997,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Demonstração prática sobre o funcionamento, montagem e programação de uma bomba de infusão alvo-controlada (TCI) para propofol em anestesiologia.",
+  "resumo": [
+    {
+      "rotulo": "Conceito de infusão alvo-controlada",
+      "texto": "A bomba de infusão TCI utiliza um modelo farmacocinético para alcançar e manter a concentração plasmática ou no sítio efetor almejada para o paciente."
+    },
+    {
+      "rotulo": "Reconhecimento por chip",
+      "texto": "As seringas pré-preenchidas possuem um chip lido pela bomba que identifica automaticamente a concentração do propofol (1% ou 2%)."
+    },
+    {
+      "rotulo": "Programação de dados do paciente",
+      "texto": "O equipamento exige a inserção de idade, peso e sexo do paciente, sendo restrito a adultos a partir de 16 anos devido aos parâmetros farmacocinéticos."
+    },
+    {
+      "rotulo": "Seleção do tempo de indução",
+      "texto": "É possível escolher entre uma indução rápida no modo Flash ou induções mais graduais em minutos para suavizar os efeitos cardiovasculares."
+    },
+    {
+      "rotulo": "Monitoramento e estimativa de despertar",
+      "texto": "A bomba exibe o gráfico de concentração ao longo do tempo e calcula o tempo de regressão estimado para o paciente despertar ao pausar a infusão."
+    },
+    {
+      "rotulo": "Sistemas de alarme e segurança",
+      "texto": "O dispositivo conta com pré-alarmes para término de bateria e fim de infusão, além de alarme de oclusão por manômetro de pressão."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a função do chip presente na seringa utilizada na bomba de infusão alvo-controlada demonstrada?",
+      "opcoes": [
+        "Bloquear o funcionamento da bomba em caso de oclusão do equipo.",
+        "Identificar a concentração do propofol (1% ou 2%) e controlar o consumo.",
+        "Ajustar automaticamente o peso e o sexo do paciente no visor da bomba.",
+        "Determinar a data de validade e lote da medicação."
+      ],
+      "correta": 2,
+      "explicacao": "Segundo a explicação, o chip é reconhecido pelo leitor da bomba para identificar se a seringa é de propofol a 1% ou 2% e controlar o uso do insumo."
+    },
+    {
+      "pergunta": "Por que a bomba de infusão TCI apresentada exige idade mínima de 16 anos para programação?",
+      "opcoes": [
+        "Porque o leitor de chip não aceita seringas pediátricas.",
+        "Porque a medicação propofol é proibida em menores de idade.",
+        "Porque o volume da seringa de propofol é excessivo para uso infantil.",
+        "Porque o modelo farmacocinético incorporado no equipamento é desenhado para adultos."
+      ],
+      "correta": 4,
+      "explicacao": "O professor explica que o modelo farmacocinético da bomba é voltado para adultos, diferindo do modelo necessário para crianças."
+    },
+    {
+      "pergunta": "Qual vantagem é destacada ao selecionar um tempo de indução mais longo na bomba em vez do modo Flash?",
+      "opcoes": [
+        "Manter a infusão contínua sem necessidade de bateria.",
+        "Proporcionar alterações cardiovasculares mais previsíveis e fáceis de manejar.",
+        "Aumentar a concentração alvo acima do limite de segurança.",
+        "Evitar a necessidade de programar o peso do paciente."
+      ],
+      "correta": 2,
+      "explicacao": "Uma indução mais lenta permite que a alteração da concentração plasmática e os efeitos cardiovasculares ocorram de forma mais previsível e manejável."
+    },
+    {
+      "pergunta": "O que indica o tempo de regressão calculado e exibido no visor da bomba de infusão?",
+      "opcoes": [
+        "O tempo restante até a bateria descarregar por completo.",
+        "O tempo total decorrido desde o início do procedimento cirúrgico.",
+        "O tempo estimado para a concentração cair ao nível de despertar caso a infusão seja interrompida.",
+        "O tempo necessário para a bomba reconhecer uma nova seringa encaixada."
+      ],
+      "correta": 3,
+      "explicacao": "O tempo de regressão informa quanto tempo levaria para a concentração plasmática decair até o limite estabelecido para o despertar do paciente se a infusão fosse parada naquele momento."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
-  "idioma": "en"
+  "idioma": "en",
+  "iaGeradoEm": "2026-11-29",
+  "iaModelo": "gemini-3.6-flash"
 }

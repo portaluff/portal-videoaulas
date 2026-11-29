@@ -7,11 +7,69 @@
   "data": "",
   "views": null,
   "duracao": 700,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "O professor introduz os conceitos fundamentais da epidemiologia e sua relação com a bioestatística, diferenciando condições de ocorrência e determinantes, além de abordar associação e causalidade.",
+  "resumo": [
+    {
+      "rotulo": "Contextualização da Bioestatística",
+      "texto": "A bioestatística é apresentada a partir de sua aplicação na epidemiologia, fornecendo sustentação para investigações científicas no contexto da saúde."
+    },
+    {
+      "rotulo": "Definição de Epidemiologia",
+      "texto": "A epidemiologia estuda os determinantes e as condições de ocorrência de doenças e agravos à saúde em populações humanas."
+    },
+    {
+      "rotulo": "Condições vs. Determinantes",
+      "texto": "As condições de ocorrência explicam 'como' um fenômeno de saúde se distribui na população, enquanto os determinantes buscam explicar 'por que' ele ocorre."
+    },
+    {
+      "rotulo": "Associação e Causalidade",
+      "texto": "Uma associação estatística significativa não estabelece por si só uma relação de causa e efeito, exigindo a verificação da precedência temporal do fator causador."
+    },
+    {
+      "rotulo": "Métodos e Visão Teórica",
+      "texto": "Toda investigação científica utiliza métodos, técnicas e posicionamentos teóricos que orientam a pesquisa antes da realização de etapas laboratoriais de alto custo."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a definição de epidemiologia apresentada pelo professor durante a aula?",
+      "opcoes": [
+        "Estudo dos determinantes e das condições de ocorrência de doenças em populações humanas",
+        "Aplicação de fórmulas matemáticas abstratas sem correlação com a saúde pública",
+        "Estudo dos mecanismos celulares e genéticos microscópicos de patologias humanas",
+        "Desenvolvimento exclusivo de ensaios clínicos em ambientes hospitalares"
+      ],
+      "correta": 1,
+      "explicacao": "A aula define a epidemiologia como o estudo dos determinantes e das condições de ocorrência de doenças e agravos à saúde em populações humanas."
+    },
+    {
+      "pergunta": "A qual conceito o professor associa a pergunta 'como acontece' no estudo epidemiológico?",
+      "opcoes": [
+        "À causalidade estrita e direta",
+        "Aos determinantes da doença",
+        "Ao mecanismo genético molecular",
+        "Às condições de ocorrência da doença"
+      ],
+      "correta": 4,
+      "explicacao": "O professor explica que responder a 'como acontece' diz respeito às condições de ocorrência, enquanto responder a 'por que acontece' diz respeito aos determinantes."
+    },
+    {
+      "pergunta": "Qual requisito fundamental é citado para que um fator possa ser considerado candidato a causa de um efeito?",
+      "opcoes": [
+        "O fator deve obrigatoriamente ser de origem genética",
+        "O fator deve preceder o efeito no tempo",
+        "O efeito deve preceder o fator causador no tempo",
+        "O fator e o efeito devem ser constatados somente em laboratório"
+      ],
+      "correta": 2,
+      "explicacao": "Na discussão sobre causalidade, ressalta-se que para um evento ser elegível como causa, ele deve preceder temporalmente o efeito observado."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "iaGeradoEm": "2026-11-29",
+  "iaModelo": "gemini-3.6-flash"
 }

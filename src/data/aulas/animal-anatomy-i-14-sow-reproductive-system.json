@@ -7,12 +7,65 @@
   "data": "",
   "views": null,
   "duracao": 121,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Apresentação anatômica detalhada das estruturas do sistema genital feminino da porca, comparando peças de animais jovem e adulto.",
+  "resumo": [
+    {
+      "rotulo": "Genitália Externa",
+      "texto": "A genitália externa da porca é composta pela vulva e pelo vestíbulo vaginal. A junção dos lábios vulvares forma a comissura vulvar dorsal (arredondada) e a comissura vulvar ventral (pontiaguda)."
+    },
+    {
+      "rotulo": "Vestíbulo Vaginal",
+      "texto": "No vestíbulo vaginal identificam-se a glande do clitóris, a fossa do clitóris, a abertura das glândulas vestibulares e o óstio uretral externo."
+    },
+    {
+      "rotulo": "Vagina e Útero",
+      "texto": "Cranial à prega meatal situa-se a vagina, que é curta e não possui fórnice. O útero é composto por cérvix (com pulvinos cervicais), corpo curto e cornos uterinos longos e flexuosos."
+    },
+    {
+      "rotulo": "Anexos e Ligamentos",
+      "texto": "No ápice dos cornos uterinos localizam-se a tuba uterina e o ovário. A fixação e sustentação ocorrem pelos ligamentos intercornual, largo do útero e próprio do ovário, além da bolsa ovariana formada pela mesossalpinje e mesovário."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual a formato das comissuras vulvares dorsal e ventral na porca?",
+      "opcoes": [
+        "Ambas as comissuras são pontiagudas.",
+        "Ambas as comissuras são arredondadas.",
+        "Comissura dorsal pontiaguda e ventral arredondada.",
+        "Comissura dorsal arredondada e ventral pontiaguda."
+      ],
+      "correta": 4,
+      "explicacao": "A junção dos lábios vulvares forma a comissura vulvar dorsal, que é arredondada, e a comissura vulvar ventral, que é pontiaguda."
+    },
+    {
+      "pergunta": "Por que os cornos uterinos da porca são anatomicamente longos e flexuosos?",
+      "opcoes": [
+        "Para compensar a ausência de ovários funcionais.",
+        "Para facilitar o fluxo urinário durante a gestação.",
+        "Devido à grande quantidade de filhotes que a porca pode gestar.",
+        "Devido ao grande tamanho do corpo do útero."
+      ],
+      "correta": 3,
+      "explicacao": "Os cornos uterinos são longos e flexuosos em decorrência do número elevado de filhotes em cada gestação da porca."
+    },
+    {
+      "pergunta": "Quais estruturas anatômicas se unem para formar a bolsa ovariana na porca?",
+      "opcoes": [
+        "Mesossalpinje e mesovário.",
+        "Ligamento intercornual e vagina.",
+        "Pulvinos cervicais e óstio uretral externo.",
+        "Ligamento largo e ligamento próprio do ovário."
+      ],
+      "correta": 1,
+      "explicacao": "A mesossalpinje e o mesovário juntos formam a estrutura denominada bolsa ovariana."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
-  "idioma": "en"
+  "idioma": "en",
+  "iaGeradoEm": "2026-11-29",
+  "iaModelo": "gemini-3.6-flash"
 }

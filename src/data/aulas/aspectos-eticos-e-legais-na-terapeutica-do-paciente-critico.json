@@ -7,11 +7,80 @@
   "data": "",
   "views": null,
   "duracao": 649,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula aborda os aspectos éticos e legais envolvidos na tomada de decisão terapêutica em pacientes críticos, com foco nas Diretivas Antecipadas de Vontade e na indicação da Reanimação Cardiopulmonar.",
+  "resumo": [
+    {
+      "rotulo": "Conflito Ético no Paciente Crítico",
+      "texto": "A terapêutica do paciente crítico envolve alinhar a melhor evidência médico-científica com a autonomia do paciente. Quando há divergência entre a eficácia clínica e os desejos do indivíduo, surgem conflitos éticos na tomada de decisão."
+    },
+    {
+      "rotulo": "Contraindicações da RCP",
+      "texto": "Segundo as diretrizes da American Heart Association, a reanimação cardiopulmonar é contraindicada em situações de risco grave ao socorrista, sinais óbvios de morte física ou presença de uma ordem válida de não ressuscitante."
+    },
+    {
+      "rotulo": "Diretivas Antecipadas de Vontade",
+      "texto": "Regulamentadas no Brasil pela Resolução CFM nº 1.995/2012, constituem o conjunto de desejos expressos previamente pelo paciente sobre os cuidados que deseja ou não receber quando estiver impossibilitado de se comunicar."
+    },
+    {
+      "rotulo": "Exceção em Risco Iminente de Morte",
+      "texto": "Em situações de emergência com risco iminente de morte em paciente com perspectiva de cura, o Código de Ética Médica ampara a atuação do profissional para salvar a vida, sobrepondo-se à recusa prévia de procedimentos."
+    },
+    {
+      "rotulo": "Prevalência sobre Desejos Familiares",
+      "texto": "Em pacientes em estado terminal sob cuidados paliativos, a vontade expressa pelo paciente em sua diretiva antecipada prevalece sobre a exigência de familiares por intervenções ou manobras fúteis."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Segundo as diretrizes da American Heart Association apresentadas na aula, qual das alternativas indica uma contraindicação para o início da Reanimação Cardiopulmonar (RCP)?",
+      "opcoes": [
+        "Presença de sinais irreversíveis de morte, como rigor mortis ou putrefação.",
+        "Ausência de familiar no local do atendimento de emergência.",
+        "Solicitação verbal dos familiares no momento da parada sem documento prévio.",
+        "Paciente idoso com doença crônica compensada."
+      ],
+      "correta": 1,
+      "explicacao": "A AHA contraindica a RCP em cenários de risco ao socorrista, sinais evidentes de morte (como decomposição, decapitação e rigor mortis) ou existência de ordens formais de não ressuscitante."
+    },
+    {
+      "pergunta": "De acordo com a Resolução CFM nº 1.995/2012 sobre Diretivas Antecipadas de Vontade, como deve agir o médico se a diretiva registrada pelo paciente for contrária ao Código de Ética Médica?",
+      "opcoes": [
+        "Deve acatar a vontade do paciente de forma soberana e irrestrita.",
+        "Deve deixar de levar em consideração as diretivas que afrontem o Código de Ética Médica.",
+        "Deve suspender imediatamente todo e qualquer tratamento prestado ao paciente.",
+        "Deve consultar formalmente a família para obter aprovação substitutiva."
+      ],
+      "correta": 2,
+      "explicacao": "Conforme o § 2º do Art. 2º da resolução do CFM, o médico não deve levar em consideração as diretivas antecipadas do paciente que estiverem em desacordo com os preceitos éticos da profissão."
+    },
+    {
+      "pergunta": "Em relação a uma paciente inconsciente com choque hemorrágico por gravidez tubária rota (risco iminente de morte) que carrega um documento recusando transfusão de sangue, qual é a conduta amparada pelo Código de Ética Médica?",
+      "opcoes": [
+        "Respeitar a recusa expressa e abster-se de realizar a transfusão sanguínea.",
+        "Transferir a responsabilidade da decisão decisiva aos familiares presentes.",
+        "Aguardar autorização judicial de urgência antes de iniciar o tratamento.",
+        "Realizar a hemotranfusão e condutas de emergência necessárias para salvar a vida da paciente."
+      ],
+      "correta": 4,
+      "explicacao": "O Código de Ética Médica ressalva que o consentimento do paciente ou responsável pode ser dispensado em casos de risco iminente de morte, respaldando o médico para realizar intervenções vitais."
+    },
+    {
+      "pergunta": "Qual é a relação hierárquica entre o desejo da família e a Diretiva Antecipada de Vontade do paciente terminal em caso de parada cardiorrespiratória?",
+      "opcoes": [
+        "A equipe médica deve seguir obrigatoriamente a opinião da maioria dos parentes.",
+        "A diretiva antecipada do paciente prevalece sobre a vontade dos familiares.",
+        "O desejo dos familiares prevalece se estes exigirem intervenção máxima.",
+        "A diretiva do paciente só tem valor se houver concordância prévia e assinada pela família."
+      ],
+      "correta": 2,
+      "explicacao": "O § 3º do Art. 2º da Resolução CFM nº 1.995/2012 determina que as diretivas antecipadas do paciente prevalecem sobre qualquer parecer não médico, incluindo as vontades e exigências dos familiares."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "iaGeradoEm": "2026-11-29",
+  "iaModelo": "gemini-3.6-flash"
 }

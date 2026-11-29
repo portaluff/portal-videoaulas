@@ -1,17 +1,87 @@
 {
   "titulo": "Base óssea da mão do suíno",
-  "disciplina": "a-classificar",
+  "disciplina": "anatomia-veterinaria",
   "tema": "",
   "youtube": "_vOm2pSunKM",
   "professor": "",
   "data": "",
   "views": null,
   "duracao": 113,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Apresentação detalhada da anatomia da base óssea da mão do suíno, incluindo os ossos do carpo, metacarpo, falanges e sesamoides.",
+  "resumo": [
+    {
+      "rotulo": "Composição da mão",
+      "texto": "A mão do suíno é composta pelos ossos do carpo, do metacarpo, pelas falanges e pelos ossos sesamoides localizados na região palmar."
+    },
+    {
+      "rotulo": "Fileira proximal do carpo",
+      "texto": "Disposta de medial para lateral, a fileira proximal do carpo é formada pelos ossos carpo radial, carpo intermédio, carpo ulnar e carpo acessório."
+    },
+    {
+      "rotulo": "Fileira distal do carpo",
+      "texto": "A fileira distal é composta pelo primeiro, segundo, terceiro e quarto ossos carpianos."
+    },
+    {
+      "rotulo": "Ossos do metacarpo",
+      "texto": "O suíno apresenta quatro ossos metacarpianos, sendo dois maiores (terceiro e quarto) e dois menores (segundo e quinto)."
+    },
+    {
+      "rotulo": "Falanges e sesamoides",
+      "texto": "Cada dedo possui três falanges (proximal, média e distal) e associa-se aos ossos sesamoides proximais e distais na região palmar."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Quais são os ossos que formam a fileira proximal do carpo do suíno, organizados no sentido medial para lateral?",
+      "opcoes": [
+        "Carpo radial, carpo intermédio, carpo ulnar e carpo acessório",
+        "Primeiro, segundo, terceiro e quarto ossos carpianos",
+        "Segundo, terceiro, quarto e quinto ossos carpianos",
+        "Carpo acessório, carpo ulnar, carpo intermédio e carpo radial"
+      ],
+      "correta": 1,
+      "explicacao": "Na fileira proximal do carpo, os ossos dispostos de medial para lateral são o carpo radial, o carpo intermédio, o carpo ulnar e o carpo acessório."
+    },
+    {
+      "pergunta": "Quais são os metacarpianos considerados maiores na mão do suíno?",
+      "opcoes": [
+        "Segundo e quinto metacarpianos",
+        "Primeiro e quarto metacarpianos",
+        "Primeiro e segundo metacarpianos",
+        "Terceiro e quarto metacarpianos"
+      ],
+      "correta": 4,
+      "explicacao": "O suíno possui quatro metacarpianos: dois maiores, que são o terceiro e o quarto, e dois menores, que são o segundo e o quinto."
+    },
+    {
+      "pergunta": "Quais falanges integram a estrutura de cada dedo da mão do suíno?",
+      "opcoes": [
+        "Falanges proximal, média e distal",
+        "Falanges proximal, intermédia, média e distal",
+        "Falanges proximal e distal",
+        "Apenas a falange distal"
+      ],
+      "correta": 1,
+      "explicacao": "Para cada dedo da mão do suíno há uma falange proximal, uma falange média e uma falange distal."
+    },
+    {
+      "pergunta": "Em qual região da mão do suíno estão situados os ossos sesamoides proximais e distais?",
+      "opcoes": [
+        "Fileira proximal do carpo",
+        "Região palmar",
+        "Região dorsal",
+        "Entre a fileira distal do carpo e os metacarpianos"
+      ],
+      "correta": 2,
+      "explicacao": "Na superfície palmar da mão do suíno situam-se os ossos sesamoides proximais e distais."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "disciplinaPelaIA": true,
+  "idioma": "pt",
+  "iaGeradoEm": "2026-11-29",
+  "iaModelo": "gemini-3.6-flash"
 }

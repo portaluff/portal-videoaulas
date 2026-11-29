@@ -1,17 +1,91 @@
 {
   "titulo": "Biodisponibilidade",
-  "disciplina": "a-classificar",
+  "disciplina": "farmacia",
   "tema": "",
   "youtube": "fW9rVPgGp8o",
   "professor": "",
   "data": "",
   "views": null,
   "duracao": 719,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula explicativa sobre vias de administração de fármacos, processos de absorção, efeito de primeira passagem, biodisponibilidade e distribuição no organismo.",
+  "resumo": [
+    {
+      "rotulo": "Vias de administração",
+      "texto": "Apresentam-se as vias tópicas, sistêmicas e injetáveis, ressaltando particularidades como a praticidade da via oral e a resposta rápida da via intravenosa."
+    },
+    {
+      "rotulo": "Absorção de fármacos",
+      "texto": "Explica-se a passagem do fármaco do local de administração à circulação sistêmica, destacando os fatores físico-químicos e a forma farmacêutica que a influenciam."
+    },
+    {
+      "rotulo": "Ligação a proteínas plasmáticas",
+      "texto": "Aborda-se o papel de proteínas como a albumina no transporte e armazenamento reversível dos fármacos no sangue."
+    },
+    {
+      "rotulo": "Efeito de primeira passagem",
+      "texto": "Trata-se da biotransformação sofrida pelo fármaco no trato gastrintestinal e no fígado antes de alcançar a circulação sistêmica, o que reduz sua concentração."
+    },
+    {
+      "rotulo": "Biodisponibilidade",
+      "texto": "Conceitua-se a fração de fármaco ativo que atinge a circulação, utilizando o exemplo das diferentes dosagens de propranolol por via intravenosa e oral."
+    },
+    {
+      "rotulo": "Distribuição farmacológica",
+      "texto": "Detalha-se como o fármaco se move do sangue para os tecidos, diferenciando os compartimentos central e periférico e o volume de distribuição aparente."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual via de administração evita o efeito de primeira passagem hepática por introduzir o fármaco diretamente na circulação?",
+      "opcoes": [
+        "Via intravenosa",
+        "Via sublingual",
+        "Via oral",
+        "Via retal"
+      ],
+      "correta": 1,
+      "explicacao": "A via intravenosa insere 100% do fármaco diretamente na circulação sistêmica em sua forma ativa, sem sofrer metabólise de primeira passagem."
+    },
+    {
+      "pergunta": "O que caracteriza o efeito de primeira passagem hepática?",
+      "opcoes": [
+        "A biotransformação do fármaco no fígado ou trato gastrintestinal antes de atingir a circulação sistêmica.",
+        "A ligação irreversível do fármaco às proteínas plasmáticas.",
+        "A conversão do fármaco inativo em ativo no tecido adiposo.",
+        "A eliminação direta do fármaco pelos rins antes da absorção."
+      ],
+      "correta": 1,
+      "explicacao": "O efeito de primeira passagem é a biotransformação prévia do fármaco, principalmente no fígado, reduzindo a concentração que atinge a circulação sistêmica."
+    },
+    {
+      "pergunta": "Qual fração do fármaco presente na circulação é farmacologicamente ativa e capaz de se distribuir para os tecidos?",
+      "opcoes": [
+        "A fração conjugada com glicoproteínas",
+        "A fração ligada à albumina",
+        "A fração livre dissolvida no plasma",
+        "A fração sequestrada no tecido lipídico"
+      ],
+      "correta": 3,
+      "explicacao": "Apenas a fração livre do fármaco, dissolvida no plasma e não ligada a proteínas, é farmacologicamente ativa e consegue permear os tecidos."
+    },
+    {
+      "pergunta": "Por que a dose oral de propranolol precisa ser significativamente maior (40 a 80 mg) do que a dose intravenosa (5 mg)?",
+      "opcoes": [
+        "Devido à menor tolerância tecidual da via oral em relação à via intravenosa.",
+        "Devido ao grande efeito de primeira passagem que metaboliza parte da dose oral antes de atingir a circulação.",
+        "Porque o propranolol administrado por via oral não se liga a proteínas plasmáticas.",
+        "Porque a via intravenosa causa menor excreção renal do fármaco."
+      ],
+      "correta": 2,
+      "explicacao": "Uma grande parte da dose oral de propranolol é metabolizada no fígado pelo efeito de primeira passagem, necessitando de uma dose oral maior para alcançar a mesma quantidade ativa no sangue."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "disciplinaPelaIA": true,
+  "idioma": "pt",
+  "iaGeradoEm": "2026-11-29",
+  "iaModelo": "gemini-3.6-flash"
 }

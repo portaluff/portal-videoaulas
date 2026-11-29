@@ -7,12 +7,80 @@
   "data": "",
   "views": null,
   "duracao": 476,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula demonstrativa sobre as técnicas de ventilação com bolsa-válvula-máscara e o correto emprego de cânulas orofaríngeas e nasofaríngeas no suporte ventilatório.",
+  "resumo": [
+    {
+      "rotulo": "Dispositivo Bolsa-Válvula-Máscara",
+      "texto": "O BVM é composto por bolsa auto-inflável, válvula unidirecional, máscara transparente, adaptador padrão e opcionalmente reservatório de O2. A concentração de O2 oferecida varia de 21% sem O2 suplementar a até 90-100% com O2 a 15 L/min e reservatório."
+    },
+    {
+      "rotulo": "Técnicas de Acoplamento",
+      "texto": "A vedação da máscara na face pode ser realizada com uma mão (técnica C-E) por um único socorrista ou com duas mãos quando há dois socorristas. Fatores como obesidade, barba e ausência de dentes podem dificultar o selamento adequado."
+    },
+    {
+      "rotulo": "Parâmetros de Ventilação",
+      "texto": "Cada ventilação deve durar 1 segundo e promover elevação visível do tórax. Na parada respiratória recomenda-se 10 a 12 ventilações por minuto, enquanto na parada cardiorrespiratória sem via aérea avançada aplica-se a proporção de 30 compressões para 2 ventilações."
+    },
+    {
+      "rotulo": "Cânula Orofaríngea",
+      "texto": "Dispositivo indicado para pacientes não responsivos com o objetivo de afastar a língua da parede posterior da faringe. Deve ser dimensionada da comissura labial ao ângulo da mandíbula e inserida com a ponta voltada ao pálato até girar 180 graus."
+    },
+    {
+      "rotulo": "Cânula Nasofaríngea",
+      "texto": "Indicada quando a cânula orofaríngea é contraindicada ou em casos de trismo e dentes cerrados, sendo melhor tolerada por pacientes responsivos. Sua inserção exige lubrificação e direcionamento do bisel para o septo nasal."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a concentração de oxigênio fornecida ao utilizar o dispositivo bolsa-válvula-máscara conectado a um fluxo de O2 de 15 L/min e a um reservatório de oxigênio?",
+      "opcoes": [
+        "70 a 85%",
+        "21%",
+        "40 a 60%",
+        "90 a 100%"
+      ],
+      "correta": 4,
+      "explicacao": "O uso conjunto de fluxo de O2 a 15 L/min e reservatório acoplado ao BVM permite ofertar uma fração inspirada de oxigênio de 90 a 100%."
+    },
+    {
+      "pergunta": "Qual é a frequência ventilatória indicada durante a assistência a um paciente em parada respiratória isolada?",
+      "opcoes": [
+        "10 a 12 ventilações por minuto",
+        "30 ventilações por minuto",
+        "6 a 8 ventilações por minuto",
+        "15 a 20 ventilações por minuto"
+      ],
+      "correta": 1,
+      "explicacao": "Na parada respiratória, recomenda-se realizar de 10 a 12 ventilações por minuto, o que equivale a uma ventilação a cada 5 a 6 segundos."
+    },
+    {
+      "pergunta": "Qual das seguintes situações representa uma contraindicação para o uso da cânula orofaríngea?",
+      "opcoes": [
+        "Uso como bloqueador de mordida em intubado",
+        "Obstrução da via aérea por queda da língua",
+        "Paciente responsivo",
+        "Paciente não responsivo"
+      ],
+      "correta": 3,
+      "explicacao": "A cânula orofaríngea é contraindicada em pacientes responsivos devido ao risco de induzir vômito e broncoaspiração."
+    },
+    {
+      "pergunta": "Como deve ser posicionada a cânula nasofaríngea ao iniciar sua inserção na narina do paciente?",
+      "opcoes": [
+        "Com o bisel voltado para o septo nasal",
+        "Com o bisel voltado para a concha nasal inferior",
+        "Com a ponta voltada para o pálato duro",
+        "Invertida a 180 graus em relação ao assoalho nasal"
+      ],
+      "correta": 1,
+      "explicacao": "Durante a inserção da cânula nasofaríngea, o bisel deve estar voltado para o septo nasal para facilitar a passagem e minimizar traumatismos."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
-  "idioma": "en"
+  "idioma": "en",
+  "iaGeradoEm": "2026-11-29",
+  "iaModelo": "gemini-3.6-flash"
 }

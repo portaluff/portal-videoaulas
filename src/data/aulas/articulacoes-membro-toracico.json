@@ -1,17 +1,83 @@
 {
   "titulo": "Articulações Membro Torácico",
-  "disciplina": "a-classificar",
+  "disciplina": "anatomia-veterinaria",
   "tema": "",
   "youtube": "E9xEpw9eVyg",
   "professor": "",
   "data": "",
   "views": null,
   "duracao": 261,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula prática demonstrativa sobre a anatomia das articulações do membro torácico em animais domésticos, destacando suas estruturas ligamentares e tendíneas.",
+  "resumo": [
+    {
+      "rotulo": "Articulação escapuloumeral",
+      "texto": "Demonstração da articulação escapuloumeral de cão, destacando os ligamentos glenoumerais lateral e medial, bem como o retináculo do tendão do músculo bíceps braquial."
+    },
+    {
+      "rotulo": "Articulação úmero-rádio-ulnar",
+      "texto": "Apresentação da articulação do cotovelo, enfatizando os ligamentos colaterais medial e lateral, o ligamento do olécrano, o ligamento oblíquo e a membrana interóssea."
+    },
+    {
+      "rotulo": "Faces e tendões extensores e flexores",
+      "texto": "Identificação das faces dorsal e palmar/plantar na peça de equino, com os tendões dos extensores digitais na face dorsal e dos flexores digitais na face palmar/plantar."
+    },
+    {
+      "rotulo": "Articulação metacarpofalangiana e sesamoides",
+      "texto": "Análise da articulação metacarpofalangiana, evidenciando os ossos sesamoides proximais, ligamento intersesamóideo, ligamentos anulares proximal e distal, ligamentos sesamóideos e o ligamento interósseo."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Na articulação escapuloumeral demonstrada no vídeo, qual estrutura é responsável por conter o tendão do músculo bíceps braquial?",
+      "opcoes": [
+        "Membrana interóssea",
+        "Ligamento glenoumeral lateral",
+        "Retináculo",
+        "Ligamento do olécrano"
+      ],
+      "correta": 3,
+      "explicacao": "O professor destaca que o retináculo abraça o tendão do músculo bíceps braquial na articulação escapuloumeral."
+    },
+    {
+      "pergunta": "Quais ligamentos de estabilização da articulação úmero-rádio-ulnar em carnívoros são citados além dos ligamentos colaterais?",
+      "opcoes": [
+        "Ligamento do olécrano e ligamento oblíquo",
+        "Ligamento glenoumeral medial e lateral",
+        "Ligamento sesamóideo reto e oblíquo",
+        "Ligamento anular proximal e distal"
+      ],
+      "correta": 1,
+      "explicacao": "Na articulação úmero-rádio-ulnar (cotovelo) de carnívoros, além dos ligamentos colaterais, são identificados o ligamento do olécrano e o ligamento oblíquo."
+    },
+    {
+      "pergunta": "Na face dorsal da peça do membro distal de equino, quais tendões musculares estão localizados?",
+      "opcoes": [
+        "Ramos medial e lateral do ligamento interósseo",
+        "Tendões dos músculos bíceps braquial e braquial",
+        "Tendões dos músculos extensor digital comum e extensor digital lateral",
+        "Tendões dos músculos flexor digital superficial e profundo"
+      ],
+      "correta": 3,
+      "explicacao": "Na face dorsal da peça, o professor aponta os tendões do extensor digital comum e do extensor digital lateral."
+    },
+    {
+      "pergunta": "Quais estruturas abraçam os tendões dos músculos flexores na articulação metacarpofalangiana?",
+      "opcoes": [
+        "Membrana interóssea",
+        "Ligamentos glenoumerais",
+        "Ligamento oblíquo do cotovelo",
+        "Ligamentos anulares proximal e distal"
+      ],
+      "correta": 4,
+      "explicacao": "Os ligamentos anulares (proximal e distal) abraçam o tendão dos músculos flexores na região distal do membro."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "disciplinaPelaIA": true,
+  "idioma": "pt",
+  "iaGeradoEm": "2026-11-29",
+  "iaModelo": "gemini-3.6-flash"
 }

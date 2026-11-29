@@ -7,11 +7,69 @@
   "data": "",
   "views": null,
   "duracao": 437,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Apresentação introdutória da disciplina de Bioestatística pelo professor Maurício Cagy, abordando a integração entre ciências exatas, engenharia biomédica e a saúde.",
+  "resumo": [
+    {
+      "rotulo": "Apresentação do docente",
+      "texto": "O professor Maurício Cagy apresenta sua trajetória acadêmica, com graduação em Engenharia Eletrônica e pós-graduação em Engenharia Biomédica."
+    },
+    {
+      "rotulo": "Aplicação na saúde",
+      "texto": "Exemplifica a aplicação de ferramentas estatísticas e do processamento de sinais biológicos no monitoramento da atividade cerebral sob anestesia."
+    },
+    {
+      "rotulo": "Sinergia entre áreas",
+      "texto": "Ressalta como a união das ciências exatas com as ciências médicas contribui para aprimorar diagnósticos, prognósticos e a manutenção da saúde."
+    },
+    {
+      "rotulo": "Conceito de Bioestatística",
+      "texto": "Explica que a estatística aplicada a fenômenos biológicos recebe o nome de bioestatística devido às características e variabilidades próprias dos dados biológicos."
+    },
+    {
+      "rotulo": "Escopo inicial do curso",
+      "texto": "Define que o curso começará estudando a análise estatística de grandezas escalares para fundamentar o entendimento posterior de séries temporais."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual foi a formação de graduação do professor Maurício Cagy apresentada na aula?",
+      "opcoes": [
+        "Estatística",
+        "Ciência da Computação",
+        "Engenharia Eletrônica",
+        "Medicina"
+      ],
+      "correta": 3,
+      "explicacao": "O professor explica no início da apresentação que sua graduação foi em Engenharia Eletrônica e que posteriormente ingressou na Engenharia Biomédica."
+    },
+    {
+      "pergunta": "Por que a estatística é considerada a ciência mais adequada para tratar dados da área biológica?",
+      "opcoes": [
+        "Porque serve apenas para substituir os sinais clínicos tradicionais por equações matemáticas",
+        "Porque elimina qualquer possibilidade de incerteza nos exames clínicos",
+        "Porque os fenômenos e sinais biológicos apresentam variabilidade e comportamento peculiar adequados ao tratamento estatístico",
+        "Porque lida exclusivamente com valores exatos e constantes sem variações"
+      ],
+      "correta": 3,
+      "explicacao": "Os fenômenos biológicos possuem comportamento e características peculiares de variabilidade, tornando a estatística a ciência ideal para interpretá-los."
+    },
+    {
+      "pergunta": "Qual é a abordagem inicial definida para o estudo da estatística ao longo da disciplina?",
+      "opcoes": [
+        "Uso exclusivo de técnicas não paramétricas em inteligência artificial",
+        "Análise única de modelos epidemiológicos avançados",
+        "Estudo direto de séries temporais complexas sem passar por conceitos básicos",
+        "Foco na análise de dados e grandezas escalares"
+      ],
+      "correta": 4,
+      "explicacao": "O professor destaca que o ponto de partida do curso será a estatística aplicada a grandezas escalares, servindo de pré-requisito para compreender análises mais complexas no tempo."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "iaGeradoEm": "2026-11-29",
+  "iaModelo": "gemini-3.6-flash"
 }

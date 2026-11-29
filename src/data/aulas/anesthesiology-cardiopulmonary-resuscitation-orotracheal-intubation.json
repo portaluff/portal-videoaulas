@@ -7,12 +7,88 @@
   "data": "",
   "views": null,
   "duracao": 545,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Esta aula apresenta o procedimento de intubação orotraqueal, abordando suas indicações, contraindicações, materiais necessários, técnica passo a passo, confirmação do posicionamento e principais complicações.",
+  "resumo": [
+    {
+      "rotulo": "Indicações e Contraindicações",
+      "texto": "A intubação orotraqueal é indicada para obter controle definitivo da via aérea em situações de rebaixamento de consciência (Escala de Glasgow menor ou igual a 8), parada cardiorrespiratória ou insuficiência respiratória grave. É contraindicada para profissionais não treinados ou em casos de transecção parcial da traquéia."
+    },
+    {
+      "rotulo": "Materiais e Equipamentos",
+      "texto": "Para o procedimento, são necessários laringoscópio com lâminas curvas ou retas, tubos traqueais de diâmetros adequados (7 a 8 mm para mulheres e 8 a 8,5 mm para homens), fio guia, seringa, dispositivo bolsa-válvula-máscara e capnógrafo."
+    },
+    {
+      "rotulo": "Posicionamento e Pré-oxigenação",
+      "texto": "O paciente deve ser colocado na posição olfativa utilizando um coxim occipital para alinhar os eixos oral, faríngeo e laríngeo. A pré-oxigenação deve ser feita por 3 minutos com O2 a 100%, exceto na parada cardiorrespiratória."
+    },
+    {
+      "rotulo": "Técnica de Intubação",
+      "texto": "Com o laringoscópio na mão esquerda, abre-se a via aérea pelo canto direito da boca e visualizam-se as cordas vocais; em seguida, insere-se o tubo com a mão direita de 1 a 2,5 cm além das cordas vocais, insuflando o balão com 6 a 10 mL de ar."
+    },
+    {
+      "rotulo": "Confirmação e Fixação",
+      "texto": "A confirmação do posicionamento correto deve ser feita auscultando primeiro o epigástrio (que deve estar silencioso) e depois ambos os hemicampos pulmonares, além de utilizar a capnografia. Após a confirmação, o tubo deve ser fixado adequadamente."
+    },
+    {
+      "rotulo": "Ventilação na PCR",
+      "texto": "Durante a parada cardiorrespiratória com via aérea avançada estabelecida, a ventilação deve ser fornecida a uma taxa de 8 a 10 ventilações por minuto (1 ventilação a cada 6 a 8 segundos), sem interromper as compressões torácicas."
+    },
+    {
+      "rotulo": "Complicações Possíveis",
+      "texto": "Entre as complicações destacam-se a intubação esofágica, a intubação seletiva do bronco principal direito (favorecida pelo seu ângulo mais aberto), lesão de cordas vocais, broncoaspiração e hipoxemia."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a profundidade média recomendada para a inserção do tubo traqueal ao nível dos dentes incisivos frontais em um paciente adulto?",
+      "opcoes": [
+        "18 cm",
+        "28 cm",
+        "22 cm",
+        "15 cm"
+      ],
+      "correta": 3,
+      "explicacao": "A profundidade do tubo traqueal no adulto deve ficar geralmente entre 19 e 23 cm ao nível dos dentes incisivos frontais, com uma média de 22 cm."
+    },
+    {
+      "pergunta": "Qual local deve ser auscultado em primeiro lugar para verificar o posicionamento do tubo traqueal após a intubação?",
+      "opcoes": [
+        "Ápice pulmonar direito",
+        "Epigástrio",
+        "Ápice pulmonar esquerdo",
+        "Base pulmonar direita"
+      ],
+      "correta": 2,
+      "explicacao": "A ausculta deve começar obrigatoriamente pelo epigástrio, que deve estar silencioso para descartar que o tubo tenha sido introduzido acidentalmente no esôfago."
+    },
+    {
+      "pergunta": "Na parada cardiorrespiratória (PCR), como deve ser realizada a ventilação após o estabelecimento de uma via aérea avançada?",
+      "opcoes": [
+        "15 a 20 ventilações por minuto pausando as compressões a cada ventilação",
+        "5 a 6 ventilações por minuto sincronizadas com as compressões torácicas",
+        "8 a 10 ventilações por minuto de forma assíncrona às compressões torácicas",
+        "12 a 15 ventilações por minuto sincronizadas com as compressões torácicas"
+      ],
+      "correta": 3,
+      "explicacao": "Após a colocação da via aérea avançada na PCR, aplica-se de 8 a 10 ventilações por minuto (uma a cada 6-8 segundos) sem pausar ou sincronizar com as compressões torácicas."
+    },
+    {
+      "pergunta": "Por que a intubação seletiva ocorre mais frequentemente no bronco principal direito?",
+      "opcoes": [
+        "Porque o laringoscópio sempre empurra o tubo para o lado esquerdo",
+        "Porque o ângulo entre o bronco principal direito e a traquéia é mais aberto",
+        "Devido à maior pressão do pulmão esquerdo sobre a traquéia",
+        "Devido ao diâmetro menor do bronco principal direito em relação ao esquerdo"
+      ],
+      "correta": 2,
+      "explicacao": "A migração involuntária do tubo ocorre mais frequentemente para o bronco principal direito porque o seu ângulo em relação à traquéia é mais aberto do que o do bronco esquerdo."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
-  "idioma": "en"
+  "idioma": "en",
+  "iaGeradoEm": "2026-11-29",
+  "iaModelo": "gemini-3.6-flash"
 }

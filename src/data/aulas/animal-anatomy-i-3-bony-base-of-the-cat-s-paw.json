@@ -7,12 +7,69 @@
   "data": "",
   "views": null,
   "duracao": 119,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Apresentação anatômica detalhada dos ossos da mão de um gato, abrangendo a região do carpo, metacarpo, falanges e ossos sesamoides.",
+  "resumo": [
+    {
+      "rotulo": "Divisão da Mão Óssea",
+      "texto": "A mão direita óssea do gato é composta pelas regiões do carpo, metacarpo e falanges, além dos ossos sesamoides proximais e distais localizados na região palmar."
+    },
+    {
+      "rotulo": "Fileira Proximal do Carpo",
+      "texto": "A fileira proximal do carpo contém o osso intermédio-radial (resultante da fusão dos ossos carpo-radial e carpo-intermédio), o osso carpo-ulnar e o osso carpo-acessório."
+    },
+    {
+      "rotulo": "Fileira Distal do Carpo",
+      "texto": "Localizada abaixo da fileira proximal, a fileira distal do carpo é composta por quatro ossos carpianos (primeiro, segundo, terceiro e quarto)."
+    },
+    {
+      "rotulo": "Ossos Metacarpianos",
+      "texto": "A região do metacarpo apresenta cinco ossos metacarpianos, sendo o primeiro o menor de todos e o terceiro e o quarto os maiores."
+    },
+    {
+      "rotulo": "Falanges e Sesamoides",
+      "texto": "O primeiro dedo possui duas falanges (proximal e distal), enquanto os demais dedos têm três (proximal, média e distal); os ossos sesamoides situam-se nas articulações metacarpofalangianas e interfalangianas distais."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual osso da fileira proximal do carpo do gato é resultado de uma fusão óssea?",
+      "opcoes": [
+        "Osso carpo-acessório",
+        "Osso intermédio-radial",
+        "Quarto osso carpiano",
+        "Osso carpo-ulnar"
+      ],
+      "correta": 2,
+      "explicacao": "O osso intermédio-radial é formado pela fusão dos ossos carpo-radial e carpo-intermédio."
+    },
+    {
+      "pergunta": "Quais são os maiores ossos metacarpianos na mão do gato?",
+      "opcoes": [
+        "Primeiro e segundo metacarpianos",
+        "Quarto e quinto metacarpianos",
+        "Segundo e terceiro metacarpianos",
+        "Terceiro e quarto metacarpianos"
+      ],
+      "correta": 4,
+      "explicacao": "Conforme demonstrado na aula, o primeiro metacarpiano é o menor e o terceiro e o quarto são os maiores."
+    },
+    {
+      "pergunta": "Como estão distribuídas as falanges no primeiro dedo da mão do gato?",
+      "opcoes": [
+        "Duas falanges, sendo uma média e uma distal",
+        "Três falanges, incluindo a falange média",
+        "Apenas uma falange distal",
+        "Duas falanges, sendo uma proximal e uma distal"
+      ],
+      "correta": 4,
+      "explicacao": "O primeiro dedo possui apenas duas falanges (uma proximal e uma distal), diferentemente dos outros dedos que possuem três."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
-  "idioma": "en"
+  "idioma": "en",
+  "iaGeradoEm": "2026-11-29",
+  "iaModelo": "gemini-3.6-flash"
 }

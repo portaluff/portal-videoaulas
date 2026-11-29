@@ -1,17 +1,87 @@
 {
   "titulo": "Antiinflamatórios esteroidais",
-  "disciplina": "a-classificar",
+  "disciplina": "farmacia",
   "tema": "",
   "youtube": "vWyPqgfqXlA",
   "professor": "",
   "data": "",
   "views": null,
   "duracao": 406,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre as propriedades, mecanismo de ação, efeitos metabólicos, indicações e reações adversas dos anti-inflamatórios esteroidais (corticoides).",
+  "resumo": [
+    {
+      "rotulo": "Conceito de Corticoides",
+      "texto": "Os anti-inflamatórios esteroidais, também chamados de corticoides ou glicocorticoides, agem de forma semelhante ao cortisol endógeno. Apresentam ações anti-inflamatória, antipirética, analgésica e imunossupressora, sendo sintetizados a partir do colesterol."
+    },
+    {
+      "rotulo": "Zonas do Córtex Suprarrenal",
+      "texto": "O córtex da suprarrenal é dividido em três regiões: a zona glomerulosa (produz aldosterona/mineralocorticoide), a zona fasciculada (produz cortisol/glicocorticoide) e a zona reticulada (produz hormônios androgênicos)."
+    },
+    {
+      "rotulo": "Mecanismo de Ação",
+      "texto": "Devido à sua lipossolubilidade, os corticoides atravessam a membrana plasmática e se ligam a receptores intracelulares, formando dímeros. Esse complexo migra para o núcleo celular e altera a transcrição gênica de mediadores inflamatórios e citocinas."
+    },
+    {
+      "rotulo": "Efeitos Metabólicos",
+      "texto": "Os glicocorticoides reduzem a captação de glicose por inibição dos transportadores GLUT e aumentam a gliconeogênese, gerando efeito hiperglicemiante. Além disso, causam degradação proteica muscular e promovem redistribuição de gordura corporal."
+    },
+    {
+      "rotulo": "Indicações e Efeitos Adversos",
+      "texto": "São indicados para choque anafilático, asma, doenças autoimunes e reações alérgicas graves. Entre os efeitos adversos destacam-se maior suscetibilidade a infecções, retardo na cicatrização, osteoporose e desenvolvimento da Síndrome de Cushing."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual região do córtex da glândula suprarrenal é responsável pela produção do cortisol?",
+      "opcoes": [
+        "Medula suprarrenal",
+        "Zona glomerulosa",
+        "Zona reticulada",
+        "Zona fasciculada"
+      ],
+      "correta": 4,
+      "explicacao": "Conforme exposto na aula, a zona fasciculada do córtex da suprarrenal é responsável pela produção de cortisol (glicocorticoide)."
+    },
+    {
+      "pergunta": "Como os glicocorticoides alteram o metabolismo da glicose no organismo?",
+      "opcoes": [
+        "Inibem os transportadores GLUT e aumentam a gliconeogênese, causando hiperglicemia",
+        "Estimulam a secreção de insulina e reduzem a glicemia plasmática",
+        "Aumentam a captação de glicose pelas células e inibem a gliconeogênese",
+        "Inibem a síntese de glicogênio hepático sem alterar a captação celular"
+      ],
+      "correta": 1,
+      "explicacao": "Os glicocorticoides diminuem a captação celular de glicose por inibição da GLUT e aumentam a gliconeogênese, resultando em efeito hiperglicemiante."
+    },
+    {
+      "pergunta": "Qual é a etapa essencial para o mecanismo de ação genômico dos anti-inflamatórios esteroidais?",
+      "opcoes": [
+        "Inibição imediata da síntese de lipídeos na membrana plasmática",
+        "Ligação a receptores intracelulares, formação de dímeros e migração ao núcleo para atuar no DNA",
+        "Ativação de canais iônicos de superfície por fosforilação direta",
+        "Bloqueio de receptores de membrana acoplados à proteína G sem interferência celular"
+      ],
+      "correta": 2,
+      "explicacao": "Por serem lipossolúveis, os corticoides atravessam a membrana, ligam-se a receptores citoplasmáticos intracelulares, formam dímeros e migram ao núcleo para regular a expressão de genes inflamatórios."
+    },
+    {
+      "pergunta": "De acordo com a aula, qual mecanismo explica a ocorrência de osteoporose como efeito adverso do uso de corticoides?",
+      "opcoes": [
+        "Inibição da absorção intestinal e excreção renal de cálcio, aliada à inibição de osteoblastos e ativação de osteoclastos",
+        "Aumento da deposição de cálcio nos ossos com redução da reabsorção renal",
+        "Destruição direta dos vasos sanguíneos periosteais sem alterar o metabolismo celular",
+        "Estímulo excessivo dos osteoblastos e supressão dos osteoclastos"
+      ],
+      "correta": 1,
+      "explicacao": "A osteoporose ocorre devido à diminuição da absorção gastrointestinal de cálcio, estímulo à excreção renal de cálcio, inibição de osteoblastos e ativação dos osteoclastos."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "disciplinaPelaIA": true,
+  "idioma": "pt",
+  "iaGeradoEm": "2026-11-29",
+  "iaModelo": "gemini-3.6-flash"
 }

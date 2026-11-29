@@ -7,12 +7,80 @@
   "data": "",
   "views": null,
   "duracao": 135,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Apresentação da base óssea do pé direito do cão, detalhando a organização dos ossos do tarso, metatarso, falanges e sesamóides.",
+  "resumo": [
+    {
+      "rotulo": "Composição da base óssea",
+      "texto": "A base óssea do pé do cão é composta pelos ossos do tarso, metatarso, falanges e ossos sesamóides proximais e distais."
+    },
+    {
+      "rotulo": "Fileiras do tarso",
+      "texto": "A região do tarso divide-se em uma fileira proximal com três ossos (tarso fibular, tarso tibial e tarso central) e uma fileira distal com quatro ossos tarsianos."
+    },
+    {
+      "rotulo": "Estrutura do metatarso",
+      "texto": "Encontram-se cinco ossos metatarsianos, dos quais o primeiro é rudimentar ou ausente, sendo o terceiro e o quarto os maiores."
+    },
+    {
+      "rotulo": "Disposição das falanges",
+      "texto": "Quando o primeiro dedo está presente, possui duas falanges; já do segundo ao quinto dedos, observam-se três falanges (proximal, média e distal)."
+    },
+    {
+      "rotulo": "Localização dos sesamóides",
+      "texto": "Os ossos sesamóides proximais situam-se na articulação metatarso-falangiana, enquanto os sesamóides distais encontram-se na articulação interfalangiana distal."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Quais ossos compõem a fileira proximal do tarso no pé do cão?",
+      "opcoes": [
+        "Osso calcâneo, osso navicular e osso cuboide",
+        "Segundo, terceiro e quarto ossos metatarsianos",
+        "Primeiro, segundo, terceiro e quarto ossos tarsianos",
+        "Osso tarso fibular, osso tarso tibial e osso tarso central"
+      ],
+      "correta": 4,
+      "explicacao": "Na fileira proximal do tarso observam-se três ossos: o osso tarso fibular, o osso tarso tibial e o osso tarso central."
+    },
+    {
+      "pergunta": "Qual é a característica marcante do primeiro osso metatarsiano no cão?",
+      "opcoes": [
+        "É rudimentar e, às vezes, está ausente",
+        "É o mais longo de todos os metatarsianos",
+        "É fundido ao osso tarso central",
+        "Articula-se diretamente com quatro falanges"
+      ],
+      "correta": 1,
+      "explicacao": "No metatarso do cão, o primeiro osso metatarsiano apresenta-se rudimentar e, em alguns casos, pode estar ausente."
+    },
+    {
+      "pergunta": "Quantas falanges compõem cada um dos dedos de dois a cinco no pé do cão?",
+      "opcoes": [
+        "Quatro falanges",
+        "Três falanges",
+        "Duas falanges",
+        "Uma falange"
+      ],
+      "correta": 2,
+      "explicacao": "Do segundo ao quinto dedos são encontradas três falanges: proximal, média e distal."
+    },
+    {
+      "pergunta": "Onde se localizam os ossos sesamóides proximais no pé do cão?",
+      "opcoes": [
+        "Na fileira proximal do tarso",
+        "Na articulação interfalangiana distal",
+        "Entre os ossos metatarsianos terceiro e quarto",
+        "Na articulação metatarso-falangiana"
+      ],
+      "correta": 4,
+      "explicacao": "Na região palmar/plantar, os ossos sesamóides proximais encontram-se localizados na articulação metatarso-falangiana."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
-  "idioma": "en"
+  "idioma": "en",
+  "iaGeradoEm": "2026-11-29",
+  "iaModelo": "gemini-3.6-flash"
 }
