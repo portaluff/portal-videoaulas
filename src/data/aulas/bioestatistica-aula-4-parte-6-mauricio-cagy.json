@@ -7,11 +7,69 @@
   "data": "",
   "views": null,
   "duracao": 779,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula aborda a aplicação da distribuição t de Student no cálculo e na interpretação de intervalos de confiança para a média populacional.",
+  "resumo": [
+    {
+      "rotulo": "Uso da Tabela t de Student",
+      "texto": "Para um intervalo de confiança de 95% bicaudal, consulta-se a coluna de probabilidade acumulada de 97,5% (0,975), pois 2,5% da probabilidade fica em cada uma das caudas da distribuição."
+    },
+    {
+      "rotulo": "Relação com a Distribuição Gaussiana",
+      "texto": "Conforme o número de graus de liberdade aumenta e tende ao infinito, a distribuição t de Student se aproxima da distribuição Gaussiana (normal) padrão, atingindo o valor crítico de 1,96."
+    },
+    {
+      "rotulo": "Efeito de Amostras Pequenas",
+      "texto": "Quanto menor o número de graus de liberdade, maior é o valor crítico t necessário, o que alarga o intervalo de confiança devido à incerteza na estimativa do desvio padrão."
+    },
+    {
+      "rotulo": "Exemplo Amostral",
+      "texto": "Com uma amostra de 38 mulheres (37 graus de liberdade), calcula-se o erro padrão da média dividindo o desvio padrão amostral pela raiz quadrada de n e aplica-se o valor crítico t correspondente."
+    },
+    {
+      "rotulo": "Interpretação do Intervalo",
+      "texto": "O intervalo de confiança de 95% representa a probabilidade de a verdadeira média populacional estar entre os limites calculados, e não que 95% dos indivíduos pertençam a esse intervalo."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Ao buscar o valor crítico na tabela t de Student para um intervalo de confiança bicaudal de 95%, qual coluna de probabilidade acumulada deve ser consultada?",
+      "opcoes": [
+        "0,900 (90,0%)",
+        "0,990 (99,0%)",
+        "0,975 (97,5%)",
+        "0,950 (95,0%)"
+      ],
+      "correta": 3,
+      "explicacao": "Para deixar 95% no centro da distribuição simétrica, restam 5% divididos igualmente entre as duas caudas (2,5% em cada). Por isso, a probabilidade acumulada até o limite superior é 97,5%."
+    },
+    {
+      "pergunta": "O que acontece com a distribuição t de Student quando o número de graus de liberdade tende ao infinito?",
+      "opcoes": [
+        "Apresenta valores críticos cada vez maiores.",
+        "Converge para a distribuição Gaussiana padrão.",
+        "Se torna assimétrica em torno da média.",
+        "Passa a exigir amostras com n menor que 30."
+      ],
+      "correta": 2,
+      "explicacao": "Conforme os graus de liberdade tendem ao infinito, a incerteza na estimativa do desvio padrão diminui e a distribuição t se torna idêntica à distribuição Gaussiana padrão."
+    },
+    {
+      "pergunta": "Qual é a interpretação correta de um intervalo de confiança de 95% para a média populacional da altura de um grupo de pessoas?",
+      "opcoes": [
+        "95% dos indivíduos da amostra possuem altura dentro do intervalo calculado.",
+        "A média da amostra varia 95% em relação à média populacional.",
+        "Existe 95% de probabilidade de que a verdadeira média da população esteja dentro do intervalo.",
+        "O erro padrão da amostra é exatamente igual a 5% da média."
+      ],
+      "correta": 3,
+      "explicacao": "O intervalo de confiança refere-se à estimativa do parâmetro populacional (média), garantindo 95% de probabilidade de abranger a verdadeira média da população."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "iaGeradoEm": "2026-11-30",
+  "iaModelo": "gemini-3.6-flash"
 }

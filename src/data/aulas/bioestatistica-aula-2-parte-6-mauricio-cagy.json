@@ -7,11 +7,76 @@
   "data": "",
   "views": null,
   "duracao": 746,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Nesta aula de Bioestatística, o professor Maurício Cagy aborda a robustez da mediana em relação à média, a relação entre medidas centrais em distribuições simétricas e introduz o conceito das medidas de dispersão, exemplificando o desvio absoluto médio.",
+  "resumo": [
+    {
+      "rotulo": "Robustez da mediana",
+      "texto": "A mediana é classificada como uma medida robusta por não ser sensível à presença de valores discrepantes ou amostras não representativas, ao contrário da média."
+    },
+    {
+      "rotulo": "Distribuições simétricas",
+      "texto": "Em distribuições simétricas em torno de um ponto central, a média e a mediana coincidem, podendo igualar-se também à moda caso haja um único pico central, como na distribuição gaussiana."
+    },
+    {
+      "rotulo": "Medidas de dispersão",
+      "texto": "As medidas de dispersão avaliam o grau de afastamento ou concentração dos dados em torno de um valor central, permitindo diferenciar conjuntos com a mesma média."
+    },
+    {
+      "rotulo": "Desvio Absoluto Médio",
+      "texto": "O desvio absoluto médio (DAM) representa a média aritmética das distâncias absolutas de cada observação individual em relação à média do grupo."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Por que a mediana é considerada uma medida de tendência central robusta?",
+      "opcoes": [
+        "Porque o seu valor varia drasticamente com qualquer alteração nas extremidades dos dados.",
+        "Porque ela é pouco afetada pela inclusão de valores discrepantes ou atípicos na amostra.",
+        "Porque ela necessita obrigatoriamente de valores extremos para ser calculada.",
+        "Porque ela exige que a distribuição dos dados seja estritamente gaussiana."
+      ],
+      "correta": 2,
+      "explicacao": "A mediana é uma medida robusta porque não é distorcida por observações discrepantes (outliers), mantendo-se estável mesmo quando há valores atípicos."
+    },
+    {
+      "pergunta": "Em qual tipo de distribuição a média, a mediana e a moda obrigatoriamente coincidem em um mesmo valor central?",
+      "opcoes": [
+        "Em distribuições altamente assimétricas.",
+        "Em distribuições onde a dispersão é máxima.",
+        "Em distribuições multimodais sem simetria.",
+        "Em distribuições simétricas unimodais, como a distribuição gaussiana."
+      ],
+      "correta": 4,
+      "explicacao": "Em distribuições simétricas com um único pico central (unimodais), a moda (pico), a mediana (divisão de 50% dos dados) e a média (centro de gravidade) ocorrem no mesmo ponto."
+    },
+    {
+      "pergunta": "Qual é a principal utilidade das medidas de dispersão ou variabilidade na estatística descritiva?",
+      "opcoes": [
+        "Indicar o quão dispersos ou concentrados os dados estão em relação a um valor central.",
+        "Garantir que os dados sigam sempre uma distribuição simétrica.",
+        "Substituir o cálculo da média aritmética em amostras grandes.",
+        "Determinar o número exato de elementos que compõem a amostra."
+      ],
+      "correta": 1,
+      "explicacao": "As medidas de dispersão complementam as medidas centrais ao indicar o grau de variabilidade dos dados ao redor do ponto central."
+    },
+    {
+      "pergunta": "Como é determinado o Desvio Absoluto Médio (DAM)?",
+      "opcoes": [
+        "Extraindo-se a raiz quadrada do valor da mediana amostral.",
+        "Calculando-se a diferença entre o maior e o menor valor amostral.",
+        "Somando-se os valores ao quadrado e dividindo pelo número de observações.",
+        "Calculando-se a média das distâncias absolutas (em módulo) de cada dado até a média."
+      ],
+      "correta": 4,
+      "explicacao": "O DAM utiliza o módulo da diferença de cada observação em relação à média, eliminando os sinais negativos para obter a distância média dos dados à média."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "iaGeradoEm": "2026-11-30",
+  "iaModelo": "gemini-3.6-flash"
 }

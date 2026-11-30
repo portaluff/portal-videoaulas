@@ -1,17 +1,72 @@
 {
   "titulo": "Biossegurança   Contenção Primária",
-  "disciplina": "a-classificar",
+  "disciplina": "saude-coletiva",
   "tema": "",
   "youtube": "mDzvlp19MDM",
   "professor": "",
   "data": "",
   "views": null,
   "duracao": 133,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre o conceito de contenção primária em biossegurança, abordando o uso de EPIs, EPCs e as classes de sinalização de risco em laboratórios.",
+  "resumo": [
+    {
+      "rotulo": "Contenção Primária",
+      "texto": "Objetiva a proteção da equipe de laboratório e do ambiente de trabalho. Está fundamentada em boas condutas laboratoriais e no uso de EPIs e EPCs."
+    },
+    {
+      "rotulo": "Equipamentos Individuais (EPI)",
+      "texto": "Compreendem itens de uso pessoal indispensáveis para a proteção do profissional, como jaleco, máscara, luvas, óculos e protetores faciais."
+    },
+    {
+      "rotulo": "Equipamentos Coletivos (EPC)",
+      "texto": "Incluem recursos para segurança do grupo, como cabines de segurança biológica, chuveiro de emergência, lava-olhos e sinalizações de segurança."
+    },
+    {
+      "rotulo": "Sinalização e Classes de Risco",
+      "texto": "Apresenta a classificação de riscos dividida em nove classes, variando de explosivos e gases a materiais radioativos, corrosivos e perigos diversos."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é o objetivo principal da barreira de contenção primária na biossegurança?",
+      "opcoes": [
+        "Proteger a equipe de laboratório e o meio de trabalho.",
+        "Substituir o treinamento de condutas laboratoriais.",
+        "Garantir o descarte de resíduos fora do ambiente de trabalho.",
+        "Reduzir o custo operacional com equipamentos coletivos."
+      ],
+      "correta": 1,
+      "explicacao": "Segundo o vídeo, a contenção primária objetiva a proteção da equipe de laboratório e do meio de trabalho."
+    },
+    {
+      "pergunta": "Quais dos itens abaixo foram apresentados como Equipamentos de Proteção Coletiva (EPC)?",
+      "opcoes": [
+        "Jaleco, máscara e luva.",
+        "Óculos e protetores faciais.",
+        "Cabines de segurança biológica, chuveiro de emergência e lava-olhos.",
+        "Luva, óculos e protetor facial."
+      ],
+      "correta": 3,
+      "explicacao": "As cabines de segurança biológica, chuveiro para emergências químicas e lava-olhos são classificados como EPCs."
+    },
+    {
+      "pergunta": "Quantas classes de símbolos de risco foram apresentadas na sinalização de segurança?",
+      "opcoes": [
+        "9 classes",
+        "5 classes",
+        "12 classes",
+        "7 classes"
+      ],
+      "correta": 1,
+      "explicacao": "A sinalização de segurança é dividida de Classe 1 a Classe 9 para indicar potenciais perigos no ambiente."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "disciplinaPelaIA": true,
+  "idioma": "pt",
+  "iaGeradoEm": "2026-11-30",
+  "iaModelo": "gemini-3.6-flash"
 }

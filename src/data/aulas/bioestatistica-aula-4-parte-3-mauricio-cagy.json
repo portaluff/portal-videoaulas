@@ -7,11 +7,69 @@
   "data": "",
   "views": null,
   "duracao": 1019,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Nesta videoaula de Bioestatística, o professor Maurício Cagy aborda os conceitos de estimadores estatísticos, intervalos de confiança, margem de erro e a diferença entre desvio padrão e erro padrão.",
+  "resumo": [
+    {
+      "rotulo": "Tamanho da Amostra",
+      "texto": "Discussão sobre como estimativas pontuais isoladas dependem do tamanho da amostra para terem confiabilidade e representatividade."
+    },
+    {
+      "rotulo": "Intervalo de Confiança",
+      "texto": "Explicação da necessidade de construir intervalos ao redor das estimativas pontuais para conter o verdadeiro valor da população com determinada probabilidade."
+    },
+    {
+      "rotulo": "Compromisso de Confiabilidade",
+      "texto": "Demonstração de que buscar 100% de certeza resulta em intervalos tão amplos que perdem a utilidade, tornando o nível de 95% um padrão razoável."
+    },
+    {
+      "rotulo": "Estimador da Média",
+      "texto": "Apresentação da média amostral como estimador da média populacional verdadeira (mu), considerando amostras sem viés."
+    },
+    {
+      "rotulo": "Erro Padrão vs Desvio Padrão",
+      "texto": "Diferenciação entre a variabilidade individual dos dados (desvio padrão) e a variabilidade das estimativas em relação ao parâmetro populacional (erro padrão)."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Por que um intervalo com 100% de confiança não é considerado útil na prática estatística?",
+      "opcoes": [
+        "Porque apresenta uma probabilidade de erro muito elevada.",
+        "Porque se torna tão amplo que não traz nenhuma informação relevante.",
+        "Porque só pode ser calculado para variáveis qualitativas.",
+        "Porque exige uma amostra com número infinito de participantes."
+      ],
+      "correta": 2,
+      "explicacao": "Para garantir 100% de confiança sem errar, o intervalo precisaria abranger todas as possibilidades (como de 0% a 100%), tornando-se amplo demais e sem utilidade prática."
+    },
+    {
+      "pergunta": "O que significa um Intervalo de Confiança de 95% (IC95%) segundo a aula?",
+      "opcoes": [
+        "Que a conta realizada tem 5% de probabilidade de ter sido calculada incorretamente.",
+        "Que a margem de erro da pesquisa será sempre de 5 pontos percentuais.",
+        "Que 95% das pessoas da amostra responderam exatamente a mesma coisa.",
+        "Que existe 95% de probabilidade de o verdadeiro parâmetro populacional estar dentro do intervalo."
+      ],
+      "correta": 4,
+      "explicacao": "O IC95% indica que há 95% de probabilidade de o verdadeiro parâmetro da população estar contido no intervalo de estimativa gerado."
+    },
+    {
+      "pergunta": "Qual a diferença entre Desvio Padrão e Erro Padrão explicada pelo professor?",
+      "opcoes": [
+        "O erro padrão é utilizado para amostras pequenas e o desvio padrão apenas para populações inteiras.",
+        "O desvio padrão é uma medida de tendência central e o erro padrão é uma medida de assimetria.",
+        "Não existe diferença conceitual, sendo dois nomes para o mesmo cálculo estatístico.",
+        "O desvio padrão mede variações individuais em relação à média, enquanto o erro padrão mede a variabilidade das estimativas em relação ao parâmetro real."
+      ],
+      "correta": 4,
+      "explicacao": "O desvio padrão refere-se às diferenças dos indivíduos em relação à média amostral, enquanto o erro padrão quantifica a variabilidade/desvio das estimativas amostrais em relação ao valor verdadeiro do parâmetro populacional."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "iaGeradoEm": "2026-11-30",
+  "iaModelo": "gemini-3.6-flash"
 }

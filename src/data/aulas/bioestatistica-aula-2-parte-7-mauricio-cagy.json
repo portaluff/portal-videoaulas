@@ -7,11 +7,84 @@
   "data": "",
   "views": null,
   "duracao": 973,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Esta aula aborda o cálculo e a interpretação da variância, do desvio padrão e da distância interquartil, além de discutir a diferença entre estimadores amostrais e parâmetros populacionais.",
+  "resumo": [
+    {
+      "rotulo": "Transição para a Variância",
+      "texto": "Para evitar a complexidade do operador de módulo presente no Desvio Absoluto Médio, eleva-se a diferença em relação à média ao quadrado, eliminando os sinais negativos e originando a variância."
+    },
+    {
+      "rotulo": "Cálculo da Variância Amostral",
+      "texto": "Na variância amostral, a soma dos desvios quadráticos é dividida por n - 1 para compensar a subestimativa decorrente do uso da média amostral em vez da média populacional real."
+    },
+    {
+      "rotulo": "Desvio Padrão e Unidade de Medida",
+      "texto": "Como a variância gera uma unidade ao quadrado (ex: cm²), aplica-se a raiz quadrada para obter o desvio padrão, que retorna à unidade original dos dados (ex: cm)."
+    },
+    {
+      "rotulo": "Parâmetros Populacionais e Estimadores Amostrais",
+      "texto": "Os parâmetros populacionais (média μ e variância σ²) são valores teóricos reais, enquanto a média amostral (x̄) e a variância amostral (s²) atuam como estimadores desses parâmetros."
+    },
+    {
+      "rotulo": "Aplicação Clínica da Estatística",
+      "texto": "O professor ressalta que parâmetros populacionais e distribuições normais auxiliam no raciocínio clínico, mas o profissional deve sempre considerar a individualidade do paciente além dos padrões estatísticos."
+    },
+    {
+      "rotulo": "Percentis, Quartis e Distância Interquartil",
+      "texto": "Os percentis indicam a porcentagem de indivíduos abaixo de determinado valor; os quartis Q1 (25%) e Q3 (75%) delimitam a distância interquartil (Q3 - Q1), uma importante medida de dispersão."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Por que a fórmula da variância eleva as diferenças em relação à média ao quadrado?",
+      "opcoes": [
+        "Para triplicar a importância dos valores centrais na amostra.",
+        "Para garantir que o resultado final seja sempre igual a zero.",
+        "Para transformar dados quantitativos em variáveis qualitativas.",
+        "Para eliminar os sinais negativos das diferenças de maneira algebricamente mais conveniente do que o uso do módulo."
+      ],
+      "correta": 4,
+      "explicacao": "Elevar ao quadrado elimina os sinais negativos das distâncias em relação à média e facilita operações matemáticas avançadas em comparação com a função módulo."
+    },
+    {
+      "pergunta": "Por que o denominador utilizado na variância amostral é (n - 1) em vez de n?",
+      "opcoes": [
+        "Porque uma das observações é sempre descartada por erro de medição.",
+        "Para corrigir a tendência de subestimar a variância populacional ao utilizar a média amostral no cálculo.",
+        "Para tornar o cálculo mais complexo para os alunos.",
+        "Porque o número total de indivíduos nunca é conhecido com precisão."
+      ],
+      "correta": 2,
+      "explicacao": "O uso da média amostral em vez da média populacional tende a subestimar a soma dos quadrados, e dividir por n - 1 compensa essa subestimativa, fornecendo um estimador não tendencioso."
+    },
+    {
+      "pergunta": "Qual é a principal vantagem prática do desvio padrão sobre a variância?",
+      "opcoes": [
+        "O desvio padrão é sempre um número inteiro.",
+        "O desvio padrão elimina a necessidade de calcular a média.",
+        "O desvio padrão não depende dos dados da amostra.",
+        "O desvio padrão retorna à mesma unidade de medida dos dados originais."
+      ],
+      "correta": 4,
+      "explicacao": "Como a variância resulta em unidades quadráticas (por exemplo, cm²), extrair sua raiz quadrada para obter o desvio padrão devolve a medida à unidade original dos dados (cm), facilitando a interpretação."
+    },
+    {
+      "pergunta": "Como é definida a distância interquartil (DI)?",
+      "opcoes": [
+        "Pela diferença entre o terceiro quartil (Q3) e o primeiro quartil (Q1).",
+        "Pela divisão do desvio padrão por dois.",
+        "Pela soma do primeiro quartil com o terceiro quartil.",
+        "Pela diferença entre a média e a mediana."
+      ],
+      "correta": 1,
+      "explicacao": "A distância interquartil representa a amplitude dos 50% centrais dos dados e é calculada pela subtração Q3 - Q1."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "iaGeradoEm": "2026-11-30",
+  "iaModelo": "gemini-3.6-flash"
 }

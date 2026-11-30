@@ -7,11 +7,65 @@
   "data": "",
   "views": null,
   "duracao": 432,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Nesta aula de Bioestatística, o professor aborda a distinção entre associação estatística e relação de causalidade, ressaltando o impacto de variáveis de confusão e a relevância de uma coleta de dados criteriosa.",
+  "resumo": [
+    {
+      "rotulo": "Fatores de Risco e Causalidade",
+      "texto": "Explica-se como a estatística busca identificar se determinado traço ou exposição funciona como fator de risco para o surgimento de uma doença."
+    },
+    {
+      "rotulo": "Associação vs. Causalidade",
+      "texto": "Enfatiza-se que uma associação estatística forte entre duas variáveis não garante que uma seja a causa direta da outra."
+    },
+    {
+      "rotulo": "Variáveis de Confusão",
+      "texto": "Através de um exemplo prático entre obesidade e coordenação motora, ilustra-se como uma terceira variável não averiguada pode ser a causa real dos fenômenos observados."
+    },
+    {
+      "rotulo": "Importância da Coleta de Dados",
+      "texto": "Destaca-se que a coleta adequada de informações pertinentes é a etapa essencial para minimizar erros e obter conclusões válidas."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Segundo a aula, o que uma forte associação estatística entre duas variáveis indica?",
+      "opcoes": [
+        "Indica maior probabilidade de acerto na conclusão, mas não prova causalidade direta por si só.",
+        "Comprova que a segunda variável obrigatoriamente causou a primeira.",
+        "Elimina completamente a possibilidade de qualquer erro na pesquisa.",
+        "Garante que existe uma relação direta de causa e efeito entre as variáveis."
+      ],
+      "correta": 1,
+      "explicacao": "A aula explica que o máximo obtido é uma conclusão com maior probabilidade de acerto, mas a associação estatística não elimina possíveis erros nem prova causalidade por si só."
+    },
+    {
+      "pergunta": "No exemplo discutido sobre obesidade e coordenação motora em crianças, qual hipótese foi apresentada para explicar a associação entre elas?",
+      "opcoes": [
+        "A obesidade é a causa direta da redução da coordenação motora.",
+        "A baixa coordenação motora causa o ganho de peso.",
+        "O número de identificação pessoal das crianças influenciou os resultados.",
+        "Uma terceira variável não investigada, como o hábito de praticar esportes, pode ser a causa de ambas."
+      ],
+      "correta": 4,
+      "explicacao": "O professor explica que uma terceira variável não medida (como a falta de prática esportiva na infância) poderia causar tanto a obesidade quanto a menor coordenação motora."
+    },
+    {
+      "pergunta": "Qual é considerado o primeiro passo fundamental para garantir a validade das conclusões de uma pesquisa?",
+      "opcoes": [
+        "Definir previamente que a hipótese inicial é verdadeira.",
+        "Coletar todos os dados possíveis de um indivíduo, mesmo os irrelevantes.",
+        "Garantir que a amostra seja composta apenas por indivíduos doentes.",
+        "Realizar a coleta de informações de forma adequada e pertinente ao fenômeno."
+      ],
+      "correta": 4,
+      "explicacao": "Conforme exposto no vídeo, se a coleta de dados não for feita de forma adequada, as conclusões finais do estudo serão inevitavelmente comprometidas."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "iaGeradoEm": "2026-11-30",
+  "iaModelo": "gemini-3.6-flash"
 }

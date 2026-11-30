@@ -7,11 +7,65 @@
   "data": "",
   "views": null,
   "duracao": 822,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula aborda a análise de simetria e assimetria em distribuições discretas de probabilidade, demonstrando como distribuições como a de Poisson e a Binomial tendem a formas simétricas e suaves à medida que seus parâmetros aumentam.",
+  "resumo": [
+    {
+      "rotulo": "Comportamento da Distribuição de Poisson",
+      "texto": "O professor explica que para valores pequenos do parâmetro lambda, a distribuição de Poisson apresenta acentuada assimetria por ser limitada à esquerda em zero."
+    },
+    {
+      "rotulo": "Tendência à Simetria em Poisson",
+      "texto": "À medida que o parâmetro lambda assume valores maiores, o gráfico da distribuição de Poisson se torna progressivamente mais simétrico."
+    },
+    {
+      "rotulo": "Efeito do Tamanho Amostral na Binomial",
+      "texto": "Na distribuição binomial, o aumento significativo do tamanho da amostra (n) faz com que a distribuição apresente um contorno curvo e suave em direção à simetria."
+    },
+    {
+      "rotulo": "Distribuição Uniforme e Triangular",
+      "texto": "A aula compara a distribuição uniforme retangular, gerada por um único dado, com a distribuição triangular obtida pela soma de dois dados."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "O que ocorre com a distribuição de Poisson quando o parâmetro lambda cresce para valores elevados?",
+      "opcoes": [
+        "Tende a assumir um comportamento simétrico.",
+        "Torna-se cada vez mais assimétrica à esquerda.",
+        "Mantém exatamente o mesmo formato independentemente de lambda.",
+        "Passa a se comportar como uma distribuição uniforme retangular."
+      ],
+      "correta": 1,
+      "explicacao": "Segundo a aula, à medida que o parâmetro lambda cresce, o gráfico da distribuição de Poisson tende a uma forma simétrica."
+    },
+    {
+      "pergunta": "Qual é o efeito do aumento do tamanho da amostra (n) no gráfico de uma distribuição binomial?",
+      "opcoes": [
+        "O gráfico se transforma em uma distribuição estritamente retangular.",
+        "A distribuição tende a um formato com contorno mais suave e simétrico.",
+        "A probabilidade de todos os eventos torna-se nula.",
+        "O gráfico se restringe a poucas barras descontínuas."
+      ],
+      "correta": 2,
+      "explicacao": "Conforme demonstrado pelo professor, ao aumentar o tamanho da amostra n na binomial, a curva torna-se razoavelmente suave e simétrica."
+    },
+    {
+      "pergunta": "Que formato caracteriza a distribuição de probabilidades no lançamento de apenas um dado comum?",
+      "opcoes": [
+        "Distribuição uniforme ou retangular.",
+        "Distribuição triangular.",
+        "Distribuição parabólica.",
+        "Distribuição de Poisson assimétrica."
+      ],
+      "correta": 1,
+      "explicacao": "No lançamento de um único dado, todos os valores têm probabilidades iguais, gerando uma distribuição uniforme (retangular)."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "iaGeradoEm": "2026-11-30",
+  "iaModelo": "gemini-3.6-flash"
 }

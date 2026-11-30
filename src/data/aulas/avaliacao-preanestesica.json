@@ -7,11 +7,69 @@
   "data": "",
   "views": null,
   "duracao": 1622,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre avaliação pré-anestésica, abordando as principais preocupações do anestesiologista, a classificação do estado físico do paciente, a avaliação da via aérea e os critérios de alta da recuperação pós-anestésica.",
+  "resumo": [
+    {
+      "rotulo": "Principais preocupações anestésicas",
+      "texto": "O anestesiologista deve atentar primariamente para problemas na gestão da via aérea, reações anafiláticas aos fármacos e o risco de regurgitação com broncoaspiração."
+    },
+    {
+      "rotulo": "Classificação do estado físico (ASA)",
+      "texto": "A escala ASA estratifica o risco do paciente variando de ASA 1 (saudável) a ASA 6 (morte cerebral/doador de órgãos), auxiliando no planejamento da conduta."
+    },
+    {
+      "rotulo": "Avaliação da via aérea",
+      "texto": "A classificação de Mallampati avalia a proporção da língua na cavidade oral, sendo complementada por diversos outros índices como abertura bucal e mobilidade cervical."
+    },
+    {
+      "rotulo": "Exames e medicamentos contínuos",
+      "texto": "A avaliação pré-anestésica inclui a revisão detalhada dos fármacos em uso contínuo pelo paciente e a solicitação racional de exames complementares específicos."
+    },
+    {
+      "rotulo": "Critérios de alta e Índice de Aldrete",
+      "texto": "O índice de Aldrete avalia atividade motora, respiração, circulação, nível de consciência e saturação de oxigênio para garantir uma alta segura da sala de recuperação pós-anestésica."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Quais são as três maiores preocupações do anestesiologista durante a avaliação e manejo do paciente?",
+      "opcoes": [
+        "Infecção hospitalar, sangramento operatório e parada cardíaca por dor.",
+        "Hipotermia pré-operatória, ansiedade do paciente e atraso na alta hospitalar.",
+        "Problemas de via aérea, reações anafiláticas e regurgitação com broncoaspiração.",
+        "Desidratação grave, insuficiência renal aguda e arritmias cardíacas."
+      ],
+      "correta": 3,
+      "explicacao": "Segundo a aula, as três principais preocupações em anestesiologia são o manejo de vias aéreas (como via aérea difícil), reações anafiláticas a medicamentos e regurgitação por broncoaspiração."
+    },
+    {
+      "pergunta": "O que a escala de Mallampati avalia prioritariamente na avaliação da via aérea do paciente?",
+      "opcoes": [
+        "O diâmetro do pescoço e a mobilidade da coluna cervical.",
+        "A capacidade vital do paciente medida por espirometria.",
+        "A força da musculatura mandibulofacial durante a fala.",
+        "A proporção do tamanho da língua em relação à cavidade oral."
+      ],
+      "correta": 4,
+      "explicacao": "A escala de Mallampati analisa o tamanho relativo da língua em relação à cavidade oral para identificar potenciais dificuldades de intubação."
+    },
+    {
+      "pergunta": "Qual é a função do índice de Aldrete na prática anestésica?",
+      "opcoes": [
+        "Classificar o paciente de acordo com suas comorbidades e risco cirúrgico.",
+        "Avaliar parâmetros fisiológicos para determinar a segurança da alta da recuperação pós-anestésica.",
+        "Medir o grau de bloqueio neuromuscular durante o procedimento cirúrgico.",
+        "Determinar a dose exata do agente anestésico a ser administrado na indução."
+      ],
+      "correta": 2,
+      "explicacao": "O índice de Aldrete avalia aspectos como atividade, respiração, pressão arterial, consciência e saturação para definir os critérios de alta da sala de recuperação."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "iaGeradoEm": "2026-11-30",
+  "iaModelo": "gemini-3.6-flash"
 }

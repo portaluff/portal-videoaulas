@@ -7,11 +7,69 @@
   "data": "",
   "views": null,
   "duracao": 896,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula apresenta a classificação dos tipos de variáveis estatísticas em categóricas (ordinais e nominais) e quantitativas (contínuas e discretas).",
+  "resumo": [
+    {
+      "rotulo": "Variáveis Categóricas e Quantitativas",
+      "texto": "As variáveis de um estudo podem ser divididas em categóricas, quando expressam atributos ou categorias, e quantitativas, quando expressam valores numéricos de quantidade."
+    },
+    {
+      "rotulo": "Variáveis Categóricas Ordinais",
+      "texto": "São aquelas cujas categorias apresentam uma ordenação intrínseca ou grau de intensidade, como a gravidade de uma doença ou o nível de satisfação."
+    },
+    {
+      "rotulo": "Variáveis Categóricas Nominais",
+      "texto": "São categorias que não apresentam nenhuma forma de ordenação intrínseca, tais como gênero ou etnia. Quando admitem apenas dois valores possíveis, são chamadas de dicotômicas."
+    },
+    {
+      "rotulo": "Variáveis Quantitativas Contínuas",
+      "texto": "Correspondem a grandezas físicas cujos valores podem variar continuamente ao longo de um intervalo, como altura, massa e temperatura."
+    },
+    {
+      "rotulo": "Variáveis Quantitativas Discretas",
+      "texto": "São variáveis numéricas cujas alterações ocorrem por meio de saltos mensuráveis, sendo exemplificadas por contagens e proporções."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual das opções abaixo exemplifica uma variável categórica ordinal?",
+      "opcoes": [
+        "Nível de gravidade de uma doença",
+        "Temperatura corporal",
+        "Gênero de um paciente",
+        "Número de filhos"
+      ],
+      "correta": 1,
+      "explicacao": "O nível de gravidade de uma doença (ex.: brando, moderado, grave) possui uma ordenação intrínseca de intensidade, caracterizando uma variável categórica ordinal."
+    },
+    {
+      "pergunta": "Como é chamada a variável categórica nominal que só pode assumir um entre dois valores possíveis?",
+      "opcoes": [
+        "Discreta",
+        "Dicotômica",
+        "Ordinal",
+        "Contínua"
+      ],
+      "correta": 2,
+      "explicacao": "Variáveis que assumem apenas dois valores possíveis (como gênero masculino/feminino ou presença/ausência de doença) são denominadas dicotômicas."
+    },
+    {
+      "pergunta": "O que caracteriza uma variável quantitativa como discreta?",
+      "opcoes": [
+        "Ter categorias qualitativas com ordem de intensidade",
+        "Não possuir qualquer relação numérica com o fenômeno estudado",
+        "Apresentar variações que ocorrem em saltos mensuráveis",
+        "Variar continuamente ao longo de qualquer valor de um intervalo"
+      ],
+      "correta": 3,
+      "explicacao": "Variáveis discretas, como contagens e proporções, variam por saltos perceptíveis e mensuráveis (como passar de 2 para 3 filhos), em vez de uma variação contínua."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "iaGeradoEm": "2026-11-30",
+  "iaModelo": "gemini-3.6-flash"
 }

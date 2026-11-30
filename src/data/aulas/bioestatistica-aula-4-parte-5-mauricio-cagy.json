@@ -7,11 +7,80 @@
   "data": "",
   "views": null,
   "duracao": 853,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula aborda a construção de intervalos de confiança para a média populacional a partir de uma amostra, destacando o impacto da estimativa do erro padrão e o uso da distribuição t de Student.",
+  "resumo": [
+    {
+      "rotulo": "Inversão do Raciocínio Infeirencial",
+      "texto": "Na prática estatística, a população é desconhecida e dispõe-se de apenas uma amostra para estimar os parâmetros populacionais de origem."
+    },
+    {
+      "rotulo": "Intervalo de Confiança",
+      "texto": "A partir da média amostral e de uma margem de erro, estabelece-se um intervalo no qual se espera encontrar a verdadeira média da população."
+    },
+    {
+      "rotulo": "Erro Padrão Estimado",
+      "texto": "Quando o desvio padrão da população não é conhecido, ele é estimado pelo desvio padrão da amostra, gerando um erro padrão estimado."
+    },
+    {
+      "rotulo": "Uso da Distribuição t",
+      "texto": "O uso do erro padrão estimado adiciona incerteza ao cálculo, exigindo o emprego da distribuição t de Student em substituição à distribuição normal."
+    },
+    {
+      "rotulo": "Graus de Liberdade",
+      "texto": "A distribuição t de Student depende dos graus de liberdade, calculados por n - 1, que correspondem ao denominador da variância amostral."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "O que muda na interpretação do intervalo de confiança ao se partir de uma única amostra para inferir sobre a população?",
+      "opcoes": [
+        "A média amostral passa a ser considerada o valor exato e absoluto da população.",
+        "Passa-se a estimar um intervalo de possíveis médias populacionais das quais a amostra poderia ter sido extraída.",
+        "O intervalo passa a garantir 100% de certeza sobre a verdadeira média populacional.",
+        "Elimina-se a necessidade de calcular a margem de erro na amostragem."
+      ],
+      "correta": 2,
+      "explicacao": "A partir de uma amostra observada, busca-se identificar o intervalo de médias populacionais que teriam alta probabilidade de ter gerado tal amostra."
+    },
+    {
+      "pergunta": "Por que é necessário utilizar a distribuição t de Student em vez da distribuição normal (Gaussiana) ao construir o intervalo de confiança para a média?",
+      "opcoes": [
+        "Porque o desvio padrão populacional é desconhecido e precisa ser estimado a partir da amostra.",
+        "Porque a distribuição t de Student produz intervalos mais estreitos que a distribuição normal.",
+        "Porque o tamanho da amostra é sempre infinito.",
+        "Porque a média da população é perfeitamente conhecida."
+      ],
+      "correta": 1,
+      "explicacao": "Ao usar o desvio padrão da amostra em vez do populacional, introduz-se incerteza adicional, o que exige a distribuição t de Student."
+    },
+    {
+      "pergunta": "Qual é o efeito de utilizar o erro padrão estimado (baseado no desvio padrão amostral) na largura do intervalo de confiança?",
+      "opcoes": [
+        "O intervalo torna-se mais largo para compensar o aumento da incerteza.",
+        "O intervalo permanece com o mesmo tamanho que teria com a distribuição normal.",
+        "O intervalo perde a validade estatística.",
+        "O intervalo torna-se mais estreito, pois a incerteza diminui."
+      ],
+      "correta": 1,
+      "explicacao": "A incerteza adicional de estimar o desvio padrão faz com que o valor crítico t seja maior que 1,96, alargando o intervalo de confiança."
+    },
+    {
+      "pergunta": "Como são determinados os graus de liberdade para consultar o valor crítico na distribuição t de Student ao estimar a média de uma amostra de tamanho n?",
+      "opcoes": [
+        "Pelo valor fixo de 1,96.",
+        "Pelo tamanho da amostra menos um (n - 1).",
+        "Pelo tamanho da amostra dividido por dois.",
+        "Pelo tamanho da população (N)."
+      ],
+      "correta": 2,
+      "explicacao": "Os graus de liberdade associados ao cálculo do desvio padrão da amostra são dados por n - 1."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "iaGeradoEm": "2026-11-30",
+  "iaModelo": "gemini-3.6-flash"
 }

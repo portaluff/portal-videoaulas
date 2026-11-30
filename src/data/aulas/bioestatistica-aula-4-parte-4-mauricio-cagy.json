@@ -7,11 +7,65 @@
   "data": "",
   "views": null,
   "duracao": 742,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula aborda a relação entre o erro padrão da média, o tamanho da amostra e a aplicação do Teorema do Limite Central.",
+  "resumo": [
+    {
+      "rotulo": "Erro Padrão da Média",
+      "texto": "O erro padrão da estimativa da média é dado pelo desvio padrão populacional dividido pela raiz quadrada do tamanho da amostra."
+    },
+    {
+      "rotulo": "Influência do Tamanho Amostral",
+      "texto": "Quanto maior o número de indivíduos na amostra, menor é o erro padrão e mais precisa é a estimativa obtida."
+    },
+    {
+      "rotulo": "Limitação Prática",
+      "texto": "Na prática, o desvio padrão da população raramente é conhecido, o que exige a busca de alternativas viáveis para o cálculo do erro padrão."
+    },
+    {
+      "rotulo": "Teorema do Limite Central",
+      "texto": "Mesmo quando a população original não tem distribuição gaussiana, a distribuição da média amostral aproxima-se de uma gaussiana para amostras com n maior ou igual a 30."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Como o aumento do tamanho da amostra (n) afeta o erro padrão da média amostral?",
+      "opcoes": [
+        "Torna o erro padrão igual ao desvio padrão da população.",
+        "Reduz o erro padrão da média, aumentando a precisão da estimativa.",
+        "Não altera o erro padrão, pois este depende unicamente da variância individual.",
+        "Aumenta o erro padrão da média proporcionalmente ao tamanho da amostra."
+      ],
+      "correta": 2,
+      "explicacao": "Como o erro padrão é calculado dividindo o desvio padrão pela raiz quadrada de n, o aumento de n diminui o valor do erro padrão."
+    },
+    {
+      "pergunta": "Qual é a principal limitação prática ao tentar calcular o erro padrão teórico da média?",
+      "opcoes": [
+        "O desconhecimento do desvio padrão populacional na maioria dos estudos reais.",
+        "A impossibilidade matemática de extrair a raiz quadrada do tamanho amostral.",
+        "A obrigatoriedade de a amostra ser sempre menor do que 30 indivíduos.",
+        "O fato de a amostragem exigir obrigatoriamente mais de mil pessoas."
+      ],
+      "correta": 1,
+      "explicacao": "Para calcular o erro padrão teórico da média é necessário conhecer o desvio padrão da população, dado que na prática é desconhecido."
+    },
+    {
+      "pergunta": "Segundo a aula, o que ocorre com a distribuição da média amostral quando n é pelo menos 30?",
+      "opcoes": [
+        "Torna-se válida apenas para estimativas de proporção e não de média.",
+        "Ela assume um formato perfeitamente uniforme.",
+        "Ela torna-se imprevisível e sem variabilidade.",
+        "Aproxima-se de uma distribuição gaussiana, mesmo que a população original não seja gaussiana."
+      ],
+      "correta": 4,
+      "explicacao": "Pelo Teorema do Limite Central, a soma ou média de n variáveis independentes (com n >= 30) tende a apresentar uma distribuição gaussiana."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "iaGeradoEm": "2026-11-30",
+  "iaModelo": "gemini-3.6-flash"
 }

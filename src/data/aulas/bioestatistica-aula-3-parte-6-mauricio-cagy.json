@@ -7,11 +7,80 @@
   "data": "",
   "views": null,
   "duracao": 801,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula aborda o conceito de função densidade de probabilidade para variáveis contínuas, a interpretação da probabilidade como área em intervalos e apresenta uma introdução à distribuição Gaussiana e ao Teorema do Limite Central.",
+  "resumo": [
+    {
+      "rotulo": "Probabilidade em Pontos Específicos",
+      "texto": "Para variáveis contínuas, a probabilidade de ocorrer um valor exato e pontual é infinitamente pequena (tende a zero), diferentemente das variáveis discretas."
+    },
+    {
+      "rotulo": "Probabilidade por Área de Intervalo",
+      "texto": "A probabilidade total no espaço amostral equivale à área sob a curva (100% ou 1), de modo que o cálculo de probabilidade só faz sentido para intervalos de valores."
+    },
+    {
+      "rotulo": "Função Densidade de Probabilidade",
+      "texto": "O eixo vertical de um gráfico contínuo representa a densidade de probabilidade (PDF) e não a probabilidade direta do ponto."
+    },
+    {
+      "rotulo": "Introdução à Distribuição Gaussiana",
+      "texto": "A distribuição Gaussiana, ou Normal, apresenta formato de sino simétrico em relação ao seu valor central ou média."
+    },
+    {
+      "rotulo": "Teorema do Limite Central",
+      "texto": "Fenômenos macroscópicos resultantes da soma de múltiplos pequenos efeitos independentes tendem a seguir uma distribuição Gaussiana."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Em uma variável aleatória contínua com distribuição uniforme, qual é a probabilidade de obter um valor pontual exato?",
+      "opcoes": [
+        "Infinitamente pequena, tendendo a zero.",
+        "Igual a 100%, por estar dentro do espaço amostral.",
+        "Igual à metade da área total do gráfico.",
+        "Igual à altura da linha no eixo vertical."
+      ],
+      "correta": 1,
+      "explicacao": "Para variáveis contínuas, a linha de um ponto não possui área, o que significa que a probabilidade pontual é infinitamente pequena (tende a zero)."
+    },
+    {
+      "pergunta": "O que o eixo vertical (y) representa no gráfico de uma variável contínua?",
+      "opcoes": [
+        "O espaço amostral acumulado.",
+        "A probabilidade exata de cada ponto.",
+        "A frequência absoluta dos dados.",
+        "A Função Densidade de Probabilidade (PDF)."
+      ],
+      "correta": 4,
+      "explicacao": "No gráfico contínuo, a altura do eixo vertical representa a densidade de probabilidade (PDF) e não a probabilidade pontual em si."
+    },
+    {
+      "pergunta": "Como se calcula a probabilidade em uma distribuição contínua para um determinado intervalo de valores?",
+      "opcoes": [
+        "Dividindo a média populacional pelo intervalo total.",
+        "Somando as alturas de dois pontos isolados.",
+        "Multiplicando o ponto inicial pelo ponto final do intervalo.",
+        "Calculando a área sob a curva referente ao intervalo desejado."
+      ],
+      "correta": 4,
+      "explicacao": "Em distribuições contínuas, a probabilidade de ocorrência dentro de um intervalo é dada pela área da região sob a curva correspondente a esse intervalo."
+    },
+    {
+      "pergunta": "Qual é a principal característica da forma geométrica da curva de uma distribuição Gaussiana (Normal)?",
+      "opcoes": [
+        "É assimétrica com pico deslocado para a esquerda.",
+        "É retangular e uniforme ao longo de todo o intervalo.",
+        "Tem formato de sino e é perfeitamente simétrica em relação à média.",
+        "É uma reta ascendente constante."
+      ],
+      "correta": 3,
+      "explicacao": "A distribuição Gaussiana possui um formato característico de sino, sendo perfeitamente simétrica em relação ao valor central (média)."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "iaGeradoEm": "2026-11-30",
+  "iaModelo": "gemini-3.6-flash"
 }

@@ -7,11 +7,80 @@
   "data": "",
   "views": null,
   "duracao": 872,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula aborda a interpretação do valor esperado na distribuição binomial e introduz os conceitos e formulação da distribuição de Poisson.",
+  "resumo": [
+    {
+      "rotulo": "Valor Esperado e Binomial",
+      "texto": "Explica-se como o valor esperado representa a média populacional em amostras e por que a maior probabilidade tende a se concentrar próxima a esse valor."
+    },
+    {
+      "rotulo": "Assimetria na Binomial",
+      "texto": "Demonstra-se como a probabilidade de um evento altera a simetria do gráfico binomial, deslocando o pico para a esquerda quando a probabilidade é menor que 50%."
+    },
+    {
+      "rotulo": "Conceito de Poisson",
+      "texto": "Apresenta-se a distribuição de Poisson, aplicada a fenômenos que ocorrem a uma taxa média constante ao longo de uma unidade de tempo."
+    },
+    {
+      "rotulo": "Fórmula de Poisson",
+      "texto": "Explicam-se os termos da fórmula da distribuição de Poisson, que utiliza o número e-uleriano, a taxa média lambda e o fatorial do número de eventos."
+    },
+    {
+      "rotulo": "Comportamento do Gráfico",
+      "texto": "Analisa-se o comportamento gráfico da distribuição de Poisson, evidenciando que quando lambda é inteiro, os valores de probabilidade para lambda e lambda menos um são iguais."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Na distribuição binomial, o que acontece com o gráfico de probabilidade quando a probabilidade da característica (P) é menor que 0,5?",
+      "opcoes": [
+        "O gráfico torna-se assimétrico com o pico deslocado para a direita.",
+        "O gráfico permanece perfeitamente simétrico em relação ao centro.",
+        "O gráfico perde a relação com o valor esperado.",
+        "O gráfico torna-se assimétrico com o pico deslocado para a esquerda."
+      ],
+      "correta": 4,
+      "explicacao": "Quando P é menor que 50%, a maioria da população não possui a característica, concentrando as maiores probabilidades nos valores menores à esquerda do gráfico."
+    },
+    {
+      "pergunta": "Qual é a principal peculiaridade da distribuição de Poisson em relação à distribuição binomial?",
+      "opcoes": [
+        "A medição de amostras com n fixo e pequeno.",
+        "A obrigatoriedade de que a probabilidade seja exatamente 50%.",
+        "A associação da ocorrência de eventos a um intervalo ou unidade de tempo.",
+        "A limitação estrita de ocorrências no limite superior do gráfico."
+      ],
+      "correta": 3,
+      "explicacao": "A distribuição de Poisson descreve a probabilidade de um número de ocorrências de um evento dentro de uma unidade ou intervalo de tempo."
+    },
+    {
+      "pergunta": "O que representa o parâmetro lambda (λ) na distribuição de Poisson?",
+      "opcoes": [
+        "O tamanho limite da população amostrada.",
+        "O valor exato da probabilidade de falha.",
+        "O número máximo de amostras possíveis.",
+        "A taxa média de ocorrências por unidade de tempo."
+      ],
+      "correta": 4,
+      "explicacao": "Na distribuição de Poisson, lambda representa a taxa média de ocorrência do evento em determinada unidade de tempo."
+    },
+    {
+      "pergunta": "Quando o valor de lambda (λ) na distribuição de Poisson é um número inteiro, o que ocorre com as probabilidades P(λ) e P(λ - 1)?",
+      "opcoes": [
+        "P(λ) é sempre o dobro de P(λ - 1).",
+        "P(λ - 1) é igual a zero.",
+        "P(λ) e P(λ - 1) possuem valores numericamente iguais.",
+        "P(λ) é menor que P(λ - 1)."
+      ],
+      "correta": 3,
+      "explicacao": "Conforme demonstrado na fórmula, quando lambda é um número inteiro, o cálculo de probabilidade para k = λ e k = λ - 1 resulta exatamente no mesmo valor."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "iaGeradoEm": "2026-11-30",
+  "iaModelo": "gemini-3.6-flash"
 }

@@ -7,11 +7,84 @@
   "data": "",
   "views": null,
   "duracao": 989,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Esta aula aborda o processo de discretização e quantização de variáveis quantitativas contínuas, comparando os métodos de arredondamento e truncamento e suas aplicações.",
+  "resumo": [
+    {
+      "rotulo": "Quantização de Variáveis Contínuas",
+      "texto": "Explica como valores contínuos são convertidos em representações discretas para registro em papel ou computador, gerando inevitavelmente um erro de medição."
+    },
+    {
+      "rotulo": "Arredondamento e Truncamento",
+      "texto": "O arredondamento seleciona o valor da escala mais próximo no sentido ascendente ou descendente, enquanto o truncamento busca o valor mais próximo em direção ao zero."
+    },
+    {
+      "rotulo": "Comparação de Erros",
+      "texto": "O erro máximo cometido no arredondamento equivale à metade da precisão da escala, enquanto no truncamento o erro máximo é igual à precisão total da escala."
+    },
+    {
+      "rotulo": "Amostragem versus Quantização",
+      "texto": "A amostragem discretiza o tempo e teoricamente não acarreta perda de informação, enquanto a quantização discretiza a amplitude e sempre gera perda de precisão."
+    },
+    {
+      "rotulo": "Truncamento em Sistemas Digitais",
+      "texto": "Equipamentos digitais utilizam truncamento por ser tecnologicamente mais simples e viável, reduzindo o erro aumentando a resolução em bits."
+    },
+    {
+      "rotulo": "Exemplo Cotidiano de Truncamento",
+      "texto": "A declaração da idade humana é um exemplo de truncamento, pois se consideram apenas os anos completos vividos, descartando meses e dias."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a principal diferença entre os métodos de arredondamento e truncamento na quantização?",
+      "opcoes": [
+        "O truncamento altera o tempo de medição, enquanto o arredondamento altera a amplitude da variável.",
+        "O arredondamento não gera erros de quantização, ao passo que o truncamento gera erros acumulativos.",
+        "O truncamento busca o valor mais próximo acima, enquanto o arredondamento busca apenas o valor abaixo.",
+        "O arredondamento busca o valor mais próximo em qualquer direção, enquanto o truncamento busca o valor mais próximo em direção ao zero."
+      ],
+      "correta": 4,
+      "explicacao": "Segundo a aula, o arredondamento considera a menor distância para cima ou para baixo, enquanto o truncamento pega a referência inferior em direção ao zero."
+    },
+    {
+      "pergunta": "Como se diferenciam os limites de erro máximo do arredondamento e do truncamento?",
+      "opcoes": [
+        "O erro do arredondamento é o dobro da precisão da escala e o do truncamento é nulo.",
+        "O erro máximo do arredondamento é metade da precisão da escala, enquanto o do truncamento é a precisão inteira.",
+        "O erro do truncamento depende do tempo, enquanto o erro do arredondamento depende do número de bits.",
+        "Ambos possuem exatamente o mesmo erro máximo, equivalente à metade do passo da escala."
+      ],
+      "correta": 2,
+      "explicacao": "No arredondamento, estando no meio do intervalo, a distância para a marca mais próxima é de metade da precisão; já no truncamento, o valor pode estar a quase um passo inteiro da marca inferior."
+    },
+    {
+      "pergunta": "Por que conversores analógico-digitais costumam implementar o truncamento em vez do arredondamento?",
+      "opcoes": [
+        "Porque o truncamento reduz a amostragem temporal, economizando memória no disco rígido.",
+        "Porque o arredondamento exige um número fixo de 24 bits para funcionar em circuitos digitais.",
+        "Porque implementar o arredondamento em hardware é muito mais dispendioso do que aumentar a resolução em bits usando truncamento.",
+        "Porque o truncamento elimina completamente a perda de dados no processamento de sinais."
+      ],
+      "correta": 3,
+      "explicacao": "A aula explica que construir circuitos de arredondamento é tecnologicamente complexo e caro, sendo mais econômico adicionar bits à escala com o truncamento para reduzir o erro."
+    },
+    {
+      "pergunta": "Qual das alternativas expressa a diferença entre amostragem e quantização?",
+      "opcoes": [
+        "Tanto a amostragem quanto a quantização geram perdas inevitáveis de informação em qualquer cenário.",
+        "A amostragem altera a amplitude do sinal, enquanto a quantização atua exclusivamente na escala temporal.",
+        "A amostragem discretiza o tempo e teoricamente não traz perdas; a quantização discretiza a amplitude e sempre gera perdas.",
+        "A quantização só se aplica a variáveis discretas, enquanto a amostragem aplica-se a variáveis qualitativas."
+      ],
+      "correta": 3,
+      "explicacao": "Como exposto pelo professor, a amostragem é a discretização no tempo (que sob certas condições preserva a informação), enquanto a quantização discretiza os valores de amplitude gerando erro."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "iaGeradoEm": "2026-11-30",
+  "iaModelo": "gemini-3.6-flash"
 }

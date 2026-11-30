@@ -7,11 +7,69 @@
   "data": "",
   "views": null,
   "duracao": 873,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "O professor explica conceitos fundamentais da estatistica inferencial, como teoria dos conjuntos, populacao e amostra, intervalos de confianca e fontes de incerteza nos dados.",
+  "resumo": [
+    {
+      "rotulo": "Teoria dos conjuntos",
+      "texto": "A teoria dos conjuntos sistematiza nocoes de pertinencia e categorizacao, servindo de base estrutural para o conceito de probabilidade na matematica moderna."
+    },
+    {
+      "rotulo": "Populacao e amostra",
+      "texto": "A populacao representa o conjunto total de interesse sobre o qual se busca conhecimento, enquanto a amostra e o subconjunto representativo utilizado para realizar inferencias."
+    },
+    {
+      "rotulo": "Intervalo de confianca",
+      "texto": "O resultado obtido a partir de uma amostra e uma estimativa pontual, ao redor da qual se estabelece uma faixa de confianca associada a uma margem de erro."
+    },
+    {
+      "rotulo": "Confianca e precisao",
+      "texto": "Aumentar o nivel de confianca de uma estimativa mantendo o mesmo tamanho amostral exige alargar o intervalo de confianca, reduzindo a precisao da informacao."
+    },
+    {
+      "rotulo": "Fontes de incerteza",
+      "texto": "A inferencia estatistica e necessaria porque a observacao da realidade contem incertezas decorrentes de variabilidades, imprecisoes de instrumentos ou vieses em questionarios."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual e a relacao entre populacao e amostra na inferencia estatistica segundo a aula?",
+      "opcoes": [
+        "A amostra e um subconjunto da populacao utilizado para inferir informacoes sobre o todo.",
+        "A amostra fornece diretamente o valor exato e verdadeiro da populacao.",
+        "A populacao refere-se exclusivamente ao total de habitantes de um pais.",
+        "A populacao e um subconjunto extraido da amostra para reduzir o custo da pesquisa."
+      ],
+      "correta": 1,
+      "explicacao": "A populacao e o conjunto total de individuos de interesse, enquanto a amostra e o subconjunto analisado para extrair conclusoes generalizaveis."
+    },
+    {
+      "pergunta": "O que ocorre com a largura do intervalo de confianca ao se aumentar o nivel de confianca sem alterar o tamanho da amostra?",
+      "opcoes": [
+        "O intervalo e reduzido, aumentando a precisao da estimativa.",
+        "O intervalo e alargado, o que diminui a precisao informacional.",
+        "O intervalo e zerado, eliminando completamente a margem de erro.",
+        "O intervalo permanece inalterado, pois depende apenas da media amostral."
+      ],
+      "correta": 2,
+      "explicacao": "Para ter maior certeza de capturar o valor verdadeiro da populacao sem aumentar o numero de entrevistados, e preciso ampliar a faixa do intervalo."
+    },
+    {
+      "pergunta": "Segundo o professor, por que a estatistica e necessaria para analisar dados da realidade?",
+      "opcoes": [
+        "Porque as amostras sao sempre identicas a populacao total.",
+        "Porque e impossivel realizar pesquisas sem entrevistadores profissionais.",
+        "Porque a teoria dos conjuntos proibe a medicao direta de grandezas continuas.",
+        "Porque os conjuntos de dados apresentam incerteza oriunda de instrumentos imprecisos ou questoes subjetivas."
+      ],
+      "correta": 4,
+      "explicacao": "A presenca inevitavel de fontes de incerteza nos dados torna o raciocinio e as ferramentas estatisticas fundamentais para tomadas de decisao."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "iaGeradoEm": "2026-11-30",
+  "iaModelo": "gemini-3.6-flash"
 }

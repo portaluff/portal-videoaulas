@@ -7,11 +7,65 @@
   "data": "",
   "views": null,
   "duracao": 822,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula aborda o comportamento e a tendência à simetria de distribuições de probabilidade discretas, como as de Poisson e Binomial, quando seus parâmetros aumentam.",
+  "resumo": [
+    {
+      "rotulo": "Assimetria na Distribuição de Poisson",
+      "texto": "Para valores pequenos de lambda, a distribuição de Poisson é altamente assimétrica, pois é limitada inferiormente por zero, mas ilimitada à direita."
+    },
+    {
+      "rotulo": "Tendência à Simetria",
+      "texto": "Conforme o parâmetro lambda cresce, o gráfico da distribuição de Poisson deixa de ser fortemente assimétrico e tende a se tornar simétrico e suave."
+    },
+    {
+      "rotulo": "Comportamento da Distribuição Binomial",
+      "texto": "Mesmo com baixas probabilidades de sucesso, um tamanho amostral N muito grande faz com que o gráfico da binomial se aproxime de uma curva suave."
+    },
+    {
+      "rotulo": "Soma de Variáveis Aleatórias",
+      "texto": "A soma de variáveis aleatórias discretas transforma uma distribuição uniforme retangular em triangular (dois dados) e em curvas arredondadas à medida que mais variáveis são adicionadas."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "O que acontece com o gráfico da distribuição de Poisson à medida que o valor de lambda cresce?",
+      "opcoes": [
+        "Torna-se cada vez mais assimétrico à esquerda",
+        "Perde a sua limitação inferior no valor zero",
+        "Torna-se estritamente uniforme e retangular",
+        "Tende a assumir um padrão simétrico e suave"
+      ],
+      "correta": 4,
+      "explicacao": "Conforme mostrado pelo professor, quando lambda assume valores maiores, o gráfico da distribuição de Poisson deixa a assimetria inicial e passa a tender a um formato simétrico e suave."
+    },
+    {
+      "pergunta": "Qual a razão principal para a assimetria da distribuição de Poisson quando o parâmetro lambda é pequeno?",
+      "opcoes": [
+        "Ela é limitada à esquerda no zero, mas ilimitada à direita",
+        "Trata-se de uma variável contínua sem limites definidos",
+        "Ela admite valores negativos que distorcem a média",
+        "A probabilidade de cada evento é sempre fixa em 50%"
+      ],
+      "correta": 1,
+      "explicacao": "Como não podem ocorrer contagens negativas, a distribuição tem limite inferior em zero, mas pode assumir valores elevados à direita, gerando assimetria para médias baixas."
+    },
+    {
+      "pergunta": "Ao somar os resultados do lançamento de dois dados comuns de seis faces, qual formato assume a distribuição de probabilidade?",
+      "opcoes": [
+        "Retangular (uniforme)",
+        "Exponencial",
+        "Triangular",
+        "Assimétrica à esquerda"
+      ],
+      "correta": 3,
+      "explicacao": "Enquanto um único dado possui distribuição retangular (uniforme), a soma dos pontos de dois dados resulta em uma distribuição com formato triangular."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "iaGeradoEm": "2026-11-30",
+  "iaModelo": "gemini-3.6-flash"
 }

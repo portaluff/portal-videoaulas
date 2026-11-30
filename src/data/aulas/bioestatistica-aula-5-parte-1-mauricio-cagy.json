@@ -7,11 +7,73 @@
   "data": "",
   "views": null,
   "duracao": 887,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula apresenta uma revisão detalhada sobre testes de hipóteses na bioestatística, abordando erros de Tipo I e II, compromisso entre alfa e beta, tamanho amostral e lateralidade dos testes.",
+  "resumo": [
+    {
+      "rotulo": "Revisão dos Testes de Hipótese",
+      "texto": "O professor revisa como os testes de hipóteses avaliam se amostras pertencem a uma mesma população ou a populações distintas. Pressupõe-se que a característica observada na população permanece constante durante o tempo do estudo."
+    },
+    {
+      "rotulo": "Hipótese Nula e Alternativa",
+      "texto": "A hipótese nula (H0) é o ponto de partida padrão e estabelece a igualdade estatística entre os grupos. A hipótese alternativa (H1 ou Ha) assume a existência de uma diferença significativa."
+    },
+    {
+      "rotulo": "Erros de Tipo I e Tipo II",
+      "texto": "O Erro de Tipo I consiste em rejeitar a hipótese nula quando ela é verdadeira, com probabilidade máxima alfa. O Erro de Tipo II ocorre ao aceitar a hipótese nula quando a alternativa é verdadeira, com probabilidade beta."
+    },
+    {
+      "rotulo": "Compromisso entre Alfa e Beta",
+      "texto": "Existe um balanço entre as probabilidades de erro: ao tentar diminuir alfa, a probabilidade beta tende a aumentar. A única forma de reduzir ambos os erros simultaneamente é aumentando o tamanho da amostra."
+    },
+    {
+      "rotulo": "Regiões de Decisão",
+      "texto": "Se a diferença entre as estatísticas amostrais estiver no entorno de zero, aceita-se H0; se a diferença cair nas caudas críticas (área correspondente a alfa), rejeita-se H0 em favor de H1."
+    },
+    {
+      "rotulo": "Lateralidade do Teste",
+      "texto": "A hipótese alternativa pode ser bilateral (diferença genérica) ou unilateral (especificando maior ou menor). A definição da lateralidade deve vir da teoria prévia sobre o fenômeno e não do resultado estatístico."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "O que caracteriza a ocorrência do Erro de Tipo I em um teste de hipótese?",
+      "opcoes": [
+        "Rejeitar a hipótese alternativa quando ela é verdadeira na realidade.",
+        "Aceitar a hipótese nula quando ela é verdadeira na realidade.",
+        "Aceitar a hipótese nula quando a hipótese alternativa é verdadeira.",
+        "Rejeitar a hipótese nula quando ela é verdadeira na realidade."
+      ],
+      "correta": 4,
+      "explicacao": "O Erro de Tipo I ocorre quando o teste indica a rejeição da hipótese nula (H0), apesar de ela ser verdadeira na realidade. A probabilidade máxima deste erro é chamada de nível de significância (alfa)."
+    },
+    {
+      "pergunta": "Qual é a única forma de diminuir simultaneamente as probabilidades dos erros de Tipo I (alfa) e de Tipo II (beta)?",
+      "opcoes": [
+        "Reduzir o intervalo de aceitação da hipótese nula.",
+        "Aumentar o tamanho da amostra analisada.",
+        "Aumentar o valor arbitrário de alfa para 10%.",
+        "Trocar o teste unilateral por um teste bilateral."
+      ],
+      "correta": 2,
+      "explicacao": "Devido à relação de compensação entre alfa e beta, a única maneira de tornar as distribuições estatísticas mais estreitas (reduzindo o erro padrão) e diminuir ambas as probabilidades de erro ao mesmo tempo é aumentando o tamanho amostral."
+    },
+    {
+      "pergunta": "De acordo com a aula, o que deve determinar se um teste de hipótese será unilateral ou bilateral?",
+      "opcoes": [
+        "A quantidade de indivíduos recrutados para compor a amostra.",
+        "A teoria subjacente ao fenômeno estudado, obtida por conhecimento a priori.",
+        "A média dos dados observados diretamente no gráfico amostral.",
+        "A escolha automática feita pelo software de bioestatística."
+      ],
+      "correta": 2,
+      "explicacao": "O professor enfatiza que a escolha de se testar uma diferença genérica (bilateral) ou em um sentido específico (unilateral) cabe ao conhecimento teórico prévio sobre o fenômeno, e não à estatística em si."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "iaGeradoEm": "2026-11-30",
+  "iaModelo": "gemini-3.6-flash"
 }

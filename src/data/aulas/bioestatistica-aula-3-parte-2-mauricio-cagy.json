@@ -7,11 +7,69 @@
   "data": "",
   "views": null,
   "duracao": 841,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Esta aula aborda a distribuição triangular no lançamento de dados e introduz a distribuição binomial de probabilidades em populações grandes.",
+  "resumo": [
+    {
+      "rotulo": "Distribuição Triangular",
+      "texto": "Explica o cálculo de probabilidades na soma das faces no lançamento de dois dados de 6 faces, exemplificando a construção da distribuição triangular."
+    },
+    {
+      "rotulo": "Regras da Adição e Multiplicação",
+      "texto": "Demonstra que a probabilidade conjunta de eventos independentes utiliza a multiplicação (lógica E), enquanto eventos mutuamente excludentes utilizam a soma das probabilidades (lógica OU)."
+    },
+    {
+      "rotulo": "Espaço Amostral e Valor Central",
+      "texto": "Mostra que o somatório das probabilidades de todo o espaço amostral resulta em 1 (100%) e identifica o valor 7 como o pico da distribuição triangular."
+    },
+    {
+      "rotulo": "Conceito da Distribuição Binomial",
+      "texto": "Introduz a distribuição binomial analisando a probabilidade de encontrar uma quantidade k de indivíduos com certa característica numa amostra N de uma população."
+    },
+    {
+      "rotulo": "População Infinitamente Grande",
+      "texto": "Esclarece que a premissa de população infinitamente grande garante que as amostragens sejam eventos independentes, mantendo a proporção populacional P constante."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "No lançamento de dois dados honestos de 6 faces, qual é a probabilidade de obter uma soma igual a 2?",
+      "opcoes": [
+        "1/36",
+        "1/6",
+        "6/36",
+        "2/36"
+      ],
+      "correta": 1,
+      "explicacao": "Apenas a combinação (1,1) resulta em soma 2. Como cada dado tem probabilidade 1/6 e são eventos independentes, multiplica-se 1/6 por 1/6, obtendo-se 1/36."
+    },
+    {
+      "pergunta": "Na distribuição triangular da soma de dois dados de 6 faces, qual valor de resultado possui a maior probabilidade (pico)?",
+      "opcoes": [
+        "7",
+        "6",
+        "2",
+        "12"
+      ],
+      "correta": 1,
+      "explicacao": "O resultado 7 é o que possui o maior número de combinações favoráveis (6/36 = 1/6), representando o pico da distribuição."
+    },
+    {
+      "pergunta": "Por que a Distribuição Binomial assume que a população de onde a amostra é retirada é 'infinitamente grande'?",
+      "opcoes": [
+        "Para fazer com que a amostra N tenha sempre o mesmo tamanho da população.",
+        "Para evitar a necessidade de calcular a probabilidade da lógica OU.",
+        "Para garantir que o número de sucessos na amostra seja igual a zero.",
+        "Para manter os eventos de amostragem independentes e a probabilidade P constante."
+      ],
+      "correta": 4,
+      "explicacao": "Em uma população infinitamente grande (ou muito maior que o tamanho da amostra), a amostragem sem reposição não altera significativamente a proporção de indivíduos, mantendo os eventos independentes."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "iaGeradoEm": "2026-11-30",
+  "iaModelo": "gemini-3.6-flash"
 }

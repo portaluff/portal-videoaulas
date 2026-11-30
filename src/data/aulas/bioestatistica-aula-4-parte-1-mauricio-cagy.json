@@ -7,11 +7,80 @@
   "data": "",
   "views": null,
   "duracao": 921,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula de recapitulação e aprofundamento sobre distribuições de probabilidade discretas e contínuas, Teorema do Limite Central e a distribuição Qui-Quadrado.",
+  "resumo": [
+    {
+      "rotulo": "Modelos Probabilísticos",
+      "texto": "A aula inicia com uma revisão sobre como combinar modelos probabilísticos e observações amostraria para inferir conclusões sobre a população."
+    },
+    {
+      "rotulo": "Distribuições Discretas",
+      "texto": "Revisam-se a distribuição uniforme (um dado), a triangular (soma de dois dados), a binomial (proporções amostrais) e a de Poisson (ocorrências ao longo do tempo)."
+    },
+    {
+      "rotulo": "Densidade de Probabilidade",
+      "texto": "Para variáveis contínuas, a altura da curva representa a densidade de probabilidade e a área total sob a curva é sempre igual a 1 (100%)."
+    },
+    {
+      "rotulo": "Distribuição Gaussiana",
+      "texto": "Na curva normal, aproximadamente 68% da população fica a 1 desvio padrão da média e 95% fica a aproximadamente 1,96 desvios padrões da média."
+    },
+    {
+      "rotulo": "Distribuição Qui-Quadrado",
+      "texto": "Apresenta-se a distribuição qui-quadrado para grandezas elevadas ao quadrado, mostrando como o aumento dos graus de liberdade a faz tender à gaussiana via Teorema do Limite Central."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual das seguintes distribuições discretas é exemplificada pelo resultado da soma das faces de dois dados de seis lados?",
+      "opcoes": [
+        "Distribuição Triangular",
+        "Distribuição de Poisson",
+        "Distribuição Binomial",
+        "Distribuição Uniforme"
+      ],
+      "correta": 1,
+      "explicacao": "Conforme abordado na aula, o lançamento de dois dados e a soma de suas faces resulta em uma distribuição triangular, com o valor 7 sendo o ponto de maior probabilidade."
+    },
+    {
+      "pergunta": "Na distribuição gaussiana, qual porcentagem aproximada da população está contida no intervalo de 1,96 desvios padrões em torno da média?",
+      "opcoes": [
+        "99,4%",
+        "50%",
+        "68%",
+        "95%"
+      ],
+      "correta": 4,
+      "explicacao": "O professor explica que, ao tomar 1,96 desvios padrões para cada lado da média, abrange-se aproximadamente 95% do total da população."
+    },
+    {
+      "pergunta": "O que acontece com a distribuição Qui-Quadrado à medida que o número de graus de liberdade aumenta?",
+      "opcoes": [
+        "Ela se torna uma distribuição discreta de Poisson.",
+        "Sua área total debaixo da curva diminui para zero.",
+        "Ela tende a uma distribuição gaussiana pelo Teorema do Limite Central.",
+        "Ela se transforma em uma distribuição uniforme."
+      ],
+      "correta": 3,
+      "explicacao": "De acordo com o Teorema do Limite Central, a soma de múltiplas variáveis independentes (graus de liberdade) faz com que a distribuição resultante tenda à forma gaussiana."
+    },
+    {
+      "pergunta": "Qual é a propriedade fundamental da função densidade de probabilidade para variáveis contínuas?",
+      "opcoes": [
+        "A área total sob a curva é sempre igual a 1 (100%).",
+        "A altura da curva fornece diretamente a probabilidade pontual exata.",
+        "A média e a mediana devem ser sempre iguais a zero.",
+        "O gráfico deve ser obrigatoriamente retangular."
+      ],
+      "correta": 1,
+      "explicacao": "Para variáveis contínuas, a probabilidade é dada pela área sob a curva, e a área total em todo o espaço amostral é sempre igual a 1 (100%)."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "iaGeradoEm": "2026-11-30",
+  "iaModelo": "gemini-3.6-flash"
 }

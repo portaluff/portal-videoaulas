@@ -7,11 +7,84 @@
   "data": "",
   "views": null,
   "duracao": 921,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula apresenta a dedução da fórmula da distribuição binomial de probabilidade, exemplificando seus cálculos com amostras populacionais e analisando a sua representação gráfica.",
+  "resumo": [
+    {
+      "rotulo": "Premissa de População Grande",
+      "texto": "Para tratar os eventos de amostragem como independentes, assume-se que a população seja infinitamente grande em relação ao tamanho da amostra N."
+    },
+    {
+      "rotulo": "Cálculo de Probabilidades Amostrais",
+      "texto": "Considerando uma amostra de 3 indivíduos e 10% de probabilidade de canhotos na população, calculam-se as probabilidades para 0, 1, 2 e 3 canhotos."
+    },
+    {
+      "rotulo": "Fórmula da Distribuição Binomial",
+      "texto": "A probabilidade p(k) de obter k sucessos em N tentativas é calculada pelo produto do número de combinações, da probabilidade de sucesso elevada a k e da probabilidade de fracasso elevada a N-k."
+    },
+    {
+      "rotulo": "Conexão com Binômio de Newton",
+      "texto": "O número de arranjos possíveis em cada caso corresponde diretamente aos coeficientes do Binômio de Newton e às linhas do Triângulo de Pascal."
+    },
+    {
+      "rotulo": "Análise Gráfica e Assimetria",
+      "texto": "O gráfico de barras da distribuição binomial é limitado entre 0 e N e apresenta assimetria dependendo da proporção da característica estudada na população."
+    },
+    {
+      "rotulo": "Introdução ao Valor Esperado",
+      "texto": "Inicia-se a explicação do conceito de valor esperado ou esperança matemática em repetições sucessivas de amostragem."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a premissa necessária para considerar os eventos de seleção amostral como independentes entre si?",
+      "opcoes": [
+        "A amostra deve conter exatamente três indivíduos.",
+        "A população deve ser infinitamente grande ou muito maior do que o tamanho da amostra.",
+        "O número de sucessos na amostra deve ser zero.",
+        "A probabilidade do evento de interesse deve ser de 50%."
+      ],
+      "correta": 2,
+      "explicacao": "Na aula, explica-se que quando a população é muito maior do que a amostra N, a retirada de um indivíduo praticamente não altera a probabilidade para a seleção dos demais."
+    },
+    {
+      "pergunta": "Em uma amostra de 3 indivíduos com probabilidade P = 0,1 para canhotos, qual é a probabilidade de obter exatamente 1 canhoto?",
+      "opcoes": [
+        "0,027",
+        "0,001",
+        "0,729",
+        "0,243"
+      ],
+      "correta": 4,
+      "explicacao": "A probabilidade de um arranjo com 1 canhoto e 2 destros é 0,1 x 0,9 x 0,9 = 0,081. Como existem 3 combinações equivalentes (CDD, DCD, DDC), multiplica-se por 3, obtendo 0,243."
+    },
+    {
+      "pergunta": "O termo de combinação (N escolhe k) presente na fórmula da distribuição binomial relaciona-se a qual estrutura matemática?",
+      "opcoes": [
+        "Regra da Cadeia",
+        "Triângulo de Pascal e Binômio de Newton",
+        "Distribuição Normal Padrão",
+        "Teorema de Bayes"
+      ],
+      "correta": 2,
+      "explicacao": "O professor destaca que o número de combinações em cada linha da distribuição binomial coincide com os coeficientes do Triângulo de Pascal e a expansão binomial de Newton."
+    },
+    {
+      "pergunta": "No gráfico da distribuição de probabilidades para N = 3 e P = 0,1 (canhotos), por que o valor mais alto está em k = 0?",
+      "opcoes": [
+        "Porque a amostragem foi realizada de forma tendenciosa.",
+        "Porque o gráfico da distribuição binomial é sempre simétrico.",
+        "Porque a probabilidade de encontrar canhotos é zero.",
+        "Porque a maioria da população é destra (90%), tornando mais provável não haver canhotos na amostra."
+      ],
+      "correta": 4,
+      "explicacao": "Como 90% da população é formada por destros, a maior probabilidade (72,9%) em uma amostra aleatória de 3 pessoas é que todos os 3 sejam destros (0 canhotos)."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "iaGeradoEm": "2026-11-30",
+  "iaModelo": "gemini-3.6-flash"
 }

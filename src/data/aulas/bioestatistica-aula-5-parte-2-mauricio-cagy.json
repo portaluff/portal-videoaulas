@@ -7,11 +7,84 @@
   "data": "",
   "views": null,
   "duracao": 1332,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula aborda o Teste t de Student para amostras independentes, explicando suas premissas de aplicação, como independência, homocedasticidade e distribuição gaussiana, além do cálculo da estatística t.",
+  "resumo": [
+    {
+      "rotulo": "Testes Unilaterais e Bilaterais",
+      "texto": "A escolha entre um teste unilateral ou bilateral depende de haver fundamentação teórica prévia sobre a direção da diferença. No teste unilateral, todo o nível de significância alpha se concentra em uma única cauda da distribuição."
+    },
+    {
+      "rotulo": "Teste t para Amostras Independentes",
+      "texto": "Trata-se de um teste paramétrico utilizado para comparar as médias de dois grupos cujas amostras foram selecionadas sem pareamento ou vínculo entre os indivíduos."
+    },
+    {
+      "rotulo": "Premissa de Independência",
+      "texto": "Os indivíduos devem ser independentes tanto dentro do próprio grupo (intragrupo) quanto entre os grupos (intergrupo), garantindo amostragem aleatória simples."
+    },
+    {
+      "rotulo": "Premissa de Homocedasticidade",
+      "texto": "Exige-se que os dois grupos apresentem a mesma variabilidade (variância). Essa igualdade estatística de variâncias pode ser verificada por meio do teste F."
+    },
+    {
+      "rotulo": "Premissa de Normalidade",
+      "texto": "Os dados de ambos os grupos devem seguir uma distribuição gaussiana. A verificação pode ser feita graficamente via histogramas ou por testes de aderência, como o de Shapiro-Wilk."
+    },
+    {
+      "rotulo": "Estatística do Teste t",
+      "texto": "O parâmetro t reflete a diferença entre as médias amostrais dividida pelo erro padrão conjunto, o qual utiliza a média ponderada das variâncias dos dois grupos."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a principal característica que define amostras como sendo independentes no teste t de Student?",
+      "opcoes": [
+        "Os indivíduos de ambos os grupos pertencem obrigatoriamente à mesma família.",
+        "Os indivíduos de um grupo são pareados diretamente com os indivíduos do outro grupo.",
+        "A alocação ou seleção dos indivíduos nos grupos ocorre de forma aleatória e sem vínculos entre eles.",
+        "A variância de um grupo deve ser exatamente o dobro da variância do outro grupo."
+      ],
+      "correta": 3,
+      "explicacao": "Amostras independentes exigem que a alocação e seleção dos indivíduos seja feita sem pareamento ou qualquer vínculo entre os participantes dos dois grupos."
+    },
+    {
+      "pergunta": "O que significa a premissa de homocedasticidade exigida para a aplicação do teste t para amostras independentes?",
+      "opcoes": [
+        "Que os dois grupos possuem exatamente o mesmo número de indivíduos.",
+        "Que a distribuição dos dados é assimétrica em ambos os grupos.",
+        "Que os dois grupos comparados possuem a mesma variabilidade ou variância estatística.",
+        "Que ambas as amostras possuem a mesma média populacional teórica."
+      ],
+      "correta": 3,
+      "explicacao": "Homocedasticidade refere-se à igualdade estatística das variâncias (variabilidade) entre os grupos comparados."
+    },
+    {
+      "pergunta": "Qual dos seguintes testes de aderência à distribuição gaussiana é destacado na aula como um dos mais recomendados?",
+      "opcoes": [
+        "Teste t de Student",
+        "Teste F de Snedecor",
+        "Teste de Shapiro-Wilk",
+        "Teste de Wilcoxon"
+      ],
+      "correta": 3,
+      "explicacao": "O teste de Shapiro-Wilk é citado pelo professor como um dos testes de normalidade mais confiáveis e indicados antes da aplicação do teste t."
+    },
+    {
+      "pergunta": "Como são calculados os graus de liberdade para o teste t de Student para duas amostras independentes com tamanhos nA e nB?",
+      "opcoes": [
+        "(nA - 1) * (nB - 1)",
+        "nA + nB - 2",
+        "nA + nB - 1",
+        "nA * nB"
+      ],
+      "correta": 2,
+      "explicacao": "Os graus de liberdade para a estimativa da variância conjunta em duas amostras independentes correspondem à soma dos graus de liberdade de cada grupo: (nA - 1) + (nB - 1) = nA + nB - 2."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "iaGeradoEm": "2026-11-30",
+  "iaModelo": "gemini-3.6-flash"
 }

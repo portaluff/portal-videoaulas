@@ -7,11 +7,69 @@
   "data": "",
   "views": null,
   "duracao": 920,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula aborda os fundamentos da distribuição binomial, exemplificando o cálculo de probabilidades em amostras, a formulação matemática, a análise gráfica da distribuição e o conceito de valor esperado.",
+  "resumo": [
+    {
+      "rotulo": "Amostragem em Populações Grandes",
+      "texto": "Explica-se que considerar a população infinitamente grande permite tratar a seleção de indivíduos na amostra como eventos independentes, pois a probabilidade se mantém constante."
+    },
+    {
+      "rotulo": "Cálculo Exemplo de Probabilidades",
+      "texto": "Demonstra-se passo a passo o cálculo da probabilidade de encontrar 0, 1, 2 ou 3 canhotos numa amostra de 3 pessoas, considerando a proporção populacional."
+    },
+    {
+      "rotulo": "Fórmula da Distribuição Binomial",
+      "texto": "Apresenta-se a expressão matemática p(k) = C(N, k) * P^k * (1-P)^(N-k) e sua relação com o Triângulo de Pascal e o Binômio de Newton."
+    },
+    {
+      "rotulo": "Assimetria do Gráfico",
+      "texto": "Mostra-se que o gráfico de barras da distribuição binomial é assimétrico quando a probabilidade P difere significativamente de 0,5."
+    },
+    {
+      "rotulo": "Introdução ao Valor Esperado",
+      "texto": "Introduz-se o conceito de esperança matemática ou valor esperado como a média teórica resultante de infinitas repetições do processo de amostragem."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual a consequência teórica de se assumir que a população é infinitamente grande durante uma amostragem?",
+      "opcoes": [
+        "Os eventos de seleção de cada indivíduo da amostra tornam-se independentes.",
+        "O tamanho da amostra precisa ser igual ao da população para ter validade.",
+        "A probabilidade de cada evento se altera a cada retirada da amostra.",
+        "A soma de todas as probabilidades da distribuição passa a ser maior do que 1."
+      ],
+      "correta": 1,
+      "explicacao": "Quando a população é muito grande em relação ao tamanho da amostra, a retirada de um indivíduo altera insignificantemente as proporções populacionais, garantindo a independência entre as observações."
+    },
+    {
+      "pergunta": "Na fórmula da distribuição binomial p(k) = C(N, k) * P^k * (1-P)^(N-k), o termo C(N, k) representa:",
+      "opcoes": [
+        "A probabilidade de falha em uma tentativa individual.",
+        "O número total de indivíduos da população inteira.",
+        "O valor esperado de sucessos na amostra.",
+        "O número de combinações possíveis de k sucessos em N tentativas."
+      ],
+      "correta": 4,
+      "explicacao": "O coeficiente binominal C(N, k) indica a quantidade de arranjos/combinações distintas em que k indivíduos com a característica podem ser dispostos dentro de um total de N indivíduos."
+    },
+    {
+      "pergunta": "Ao somar as probabilidades calculadas para todos os possíveis números de canhotos (0, 1, 2 e 3) na amostra de tamanho N=3, qual resultado deve ser obtido?",
+      "opcoes": [
+        "3,0",
+        "1,0 (ou 100%)",
+        "0,9",
+        "0,5"
+      ],
+      "correta": 2,
+      "explicacao": "Como todos os cenários possíveis para a quantidade k de canhotos na amostra cobrem a totalidade dos eventos mutuamente exclusivos, o somatório de suas probabilidades deve ser exatamente igual a 1 (100%)."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "iaGeradoEm": "2026-11-30",
+  "iaModelo": "gemini-3.6-flash"
 }

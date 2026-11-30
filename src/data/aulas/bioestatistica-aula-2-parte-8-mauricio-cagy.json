@@ -7,11 +7,69 @@
   "data": "",
   "views": null,
   "duracao": 305,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Nesta aula de Bioestatística, o professor explica como calcular os quartis, a mediana e a distância interquartil utilizando a régua de posições e médias ponderadas.",
+  "resumo": [
+    {
+      "rotulo": "Posicionamento dos Quartis",
+      "texto": "Para encontrar os quartis e a mediana, a amplitude de posições do conjunto ordenado de dados é dividida proporcionalmente."
+    },
+    {
+      "rotulo": "Média Ponderada nos Quartis",
+      "texto": "Quando a posição fracionária fica entre dois pontos, atribui-se pesos maiores ao valor observacional que está mais próximo da posição calculada."
+    },
+    {
+      "rotulo": "Distância Interquartil",
+      "texto": "A distância interquartil é calculada pela diferença entre o terceiro quartil (Q3) e o primeiro quartil (Q1)."
+    },
+    {
+      "rotulo": "Interpretação da Variabilidade",
+      "texto": "A distância interquartil serve como medida de dispersão e assume valor zero quando não existe variabilidade entre os dados observados."
+    },
+    {
+      "rotulo": "Regra Geral da Régua",
+      "texto": "O método de divisão da régua de posições por 2, 4 ou 3/4 permite localizar medianas e quartis em conjuntos de dados de qualquer tamanho."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Como é definida e calculada a Distância Interquartil (DI)?",
+      "opcoes": [
+        "Pela soma do menor valor com o maior valor da amostra dividida por quatro.",
+        "Pela subtração do primeiro quartil (Q1) do terceiro quartil (Q3).",
+        "Pela diferença entre a média aritmética e a mediana.",
+        "Pelo produto do desvio absoluto médio pela mediana."
+      ],
+      "correta": 2,
+      "explicacao": "A distância interquartil é calculada pela fórmula DI = Q3 - Q1."
+    },
+    {
+      "pergunta": "O que indica um valor de Distância Interquartil igual a zero?",
+      "opcoes": [
+        "Que a amostra é composta exclusivamente por números pares.",
+        "Que houve um erro no cálculo da mediana.",
+        "Que todos os indivíduos possuem o mesmo valor e não há dispersão.",
+        "Que a amostra é excessivamente assimétrica."
+      ],
+      "correta": 3,
+      "explicacao": "Se todos os indivíduos apresentarem a mesma medida, Q3 e Q1 serão iguais, resultando em DI = 0 e demonstrando ausência de variabilidade."
+    },
+    {
+      "pergunta": "Quando a posição calculada para um quartil cai entre dois índices na régua de dados, qual procedimento é adotado pelo professor?",
+      "opcoes": [
+        "Cálculo de uma média ponderada dos valores vizinhos conforme a proximidade.",
+        "Exclusão da observação intermediária do banco de dados.",
+        "Arredondamento simples para o número inteiro superior.",
+        "Substituição do valor pela média aritmética de toda a amostra."
+      ],
+      "correta": 1,
+      "explicacao": "Utiliza-se uma média ponderada entre os dois valores adjacentes, atribuindo maior peso ao valor que estiver proporcionalmente mais próximo da posição fracionária."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "iaGeradoEm": "2026-11-30",
+  "iaModelo": "gemini-3.6-flash"
 }

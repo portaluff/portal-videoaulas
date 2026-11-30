@@ -7,11 +7,80 @@
   "data": "",
   "views": null,
   "duracao": 829,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre introdução às distribuições de probabilidade para variáveis discretas, com destaque para as distribuições uniforme e triangular.",
+  "resumo": [
+    {
+      "rotulo": "Modelos de Distribuição",
+      "texto": "As distribuições de probabilidade são modelos matemáticos padronizados utilizados para descrever e ajustar o comportamento de fenômenos aleatórios da realidade."
+    },
+    {
+      "rotulo": "Variáveis Discretas e Contínuas",
+      "texto": "O estudo dos modelos probabilísticos é dividido de acordo com a natureza da variável quantitativa, iniciando pelas variáveis discretas e avançando para as contínuas."
+    },
+    {
+      "rotulo": "Distribuição Uniforme Discreta",
+      "texto": "Na distribuição uniforme, todos os valores possíveis do espaço amostral possuem a mesma probabilidade de ocorrência, sendo ilustrada pelo lançamento de um dado de seis faces."
+    },
+    {
+      "rotulo": "Representação Gráfica Discreta",
+      "texto": "O gráfico de uma distribuição discreta é formado por hastes, onde cada altura representa a probabilidade do valor correspondente e a soma de todas as alturas deve ser igual a 1."
+    },
+    {
+      "rotulo": "Distribuição Triangular",
+      "texto": "Demonstra-se a distribuição triangular por meio da soma das faces no lançamento de dois dados, em que valores centrais como o 7 possuem mais combinações e maior probabilidade do que os extremos."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "O que caracteriza uma distribuição uniforme discreta?",
+      "opcoes": [
+        "A variável assume valores contínuos ao longo de um intervalo real.",
+        "Todos os valores do espaço amostral têm probabilidades iguais de ocorrência.",
+        "A soma de todas as probabilidades do espaço amostral resulta em zero.",
+        "Os valores extremos possuem maior probabilidade de ocorrência do que os centrais."
+      ],
+      "correta": 2,
+      "explicacao": "Na distribuição uniforme discreta, assume-se a equiprobabilidade entre todos os valores possíveis do espaço amostral."
+    },
+    {
+      "pergunta": "No lançamento de um único dado honesto de 6 faces, qual é a probabilidade associada a cada face individualmente?",
+      "opcoes": [
+        "1/6",
+        "1",
+        "1/2",
+        "1/36"
+      ],
+      "correta": 1,
+      "explicacao": "Como o espaço amostral contém 6 resultados equiprováveis e a soma total deve dar 1 (100%), a probabilidade de cada face é de 1/6."
+    },
+    {
+      "pergunta": "No experimento da soma das faces de dois dados de 6 faces, por que o resultado não segue uma distribuição uniforme?",
+      "opcoes": [
+        "Porque certos valores de soma podem ser obtidos por mais combinações de faces do que outros.",
+        "Porque os dados utilizados no experimento obrigatoriamente possuem imperfeições físicas.",
+        "Porque a soma das probabilidades dos resultados possíveis excede 100%.",
+        "Porque o resultado do primeiro dado impede a ocorrência de determinados valores no segundo."
+      ],
+      "correta": 1,
+      "explicacao": "A soma 7, por exemplo, possui 6 combinações possíveis (1+6, 2+5, 3+4, 4+3, 5+2, 6+1), enquanto a soma 2 possui apenas 1 combinação (1+1), tornando as probabilidades desiguais."
+    },
+    {
+      "pergunta": "Em um gráfico de hastes para uma distribuição de probabilidade discreta, o que a soma das alturas de todas as hastes representa?",
+      "opcoes": [
+        "A probabilidade do evento mais provável.",
+        "A probabilidade total do espaço amostral, que é igual a 1 (100%).",
+        "A média aritmética dos valores discretos.",
+        "O número total de tentativas realizadas no experimento."
+      ],
+      "correta": 2,
+      "explicacao": "Por propriedade fundamental das distribuições de probabilidade, a soma das probabilidades de todos os elementos do espaço amostral deve ser igual a 1."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "iaGeradoEm": "2026-11-30",
+  "iaModelo": "gemini-3.6-flash"
 }

@@ -7,11 +7,80 @@
   "data": "",
   "views": null,
   "duracao": 849,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula discute a diferença entre associação estatística e causalidade, a importância da seleção e coleta criteriosa de dados, a determinação do tamanho amostral e a divisão da estatística em descritiva e inferencial.",
+  "resumo": [
+    {
+      "rotulo": "Associação e Causalidade",
+      "texto": "Uma forte associação estatística entre duas variáveis não garante causalidade direta, pois uma terceira variável não investigada pode ser a responsável por ambos os fenômenos."
+    },
+    {
+      "rotulo": "Coleta de Dados Relevantes",
+      "texto": "Para diminuir a chance de conclusões errôneas, é necessário coletar o máximo de informações pertinentes ao fenômeno, descartando variáveis irrelevantes."
+    },
+    {
+      "rotulo": "Tamanho Amostral",
+      "texto": "A quantidade de indivíduos necessária numa amostra depende da magnitude da diferença entre os grupos: diferenças grandes exigem poucos indivíduos, enquanto diferenças sutis exigem amostras maiores."
+    },
+    {
+      "rotulo": "Estatística Descritiva",
+      "texto": "Corresponde ao primeiro passo da análise estatística, focando em descrever e resumir detalhadamente as características observadas na amostra."
+    },
+    {
+      "rotulo": "Inferência Estatística",
+      "texto": "Consiste em utilizar as informações e conclusões obtidas a partir de uma amostra para generalizar o conhecimento para toda a população."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Por que uma forte associação estatística entre duas variáveis não prova necessariamente uma relação de causa e efeito?",
+      "opcoes": [
+        "Porque uma terceira variável não mensurada pode estar causando ambas as características observadas.",
+        "Porque testes estatísticos não possuem validade matemática.",
+        "Porque a causalidade só existe quando a amostra representa toda a população do planeta.",
+        "Porque a estatística exige a análise do CPF de todos os participantes."
+      ],
+      "correta": 1,
+      "explicacao": "Conforme exemplificado pelo professor, um fator subjacente não avaliado (terceira variável) pode influenciar simultaneamente os dois aspectos analisados."
+    },
+    {
+      "pergunta": "Qual fator influencia diretamente a quantidade de indivíduos necessária em uma amostra para demonstrar diferenças entre grupos?",
+      "opcoes": [
+        "A preferência por times de futebol da população analisada.",
+        "O número de registro individual dos participantes do estudo.",
+        "Um valor padrão inalterável de 200 indivíduos para qualquer pesquisa.",
+        "A magnitude da diferença real existente entre os grupos."
+      ],
+      "correta": 4,
+      "explicacao": "Se a diferença entre os grupos for muito grande, poucas pessoas são suficientes; se a diferença for pequena ou sutil, é necessária uma amostra maior."
+    },
+    {
+      "pergunta": "Qual é a principal função da Estatística Descritiva abordada no vídeo?",
+      "opcoes": [
+        "Generalizar resultados diretamente para populações desconhecidas sem analisar a amostra.",
+        "Descrever e sintetizar com precisão as informações observadas na amostra.",
+        "Substituir a necessidade de coleta de dados de campo.",
+        "Eliminar totalmente a probabilidade de ocorrência de erros em pesquisas."
+      ],
+      "correta": 2,
+      "explicacao": "A estatística descritiva é a etapa inicial encarregada de descrever e organizar os dados coletados no subconjunto amostral."
+    },
+    {
+      "pergunta": "Como a Inferência Estatística é caracterizada na aula?",
+      "opcoes": [
+        "Como um método para coletar informações irrelevantes em grande escala.",
+        "Como a garantia de 100% de certeza em experimentos biológicos.",
+        "Como a técnica de descrever apenas os dados conhecidos sem tirar conclusões sobre a população.",
+        "Como o processo de expandir o conhecimento obtido na amostra para toda a população."
+      ],
+      "correta": 4,
+      "explicacao": "A inferência estatística busca generalizar as conclusões encontradas no estudo de uma amostra para o todo da população."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "iaGeradoEm": "2026-11-30",
+  "iaModelo": "gemini-3.6-flash"
 }

@@ -7,11 +7,69 @@
   "data": "",
   "views": null,
   "duracao": 868,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula aborda a relação entre probabilidade, proporção e prevalência no contexto da inferência estatística, além de introduzir a definição e a classificação das variáveis.",
+  "resumo": [
+    {
+      "rotulo": "Incerteza e Abordagem Estatística",
+      "texto": "Explica-se que a incerteza nas informações em bioestatística decorre principalmente do uso de amostras, exigindo uma abordagem estatística para realizar inferências sobre a população."
+    },
+    {
+      "rotulo": "Exemplo do Dado Viciado",
+      "texto": "Demonstra-se que assumir a probabilidade de 1/6 ao lançar um dado exige perfeição física, ressaltando que os furos nas faces alteram a distribuição de massa e afetam a chance real de cada face."
+    },
+    {
+      "rotulo": "Estimativa por Amostragem",
+      "texto": "Para conhecer a real probabilidade de um evento aleatório, é necessário realizar um grande número de experimentos e construir intervalos de confiança com base na amostra observada."
+    },
+    {
+      "rotulo": "Probabilidade e Prevalência",
+      "texto": "Conceitua-se a probabilidade como uma proporção entre a contagem do evento e o total de observações, associando-a à prevalência estimada em estudos epidemiológicos."
+    },
+    {
+      "rotulo": "Conceito de Variável",
+      "texto": "Define-se variável como a quantificação ou a categorização da característica de interesse do estudo, dividindo-se entre tipos categóricos (nominal e ordinal) e quantitativos (contínuo e discreto)."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Por que o lançamento de um dado convencional pode não ter probabilidade exatamente igual a 1/6 para cada face?",
+      "opcoes": [
+        "Porque a amostragem de dados reais elimina a variação probabilística.",
+        "Porque o número total de faces varia a cada lançamento efetuado.",
+        "Porque a teoria de probabilidade não se aplica a objetos tridimensionais.",
+        "Porque a remoção de massa ao escavar os furos altera o centro de massa do dado."
+      ],
+      "correta": 4,
+      "explicacao": "A presença de furos para representar os números remove massa do dado, fazendo com que a face com mais furos (face 6) fique mais leve e tenha maior tendência de terminar voltada para cima."
+    },
+    {
+      "pergunta": "Qual é a relação estabelecida na aula entre a estimativa de probabilidade e a proporção?",
+      "opcoes": [
+        "A proporção é uma variável quantitativa contínua que substitui o intervalo de confiança.",
+        "A probabilidade é independente do número de repetições em um experimento.",
+        "A probabilidade estimada é expressa como a proporção entre o número de vezes que o evento ocorre e o total de repetições.",
+        "A probabilidade é o resultado da divisão da massa do objeto pelo número de amostras."
+      ],
+      "correta": 3,
+      "explicacao": "A aula explica que a probabilidade estimada é uma proporção obtida dividindo a quantidade de ocorrências de um evento (a parte) pelo total de observações (o todo)."
+    },
+    {
+      "pergunta": "Como a aula define o conceito de 'variável' na Bioestatística?",
+      "opcoes": [
+        "A quantificação ou a categorização da característica de interesse do estudo.",
+        "A medição exata do centro geométrico de um objeto amostrado.",
+        "O número total de indivíduos que não pertencem à amostra selecionada.",
+        "O limite máximo de incerteza aceitável em um censo populacional."
+      ],
+      "correta": 1,
+      "explicacao": "Conforme apresentado no slide e explicado na aula, variável é definida como a quantificação ou categorização da característica de interesse do estudo."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "iaGeradoEm": "2026-11-30",
+  "iaModelo": "gemini-3.6-flash"
 }

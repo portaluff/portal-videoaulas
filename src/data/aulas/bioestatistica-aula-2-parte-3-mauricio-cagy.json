@@ -7,11 +7,84 @@
   "data": "",
   "views": null,
   "duracao": 989,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula aborda os conceitos de quantização e discretização de variáveis quantitativas contínuas, comparando os métodos de arredondamento e truncamento e suas implicações nos erros de medição.",
+  "resumo": [
+    {
+      "rotulo": "Variáveis Contínuas e Precisão",
+      "texto": "Variáveis contínuas possuem infinitos valores possíveis, mas na prática registra-se uma aproximação finita por razões operacionais e de armazenamento."
+    },
+    {
+      "rotulo": "Processo de Quantização",
+      "texto": "A quantização converte valores de uma escala contínua em valores discretos, o que inevitavelmente introduz um erro de medição."
+    },
+    {
+      "rotulo": "Arredondamento e Truncamento",
+      "texto": "O arredondamento busca o valor discreto mais próximo em ambas as direções, enquanto o truncamento escolhe o valor mais próximo em direção ao zero."
+    },
+    {
+      "rotulo": "Análise dos Erros Máximos",
+      "texto": "O erro máximo no arredondamento equivale à metade da precisão da escala, enquanto no truncamento o erro máximo é igual à própria precisão da escala."
+    },
+    {
+      "rotulo": "Uso em Equipamentos Digitais",
+      "texto": "Conversores analógico-digitais utilizam o truncamento por menor custo de hardware, compensando o erro ao aumentar a resolução em bits."
+    },
+    {
+      "rotulo": "Exemplo Prático da Idade",
+      "texto": "A declaração da idade humana em anos inteiros é um exemplo cotidiano de truncamento, pois desconsidera as frações de tempo decorridas após o último aniversário."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é o erro máximo cometido no processo de quantização por arredondamento?",
+      "opcoes": [
+        "O dobro da precisão da escala.",
+        "Zero, pois o arredondamento é exato.",
+        "A metade da precisão da escala.",
+        "A própria precisão total da escala."
+      ],
+      "correta": 3,
+      "explicacao": "Como o arredondamento busca o valor quantizado mais próximo tanto para cima quanto para baixo, o erro máximo possível é a metade do intervalo da escala."
+    },
+    {
+      "pergunta": "Como se comporta o truncamento na quantização de um valor numérico?",
+      "opcoes": [
+        "Elimina o erro de quantização aumentando o número de dígitos.",
+        "Adiciona um valor aleatório para compensar a perda de precisão.",
+        "Busca o valor quantizado mais próximo sempre em direção ao zero (para baixo).",
+        "Busca o valor quantizado mais próximo, seja ele acima ou abaixo do valor real."
+      ],
+      "correta": 3,
+      "explicacao": "O truncamento desconsidera as casas decimais além da precisão desejada, assumindo o valor quantizado mais próximo em direção ao zero."
+    },
+    {
+      "pergunta": "Por que a maioria dos conversores analógico-digitais de equipamentos utiliza o truncamento em vez do arredondamento?",
+      "opcoes": [
+        "Porque o truncamento gera um erro significativamente menor que o arredondamento.",
+        "Porque o arredondamento distorce sinais contínuos como som e eletrocardiogramas.",
+        "Porque implementar o arredondamento em hardware é mais complexo e caro do que aumentar a resolução em bits.",
+        "Porque o truncamento não consome memória do computador."
+      ],
+      "correta": 3,
+      "explicacao": "Implementar arredondamento em hardware exige circuitos mais complexos; é economicamente mais vantajoso aumentar a resolução (bits) do equipamento usando truncamento."
+    },
+    {
+      "pergunta": "O ato de responder a própria idade em anos completos no dia a dia é um exemplo de:",
+      "opcoes": [
+        "Variável qualitativa nominal.",
+        "Quantização por arredondamento para o aniversário mais próximo.",
+        "Quantização por truncamento em relação ao último aniversário.",
+        "Amostragem ideal sem perda de informação."
+      ],
+      "correta": 3,
+      "explicacao": "Ao declarar a idade em anos inteiros, desconsideram-se os meses e dias transcorridos desde o último aniversário, caracterizando um truncamento."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "iaGeradoEm": "2026-11-30",
+  "iaModelo": "gemini-3.6-flash"
 }
