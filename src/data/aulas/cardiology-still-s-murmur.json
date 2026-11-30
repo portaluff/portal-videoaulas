@@ -1,5 +1,5 @@
 {
-  "titulo": "Still's murmur",
+  "titulo": "Sopro de Still",
   "disciplina": "cardiologia",
   "tema": "",
   "youtube": "CO9wvRUopfo",
@@ -14,5 +14,7 @@
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
-  "idioma": "en"
+  "idioma": "en",
+  "tituloOriginal": "Still's murmur",
+  "tituloAutomatico": "Sopro de Still"
 }

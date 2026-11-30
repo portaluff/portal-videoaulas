@@ -1,5 +1,5 @@
 {
-  "titulo": "Introduction to the Cardiac Cycle",
+  "titulo": "Introdução ao ciclo cardíaco",
   "disciplina": "cardiologia",
   "tema": "",
   "youtube": "s2fNkAF4bxQ",
@@ -14,5 +14,7 @@
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
-  "idioma": "en"
+  "idioma": "en",
+  "tituloOriginal": "Introduction to the Cardiac Cycle",
+  "tituloAutomatico": "Introdução ao ciclo cardíaco"
 }

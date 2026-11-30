@@ -1,5 +1,5 @@
 {
-  "titulo": "Física Moderna — Bohr Atom - Energy Levels",
+  "titulo": "Física Moderna — Átomo de Bohr - Níveis de energia",
   "disciplina": "fisica",
   "tema": "Física Moderna",
   "youtube": "Kc3_GZJliV4",
@@ -14,5 +14,7 @@
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
-  "idioma": "en"
+  "idioma": "en",
+  "tituloOriginal": "Física Moderna — Bohr Atom - Energy Levels",
+  "tituloAutomatico": "Física Moderna — Átomo de Bohr - Níveis de energia"
 }

@@ -1,5 +1,5 @@
 {
-  "titulo": "Cardiopulmonary Resuscitation: Bag-Valve-Mask Ventilation",
+  "titulo": "Reanimação cardiopulmonar: ventilação com bolsa-válvula-máscara",
   "disciplina": "anestesiologia",
   "tema": "",
   "youtube": "mnocAKDurPo",
@@ -82,5 +82,7 @@
   "origem": "youtube",
   "idioma": "en",
   "iaGeradoEm": "2026-11-29",
-  "iaModelo": "gemini-3.6-flash"
+  "iaModelo": "gemini-3.6-flash",
+  "tituloOriginal": "Cardiopulmonary Resuscitation: Bag-Valve-Mask Ventilation",
+  "tituloAutomatico": "Reanimação cardiopulmonar: ventilação com bolsa-válvula-máscara"
 }

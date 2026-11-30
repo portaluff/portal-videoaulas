@@ -15,6 +15,24 @@
 import { readdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { CHAVE, gerarJSONTexto, tituloPareceEstrangeiro, REGRAS_TITULO } from './lib-gemini.mjs';
+
+// Títulos em outro idioma ganham um título em português já na importação (a IA refina ao assistir ao vídeo).
+async function traduzirTitulo(titulo, descricao) {
+  if (!CHAVE) return null;
+  try {
+    const r = await gerarJSONTexto(`Este é o título de uma videoaula do Portal de Videoaulas da UFF, publicada no YouTube:
+"${titulo}"
+${descricao ? `Descrição do vídeo: ${descricao.slice(0, 600)}\n` : ''}
+Escreva o título em português do Brasil.
+${REGRAS_TITULO}`, { type: 'OBJECT', properties: { titulo: { type: 'STRING' } }, required: ['titulo'] });
+    const t = String(r.titulo ?? '').trim().replace(/^["“]|["”]$/g, '').slice(0, 120);
+    return t || null;
+  } catch (e) {
+    console.error(`  ! não foi possível traduzir "${titulo}": ${e.message.split('\n')[0]}`);
+    return null;
+  }
+}
 
 const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const PASTA_AULAS = path.join(RAIZ, 'src/data/aulas');
@@ -230,12 +248,12 @@ async function main() {
     return null;
   };
 
-  const resumo = { jaExistiam: 0, titulosDiferentes: [], vinculados: [], novos: [], aClassificar: [] };
+  const resumo = { jaExistiam: 0, titulosDiferentes: [], vinculados: [], novos: [], aClassificar: [], traduzidos: [] };
   for (const v of videos) {
     if (porVideo.has(v.id)) {
       resumo.jaExistiam += 1;
       const a = porVideo.get(v.id);
-      if (normalizar(a.dados.titulo) !== normalizar(classificar(v.titulo).titulo)) resumo.titulosDiferentes.push(`${a.slug}: no site "${a.dados.titulo}" · no YouTube "${v.titulo}"`);
+      if (!a.dados.tituloOriginal && normalizar(a.dados.titulo) !== normalizar(classificar(v.titulo).titulo)) resumo.titulosDiferentes.push(`${a.slug}: no site "${a.dados.titulo}" · no YouTube "${v.titulo}"`);
       continue;
     }
     const c = classificar(v.titulo);
@@ -250,6 +268,12 @@ async function main() {
       porVideo.set(v.id, existente);
       resumo.vinculados.push(`${existente.slug} ← ${v.titulo}`);
       continue;
+    }
+
+    let tituloOriginal = null;
+    if (tituloPareceEstrangeiro(c.titulo)) {
+      const traduzido = await traduzirTitulo(c.titulo, v.descricao);
+      if (traduzido) { tituloOriginal = v.titulo; c.titulo = traduzido; resumo.traduzidos.push(`${v.titulo} → ${traduzido}`); }
     }
 
     let slug = paraEndereco(c.titulo) || v.id.toLowerCase();
@@ -273,6 +297,7 @@ async function main() {
       referencias: [],
       origem: 'youtube',
       ...(c.idioma ? { idioma: c.idioma } : {}),
+      ...(tituloOriginal ? { tituloOriginal, tituloAutomatico: c.titulo } : {}),
     };
     await writeFile(path.join(PASTA_AULAS, `${slug}.json`), `${JSON.stringify(aula, null, 2)}\n`);
     porVideo.set(v.id, { slug, dados: aula });
@@ -288,6 +313,8 @@ async function main() {
   const porDisc = {};
   for (const n of resumo.novos) { const d = n.match(/\(([^)]+)\)$/)[1]; porDisc[d] = (porDisc[d] ?? 0) + 1; }
   Object.entries(porDisc).sort((a, b) => b[1] - a[1]).forEach(([d, n]) => console.log(`  ${d}: ${n}`));
+  console.log(`Títulos traduzidos para o português: ${resumo.traduzidos.length}`);
+  resumo.traduzidos.forEach((x) => console.log(`  ${x}`));
   console.log(`A classificar no painel: ${resumo.aClassificar.length}`);
   resumo.aClassificar.slice(0, 60).forEach((x) => console.log(`  ${x}`));
 }

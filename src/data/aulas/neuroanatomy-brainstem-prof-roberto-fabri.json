@@ -1,5 +1,5 @@
 {
-  "titulo": "Brainstem - Prof. Roberto Fabri",
+  "titulo": "Tronco encefálico - Prof. Roberto Fabri",
   "disciplina": "neuroanatomia",
   "tema": "",
   "youtube": "HpGjDjFSklU",
@@ -14,5 +14,7 @@
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
-  "idioma": "en"
+  "idioma": "en",
+  "tituloOriginal": "Brainstem - Prof. Roberto Fabri",
+  "tituloAutomatico": "Tronco encefálico - Prof. Roberto Fabri"
 }

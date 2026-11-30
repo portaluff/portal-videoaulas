@@ -1,5 +1,5 @@
 {
-  "titulo": "Vision - 2. Refractive errors",
+  "titulo": "Visão - 2. Erros de refração",
   "disciplina": "fisiologia",
   "tema": "",
   "youtube": "tmRTtb3tuzg",
@@ -14,5 +14,7 @@
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
-  "idioma": "en"
+  "idioma": "en",
+  "tituloOriginal": "Vision - 2. Refractive errors",
+  "tituloAutomatico": "Visão - 2. Erros de refração"
 }

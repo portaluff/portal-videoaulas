@@ -1,5 +1,5 @@
 {
-  "titulo": "14. Sow reproductive system",
+  "titulo": "14. Sistema reprodutor da porca",
   "disciplina": "anatomia-veterinaria",
   "tema": "",
   "youtube": "ZOhhIiUnySk",
@@ -67,5 +67,7 @@
   "origem": "youtube",
   "idioma": "en",
   "iaGeradoEm": "2026-11-29",
-  "iaModelo": "gemini-3.6-flash"
+  "iaModelo": "gemini-3.6-flash",
+  "tituloOriginal": "14. Sow reproductive system",
+  "tituloAutomatico": "14. Sistema reprodutor da porca"
 }

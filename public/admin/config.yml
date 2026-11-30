@@ -90,6 +90,8 @@ collections:
       - { label: Modelo de IA, name: iaModelo, widget: hidden }
       - { label: Duração (segundos), name: duracao, widget: hidden }
       - { label: Origem, name: origem, widget: hidden }
+      - { label: Título original no YouTube, name: tituloOriginal, widget: hidden }
+      - { label: Título automático, name: tituloAutomatico, widget: hidden }
       - { label: Idioma do vídeo, name: idioma, widget: select, required: false, options: [{ label: Português, value: pt }, { label: Inglês, value: en }, { label: Espanhol, value: es }] }
       - { label: Disciplina sugerida pela IA (confira), name: disciplinaPelaIA, widget: boolean, required: false }
 

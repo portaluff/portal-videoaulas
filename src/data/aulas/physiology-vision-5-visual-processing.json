@@ -1,5 +1,5 @@
 {
-  "titulo": "Vision - 5. Visual Processing",
+  "titulo": "Visão - 5. Processamento visual",
   "disciplina": "fisiologia",
   "tema": "",
   "youtube": "NsWhOzXLSIQ",
@@ -14,5 +14,7 @@
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
-  "idioma": "en"
+  "idioma": "en",
+  "tituloOriginal": "Vision - 5. Visual Processing",
+  "tituloAutomatico": "Visão - 5. Processamento visual"
 }

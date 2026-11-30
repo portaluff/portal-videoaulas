@@ -1,5 +1,5 @@
 {
-  "titulo": "Pharynx",
+  "titulo": "Faringe",
   "disciplina": "anatomia",
   "tema": "",
   "youtube": "gL9bHNNQv8Y",
@@ -86,5 +86,7 @@
   "origem": "youtube",
   "idioma": "en",
   "iaGeradoEm": "2026-11-28",
-  "iaModelo": "gemini-3.6-flash"
+  "iaModelo": "gemini-3.6-flash",
+  "tituloOriginal": "Pharynx",
+  "tituloAutomatico": "Faringe"
 }

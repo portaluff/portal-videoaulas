@@ -1,5 +1,5 @@
 {
-  "titulo": "[Veterinary Medicine] Nervous System of Animals Part 1",
+  "titulo": "Sistema nervoso dos animais - Parte 1",
   "disciplina": "a-classificar",
   "tema": "",
   "youtube": "EYOuhnJyko8",
@@ -14,5 +14,7 @@
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
-  "idioma": "en"
+  "idioma": "en",
+  "tituloOriginal": "[Veterinary Medicine] Nervous System of Animals Part 1",
+  "tituloAutomatico": "Sistema nervoso dos animais - Parte 1"
 }

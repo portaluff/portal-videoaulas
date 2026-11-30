@@ -1,5 +1,5 @@
 {
-  "titulo": "Classification of Heart Murmurs",
+  "titulo": "Classificação dos sopros cardíacos",
   "disciplina": "cardiologia",
   "tema": "",
   "youtube": "yzLPjkfRV6g",
@@ -14,5 +14,7 @@
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
-  "idioma": "en"
+  "idioma": "en",
+  "tituloOriginal": "Classification of Heart Murmurs",
+  "tituloAutomatico": "Classificação dos sopros cardíacos"
 }

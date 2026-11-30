@@ -1,5 +1,5 @@
 {
-  "titulo": "Termodinâmica — Ch. 1.02 - Thermal, mechanical, and diffusive equilibria; relaxation time",
+  "titulo": "Termodinâmica — Cap. 1.02 - Equilíbrios térmico, mecânico e difusivo; tempo de relaxação",
   "disciplina": "fisica",
   "tema": "Termodinâmica",
   "youtube": "YC9Y-_J18Qw",
@@ -14,5 +14,7 @@
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
-  "idioma": "en"
+  "idioma": "en",
+  "tituloOriginal": "Termodinâmica — Ch. 1.02 - Thermal, mechanical, and diffusive equilibria; relaxation time",
+  "tituloAutomatico": "Termodinâmica — Cap. 1.02 - Equilíbrios térmico, mecânico e difusivo; tempo de relaxação"
 }

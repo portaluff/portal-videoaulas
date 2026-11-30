@@ -1,5 +1,5 @@
 {
-  "titulo": "Endocrine Physiology 1 - Introduction to Endocrine Physiology",
+  "titulo": "Fisiologia endócrina 1 - Introdução à fisiologia endócrina",
   "disciplina": "a-classificar",
   "tema": "",
   "youtube": "_9iQ53no4oo",
@@ -13,5 +13,7 @@
   "quiz": [],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "tituloOriginal": "Endocrine Physiology 1 - Introduction to Endocrine Physiology",
+  "tituloAutomatico": "Fisiologia endócrina 1 - Introdução à fisiologia endócrina"
 }

@@ -1,5 +1,5 @@
 {
-  "titulo": "Hypertrophic Cardiomyopathy",
+  "titulo": "Cardiomiopatia hipertrófica",
   "disciplina": "cardiologia",
   "tema": "",
   "youtube": "k8alZCJBvvU",
@@ -14,5 +14,7 @@
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
-  "idioma": "en"
+  "idioma": "en",
+  "tituloOriginal": "Hypertrophic Cardiomyopathy",
+  "tituloAutomatico": "Cardiomiopatia hipertrófica"
 }

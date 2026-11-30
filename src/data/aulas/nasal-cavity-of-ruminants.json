@@ -1,5 +1,5 @@
 {
-  "titulo": "nasal cavity of ruminants",
+  "titulo": "Cavidade nasal dos ruminantes",
   "disciplina": "a-classificar",
   "tema": "",
   "youtube": "9030H5CSc5o",
@@ -13,5 +13,7 @@
   "quiz": [],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "tituloOriginal": "nasal cavity of ruminants",
+  "tituloAutomatico": "Cavidade nasal dos ruminantes"
 }

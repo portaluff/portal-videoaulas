@@ -1,5 +1,5 @@
 {
-  "titulo": "Increased Amplitude Arterial Pulse",
+  "titulo": "Pulso arterial de amplitude aumentada",
   "disciplina": "cardiologia",
   "tema": "",
   "youtube": "bbE3dOrZ3tU",
@@ -14,5 +14,7 @@
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
-  "idioma": "en"
+  "idioma": "en",
+  "tituloOriginal": "Increased Amplitude Arterial Pulse",
+  "tituloAutomatico": "Pulso arterial de amplitude aumentada"
 }

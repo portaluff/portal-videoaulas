@@ -1,5 +1,5 @@
 {
-  "titulo": "Heart",
+  "titulo": "Coração",
   "disciplina": "anatomia",
   "tema": "",
   "youtube": "iLtH0jYEOkM",
@@ -86,5 +86,7 @@
   "origem": "youtube",
   "idioma": "en",
   "iaGeradoEm": "2026-11-28",
-  "iaModelo": "gemini-3.6-flash"
+  "iaModelo": "gemini-3.6-flash",
+  "tituloOriginal": "Heart",
+  "tituloAutomatico": "Coração"
 }

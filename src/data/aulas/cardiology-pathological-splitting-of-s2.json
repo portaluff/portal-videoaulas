@@ -1,5 +1,5 @@
 {
-  "titulo": "Pathological Splitting of S2",
+  "titulo": "Desdobramento patológico de B2",
   "disciplina": "cardiologia",
   "tema": "",
   "youtube": "GFKF0S02pCo",
@@ -14,5 +14,7 @@
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
-  "idioma": "en"
+  "idioma": "en",
+  "tituloOriginal": "Pathological Splitting of S2",
+  "tituloAutomatico": "Desdobramento patológico de B2"
 }

@@ -1,5 +1,5 @@
 {
-  "titulo": "Oral cavity",
+  "titulo": "Cavidade bucal",
   "disciplina": "anatomia",
   "tema": "",
   "youtube": "FoP7dJlJ4x4",
@@ -82,5 +82,7 @@
   "origem": "youtube",
   "idioma": "en",
   "iaGeradoEm": "2026-11-28",
-  "iaModelo": "gemini-3.6-flash"
+  "iaModelo": "gemini-3.6-flash",
+  "tituloOriginal": "Oral cavity",
+  "tituloAutomatico": "Cavidade bucal"
 }

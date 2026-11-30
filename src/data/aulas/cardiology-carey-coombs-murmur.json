@@ -1,5 +1,5 @@
 {
-  "titulo": "Carey Coombs murmur",
+  "titulo": "Sopro de Carey Coombs",
   "disciplina": "cardiologia",
   "tema": "",
   "youtube": "KvOTRIYTN7w",
@@ -14,5 +14,7 @@
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
-  "idioma": "en"
+  "idioma": "en",
+  "tituloOriginal": "Carey Coombs murmur",
+  "tituloAutomatico": "Sopro de Carey Coombs"
 }

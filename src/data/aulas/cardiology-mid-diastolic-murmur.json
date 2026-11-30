@@ -1,5 +1,5 @@
 {
-  "titulo": "Mid-diastolic Murmur",
+  "titulo": "Sopro mesodiastólico",
   "disciplina": "cardiologia",
   "tema": "",
   "youtube": "-53b3Ls5IFQ",
@@ -14,5 +14,7 @@
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
-  "idioma": "en"
+  "idioma": "en",
+  "tituloOriginal": "Mid-diastolic Murmur",
+  "tituloAutomatico": "Sopro mesodiastólico"
 }

@@ -1,5 +1,5 @@
 {
-  "titulo": "Austin Flint's Murmur",
+  "titulo": "Sopro de Austin Flint",
   "disciplina": "cardiologia",
   "tema": "",
   "youtube": "JrnZfjqub-E",
@@ -14,5 +14,7 @@
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
-  "idioma": "en"
+  "idioma": "en",
+  "tituloOriginal": "Austin Flint's Murmur",
+  "tituloAutomatico": "Sopro de Austin Flint"
 }

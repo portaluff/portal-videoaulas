@@ -1,5 +1,5 @@
 {
-  "titulo": "5. Bony base of the dog's foot",
+  "titulo": "5. Base óssea do pé do cão",
   "disciplina": "anatomia-veterinaria",
   "tema": "",
   "youtube": "MkrBbRDLO-8",
@@ -82,5 +82,7 @@
   "origem": "youtube",
   "idioma": "en",
   "iaGeradoEm": "2026-11-29",
-  "iaModelo": "gemini-3.6-flash"
+  "iaModelo": "gemini-3.6-flash",
+  "tituloOriginal": "5. Bony base of the dog's foot",
+  "tituloAutomatico": "5. Base óssea do pé do cão"
 }

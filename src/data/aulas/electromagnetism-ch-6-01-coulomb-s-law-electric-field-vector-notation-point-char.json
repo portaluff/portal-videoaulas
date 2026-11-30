@@ -1,5 +1,5 @@
 {
-  "titulo": "Eletromagnetismo — Ch. 6.01 - Coulomb's Law, Electric Field (vector notation, point charges)",
+  "titulo": "Eletromagnetismo — Cap. 6.01 - Lei de Coulomb e campo elétrico (notação vetorial, cargas pontuais)",
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "bMAsGyYjUvg",
@@ -14,5 +14,7 @@
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
-  "idioma": "en"
+  "idioma": "en",
+  "tituloOriginal": "Eletromagnetismo — Ch. 6.01 - Coulomb's Law, Electric Field (vector notation, point charges)",
+  "tituloAutomatico": "Eletromagnetismo — Cap. 6.01 - Lei de Coulomb e campo elétrico (notação vetorial, cargas pontuais)"
 }

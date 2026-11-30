@@ -1,5 +1,5 @@
 {
-  "titulo": "Protodiastolic Murmur",
+  "titulo": "Sopro protodiastólico",
   "disciplina": "cardiologia",
   "tema": "",
   "youtube": "8U5mG1oBlKg",
@@ -14,5 +14,7 @@
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
-  "idioma": "en"
+  "idioma": "en",
+  "tituloOriginal": "Protodiastolic Murmur",
+  "tituloAutomatico": "Sopro protodiastólico"
 }

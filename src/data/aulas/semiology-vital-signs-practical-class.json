@@ -1,5 +1,5 @@
 {
-  "titulo": "Vital Signs Practical Class",
+  "titulo": "Aula prática de sinais vitais",
   "disciplina": "semiologia",
   "tema": "",
   "youtube": "oDvOG6BJlEU",
@@ -14,5 +14,7 @@
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
-  "idioma": "en"
+  "idioma": "en",
+  "tituloOriginal": "Vital Signs Practical Class",
+  "tituloAutomatico": "Aula prática de sinais vitais"
 }

@@ -1,5 +1,5 @@
 {
-  "titulo": "Equine Large Intestine",
+  "titulo": "Intestino grosso do equino",
   "disciplina": "a-classificar",
   "tema": "",
   "youtube": "oF-GXiLIRV0",
@@ -13,5 +13,7 @@
   "quiz": [],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "tituloOriginal": "Equine Large Intestine",
+  "tituloAutomatico": "Intestino grosso do equino"
 }

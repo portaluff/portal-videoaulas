@@ -1,5 +1,5 @@
 {
-  "titulo": "[Veterinary Medicine] Sheep marking",
+  "titulo": "Marcação de ovinos",
   "disciplina": "a-classificar",
   "tema": "",
   "youtube": "drrLFNv0Kjc",
@@ -14,5 +14,7 @@
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
-  "idioma": "en"
+  "idioma": "en",
+  "tituloOriginal": "[Veterinary Medicine] Sheep marking",
+  "tituloAutomatico": "Marcação de ovinos"
 }

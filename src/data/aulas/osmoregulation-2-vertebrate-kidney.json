@@ -1,5 +1,5 @@
 {
-  "titulo": "Osmoregulation 2 - Vertebrate Kidney",
+  "titulo": "Osmorregulação 2 - Rim dos vertebrados",
   "disciplina": "a-classificar",
   "tema": "",
   "youtube": "fIIfHEriRAw",
@@ -13,5 +13,7 @@
   "quiz": [],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "tituloOriginal": "Osmoregulation 2 - Vertebrate Kidney",
+  "tituloAutomatico": "Osmorregulação 2 - Rim dos vertebrados"
 }

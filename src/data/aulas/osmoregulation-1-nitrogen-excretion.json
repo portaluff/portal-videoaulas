@@ -1,5 +1,5 @@
 {
-  "titulo": "Osmoregulation 1 - Nitrogen Excretion",
+  "titulo": "Osmorregulação 1 - Excreção de nitrogênio",
   "disciplina": "a-classificar",
   "tema": "",
   "youtube": "Ix5eWbA_eS4",
@@ -13,5 +13,7 @@
   "quiz": [],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "tituloOriginal": "Osmoregulation 1 - Nitrogen Excretion",
+  "tituloAutomatico": "Osmorregulação 1 - Excreção de nitrogênio"
 }

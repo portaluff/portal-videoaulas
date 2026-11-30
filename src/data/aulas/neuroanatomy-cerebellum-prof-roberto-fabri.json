@@ -1,5 +1,5 @@
 {
-  "titulo": "Cerebellum - Prof. Roberto Fabri",
+  "titulo": "Cerebelo - Prof. Roberto Fabri",
   "disciplina": "neuroanatomia",
   "tema": "",
   "youtube": "KuVvftQbNJM",
@@ -14,5 +14,7 @@
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
-  "idioma": "en"
+  "idioma": "en",
+  "tituloOriginal": "Cerebellum - Prof. Roberto Fabri",
+  "tituloAutomatico": "Cerebelo - Prof. Roberto Fabri"
 }

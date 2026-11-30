@@ -1,5 +1,5 @@
 {
-  "titulo": "Eletromagnetismo — Chapter 13.01 - Poisson and Laplace Equations",
+  "titulo": "Eletromagnetismo — Cap. 13.01 - Equações de Poisson e de Laplace",
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "wPA8I1J-wH0",
@@ -14,5 +14,7 @@
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
-  "idioma": "en"
+  "idioma": "en",
+  "tituloOriginal": "Eletromagnetismo — Chapter 13.01 - Poisson and Laplace Equations",
+  "tituloAutomatico": "Eletromagnetismo — Cap. 13.01 - Equações de Poisson e de Laplace"
 }

@@ -6,7 +6,7 @@ import { aulas, disciplinaPorSlug, url } from '../lib/dados.js';
 const normalizar = (s) => (s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 const textoBusca = (a) => {
   const d = disciplinaPorSlug[a.disciplina];
-  return normalizar([a.titulo, a.tema, a.professor, a.descricao, d?.nome, d?.area?.nome].join(' '));
+  return normalizar([a.titulo, a.tituloOriginal, a.tema, a.professor, a.descricao, d?.nome, d?.area?.nome].join(' '));
 };
 ---
 <Base titulo="Buscar" atual="busca">

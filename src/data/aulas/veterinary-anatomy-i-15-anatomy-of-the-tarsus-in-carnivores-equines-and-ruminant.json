@@ -1,5 +1,5 @@
 {
-  "titulo": "15. Anatomy of the tarsus in carnivores, equines, and ruminants",
+  "titulo": "15. Anatomia do tarso em carnívoros, equinos e ruminantes",
   "disciplina": "anatomia-veterinaria",
   "tema": "",
   "youtube": "dABZEg-fmwI",
@@ -14,5 +14,7 @@
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
-  "idioma": "en"
+  "idioma": "en",
+  "tituloOriginal": "15. Anatomy of the tarsus in carnivores, equines, and ruminants",
+  "tituloAutomatico": "15. Anatomia do tarso em carnívoros, equinos e ruminantes"
 }

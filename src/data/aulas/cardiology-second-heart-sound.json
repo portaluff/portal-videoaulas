@@ -1,5 +1,5 @@
 {
-  "titulo": "Second Heart Sound",
+  "titulo": "Segunda bulha cardíaca",
   "disciplina": "cardiologia",
   "tema": "",
   "youtube": "fY75i6rgjrw",
@@ -14,5 +14,7 @@
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
-  "idioma": "en"
+  "idioma": "en",
+  "tituloOriginal": "Second Heart Sound",
+  "tituloAutomatico": "Segunda bulha cardíaca"
 }

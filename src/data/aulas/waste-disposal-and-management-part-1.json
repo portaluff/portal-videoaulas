@@ -1,5 +1,5 @@
 {
-  "titulo": "Waste Disposal and Management Part 1",
+  "titulo": "Descarte e gerenciamento de resíduos - Parte 1",
   "disciplina": "a-classificar",
   "tema": "",
   "youtube": "s33xMrNROGc",
@@ -13,5 +13,7 @@
   "quiz": [],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "tituloOriginal": "Waste Disposal and Management Part 1",
+  "tituloAutomatico": "Descarte e gerenciamento de resíduos - Parte 1"
 }

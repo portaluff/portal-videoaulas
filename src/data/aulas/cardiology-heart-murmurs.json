@@ -1,5 +1,5 @@
 {
-  "titulo": "Heart Murmurs",
+  "titulo": "Sopros cardíacos",
   "disciplina": "cardiologia",
   "tema": "",
   "youtube": "w6aVB3CtPaU",
@@ -14,5 +14,7 @@
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
-  "idioma": "en"
+  "idioma": "en",
+  "tituloOriginal": "Heart Murmurs",
+  "tituloAutomatico": "Sopros cardíacos"
 }

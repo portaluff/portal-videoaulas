@@ -1,5 +1,5 @@
 {
-  "titulo": "Rivero Carvallo maneuver",
+  "titulo": "Manobra de Rivero-Carvallo",
   "disciplina": "cardiologia",
   "tema": "",
   "youtube": "DxATYOMBr6E",
@@ -14,5 +14,7 @@
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
-  "idioma": "en"
+  "idioma": "en",
+  "tituloOriginal": "Rivero Carvallo maneuver",
+  "tituloAutomatico": "Manobra de Rivero-Carvallo"
 }

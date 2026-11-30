@@ -1,5 +1,5 @@
 {
-  "titulo": "Lung",
+  "titulo": "Pulmão",
   "disciplina": "anatomia",
   "tema": "",
   "youtube": "NqMF3n3C1x0",
@@ -82,5 +82,7 @@
   "origem": "youtube",
   "idioma": "en",
   "iaGeradoEm": "2026-11-28",
-  "iaModelo": "gemini-3.6-flash"
+  "iaModelo": "gemini-3.6-flash",
+  "tituloOriginal": "Lung",
+  "tituloAutomatico": "Pulmão"
 }

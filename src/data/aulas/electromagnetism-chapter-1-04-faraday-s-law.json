@@ -1,5 +1,5 @@
 {
-  "titulo": "Eletromagnetismo — Chapter 1.04 - Faraday's Law",
+  "titulo": "Eletromagnetismo — Cap. 1.04 - Lei de Faraday",
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "TNxNVhVzgWs",
@@ -14,5 +14,7 @@
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
-  "idioma": "en"
+  "idioma": "en",
+  "tituloOriginal": "Eletromagnetismo — Chapter 1.04 - Faraday's Law",
+  "tituloAutomatico": "Eletromagnetismo — Cap. 1.04 - Lei de Faraday"
 }

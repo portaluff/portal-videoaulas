@@ -1,5 +1,5 @@
 {
-  "titulo": "How to Turn PowerPoint into a Video Lesson",
+  "titulo": "Como transformar uma apresentação de PowerPoint em videoaula",
   "disciplina": "tutoriais",
   "tema": "",
   "youtube": "l1jyFeDBaIs",
@@ -13,5 +13,7 @@
   "quiz": [],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "tituloOriginal": "How to Turn PowerPoint into a Video Lesson",
+  "tituloAutomatico": "Como transformar uma apresentação de PowerPoint em videoaula"
 }

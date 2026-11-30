@@ -1,5 +1,5 @@
 {
-  "titulo": "Hearing - 1. The ear and sound perception",
+  "titulo": "Audição - 1. A orelha e a percepção do som",
   "disciplina": "fisiologia",
   "tema": "",
   "youtube": "XQ434F7MS0s",
@@ -14,5 +14,7 @@
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
-  "idioma": "en"
+  "idioma": "en",
+  "tituloOriginal": "Hearing - 1. The ear and sound perception",
+  "tituloAutomatico": "Audição - 1. A orelha e a percepção do som"
 }

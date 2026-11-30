@@ -39,6 +39,8 @@ jobs:
       - name: Cadastrar os vídeos novos como aulas
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
         run: node scripts/importar-canal.mjs "$RUNNER_TEMP/canal.json"
 
       - name: Salvar no repositório, republicar e gerar resumo/quiz

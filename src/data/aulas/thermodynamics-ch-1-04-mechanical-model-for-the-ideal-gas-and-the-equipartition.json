@@ -1,5 +1,5 @@
 {
-  "titulo": "Termodinâmica — Ch. 1.04 - Mechanical model for the ideal gas and the equipartition of energy",
+  "titulo": "Termodinâmica — Cap. 1.04 - Modelo mecânico do gás ideal e equipartição da energia",
   "disciplina": "fisica",
   "tema": "Termodinâmica",
   "youtube": "RKXbGjsZrR8",
@@ -14,5 +14,7 @@
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
-  "idioma": "en"
+  "idioma": "en",
+  "tituloOriginal": "Termodinâmica — Ch. 1.04 - Mechanical model for the ideal gas and the equipartition of energy",
+  "tituloAutomatico": "Termodinâmica — Cap. 1.04 - Modelo mecânico do gás ideal e equipartição da energia"
 }

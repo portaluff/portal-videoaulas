@@ -1,5 +1,5 @@
 {
-  "titulo": "Endocrine Physiology 4 - Calcium and Phosphate Regulation",
+  "titulo": "Fisiologia endócrina 4 - Regulação do cálcio e do fosfato",
   "disciplina": "a-classificar",
   "tema": "",
   "youtube": "Wns1vFH7rHw",
@@ -13,5 +13,7 @@
   "quiz": [],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "tituloOriginal": "Endocrine Physiology 4 - Calcium and Phosphate Regulation",
+  "tituloAutomatico": "Fisiologia endócrina 4 - Regulação do cálcio e do fosfato"
 }

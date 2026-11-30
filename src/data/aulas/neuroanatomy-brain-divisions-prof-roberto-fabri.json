@@ -1,5 +1,5 @@
 {
-  "titulo": "Brain divisions - Prof. Roberto Fabri",
+  "titulo": "Divisões do encéfalo - Prof. Roberto Fabri",
   "disciplina": "neuroanatomia",
   "tema": "",
   "youtube": "OY7Zd4QwF2w",
@@ -14,5 +14,7 @@
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
-  "idioma": "en"
+  "idioma": "en",
+  "tituloOriginal": "Brain divisions - Prof. Roberto Fabri",
+  "tituloAutomatico": "Divisões do encéfalo - Prof. Roberto Fabri"
 }

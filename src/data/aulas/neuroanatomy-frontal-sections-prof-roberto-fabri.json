@@ -1,5 +1,5 @@
 {
-  "titulo": "Frontal sections - Prof. Roberto Fabri",
+  "titulo": "Cortes frontais - Prof. Roberto Fabri",
   "disciplina": "neuroanatomia",
   "tema": "",
   "youtube": "u69WA3blN3s",
@@ -14,5 +14,7 @@
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
-  "idioma": "en"
+  "idioma": "en",
+  "tituloOriginal": "Frontal sections - Prof. Roberto Fabri",
+  "tituloAutomatico": "Cortes frontais - Prof. Roberto Fabri"
 }

@@ -1,5 +1,5 @@
 {
-  "titulo": "Infusion Pumps: Diprivan",
+  "titulo": "Bombas de infusão: Diprivan",
   "disciplina": "anestesiologia",
   "tema": "",
   "youtube": "XBknC0Trjgo",
@@ -86,5 +86,7 @@
   "origem": "youtube",
   "idioma": "en",
   "iaGeradoEm": "2026-11-29",
-  "iaModelo": "gemini-3.6-flash"
+  "iaModelo": "gemini-3.6-flash",
+  "tituloOriginal": "Infusion Pumps: Diprivan",
+  "tituloAutomatico": "Bombas de infusão: Diprivan"
 }

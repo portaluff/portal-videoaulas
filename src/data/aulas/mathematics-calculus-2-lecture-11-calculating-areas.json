@@ -1,5 +1,5 @@
 {
-  "titulo": "Calculus 2 - Lecture 11 - Calculating areas",
+  "titulo": "Cálculo 2 - Aula 11 - Cálculo de áreas",
   "disciplina": "matematica",
   "tema": "",
   "youtube": "twxjrugzhXc",
@@ -14,5 +14,7 @@
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
-  "idioma": "en"
+  "idioma": "en",
+  "tituloOriginal": "Calculus 2 - Lecture 11 - Calculating areas",
+  "tituloAutomatico": "Cálculo 2 - Aula 11 - Cálculo de áreas"
 }

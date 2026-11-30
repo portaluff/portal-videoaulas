@@ -1,5 +1,5 @@
 {
-  "titulo": "Lactation - 3. Mammogenesis",
+  "titulo": "Lactação - 3. Mamogênese",
   "disciplina": "fisiologia-veterinaria",
   "tema": "",
   "youtube": "-842MuXDjHk",
@@ -14,5 +14,7 @@
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
-  "idioma": "en"
+  "idioma": "en",
+  "tituloOriginal": "Lactation - 3. Mammogenesis",
+  "tituloAutomatico": "Lactação - 3. Mamogênese"
 }

@@ -93,6 +93,15 @@ O workflow `.github/workflows/importar-canal.yml` lista todos os vídeos públic
 - Aulas que já têm vídeo nunca são alteradas pela importação.
 - A lista é obtida com o `yt-dlp`. Se o YouTube bloquear a listagem, crie uma chave da **YouTube Data API v3** no Google Cloud e salve como secret `YOUTUBE_API_KEY`: a importação passa a usar a API oficial.
 
+## Títulos sempre em português
+
+Todo título de aula fica em português do Brasil.
+
+- **Na importação:** vídeo novo com título em outro idioma ganha um título traduzido pelo Gemini (só texto, não gasta a cota de vídeo).
+- **Ao gerar resumo e quiz:** a IA assiste ao vídeo e reformula o título de acordo com o conteúdo, mantendo numeração de capítulo/aula e nome do professor.
+- O título original do YouTube fica guardado em `tituloOriginal`, aparece na página da aula e também é encontrado pela busca.
+- A IA só troca títulos que ela mesma criou (`tituloAutomatico`). Se alguém editar o título pelo painel, ele não é mais alterado.
+
 ## Resumo e quiz com IA (Gemini)
 
 O workflow `.github/workflows/gerar-conteudo-ia.yml` gera automaticamente o **resumo** e o **quiz** de cada aula que tenha vídeo no YouTube e ainda esteja sem esse conteúdo. Ele envia o link do vídeo para a API do Gemini (Google), que analisa a aula diretamente — não é preciso transcrição.

@@ -1,5 +1,5 @@
 {
-  "titulo": "Thyroid - 4. Physiology of the Parathyroid",
+  "titulo": "Tireoide - 4. Fisiologia da paratireoide",
   "disciplina": "fisiologia-veterinaria",
   "tema": "",
   "youtube": "t0tyaF39JbU",
@@ -14,5 +14,7 @@
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
-  "idioma": "en"
+  "idioma": "en",
+  "tituloOriginal": "Thyroid - 4. Physiology of the Parathyroid",
+  "tituloAutomatico": "Tireoide - 4. Fisiologia da paratireoide"
 }

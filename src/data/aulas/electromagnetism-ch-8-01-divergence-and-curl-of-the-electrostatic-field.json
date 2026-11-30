@@ -1,5 +1,5 @@
 {
-  "titulo": "Eletromagnetismo — Ch. 8.01 - Divergence and Curl of the Electrostatic Field",
+  "titulo": "Eletromagnetismo — Cap. 8.01 - Divergente e rotacional do campo eletrostático",
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "AbDcMv9urOc",
@@ -14,5 +14,7 @@
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
-  "idioma": "en"
+  "idioma": "en",
+  "tituloOriginal": "Eletromagnetismo — Ch. 8.01 - Divergence and Curl of the Electrostatic Field",
+  "tituloAutomatico": "Eletromagnetismo — Cap. 8.01 - Divergente e rotacional do campo eletrostático"
 }

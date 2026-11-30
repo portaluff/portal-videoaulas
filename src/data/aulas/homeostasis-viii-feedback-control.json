@@ -1,5 +1,5 @@
 {
-  "titulo": "Homeostasis VIII Feedback Control",
+  "titulo": "Homeostase VIII: controle por retroalimentação",
   "disciplina": "a-classificar",
   "tema": "",
   "youtube": "9YNX2qQo92k",
@@ -13,5 +13,7 @@
   "quiz": [],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "tituloOriginal": "Homeostasis VIII Feedback Control",
+  "tituloAutomatico": "Homeostase VIII: controle por retroalimentação"
 }

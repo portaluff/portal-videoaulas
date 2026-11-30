@@ -1,5 +1,5 @@
 {
-  "titulo": "Bovine reproductive system",
+  "titulo": "Sistema reprodutor bovino",
   "disciplina": "a-classificar",
   "tema": "",
   "youtube": "WDT3y2HqKRE",
@@ -13,5 +13,7 @@
   "quiz": [],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "tituloOriginal": "Bovine reproductive system",
+  "tituloAutomatico": "Sistema reprodutor bovino"
 }

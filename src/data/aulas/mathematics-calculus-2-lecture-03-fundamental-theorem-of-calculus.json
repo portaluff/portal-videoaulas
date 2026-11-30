@@ -1,5 +1,5 @@
 {
-  "titulo": "Calculus 2 - Lecture 03 - Fundamental Theorem of Calculus",
+  "titulo": "Cálculo 2 - Aula 03 - Teorema fundamental do cálculo",
   "disciplina": "matematica",
   "tema": "",
   "youtube": "iKwtuD-v2rE",
@@ -14,5 +14,7 @@
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
-  "idioma": "en"
+  "idioma": "en",
+  "tituloOriginal": "Calculus 2 - Lecture 03 - Fundamental Theorem of Calculus",
+  "tituloAutomatico": "Cálculo 2 - Aula 03 - Teorema fundamental do cálculo"
 }

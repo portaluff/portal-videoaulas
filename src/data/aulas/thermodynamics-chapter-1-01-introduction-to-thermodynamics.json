@@ -1,5 +1,5 @@
 {
-  "titulo": "Termodinâmica — Chapter 1.01 - Introduction to Thermodynamics",
+  "titulo": "Termodinâmica — Cap. 1.01 - Introdução à termodinâmica",
   "disciplina": "fisica",
   "tema": "Termodinâmica",
   "youtube": "ip_icpTFzKI",
@@ -14,5 +14,7 @@
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
-  "idioma": "en"
+  "idioma": "en",
+  "tituloOriginal": "Termodinâmica — Chapter 1.01 - Introduction to Thermodynamics",
+  "tituloAutomatico": "Termodinâmica — Cap. 1.01 - Introdução à termodinâmica"
 }

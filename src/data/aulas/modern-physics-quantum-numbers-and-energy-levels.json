@@ -1,5 +1,5 @@
 {
-  "titulo": "Física Moderna — Quantum Numbers and Energy Levels",
+  "titulo": "Física Moderna — Números quânticos e níveis de energia",
   "disciplina": "fisica",
   "tema": "Física Moderna",
   "youtube": "A9j-M-RZ9og",
@@ -14,5 +14,7 @@
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
-  "idioma": "en"
+  "idioma": "en",
+  "tituloOriginal": "Física Moderna — Quantum Numbers and Energy Levels",
+  "tituloAutomatico": "Física Moderna — Números quânticos e níveis de energia"
 }

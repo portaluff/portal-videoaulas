@@ -1,5 +1,5 @@
 {
-  "titulo": "Lactation - 1. Introduction",
+  "titulo": "Lactação - 1. Introdução",
   "disciplina": "fisiologia-veterinaria",
   "tema": "",
   "youtube": "TaDfu7d3OB0",
@@ -14,5 +14,7 @@
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
-  "idioma": "en"
+  "idioma": "en",
+  "tituloOriginal": "Lactation - 1. Introduction",
+  "tituloAutomatico": "Lactação - 1. Introdução"
 }

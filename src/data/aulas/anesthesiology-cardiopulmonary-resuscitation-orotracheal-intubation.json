@@ -1,5 +1,5 @@
 {
-  "titulo": "Cardiopulmonary Resuscitation: Orotracheal Intubation",
+  "titulo": "Reanimação cardiopulmonar: intubação orotraqueal",
   "disciplina": "anestesiologia",
   "tema": "",
   "youtube": "VeLiSJ_Zdts",
@@ -90,5 +90,7 @@
   "origem": "youtube",
   "idioma": "en",
   "iaGeradoEm": "2026-11-29",
-  "iaModelo": "gemini-3.6-flash"
+  "iaModelo": "gemini-3.6-flash",
+  "tituloOriginal": "Cardiopulmonary Resuscitation: Orotracheal Intubation",
+  "tituloAutomatico": "Reanimação cardiopulmonar: intubação orotraqueal"
 }

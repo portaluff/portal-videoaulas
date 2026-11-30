@@ -1,5 +1,5 @@
 {
-  "titulo": "Pulmonary Valvular Shock",
+  "titulo": "Choque valvar pulmonar",
   "disciplina": "cardiologia",
   "tema": "",
   "youtube": "k9IY-V_2qZM",
@@ -14,5 +14,7 @@
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
-  "idioma": "en"
+  "idioma": "en",
+  "tituloOriginal": "Pulmonary Valvular Shock",
+  "tituloAutomatico": "Choque valvar pulmonar"
 }

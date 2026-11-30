@@ -16,8 +16,7 @@
 // Uso: node scripts/gerar-conteudo-ia.mjs [slug-da-aula ...]
 
 import { readdir, readFile, writeFile } from 'node:fs/promises';
-import http from 'node:http';
-import https from 'node:https';
+import { postarJSON, REGRAS_TITULO } from './lib-gemini.mjs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -37,6 +36,8 @@ function montarEsquema(disciplinas) {
   properties: {
     disciplina: { type: 'STRING', enum: Object.keys(disciplinas), description: 'Disciplina da aula, escolhida da lista.' },
     idioma: { type: 'STRING', enum: ['pt', 'en', 'es'], description: 'Idioma falado no vídeo.' },
+    tituloAtualEmPortugues: { type: 'BOOLEAN', description: 'O título atual da aula já está em português?' },
+    titulo: { type: 'STRING', description: 'Título da aula em português do Brasil, de acordo com o conteúdo do vídeo.' },
     descricao: { type: 'STRING', description: 'Uma frase dizendo do que trata a aula.' },
     resumo: {
       type: 'ARRAY',
@@ -63,7 +64,7 @@ function montarEsquema(disciplinas) {
       },
     },
   },
-  required: ['disciplina', 'idioma', 'descricao', 'resumo', 'quiz'],
+  required: ['disciplina', 'idioma', 'tituloAtualEmPortugues', 'titulo', 'descricao', 'resumo', 'quiz'],
   };
 }
 
@@ -85,33 +86,14 @@ Regras:
 
 Informe também:
 - "idioma": o idioma falado no vídeo (pt, en ou es).
+- "tituloAtualEmPortugues": se o título atual ("${aula.titulo}") já está em português.
+- "titulo": um título em português do Brasil para a aula, de acordo com o conteúdo do vídeo.
+${REGRAS_TITULO}
 - "disciplina": a disciplina que melhor descreve a aula, escolhendo o código desta lista:
 ${Object.entries(disciplinas).map(([slug, nome]) => `  ${slug}: ${nome}`).join('\n')}`;
 }
 
 const esperar = (ms) => new Promise((r) => setTimeout(r, ms));
-const TEMPO_MAXIMO_MS = Number(process.env.TEMPO_MAXIMO_MS || 20 * 60 * 1000);
-
-// O Gemini pode levar vários minutos para analisar uma aula longa. O fetch do Node desiste após
-// 5 minutos sem resposta, então usamos http(s) direto, com tempo máximo configurável (padrão 20 min).
-function postarJSON(url, corpo, cabecalhos) {
-  return new Promise((resolve, reject) => {
-    const u = new URL(url);
-    const dados = JSON.stringify(corpo);
-    const req = (u.protocol === 'http:' ? http : https).request(u, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json', 'Content-Length': Buffer.byteLength(dados), ...cabecalhos },
-    }, (res) => {
-      let texto = '';
-      res.setEncoding('utf8');
-      res.on('data', (c) => { texto += c; });
-      res.on('end', () => resolve({ status: res.statusCode, ok: res.statusCode >= 200 && res.statusCode < 300, texto }));
-    });
-    req.setTimeout(TEMPO_MAXIMO_MS, () => req.destroy(new Error(`sem resposta do Gemini em ${Math.round(TEMPO_MAXIMO_MS / 60000)} minutos`)));
-    req.on('error', reject);
-    req.end(dados);
-  });
-}
 
 async function chamarGemini(aula, disciplina, disciplinas, { comResolucaoBaixa = true } = {}) {
   const corpo = {
@@ -190,7 +172,12 @@ function validar(gerado, slug) {
     const opcoes = embaralhar(alternativas, `${slug}-${n}`);
     quiz.push({ pergunta: limpa(q.pergunta), opcoes, correta: opcoes.indexOf(certa) + 1, explicacao: limpa(q.explicacao) });
   }
-  return { descricao: limpa(gerado.descricao), resumo, quiz: quiz.slice(0, 6), disciplina: limpa(gerado.disciplina), idioma: limpa(gerado.idioma) };
+  return {
+    descricao: limpa(gerado.descricao), resumo, quiz: quiz.slice(0, 6),
+    disciplina: limpa(gerado.disciplina), idioma: limpa(gerado.idioma),
+    titulo: limpa(gerado.titulo).replace(/^["“]|["”]$/g, '').slice(0, 120),
+    tituloAtualEmPortugues: gerado.tituloAtualEmPortugues !== false,
+  };
 }
 
 async function carregarDisciplinas() {
@@ -255,6 +242,15 @@ async function main() {
       console.log(`  → classificada pela IA em: ${classificaveis[ok.disciplina]}`);
     }
     if (!aula.idioma && ['pt', 'en', 'es'].includes(ok.idioma)) aula.idioma = ok.idioma;
+    // Títulos sempre em português: refaz o título automático (ainda não editado por ninguém)
+    // ou traduz um título que está em outro idioma, guardando o original do YouTube.
+    const tituloAutomaticoIntacto = aula.tituloAutomatico && aula.titulo === aula.tituloAutomatico;
+    if (ok.titulo && (tituloAutomaticoIntacto || (!aula.tituloOriginal && !ok.tituloAtualEmPortugues))) {
+      if (!aula.tituloOriginal) aula.tituloOriginal = aula.titulo;
+      if (ok.titulo !== aula.titulo) console.log(`  → título: "${aula.titulo}" → "${ok.titulo}"`);
+      aula.titulo = ok.titulo;
+      aula.tituloAutomatico = ok.titulo;
+    }
     aula.iaGeradoEm = agora;
     aula.iaModelo = MODELO;
 

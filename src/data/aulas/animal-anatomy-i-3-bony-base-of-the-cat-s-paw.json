@@ -1,5 +1,5 @@
 {
-  "titulo": "3. Bony base of the cat's paw",
+  "titulo": "3. Base óssea da mão do gato",
   "disciplina": "anatomia-veterinaria",
   "tema": "",
   "youtube": "FX9P-xFSgMI",
@@ -71,5 +71,7 @@
   "origem": "youtube",
   "idioma": "en",
   "iaGeradoEm": "2026-11-29",
-  "iaModelo": "gemini-3.6-flash"
+  "iaModelo": "gemini-3.6-flash",
+  "tituloOriginal": "3. Bony base of the cat's paw",
+  "tituloAutomatico": "3. Base óssea da mão do gato"
 }

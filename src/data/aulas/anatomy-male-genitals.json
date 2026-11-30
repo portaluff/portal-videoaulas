@@ -1,5 +1,5 @@
 {
-  "titulo": "Male Genitals",
+  "titulo": "Genital masculino",
   "disciplina": "anatomia",
   "tema": "",
   "youtube": "Yg7-0PCdu3M",
@@ -90,5 +90,7 @@
   "origem": "youtube",
   "idioma": "en",
   "iaGeradoEm": "2026-11-28",
-  "iaModelo": "gemini-3.6-flash"
+  "iaModelo": "gemini-3.6-flash",
+  "tituloOriginal": "Male Genitals",
+  "tituloAutomatico": "Genital masculino"
 }
