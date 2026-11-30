@@ -60,7 +60,8 @@ collections:
           - { label: "Outros vídeos (Outros)", value: "a-classificar" }
       - { label: "Tema (ex.: sistema do corpo, capítulo)", name: tema, widget: string, required: false }
       - { label: ID do vídeo no YouTube, name: youtube, widget: string, required: false, hint: "O código depois de v= no link. Ex.: em youtube.com/watch?v=abc123XYZ, o ID é abc123XYZ" }
-      - { label: Professor(a) responsável, name: professor, widget: string, required: false }
+      - { label: Professor(a) responsável, name: professor, widget: string, required: false, hint: "Só o nome, sem 'Prof.'. Preenchido sozinho quando a descrição do vídeo no YouTube tem a linha 'Professor: Nome'." }
+      - { label: Professor sugerido pela IA (confira e desmarque), name: professorPelaIA, widget: boolean, required: false }
       - { label: Data de publicação, name: data, widget: datetime, format: "YYYY-MM-DD", date_format: "DD/MM/YYYY", time_format: false, required: false }
       - { label: Visualizações no portal antigo, name: views, widget: number, value_type: int, required: false }
       - { label: Descrição, name: descricao, widget: text, required: false }
@@ -92,6 +93,8 @@ collections:
       - { label: Origem, name: origem, widget: hidden }
       - { label: Título original no YouTube, name: tituloOriginal, widget: hidden }
       - { label: Título automático, name: tituloAutomatico, widget: hidden }
+      - { label: Consultado no YouTube em, name: ytVerificadoEm, widget: hidden }
+      - { label: Professor verificado pela IA, name: iaProfessorVerificado, widget: hidden }
       - { label: Idioma do vídeo, name: idioma, widget: select, required: false, options: [{ label: Português, value: pt }, { label: Inglês, value: en }, { label: Espanhol, value: es }] }
       - { label: Disciplina sugerida pela IA (confira), name: disciplinaPelaIA, widget: boolean, required: false }
 

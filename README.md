@@ -93,6 +93,14 @@ O workflow `.github/workflows/importar-canal.yml` lista todos os vídeos públic
 - Aulas que já têm vídeo nunca são alteradas pela importação.
 - A lista é obtida com o `yt-dlp`. Se o YouTube bloquear a listagem, crie uma chave da **YouTube Data API v3** no Google Cloud e salve como secret `YOUTUBE_API_KEY`: a importação passa a usar a API oficial.
 
+## Professor e data das aulas
+
+- **Pela descrição do vídeo (recomendado):** ao publicar no YouTube, coloque na descrição uma linha **`Professor: Nome Sobrenome`** (também valem `Professora:`, `Prof.:`, `Docente:` e `Aula ministrada por`). A importação diária lê a descrição e a data de publicação de cada vídeo e preenche os campos.
+- **Pelo título:** títulos como `Tronco encefálico - Prof. Roberto Fabri` também são reconhecidos.
+- **Pela IA:** se o professor disser o nome no vídeo ou ele aparecer escrito na tela, a IA preenche ao gerar o resumo e marca *Professor sugerido pela IA* para conferência no painel. Ela não deduz nomes.
+- Nada disso sobrescreve o que já foi preenchido. Aulas que continuam sem professor são consultadas de novo no YouTube a cada 30 dias — então dá para corrigir as descrições antigas no próprio YouTube.
+- O acervo existente é consultado aos poucos (150 vídeos por dia com o `yt-dlp`). Com o secret `YOUTUBE_API_KEY`, tudo é consultado de uma vez.
+
 ## Títulos sempre em português
 
 Todo título de aula fica em português do Brasil.

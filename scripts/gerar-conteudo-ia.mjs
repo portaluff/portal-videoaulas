@@ -16,7 +16,7 @@
 // Uso: node scripts/gerar-conteudo-ia.mjs [slug-da-aula ...]
 
 import { readdir, readFile, writeFile } from 'node:fs/promises';
-import { postarJSON, REGRAS_TITULO } from './lib-gemini.mjs';
+import { postarJSON, REGRAS_TITULO, limparNomeProfessor } from './lib-gemini.mjs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -38,6 +38,8 @@ function montarEsquema(disciplinas) {
     idioma: { type: 'STRING', enum: ['pt', 'en', 'es'], description: 'Idioma falado no vídeo.' },
     tituloAtualEmPortugues: { type: 'BOOLEAN', description: 'O título atual da aula já está em português?' },
     titulo: { type: 'STRING', description: 'Título da aula em português do Brasil, de acordo com o conteúdo do vídeo.' },
+    professor: { type: 'STRING', description: 'Nome do(a) professor(a), só se for dito ou aparecer escrito no vídeo; senão, vazio.' },
+    professorFonte: { type: 'STRING', enum: ['fala', 'tela', 'nenhuma'], description: 'Onde o nome do professor aparece no vídeo.' },
     descricao: { type: 'STRING', description: 'Uma frase dizendo do que trata a aula.' },
     resumo: {
       type: 'ARRAY',
@@ -64,7 +66,7 @@ function montarEsquema(disciplinas) {
       },
     },
   },
-  required: ['disciplina', 'idioma', 'tituloAtualEmPortugues', 'titulo', 'descricao', 'resumo', 'quiz'],
+  required: ['disciplina', 'idioma', 'tituloAtualEmPortugues', 'titulo', 'professor', 'professorFonte', 'descricao', 'resumo', 'quiz'],
   };
 }
 
@@ -88,6 +90,8 @@ Informe também:
 - "idioma": o idioma falado no vídeo (pt, en ou es).
 - "tituloAtualEmPortugues": se o título atual ("${aula.titulo}") já está em português.
 - "titulo": um título em português do Brasil para a aula, de acordo com o conteúdo do vídeo.
+- "professor": o nome do(a) professor(a) que ministra a aula, SOMENTE se ele(a) disser o nome no vídeo ou se o nome aparecer escrito na tela (slide, legenda, vinheta). Não deduza pela voz, pelo assunto ou pelo canal; se o nome não aparecer, deixe vazio.
+- "professorFonte": "fala" se o nome foi dito, "tela" se apareceu escrito, "nenhuma" se não apareceu.
 ${REGRAS_TITULO}
 - "disciplina": a disciplina que melhor descreve a aula, escolhendo o código desta lista:
 ${Object.entries(disciplinas).map(([slug, nome]) => `  ${slug}: ${nome}`).join('\n')}`;
@@ -176,6 +180,7 @@ function validar(gerado, slug) {
     descricao: limpa(gerado.descricao), resumo, quiz: quiz.slice(0, 6),
     disciplina: limpa(gerado.disciplina), idioma: limpa(gerado.idioma),
     titulo: limpa(gerado.titulo).replace(/^["“]|["”]$/g, '').slice(0, 120),
+    professor: gerado.professorFonte && gerado.professorFonte !== 'nenhuma' ? limparNomeProfessor(gerado.professor) : '',
     tituloAtualEmPortugues: gerado.tituloAtualEmPortugues !== false,
   };
 }
@@ -202,11 +207,13 @@ async function main() {
     const aula = JSON.parse(await readFile(path.join(PASTA_AULAS, arq), 'utf8'));
     const faltaResumo = !aula.resumo?.length;
     const faltaQuiz = !aula.quiz?.length;
-    if (aula.youtube && (faltaResumo || faltaQuiz) && !aula.iaIgnorar) pendentes.push({ arq, slug, aula, faltaResumo, faltaQuiz });
+    const soProfessor = !faltaResumo && !faltaQuiz && !aula.professor && !aula.iaProfessorVerificado && Boolean(aula.ytVerificadoEm);
+    if (aula.youtube && !aula.iaIgnorar && (faltaResumo || faltaQuiz || soProfessor || pedidos.length)) pendentes.push({ arq, slug, aula, faltaResumo, faltaQuiz, soProfessor });
   }
 
   // Começa pelas aulas mais assistidas e respeita o limite de horas de vídeo por dia
-  pendentes.sort((a, b) => (b.aula.views ?? -1) - (a.aula.views ?? -1) || String(b.aula.data).localeCompare(String(a.aula.data)));
+  pendentes.sort((a, b) => (a.soProfessor ? 1 : 0) - (b.soProfessor ? 1 : 0)
+    || (b.aula.views ?? -1) - (a.aula.views ?? -1) || String(b.aula.data).localeCompare(String(a.aula.data)));
   const selecionadas = [];
   let segundos = 0;
   for (const p of pendentes) {
@@ -216,7 +223,8 @@ async function main() {
     selecionadas.push(p);
     segundos += d;
   }
-  console.log(`${pendentes.length} aula(s) com vídeo e sem resumo/quiz. Nesta execução: ${selecionadas.length} aula(s), cerca de ${(segundos / 3600).toFixed(1)} h de vídeo, modelo ${MODELO}.`);
+  const soProf = pendentes.filter((p) => p.soProfessor).length;
+  console.log(`${pendentes.length - soProf} aula(s) sem resumo/quiz e ${soProf} só sem professor. Nesta execução: ${selecionadas.length} aula(s), cerca de ${(segundos / 3600).toFixed(1)} h de vídeo, modelo ${MODELO}.`);
   let feitas = 0;
 
   for (const p of selecionadas) {
@@ -242,6 +250,12 @@ async function main() {
       console.log(`  → classificada pela IA em: ${classificaveis[ok.disciplina]}`);
     }
     if (!aula.idioma && ['pt', 'en', 'es'].includes(ok.idioma)) aula.idioma = ok.idioma;
+    if (!aula.professor && ok.professor) {
+      aula.professor = ok.professor;
+      aula.professorPelaIA = true; // aparece no painel para conferência
+      console.log(`  → professor identificado no vídeo: ${ok.professor}`);
+    }
+    aula.iaProfessorVerificado = true;
     // Títulos sempre em português: refaz o título automático (ainda não editado por ninguém)
     // ou traduz um título que está em outro idioma, guardando o original do YouTube.
     const tituloAutomaticoIntacto = aula.tituloAutomatico && aula.titulo === aula.tituloAutomatico;
@@ -256,7 +270,9 @@ async function main() {
 
     await writeFile(path.join(PASTA_AULAS, arq), `${JSON.stringify(aula, null, 2)}\n`);
     feitas += 1;
-    console.log(`  ✓ ${ok.resumo.length} tópico(s) de resumo, ${ok.quiz.length} pergunta(s) — aguardando revisão`);
+    console.log(p.soProfessor
+      ? `  ✓ professor verificado no vídeo${aula.professorPelaIA ? '' : ' (não aparece)'}`
+      : `  ✓ ${ok.resumo.length} tópico(s) de resumo, ${ok.quiz.length} pergunta(s) — aguardando revisão`);
     await esperar(PAUSA_MS);
   }
   console.log(`Concluído: ${feitas} aula(s) atualizada(s).`);

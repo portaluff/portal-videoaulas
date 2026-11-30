@@ -54,3 +54,35 @@ export const REGRAS_TITULO = `Regras para o título em português do Brasil:
 - Se o título atual começar com um tema seguido de travessão (ex.: "Termodinâmica — "), mantenha esse começo.
 - Não use colchetes, etiquetas nem aspas; não invente informação que não esteja no título ou no vídeo.
 - Seja curto (no máximo 90 caracteres).`;
+
+// ---------- Professor ----------
+// Tira títulos e honoríficos do começo do nome ("Prof. Dr. Fulano" → "Fulano").
+export function limparNomeProfessor(nome) {
+  let n = String(nome ?? '').replace(/\s+/g, ' ').trim();
+  n = n.replace(/^[\s:–—-]+|[\s.,;:–—-]+$/g, '');
+  for (let i = 0; i < 4; i++) {
+    n = n.replace(/^(prof(?:essor|essora|a|ª)?\.?|dr(?:a|ª)?\.?|me\.?|ma\.?|msc\.?|phd\.?)\s+/i, '');
+  }
+  if (n.length < 3 || n.length > 80) return '';
+  if (!/[A-Za-zÀ-ú]{2}/.test(n)) return '';
+  return n;
+}
+
+// "Professor: Fulano", "Profa.: Fulana", "Docente: ...", "Aula ministrada por ..." na descrição do vídeo.
+const ROTULO_PROFESSOR = /^\s*(?:professor(?:a|\(a\))?|prof(?:a|ª)?\.?|docente|ministrad[ao]\s+por|aula\s+ministrada\s+por|apresentad[ao]\s+por)\s*[:\-–—]?\s+(.+)$/i;
+export function professorDaDescricao(descricao) {
+  for (const linha of String(descricao ?? '').split(/\r?\n/)) {
+    const m = linha.match(ROTULO_PROFESSOR);
+    if (m) {
+      const nome = limparNomeProfessor(m[1].split(/\s[|•]\s|\s{2,}|https?:\/\//)[0]);
+      if (nome) return nome;
+    }
+  }
+  return '';
+}
+
+// "Tronco encefálico - Prof. Roberto Fabri" → "Roberto Fabri"
+export function professorDoTitulo(titulo) {
+  const m = String(titulo ?? '').match(/\b(?:[Pp]rof(?:essor|essora|a|ª)?\.?)\s+((?:[Dd]r(?:a|ª)?\.?\s+)?[A-ZÀ-Ý][\wÀ-ÿ'’-]+(?:\s+(?:d[aeo]s?\s+)?[A-ZÀ-Ý][\wÀ-ÿ'’-]+)*)/);
+  return m ? limparNomeProfessor(m[1]) : '';
+}

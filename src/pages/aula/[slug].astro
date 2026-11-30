@@ -16,7 +16,7 @@ const area = disc?.area;
 const relacionadas = aulas.filter((a) => a.disciplina === aula.disciplina && a.slug !== aula.slug).slice(0, 4);
 const naTrilha = trilhasDaAula(aula.slug);
 const meta = [
-  aula.professor,
+  aula.professor ? `Professor(a): ${aula.professor}` : '',
   aula.data ? `Publicada em ${formatarData(aula.data)}` : '',
   aula.views != null ? `${formatarNumero(aula.views)} visualizações` : '',
 ].filter(Boolean).join(' · ');
