@@ -7,11 +7,80 @@
   "data": "",
   "views": null,
   "duracao": 701,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Esta aula aborda o teste t de Student para amostras independentes, a distribuição t com seus graus de liberdade e a interpretação do valor p na tomada de decisão estatística.",
+  "resumo": [
+    {
+      "rotulo": "Distribuição t de Student",
+      "texto": "Sob a hipótese nula, a estatística t segue uma distribuição t de Student com graus de liberdade ajustados ao tamanho das amostras. A curva t é mais larga que a gaussiana devido à incerteza adicional trazida pela estimativa amostral do desvio padrão."
+    },
+    {
+      "rotulo": "Graus de Liberdade e Incerteza",
+      "texto": "Quanto menor o tamanho amostral, menor o número de graus de liberdade e maior a incerteza, o que alarga a distribuição t. Conforme o número de indivíduos aumenta, a distribuição t se aproxima da distribuição gaussiana padrão."
+    },
+    {
+      "rotulo": "Valores Críticos e Decisão",
+      "texto": "A hipótese nula é rejeitada quando a estatística t calculada cai fora do intervalo delimitado pelos valores críticos. Esses limites dependem do nível de significância estabelecido e da lateralidade do teste."
+    },
+    {
+      "rotulo": "Conceito do Valor p",
+      "texto": "O valor p representa a probabilidade de se encontrar uma diferença tão grande ou maior do que a observada, assumindo que a hipótese nula seja verdadeira. Graficamente, corresponde à área da cauda da distribuição além da estatística t calculada."
+    },
+    {
+      "rotulo": "Regra de Decisão pelo Valor p",
+      "texto": "Comparando o valor p diretamente ao nível de significância alpha, rejeita-se H0 se o valor p for menor que alpha. Essa abordagem traz a praticidade de dispensar a consulta manual a tabelas de valores críticos."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Por que a distribuição t de Student apresenta caudas mais largas que a distribuição gaussiana padrão?",
+      "opcoes": [
+        "Porque desconsidera os graus de liberdade envolvidos na comparação de médias.",
+        "Porque ela é aplicada exclusivamente em amostras de tamanho infinito.",
+        "Porque sempre resulta na rejeição automática da hipótese nula.",
+        "Porque incorpora uma fonte extra de incerteza ao estimar o desvio padrão a partir da amostra."
+      ],
+      "correta": 4,
+      "explicacao": "A distribuição t se alarga em relação à gaussiana porque o denominador da estatística t utiliza o erro padrão estimado da amostra em vez do desvio padrão populacional real."
+    },
+    {
+      "pergunta": "O que ocorre com a curva da distribuição t conforme o número de graus de liberdade aumenta?",
+      "opcoes": [
+        "A curva se alarga ainda mais, afastando-se da distribuição gaussiana.",
+        "A curva converge e se aproxima da distribuição gaussiana padrão.",
+        "A curva passa a ser assimétrica positiva.",
+        "O nível de significância é automaticamente alterado."
+      ],
+      "correta": 2,
+      "explicacao": "Conforme o tamanho amostral cresce, a estimativa do desvio padrão ganha precisão, reduzindo a incerteza e fazendo a distribuição t se aproximar da curva gaussiana."
+    },
+    {
+      "pergunta": "Qual é a definição correta do valor p (p-value) segundo a aula?",
+      "opcoes": [
+        "A probabilidade de a hipótese nula ser 100% verdadeira.",
+        "O número de graus de liberdade exigidos para aceitar a hipótese alternativa.",
+        "A diferença absoluta calculada entre as médias dos dois grupos.",
+        "A probabilidade de obter uma diferença igual ou maior que a observada, caso a hipótese nula seja verdadeira."
+      ],
+      "correta": 4,
+      "explicacao": "O valor p indica a probabilidade de obter uma diferença entre grupos tão ou mais extrema que a calculada na amostra, sob a premissa de que H0 seja verdadeira."
+    },
+    {
+      "pergunta": "Qual é a regra de decisão para o teste de hipóteses ao comparar o valor p com o nível de significância alpha?",
+      "opcoes": [
+        "Rejeita-se H0 se o valor p for igual a 1.",
+        "Rejeita-se H0 se o valor p for menor que alpha.",
+        "Aceita-se H0 apenas quando o valor p for exatamente igual a zero.",
+        "Rejeita-se H0 se o valor p for maior que alpha."
+      ],
+      "correta": 2,
+      "explicacao": "Quando o valor p é menor do que alpha (por exemplo, p < 0,05), a probabilidade de observar tal diferença sob H0 é tão baixa que a hipótese nula é rejeitada."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "iaGeradoEm": "2026-11-30",
+  "iaModelo": "gemini-3.6-flash"
 }

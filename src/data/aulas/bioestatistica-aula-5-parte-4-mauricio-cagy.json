@@ -7,11 +7,84 @@
   "data": "",
   "views": null,
   "duracao": 920,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Esta aula aborda a interpretação do valor p, sua relação com o nível de significância alfa e os erros estatísticos, ilustrando com um exemplo do teste t de Student para amostras independentes.",
+  "resumo": [
+    {
+      "rotulo": "Conceito do Valor p",
+      "texto": "O valor p representa a probabilidade de obter uma diferença tão grande ou maior que a observada, considerando que a hipótese nula (H0) seja verdadeira."
+    },
+    {
+      "rotulo": "Relação com Erro Tipo I",
+      "texto": "Errar ao rejeitar H0 quando ela é verdadeira constitui um erro tipo I; o valor p mede a probabilidade de cometer esse erro com base nos dados analisados."
+    },
+    {
+      "rotulo": "Nível Alfa e Regra de Decisão",
+      "texto": "O nível alfa é a probabilidade máxima tolerada pelo pesquisador para cometer um erro tipo I; se o valor p for menor que alfa, rejeita-se H0."
+    },
+    {
+      "rotulo": "Tolerância ao Erro Tipo II",
+      "texto": "O erro tipo II (beta) ocorre ao aceitar H0 quando ela é falsa; toleram-se taxas maiores de beta porque H0 assume um pressuposto bem definido de diferença nula."
+    },
+    {
+      "rotulo": "Exemplo Prático com Teste t",
+      "texto": "Na comparação das alturas de 25 homens e 28 mulheres, o cálculo resultou em uma variância combinada de 49,15 e um valor t igual a 5,92."
+    },
+    {
+      "rotulo": "Conclusão Estatística",
+      "texto": "Como o t calculado supera o t crítico (1,675 para 51 graus de liberdade) e o valor p é muito menor que alfa, rejeita-se H0, concluindo que as populações diferem em altura."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "O que o valor p (p-value) representa em um teste de hipóteses?",
+      "opcoes": [
+        "A probabilidade de a hipótese nula estar 100% correta.",
+        "A probabilidade de a hipótese alternativa ser falsa.",
+        "A probabilidade de cometer um erro tipo I ao rejeitar a hipótese nula.",
+        "O limite máximo de erro arbitrado previamente pelo pesquisador."
+      ],
+      "correta": 3,
+      "explicacao": "O valor p representa a probabilidade de cometer o erro tipo I, ou seja, a probabilidade de rejeitar a hipótese nula quando ela é verdadeira."
+    },
+    {
+      "pergunta": "Qual é a regra de decisão ao comparar o valor p com o nível de significância alfa?",
+      "opcoes": [
+        "Rejeita-se H0 se o valor p for maior que alfa.",
+        "Rejeita-se H0 se o valor p for menor que alfa.",
+        "Aceita-se H0 se o valor p for exatamente igual a alfa.",
+        "Aceita-se H0 se o valor p for menor que alfa."
+      ],
+      "correta": 2,
+      "explicacao": "Se o valor p for menor do que o erro máximo permitido (alfa), rejeita-se a hipótese nula com segurança."
+    },
+    {
+      "pergunta": "Como são calculados os graus de liberdade para o teste t de Student de duas amostras independentes?",
+      "opcoes": [
+        "Soma dos tamanhos das amostras menos 1 (n1 + n2 - 1).",
+        "Soma dos tamanhos das amostras menos 2 (n1 + n2 - 2).",
+        "Multiplicação dos tamanhos das amostras menos 1.",
+        "Diferença entre o tamanho das duas amostras."
+      ],
+      "correta": 2,
+      "explicacao": "Para duas amostras independentes, os graus de liberdade são dados pela fórmula n1 + n2 - 2, que no exemplo da aula resultou em 25 + 28 - 2 = 51."
+    },
+    {
+      "pergunta": "No exemplo de comparação de altura entre homens e mulheres apresentado na aula, qual foi a conclusão estatística?",
+      "opcoes": [
+        "Aceitou-se a hipótese nula, pois a diferença observada foi insignificante.",
+        "O teste foi considerado inválido devido aos tamanhos amostrais desiguais.",
+        "Rejeitou-se a hipótese alternativa porque o valor t calculado foi menor que o t crítico.",
+        "Rejeitou-se a hipótese nula, concluindo que homens e mulheres pertencem a populações distintas quanto à altura."
+      ],
+      "correta": 4,
+      "explicacao": "Como o valor t calculado (5,92) foi maior do que o t crítico (1,675) e o valor p foi extremamente baixo, a hipótese nula foi rejeitada."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "iaGeradoEm": "2026-11-30",
+  "iaModelo": "gemini-3.6-flash"
 }

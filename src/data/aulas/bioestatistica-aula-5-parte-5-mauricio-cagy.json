@@ -7,11 +7,65 @@
   "data": "",
   "views": null,
   "duracao": 1223,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula apresenta o teste t de Student para amostras pareadas, explicando a amostragem por autopareamento, o cancelamento dos efeitos individuais e o cálculo da estatística t.",
+  "resumo": [
+    {
+      "rotulo": "Autopareamento e Dependência",
+      "texto": "Explica o conceito em que o mesmo indivíduo é submetido a duas condições diferentes, como droga e placebo, gerando dados interdependentes."
+    },
+    {
+      "rotulo": "Cancelamento de Efeitos Individuais",
+      "texto": "Demonstra matematicamente como a subtração dos valores de cada par elimina o efeito inerente ao indivíduo, isolando a diferença entre os tratamentos."
+    },
+    {
+      "rotulo": "Requisitos do Teste Pareado",
+      "texto": "Exige vinculação um a um entre os dois grupos, tamanho amostral idêntico (n), independência intragrupo e distribuição normal das diferenças."
+    },
+    {
+      "rotulo": "Estatística T e Graus de Liberdade",
+      "texto": "O cálculo utiliza a média das diferenças dividida pelo seu erro padrão, considerando n - 1 graus de liberdade."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a principal vantagem de calcular as diferenças individuais em um teste t para amostras pareadas?",
+      "opcoes": [
+        "Garantir que os dois grupos passem a ser inteiramente independentes.",
+        "Duplicar o número de graus de liberdade disponíveis para a análise.",
+        "Dispensar a exigência de normalidade nos dados analisados.",
+        "Eliminar a característica inerente ao indivíduo, isolando a diferença provocada pelos tratamentos."
+      ],
+      "correta": 4,
+      "explicacao": "Ao subtrair os resultados obtidos sob duas condições no mesmo indivíduo, o termo correspondente ao efeito individual é cancelado."
+    },
+    {
+      "pergunta": "Em um estudo com 30 indivíduos submetidos a duas condições pareadas (droga e placebo), quantos graus de liberdade possui o teste t pareado?",
+      "opcoes": [
+        "58",
+        "29",
+        "30",
+        "15"
+      ],
+      "correta": 2,
+      "explicacao": "Como a análise se baseia nas diferenças calculadas para cada um dos n pares de observações, a quantidade de graus de liberdade é n - 1 (30 - 1 = 29)."
+    },
+    {
+      "pergunta": "Sobre qual variável é aplicada a exigência de distribuição normal no teste t para amostras pareadas?",
+      "opcoes": [
+        "Sobre a soma das variâncias de cada grupo isoladamente.",
+        "Apenas sobre o grupo controle que utilizou o placebo.",
+        "Sobre a proporção de indivíduos masculinos e femininos.",
+        "Sobre a distribuição das diferenças individuais entre os pares de observações."
+      ],
+      "correta": 4,
+      "explicacao": "No teste pareado, a hipótese de normalidade recai sobre a distribuição das diferenças (D) obtidas para cada par."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "iaGeradoEm": "2026-11-30",
+  "iaModelo": "gemini-3.6-flash"
 }

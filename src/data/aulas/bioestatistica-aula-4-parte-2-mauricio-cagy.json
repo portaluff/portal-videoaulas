@@ -7,11 +7,69 @@
   "data": "",
   "views": null,
   "duracao": 1893,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula aborda a recapitulação de distribuições de probabilidade, o Teorema do Limite Central e os conceitos fundamentais da inferência estatística e estimadores.",
+  "resumo": [
+    {
+      "rotulo": "Recapitulação de Distribuições",
+      "texto": "O professor revisa distribuições de probabilidade discretas e contínuas, incluindo uniforme, triangular, binomial, Poisson, gaussiana e qui-quadrado."
+    },
+    {
+      "rotulo": "Teorema do Limite Central",
+      "texto": "Explica-se como a soma de variáveis aleatórias independentes e aditivas tende a uma distribuição gaussiana conforme o número de elementos aumenta."
+    },
+    {
+      "rotulo": "Ilustração Prática do TLC",
+      "texto": "Demonstra-se visualmente a convergência para a forma gaussiana através da soma de lançamentos de dados e do aumento de parâmetros nas distribuições binomial, Poisson e qui-quadrado."
+    },
+    {
+      "rotulo": "Inferência Estatística",
+      "texto": "Apresenta-se a inferência estatística como o processo de tirar conclusões gerais sobre uma população a partir do conhecimento restrito de uma amostra."
+    },
+    {
+      "rotulo": "Estimadores Estatísticos",
+      "texto": "Discute-se o uso de estimadores amostrais para estimar parâmetros populacionais desconhecidos e a importância do equilíbrio entre precisão e viabilidade da amostragem."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "De acordo com o Teorema do Limite Central, qual distribuição de probabilidade é aproximada pela soma de um grande número de variáveis aleatórias independentes?",
+      "opcoes": [
+        "Distribuição Gaussiana (Normal)",
+        "Distribuição de Poisson",
+        "Distribuição Uniforme",
+        "Distribuição Binomial"
+      ],
+      "correta": 1,
+      "explicacao": "O Teorema do Limite Central estabelece que a soma ou contribuição aditiva de diversas partes independentes tende a formar uma distribuição gaussiana."
+    },
+    {
+      "pergunta": "O que acontece com a distribuição qui-quadrado conforme o número de graus de liberdade aumenta?",
+      "opcoes": [
+        "Ela passa a se aproximar de uma distribuição gaussiana",
+        "Ela perde a simetria e se transforma em uma distribuição uniforme",
+        "Sua área abaixo da curva torna-se maior que 1",
+        "Ela se torna idêntica à distribuição triangular"
+      ],
+      "correta": 1,
+      "explicacao": "Como a distribuição qui-quadrado resulta da soma de variáveis gaussianas ao quadrado, o aumento dos graus de liberdade faz com que ela convirja para a forma gaussiana pelo Teorema do Limite Central."
+    },
+    {
+      "pergunta": "Qual é a função principal dos estimadores na inferência estatística?",
+      "opcoes": [
+        "Eliminar a necessidade de coletar amostras em estudos biológicos",
+        "Determinar o valor exato de parâmetros populacionais sem incerteza",
+        "Estimar características desconhecidas da população com base em dados de uma amostra",
+        "Garantir que os dados amostrais sejam matematicamente idênticos aos da população"
+      ],
+      "correta": 3,
+      "explicacao": "Os estimadores utilizam dados amostrais para inferir características ou parâmetros populacionais desconhecidos, assumindo a incerteza associada à amostragem."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "iaGeradoEm": "2026-11-30",
+  "iaModelo": "gemini-3.6-flash"
 }
