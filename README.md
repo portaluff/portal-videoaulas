@@ -67,15 +67,21 @@ Configuração única no GitHub: **Settings → Pages → Build and deployment �
 
 ## Painel do professor (`/admin/`)
 
-O painel usa o [Decap CMS](https://decapcms.org): formulários para criar e editar aulas, resumos, quizzes e trilhas. Cada alteração vira um commit e o site se republica sozinho.
+O painel usa o [Sveltia CMS](https://sveltiacms.app) (compatível com o Decap CMS): formulários para criar e editar aulas, revisar resumos e quizzes, classificar vídeos e organizar trilhas. Cada alteração vira um commit e o site se republica sozinho.
 
-Para o login funcionar no GitHub Pages, o TI precisa:
+### Entrar com token (funciona agora)
 
-1. Criar um **OAuth App** no GitHub (Settings → Developer settings → OAuth Apps).
-2. Publicar um pequeno serviço de autenticação para o Decap (por exemplo, um Cloudflare Worker gratuito) com o ID e o segredo desse OAuth App.
-3. Preencher `base_url` em `public/admin/config.yml` com o endereço desse serviço.
+1. Logado no GitHub como **portaluff**, abra **Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token**.
+2. *Resource owner*: `portaluff`. *Repository access*: **Only select repositories** → `portal-videoaulas`.
+3. *Permissions → Repository permissions*: **Contents: Read and write** e **Pull requests: Read and write** (Metadata: Read-only entra sozinho).
+4. Escolha a validade, gere e copie o token.
+5. Abra `/admin/`, escolha entrar com **token de acesso pessoal** e cole o token. Ele fica salvo só naquele navegador.
 
-Quem edita pelo painel precisa de uma conta no GitHub com permissão de escrita neste repositório.
+Trate o token como uma senha: não envie por chat ou e-mail. Se vazar, apague-o na mesma tela do GitHub e gere outro.
+
+### Botão "Entrar com GitHub" (para professores)
+
+Para quem não é técnico, o ideal é o botão de login. Ele exige um pequeno serviço de autenticação gratuito ([sveltia-cms-auth](https://github.com/sveltia/sveltia-cms-auth), no Cloudflare Workers) e um *OAuth App* no GitHub; depois, basta preencher `base_url` em `public/admin/config.yml`. Cada professor precisa de uma conta no GitHub adicionada como colaboradora do repositório.
 
 ## Vídeos do canal do YouTube
 

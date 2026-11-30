@@ -1,14 +1,13 @@
-# Painel de edição do Portal de Videoaulas (Decap CMS) — acessível em /admin/
+# Painel de edição do Portal de Videoaulas (Sveltia CMS) — acessível em /admin/
 # Cada alteração feita no painel vira um commit no repositório e o site é republicado sozinho.
-# IMPORTANTE: para o login funcionar no GitHub Pages é preciso configurar um serviço de OAuth
-# (veja a seção "Painel do professor" no README) e preencher base_url abaixo.
+# Login: com um token pessoal do GitHub (funciona sem configuração extra). Para o botão
+# "Entrar com GitHub", configure um autenticador e preencha base_url (veja o README).
 backend:
   name: github
   repo: portaluff/portal-videoaulas
   branch: main
   # base_url: https://SEU-SERVICO-OAUTH.exemplo.workers.dev
 
-locale: pt
 media_folder: public/imagens
 public_folder: /imagens
 
@@ -87,10 +86,10 @@ collections:
       - { label: Quiz revisado pelo professor, name: quizRevisado, widget: boolean, default: false, hint: "Marque só depois de conferir perguntas, alternativas e a resposta correta." }
       - { label: Referências, name: referencias, widget: list, required: false, field: { label: Referência, name: referencia, widget: string } }
       - { label: "Não gerar resumo/quiz com IA para esta aula", name: iaIgnorar, widget: boolean, default: false, required: false }
-      - { label: Gerado por IA em, name: iaGeradoEm, widget: hidden, required: false }
-      - { label: Modelo de IA, name: iaModelo, widget: hidden, required: false }
-      - { label: Duração (segundos), name: duracao, widget: hidden, required: false }
-      - { label: Origem, name: origem, widget: hidden, required: false }
+      - { label: Gerado por IA em, name: iaGeradoEm, widget: hidden }
+      - { label: Modelo de IA, name: iaModelo, widget: hidden }
+      - { label: Duração (segundos), name: duracao, widget: hidden }
+      - { label: Origem, name: origem, widget: hidden }
       - { label: Idioma do vídeo, name: idioma, widget: select, required: false, options: [{ label: Português, value: pt }, { label: Inglês, value: en }, { label: Espanhol, value: es }] }
       - { label: Disciplina sugerida pela IA (confira), name: disciplinaPelaIA, widget: boolean, required: false }
 
