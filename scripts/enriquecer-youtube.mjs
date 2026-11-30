@@ -71,6 +71,23 @@ async function main() {
     const aula = JSON.parse(await readFile(path.join(PASTA_AULAS, f), 'utf8'));
     if (pedidos.length ? aula.youtube : precisaConsultar(aula)) fila.push({ f, slug, aula });
   }
+  // Professor no próprio título ("... - Prof. Nome"): não depende do YouTube, vale para todas as aulas
+  let doTitulo = 0;
+  for (const f of arquivos) {
+    const caminho = path.join(PASTA_AULAS, f);
+    const aula = JSON.parse(await readFile(caminho, 'utf8'));
+    if (aula.professor) continue;
+    const nome = professorDoTitulo(aula.tituloOriginal || aula.titulo);
+    if (!nome) continue;
+    aula.professor = nome;
+    await writeFile(caminho, `${JSON.stringify(aula, null, 2)}\n`);
+    const naFila = fila.find((x) => x.f === f);
+    if (naFila) naFila.aula.professor = nome;
+    doTitulo += 1;
+    console.log(`  ✓ ${f.replace(/\.json$/, '')}: professor ${nome} (pelo título)`);
+  }
+  if (doTitulo) console.log(`${doTitulo} professor(es) encontrados nos títulos.`);
+
   // Primeiro as nunca consultadas
   fila.sort((a, b) => (a.aula.ytVerificadoEm ? 1 : 0) - (b.aula.ytVerificadoEm ? 1 : 0));
 
