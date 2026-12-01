@@ -3,15 +3,90 @@
   "disciplina": "nutricao",
   "tema": "",
   "youtube": "2XdqfmvlEZE",
-  "professor": "",
+  "professor": "Josiane Roberto Domingues",
   "data": "",
   "views": null,
   "duracao": 684,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula prática de bromatologia demonstrando a determinação do tempo ideal de branqueamento de batatas e cenouras através do teste de inativação da peroxidase.",
+  "resumo": [
+    {
+      "rotulo": "Conceito de Branqueamento",
+      "texto": "O branqueamento é um tratamento térmico de curta duração com características de pré-tratamento industrial."
+    },
+    {
+      "rotulo": "Objetivos e Benefícios",
+      "texto": "Inativa enzimas prejudiciais à qualidade do produto, reduz a contaminação microbiana superficial e melhora a limpeza do alimento."
+    },
+    {
+      "rotulo": "Indicadores Enzimáticos",
+      "texto": "A peroxidase e a catalase são as enzimas de maior resistência térmica nos vegetais, servindo como indicadores da eficácia do branqueamento."
+    },
+    {
+      "rotulo": "Procedimento Experimental",
+      "texto": "Amostras padronizadas de batata e cenoura são submetidas à água fervente por diferentes intervalos de tempo e resfriadas em banho de água e gelo."
+    },
+    {
+      "rotulo": "Teste de Atividade",
+      "texto": "As amostras são reagidas com peróxido de hidrogênio e guaiacol 1%, onde a mudança de cor indica presença de peroxidase ativa."
+    },
+    {
+      "rotulo": "Resultados e Conclusão",
+      "texto": "O tempo ideal de branqueamento determinado foi de 2 a 5 minutos para a cenoura e de 7 a 9 minutos para a batata."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual a principal finalidade do branqueamento na conservação de hortaliças?",
+      "opcoes": [
+        "Aumentar o teor de umidade e a rigidez do tecido vegetal",
+        "Cozinhar completamente os tecidos vegetais para consumo imediato",
+        "Desidratar o produto antes da embalagem final",
+        "Inativar enzimas que alteram a qualidade e reduzir a carga microbiana de superfície"
+      ],
+      "correta": 4,
+      "explicacao": "O branqueamento atua como pré-tratamento para inativar enzimas de deterioração e reduzir microrganismos superficiais."
+    },
+    {
+      "pergunta": "Quais enzimas são consideradas os principais indicadores térmicos para aferir a eficácia do branqueamento?",
+      "opcoes": [
+        "Peroxidase e catalase",
+        "Pectinase e celulase",
+        "Protease e lipase",
+        "Amilase e amiloglucosidase"
+      ],
+      "correta": 1,
+      "explicacao": "A peroxidase e a catalase são as enzimas mais termorresistentes presentes nos vegetais, tornando-se marcadores de inativação enzimática."
+    },
+    {
+      "pergunta": "Por que as amostras branqueadas devem ser resfriadas imediatamente em banho de água com gelo?",
+      "opcoes": [
+        "Para congelar rapidamente os tecidos e romper suas estruturas vegetais",
+        "Para interromper o cozimento e evitar perdas nutricionais e amolecimento tecidual",
+        "Para permitir que a peroxidase recupere sua estrutura nativa",
+        "Para fixar os reagentes sintéticos na superfície da hortaliça"
+      ],
+      "correta": 2,
+      "explicacao": "O resfriamento brusco cessa o efeito térmico, impedindo a degradação sensorial, nutricional e o amolecimento excessivo."
+    },
+    {
+      "pergunta": "No teste de atividade enzimática, qual alteração indica a presença de peroxidase ativa na amostra?",
+      "opcoes": [
+        "Formação de precipitado branco e insolúvel no fundo do tubo",
+        "Diminuição drástica do volume de líquido dentro do tubo de ensaio",
+        "Mudança na coloração do meio pela reação do oxigênio liberado com o guaiacol",
+        "Desprendimento imediato de gás carbônico com efervescência"
+      ],
+      "correta": 3,
+      "explicacao": "Se a peroxidase estiver ativa, ela degrada o peróxido de hidrogênio liberando oxigênio, que reage com o guaiacol alterando a cor do meio."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-01",
+  "iaModelo": "gemini-3.6-flash"
 }

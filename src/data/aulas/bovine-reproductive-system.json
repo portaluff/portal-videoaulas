@@ -1,19 +1,95 @@
 {
-  "titulo": "Sistema reprodutor bovino",
-  "disciplina": "a-classificar",
+  "titulo": "Sistema genital do bovino",
+  "disciplina": "anatomia-veterinaria",
   "tema": "",
   "youtube": "WDT3y2HqKRE",
-  "professor": "",
+  "professor": "Renato Luiz Silveira",
   "data": "",
   "views": null,
   "duracao": 133,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A videoaula apresenta os componentes anatômicos da uretra e do pênis do bovino, detalhando as estruturas eréteis, as regiões penianas e os músculos associados.",
+  "resumo": [
+    {
+      "rotulo": "Uretra pélvica e peniana",
+      "texto": "A uretra pélvica origina-se a partir do colo da bexiga e segue até o arco isquiático ou raiz do pênis, ponto a partir do qual passa a ser chamada de uretra peniana."
+    },
+    {
+      "rotulo": "Classificação do pênis",
+      "texto": "O pênis do bovino é classificado como fibroelástico, possuindo um corpo cavernoso rico em tecido fibroso e túnica albugínea, o que lhe confere pouca capacidade de expansão."
+    },
+    {
+      "rotulo": "Corpo esponjoso e músculo",
+      "texto": "Além do corpo cavernoso, o pênis possui o corpo esponjoso da uretra, envolvido pelo músculo bulboesponjoso."
+    },
+    {
+      "rotulo": "Regiões penianas e raiz",
+      "texto": "O pênis divide-se em raiz, corpo e glande, destacando-se na raiz o músculo isquiocavernoso, que atua no bombeamento de sangue durante a ereção."
+    },
+    {
+      "rotulo": "Flexura sigmoide e retratores",
+      "texto": "No corpo do pênis formam-se duas curvaturas denominadas flexura sigmoide ou S peniano, onde se fixam os músculos retratores do pênis que o recolhem para dentro do prepúcio após a cópula."
+    },
+    {
+      "rotulo": "Extremidade peniana",
+      "texto": "Na extremidade observa-se a glande pouco desenvolvida exposta pelo corte do prepúcio, acompanhada do processo uretral e da rafe peniana."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Como é classificado o pênis do bovino de acordo com a sua constituição tecidual?",
+      "opcoes": [
+        "Cartilaginoso",
+        "Fibroelástico",
+        "Cavernoso expansível",
+        "Musculovascular"
+      ],
+      "correta": 2,
+      "explicacao": "O pênis do bovino é classificado como fibroelástico, apresentando grande quantidade de tecido fibroso e pouca capacidade de expansão."
+    },
+    {
+      "pergunta": "Qual músculo está presente na raiz do pênis do bovino e auxilia no bombeamento de sangue durante a ereção?",
+      "opcoes": [
+        "Músculo retrator do pênis",
+        "Músculo bulboesponjoso",
+        "Músculo isquiocavernoso",
+        "Músculo cremáster"
+      ],
+      "correta": 3,
+      "explicacao": "Na raiz do pênis localiza-se o músculo isquiocavernoso, importante para o bombeamento de sangue no momento da ereção."
+    },
+    {
+      "pergunta": "Qual é a principal função dos músculos retratores do pênis no bovino?",
+      "opcoes": [
+        "Retrair o pênis após a cópula para proteção prepucial",
+        "Promover o bombeamento de sangue durante a ejaculação",
+        "Dilatar o lúmen da uretra peniana",
+        "Manter a glande permanentemente ereta"
+      ],
+      "correta": 1,
+      "explicacao": "Os músculos retratores do pênis se originam nas vértebras coccígeas e servem para puxar o pênis de volta para o prepúcio após a cópula."
+    },
+    {
+      "pergunta": "Quais estruturas são identificadas na extremidade peniana do bovino após rebater o prepúcio?",
+      "opcoes": [
+        "Arco isquiático, uretra pélvica e músculo isquiocavernoso",
+        "Glande proeminente, bulbo do glâns e fossa da glande",
+        "Flexura sigmoide, corpo cavernoso e túnica albugínea",
+        "Glande pouco desenvolvida, processo uretral e rafe peniana"
+      ],
+      "correta": 4,
+      "explicacao": "Ao expor a extremidade peniana, o professor destaca a glande (pouco desenvolvida no bovino), o processo uretral e a rafe peniana."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
   "tituloOriginal": "Bovine reproductive system",
-  "tituloAutomatico": "Sistema reprodutor bovino"
+  "tituloAutomatico": "Sistema genital do bovino",
+  "disciplinaPelaIA": true,
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-01",
+  "iaModelo": "gemini-3.6-flash"
 }

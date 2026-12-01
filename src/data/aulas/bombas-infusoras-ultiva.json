@@ -7,11 +7,74 @@
   "data": "",
   "views": null,
   "duracao": 513,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Demonstração prática da programação, configuração de parâmetros e manuseio da bomba de infusão de seringa Ultiva.",
+  "resumo": [
+    {
+      "rotulo": "Modos de operação",
+      "texto": "A bomba de infusão dispõe do modo específico Ultiva, que realiza os cálculos automaticamente, e do modo Outros, no qual opera como uma bomba de infusão contínua convencional."
+    },
+    {
+      "rotulo": "Parâmetros e diluição",
+      "texto": "Ao programar no modo Ultiva, insere-se o peso do paciente, a concentração da droga e a dose desejada para que o equipamento estabeleça a taxa de infusão."
+    },
+    {
+      "rotulo": "Seleção da seringa",
+      "texto": "O equipamento exige a identificação do modelo da seringa para ajustar a pressão necessária sobre o êmbolo e a velocidade de deslocamento."
+    },
+    {
+      "rotulo": "Programação de fases",
+      "texto": "É possível configurar doses e durações para diferentes fases de infusão, estabelecendo taxas distintas para a indução e a manutenção anestésica."
+    },
+    {
+      "rotulo": "Ajuste de dose em andamento",
+      "texto": "As alterações de dose durante a infusão devem ser feitas pela tecla Check, evitando pausar a bomba para que o programa não reinicie do zero."
+    },
+    {
+      "rotulo": "Bolus manual e segurança",
+      "texto": "O equipamento dispõe de função para administração rápida de bolus manual e emite alarmes sonoros caso ocorra obstrução no circuito de infusão."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a principal vantagem de utilizar o modo de programação Ultiva na bomba de infusão descrita na aula?",
+      "opcoes": [
+        "Elimina a necessidade de monitorar alarmes de oclusão do circuito.",
+        "Permite o funcionamento do equipamento sem conexão com a rede elétrica.",
+        "A bomba calcula automaticamente a taxa de infusão a partir do peso, concentração e dose programados.",
+        "O modo Ultiva dispensa a indicação do modelo de seringa utilizado."
+      ],
+      "correta": 3,
+      "explicacao": "No modo Ultiva, ao inserir o peso do paciente, a concentração da droga e a dose desejada, a bomba realiza o cálculo automático da velocidade de infusão."
+    },
+    {
+      "pergunta": "Por que é fundamental selecionar o código correspondente à seringa na bomba de infusão?",
+      "opcoes": [
+        "Para calibrar a pressão sobre o êmbolo e garantir a taxa de infusão correta de acordo com a geometria da seringa.",
+        "Para definir a voltagem de entrada (110V ou 220V) do equipamento.",
+        "Para desativar a função de administração de bolus manual.",
+        "Para alterar automaticamente o fármaco selecionado na memória do aparelho."
+      ],
+      "correta": 1,
+      "explicacao": "Seringas de marcas e tamanhos diferentes possuem diâmetros e resistências distintas, exigindo que a bomba identifique a seringa para ajustar a pressão no êmbolo e o deslocamento exato."
+    },
+    {
+      "pergunta": "Qual é a conduta recomendada na aula para alterar a dose de infusão enquanto a bomba está em funcionamento?",
+      "opcoes": [
+        "Pausar a infusão, zerar a seringa e iniciar um novo programa de infusão.",
+        "Desligar o aparelho e reiniciar toda a programação desde o início.",
+        "Retirar a seringa da bomba e empurrar o êmbolo manualmente.",
+        "Pressionar a tecla Check para ajustar a dose sem interromper a infusão."
+      ],
+      "correta": 4,
+      "explicacao": "Ao utilizar a tecla Check com a bomba em andamento, é possível reprogramar a dose mantendo a continuidade, evitando que o ciclo reinicie do zero e administre bolus indesejado."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-01",
+  "iaModelo": "gemini-3.6-flash"
 }

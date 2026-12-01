@@ -3,15 +3,83 @@
   "disciplina": "matematica",
   "tema": "",
   "youtube": "iY04kReKcyk",
-  "professor": "",
+  "professor": "Reginaldo Demarque",
   "data": "",
   "views": null,
   "duracao": 4469,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "O professor Reginaldo Demarque resolve exercícios sobre limites, continuidade e técnicas de derivação baseados no livro de Cálculo de James Stewart.",
+  "resumo": [
+    {
+      "rotulo": "Fatoração de polinômios",
+      "texto": "Demonstra a resolução de limites com indeterminação do tipo 0/0 dividindo os polinômios pelo fator associado à raiz."
+    },
+    {
+      "rotulo": "Limites com radicais",
+      "texto": "Explica o método de multiplicação pelo conjugado para eliminar indeterminações em expressões que contêm raízes quadradas."
+    },
+    {
+      "rotulo": "Teorema do Confronto",
+      "texto": "Aplica o Teorema do Confronto limitando a função seno entre -1 e 1 para demonstrar que o limite resulta em zero."
+    },
+    {
+      "rotulo": "Continuidade de funções",
+      "texto": "Resolve o problema de determinar constantes a e b para tornar uma função definida por partes contínua em todo o seu domínio."
+    },
+    {
+      "rotulo": "Teorema do Valor Intermediário",
+      "texto": "Utiliza o TVI para comprovar a existência de solução para uma equação transcendente em um intervalo fechado."
+    },
+    {
+      "rotulo": "Cálculo de assíntotas",
+      "texto": "Determina as assíntotas verticais e horizontais de uma função avaliando limites no infinito e limites laterais nos pontos de descontinuidade."
+    },
+    {
+      "rotulo": "Técnicas de derivação",
+      "texto": "Aplica a regra da cadeia em composições múltiplas, além das técnicas de derivação implícita e logarítmica."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Ao calcular um limite de um quociente de polinômios que resulta na indeterminação 0/0 quando x tende a 'a', qual propriedade é utilizada na aula para fatorar a expressão?",
+      "opcoes": [
+        "Substituir x por zero simplifica a fração sem alterar o limite.",
+        "Se 'a' é raiz do polinômio P(x), então P(x) é divisível por (x - a).",
+        "A indeterminação exige a aplicação imediata do Teorema do Confronto.",
+        "A divisão do polinômio só pode ser realizada se o grau for igual a 2."
+      ],
+      "correta": 2,
+      "explicacao": "Sendo P(a) = 0, o polinômio P(x) é divisível por (x - a), o que permite simplificar a fração e eliminar a indeterminação 0/0."
+    },
+    {
+      "pergunta": "Qual é a técnica utilizada na aula para resolver limites indeterminados do tipo 0/0 envolvendo radicais?",
+      "opcoes": [
+        "Substituir a raiz por uma assíntota vertical.",
+        "Aplicar a regra do produto para simplificar o radical.",
+        "Multiplicar o numerador e o denominador pelo conjugado da expressão com raiz.",
+        "Derivar implicitamente a função antes de passar o limite."
+      ],
+      "correta": 3,
+      "explicacao": "Multiplicar pelo conjugado transforma a diferença de radicais em uma diferença de quadrados, eliminando a raiz e a indeterminação."
+    },
+    {
+      "pergunta": "Quais são as condições necessárias para aplicar o Teorema do Valor Intermediário (TVI) e garantir que f(x) = 0 em um intervalo [a, b]?",
+      "opcoes": [
+        "A função f(x) deve ser contínua em [a, b] e assumir valores com sinais opostos em f(a) e f(b).",
+        "A função f(x) deve ser derivável e estritamente crescente no intervalo.",
+        "A função f(x) deve possuir assíntota vertical no ponto médio de [a, b].",
+        "A função f(x) precisa ser um polinômio de grau par definido em todos os reais."
+      ],
+      "correta": 1,
+      "explicacao": "Se f(x) for contínua em [a, b] e f(a) e f(b) tiverem sinais opostos, o número 0 está entre f(a) e f(b), garantindo a existência de c em (a, b) tal que f(c) = 0."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-01",
+  "iaModelo": "gemini-3.6-flash"
 }

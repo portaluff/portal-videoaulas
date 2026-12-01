@@ -1,17 +1,85 @@
 {
   "titulo": "Cabeça Óssea",
-  "disciplina": "a-classificar",
+  "disciplina": "anatomia-veterinaria",
   "tema": "",
   "youtube": "8-vBR2vZSEM",
-  "professor": "",
+  "professor": "Hildebrando Benedicto",
   "data": "",
   "views": null,
   "duracao": 353,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula prática demonstrativa sobre os ossos e acidentes anatômicos do crânio em equinos, caninos e bovinos.",
+  "resumo": [
+    {
+      "rotulo": "Ossos do crânio do equino",
+      "texto": "Apresentação dos componentes ósseos da cabeça do equino, incluindo ossos nasal, maxilar, incisivo, lacrimal, zigomático, frontal, parietal, interparietal, temporal, occipital, esfenoide, palatino, pterigoide, vómer e etmoide."
+    },
+    {
+      "rotulo": "Acidentes anatômicos no equino",
+      "texto": "Demonstração de estruturas e forames como o forame infraorbitário, supraorbitário, meato acústico externo, meato articular e a presença do forame lácero formado pela junção de forames."
+    },
+    {
+      "rotulo": "Anatomia comparada do cão",
+      "texto": "Destaque para a órbita aberta caudalmente que se fecha por ligamento, forame infraorbitário mais próximo da órbita e presença completa da sequência de forames craniossensoriais."
+    },
+    {
+      "rotulo": "Anatomia comparada do bovino",
+      "texto": "Observação da grande projeção do osso frontal formando o processo dos cornos e a fusão da fissura orbital com o forame redondo, originando o forame órbito-redondo."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "No equino, qual estrutura óssea se destaca na região superior posterior da cabeça entre os ossos parietais?",
+      "opcoes": [
+        "Pterigoide",
+        "Interparietal",
+        "Vómer",
+        "Etmoide"
+      ],
+      "correta": 2,
+      "explicacao": "O professor demonstra que no equino há a formação do osso interparietal situado entre os ossos parietais."
+    },
+    {
+      "pergunta": "O que ocorre com os forames redondo e oval na anatomia craniana do equino?",
+      "opcoes": [
+        "Desaparecem completamente sem deixar aberturas",
+        "Unem-se formando o forame lácero (ou rasgado)",
+        "Fundem-se com o canal do nervo óptico",
+        "Fundem-se para formar o forame órbito-redondo"
+      ],
+      "correta": 2,
+      "explicacao": "Na aula é explicado que os forames redondo e oval se unem no equino, dando origem ao forame lácero ou rasgado."
+    },
+    {
+      "pergunta": "Qual é uma particularidade da órbita ocular no crânio do cão demonstrada no vídeo?",
+      "opcoes": [
+        "É totalmente envolvida por uma margem óssea contínua e rígida",
+        "Não é fechada por osso caudalmente, sendo completada por um ligamento",
+        "Funde-se totalmente com a cavidade nasal",
+        "Ausência de qualquer forame em sua proximidade"
+      ],
+      "correta": 2,
+      "explicacao": "No cão, a órbita não é fechada caudalmente por osso, mas sim por um ligamento (que pode calcificar em animais mais velhos)."
+    },
+    {
+      "pergunta": "No crânio do bovino, a fusão da fissura orbital com o forame redondo forma qual estrutura?",
+      "opcoes": [
+        "Forame órbito-redondo",
+        "Forame lácero",
+        "Forame alar rostral",
+        "Forame infraorbitário"
+      ],
+      "correta": 1,
+      "explicacao": "O professor destaca que no bovino a fissura orbital se junta com o forame redondo para formar o forame órbito-redondo."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "disciplinaPelaIA": true,
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-01",
+  "iaModelo": "gemini-3.6-flash"
 }

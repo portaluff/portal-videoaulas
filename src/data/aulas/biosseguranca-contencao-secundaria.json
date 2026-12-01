@@ -1,17 +1,88 @@
 {
   "titulo": "Biossegurança   Contenção Secundária",
-  "disciplina": "a-classificar",
+  "disciplina": "saude-coletiva",
   "tema": "",
   "youtube": "1n48rVwby90",
   "professor": "",
   "data": "",
   "views": null,
   "duracao": 163,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula aborda os requisitos de infraestrutura e engenharia das instalações laboratoriais exigidos nos diferentes níveis de contenção secundária em biossegurança.",
+  "resumo": [
+    {
+      "rotulo": "Conceito de Contenção Secundária",
+      "texto": "A contenção secundária visa proteger o meio externo onde são manipulados os agentes infecciosos. Ela é fundamentada nas boas condutas laboratoriais e nos projetos de engenharia e arquitetura das instalações."
+    },
+    {
+      "rotulo": "Níveis de Biossegurança",
+      "texto": "Existem quatro níveis de contenção (N1 a N4) dispostos em ordem crescente de proteção, variando conforme os riscos à saúde pública e à saúde do trabalhador."
+    },
+    {
+      "rotulo": "Sinalização e Lavatórios",
+      "texto": "O lavatório de mãos perto da saída é obrigatório em todos os níveis. A sinalização de risco biológico e o isolamento de passagens públicas são recomendáveis no N1 e obrigatórios a partir do N2."
+    },
+    {
+      "rotulo": "Ventilação e Cabines de Segurança",
+      "texto": "A ventilação mecânica sem recirculação de ar e a cabine de segurança biológica são recomendáveis no N2 e tornam-se obrigatórias nos níveis N3 e N4."
+    },
+    {
+      "rotulo": "Estrutura e Recursos de Emergência",
+      "texto": "Superfícies impermeáveis são obrigatórias a partir do N2, enquanto a vedação de frestas, autoclaves de dupla porta e geradores de emergência são exigências essenciais nos níveis N3 e N4."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual das seguintes instalações é obrigatória em qualquer nível de biossegurança (N1 a N4)?",
+      "opcoes": [
+        "Sistema de geração de energia elétrica de emergência",
+        "Lavatório para mãos próximo à entrada/saída do laboratório",
+        "Ventilação mecânica sem recirculação do ar",
+        "Vedação completa de frestas em superfícies"
+      ],
+      "correta": 2,
+      "explicacao": "O lavatório para higienização das mãos localizado próximo à entrada/saída é o único item citado como obrigatório em todos os níveis de biossegurança."
+    },
+    {
+      "pergunta": "Qual é a exigência quanto ao acionamento automático de torneira sem uso das mãos para o nível N2 de biossegurança?",
+      "opcoes": [
+        "É proibido",
+        "É não essencial",
+        "É obrigatório",
+        "É recomendável"
+      ],
+      "correta": 4,
+      "explicacao": "O acionamento automático da torneira é classificado como recomendável para o nível N2, tornando-se obrigatório apenas para N3 e N4."
+    },
+    {
+      "pergunta": "A partir de qual nível de biossegurança a ventilação mecânica sem recirculação do ar para outras áreas torna-se obrigatória?",
+      "opcoes": [
+        "A partir do N3 (N3 e N4)",
+        "A partir do N2 (N2, N3 e N4)",
+        "Apenas no nível N4",
+        "Em todos os níveis (N1 a N4)"
+      ],
+      "correta": 1,
+      "explicacao": "A ventilação mecânica sem recirculação é apenas recomendável no nível N2 e torna-se obrigatória nos níveis N3 e N4."
+    },
+    {
+      "pergunta": "Em relação à sinalização com símbolo de risco biológico, qual é a sua exigência para o nível N1 de biossegurança?",
+      "opcoes": [
+        "Recomendável",
+        "Dispensável",
+        "Proibida",
+        "Obrigatória"
+      ],
+      "correta": 1,
+      "explicacao": "A sinalização de risco biológico é recomendável no nível N1, tornando-se obrigatória para os demais níveis de contenção."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "disciplinaPelaIA": true,
+  "idioma": "pt",
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-01",
+  "iaModelo": "gemini-3.6-flash"
 }

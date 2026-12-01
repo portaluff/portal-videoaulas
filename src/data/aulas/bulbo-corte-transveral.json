@@ -3,15 +3,90 @@
   "disciplina": "neuroanatomia",
   "tema": "",
   "youtube": "phw12jFIOo0",
-  "professor": "",
+  "professor": "Roberto Godofredo Fabri",
   "data": "",
   "views": null,
   "duracao": 869,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula prática de neuroanatomia sobre a identificação topográfica e anatômica de núcleos e tratos em cortes transversais de bulbo e ponte.",
+  "resumo": [
+    {
+      "rotulo": "Orientação e divisão do bulbo",
+      "texto": "Os cortes transversais do bulbo dividem-se em porção fechada e porção aberta, sendo a porção anterior sempre identificada pelo trato corticoespinhal e pelas oliveiras."
+    },
+    {
+      "rotulo": "Cortes caudais do bulbo",
+      "texto": "Nos níveis mais caudais, observam-se a decussação das pirâmides, o núcleo grácil, o núcleo cuneiforme e o núcleo do trato espinhal do nervo trigêmeo."
+    },
+    {
+      "rotulo": "Decussação sensitiva e leminisco medial",
+      "texto": "As fibras arqueadas internas provenientes dos núcleos grácil e cuneiforme cruzam a linha média na decussação sensitiva para formar o leminisco medial."
+    },
+    {
+      "rotulo": "Porção aberta e núcleos dos nervos cranianos",
+      "texto": "Na porção aberta do bulbo, que forma o assoalho do quarto ventrículo, identificam-se os núcleos do hipoglosso, do vago, o complexo olivar inferior e a área vestibular."
+    },
+    {
+      "rotulo": "Estrutura dos cortes da ponte",
+      "texto": "Na base da ponte, feixes longitudinais descendentes motores são entrecortados por fibras transversais, observando-se também a presença do leminisco medial e do leminisco espinhal."
+    },
+    {
+      "rotulo": "Ponte alta e locus coeruleus",
+      "texto": "Em níveis pontinos mais elevados, destacam-se o leminisco medial achatado ântero-posteriormente, o pedúnculo cerebelar superior e os pontos escurecidos do locus coeruleus."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual estrutura anatômica é utilizada como principal referência para identificar a posição anterior nos cortes transversais do bulbo?",
+      "opcoes": [
+        "Locus coeruleus",
+        "Trato corticoespinhal",
+        "Núcleo grácil",
+        "Quarto ventrículo"
+      ],
+      "correta": 2,
+      "explicacao": "A posição anterior nos cortes do bulbo é sempre dada pela presença do trato corticoespinhal (pirâmide), frequentemente acompanhado pela oliveira em suas porções mais laterais."
+    },
+    {
+      "pergunta": "Como é formado o leminisco medial a partir das estruturas observadas nos cortes caudais do bulbo?",
+      "opcoes": [
+        "Pelas fibras transversais da base da ponte.",
+        "Pelas fibras arqueadas internas oriundas dos núcleos grácil e cuneiforme que realizam a decussação sensitiva.",
+        "Pelo cruzamento direto das fibras motoras da pirâmide na linha média.",
+        "Pela emergência da raiz sensitiva do nervo trigêmeo."
+      ],
+      "correta": 2,
+      "explicacao": "As fibras originadas nos núcleos grácil e cuneiforme formam as fibras arqueadas internas, que cruzam a linha média (decussação sensitiva ou do leminisco) e passam a constituir o leminisco medial."
+    },
+    {
+      "pergunta": "Qual estrutura pigmentada de tom escuro na ponte alta é identificada na aula como produtora de noradrenalina?",
+      "opcoes": [
+        "Corpo trapezóide",
+        "Locus coeruleus",
+        "Núcleo do trato solitário",
+        "Núcleo olivar inferior"
+      ],
+      "correta": 2,
+      "explicacao": "O locus coeruleus é visível como pequenos pontos enegrecidos próximos à substância cinzenta central da ponte alta, sendo um centro produtor de noradrenalina."
+    },
+    {
+      "pergunta": "Qual alteração topográfica e morfológica ocorre no leminisco medial ao passar do bulbo para a ponte?",
+      "opcoes": [
+        "Desaparece completamente ao atingir a ponte.",
+        "Cruza a linha média novamente formando a decussação das pirâmides.",
+        "Desloca-se da linha média para uma posição mais intermediária e adquire formato achatado ântero-posteriormente.",
+        "Transforma-se no pedúnculo cerebelar inferior."
+      ],
+      "correta": 3,
+      "explicacao": "Enquanto no bulbo o leminisco medial localiza-se junto à linha média, na ponte ele migra para uma posição mais intermediária/lateral e torna-se achatado no sentido ântero-posterior."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-01",
+  "iaModelo": "gemini-3.6-flash"
 }
