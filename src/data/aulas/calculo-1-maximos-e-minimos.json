@@ -3,15 +3,79 @@
   "disciplina": "matematica",
   "tema": "",
   "youtube": "ais2nCRDeVc",
-  "professor": "",
+  "professor": "Reginaldo Demarque",
   "data": "",
   "views": null,
   "duracao": 3228,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Nesta videoaula de Cálculo I, o professor Reginaldo Demarque apresenta os conceitos de máximos e mínimos de funções, destacando os teoremas fundamentais e as técnicas para encontrar extremos absolutos e locais.",
+  "resumo": [
+    {
+      "rotulo": "Problemas de Otimização",
+      "texto": "A aula introduz a motivação para o estudo de máximos e mínimos a partir de problemas práticos de otimização, nos quais se busca maximizar ou minimizar determinadas grandezas físicas ou econômicas."
+    },
+    {
+      "rotulo": "Extremos Absolutos",
+      "texto": "Apresenta-se a definição de máximo absoluto (ou global) e mínimo absoluto de uma função em seu domínio, denominando as imagens correspondentes de valores extremos da função."
+    },
+    {
+      "rotulo": "Extremos Locais",
+      "texto": "Define-se máximo local e mínimo local como os valores extremos que a função assume ao considerar apenas uma vizinhança ou intervalo aberto ao redor de um ponto."
+    },
+    {
+      "rotulo": "Teoremas Fundamentais",
+      "texto": "Enuncia-se o Teorema de Bolzano-Weierstrass, que garante a existência de extremos absolutos para funções contínuas em intervalos fechados, e o Teorema de Fermat, que relaciona extremos locais à derivada nula."
+    },
+    {
+      "rotulo": "Pontos Críticos",
+      "texto": "Define-se ponto crítico como um elemento do domínio onde a derivada se anula ou não existe, exemplificando que nem todo ponto crítico é um extremo e que pontos de extremo podem ocorrer onde não há derivabilidade."
+    },
+    {
+      "rotulo": "Determinação de Extremos",
+      "texto": "Demonstra-se a estratégia para determinar extremos absolutos em intervalos fechados, comparando os valores da função nas extremidades do intervalo e nos pontos críticos internos, com uma aplicação prática de otimização de volume de uma caixa."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "O que afirma o Teorema de Fermat em relação aos extremos locais de uma função?",
+      "opcoes": [
+        "Toda função contínua em um intervalo aberto possui pelo menos um extremo local.",
+        "Se f'(c) = 0, então c é obrigatoriamente um ponto de máximo ou mínimo local.",
+        "Se f é derivável em c, então f atinge um valor extremo absoluto em c.",
+        "Se f possui um extremo local em c e f'(c) existe, então f'(c) = 0."
+      ],
+      "correta": 4,
+      "explicacao": "O Teorema de Fermat estabelece que se uma função possui um extremo local em c e é derivável nesse ponto, sua derivada em c deve ser necessariamente igual a zero."
+    },
+    {
+      "pergunta": "Como é definido um ponto crítico de uma função f?",
+      "opcoes": [
+        "É um ponto onde a função apresenta uma descontinuidade do tipo salto.",
+        "É um número c no domínio de f onde f'(c) = 0 ou f'(c) não existe.",
+        "É um ponto em que a função atinge obrigatoriamente seu máximo absoluto.",
+        "É qualquer ponto pertencente à extremidade de um intervalo fechado."
+      ],
+      "correta": 2,
+      "explicacao": "Ponto crítico de uma função f é qualquer número c pertencente ao seu domínio em que a derivada f'(c) é igual a zero ou não existe."
+    },
+    {
+      "pergunta": "Segundo o Teorema de Bolzano-Weierstrass, sob qual condição uma função f assume garantidamente valores de máximo e mínimo absolutos?",
+      "opcoes": [
+        "Se f possuir pelo menos dois pontos críticos no interior do seu domínio.",
+        "Se f for contínua em um intervalo fechado [a, b].",
+        "Se a derivada de f for constante e diferente de zero.",
+        "Se f for estritamente crescente e derivável em todo o seu domínio."
+      ],
+      "correta": 2,
+      "explicacao": "O Teorema de Bolzano-Weierstrass garante que toda função contínua definida em um intervalo fechado [a, b] assume um valor máximo absoluto e um valor mínimo absoluto."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-02",
+  "iaModelo": "gemini-3.6-flash"
 }

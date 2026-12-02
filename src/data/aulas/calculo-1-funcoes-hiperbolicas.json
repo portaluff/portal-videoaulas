@@ -3,15 +3,86 @@
   "disciplina": "matematica",
   "tema": "",
   "youtube": "D4BZFw-36W4",
-  "professor": "",
+  "professor": "Reginaldo Demarque",
   "data": "",
   "views": null,
   "duracao": 1661,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Nesta aula do curso de Cálculo I, são apresentadas as funções trigonométricas hiperbólicas, suas motivações históricas, definições, gráficos, identidades e derivadas das funções diretas e inversas.",
+  "resumo": [
+    {
+      "rotulo": "A Catenária e Motivação",
+      "texto": "A aula introduz a catenária como a curva formada por um cabo pesado suspenso entre dois pontos, descrita por uma combinação de funções exponenciais."
+    },
+    {
+      "rotulo": "História do Problema",
+      "texto": "Apresenta o contexto histórico da catenária, desde a conjetura incorreta de Galileu de que seria uma parábola até as soluções analíticas desenvolvidas por Leibniz, Huygens e Johann Bernoulli."
+    },
+    {
+      "rotulo": "Definição e Gráficos",
+      "texto": "Define formalmente o seno, cosseno e tangente hiperbólicos através de exponenciais e demonstra o comportamento assintótico e o traçado de seus gráficos."
+    },
+    {
+      "rotulo": "Identidades Hiperbólicas",
+      "texto": "Exibe e demonstra diversas identidades entre funções hiperbólicas, destacando a relação fundamental cosh²(x) - senh²(x) = 1."
+    },
+    {
+      "rotulo": "Derivadas e Inversas",
+      "texto": "Apresenta as fórmulas de derivação das funções hiperbólicas e demonstra a obtenção das expressões das funções hiperbólicas inversas e suas respectivas derivadas."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual curva é formada quando um cabo flexível e pesado é suspenso entre dois pontos na mesma altura?",
+      "opcoes": [
+        "Parábola",
+        "Hicloide",
+        "Catenária",
+        "Elipse"
+      ],
+      "correta": 3,
+      "explicacao": "A curva descrita por uma corrente ou cabo flexível suspenso sob ação da gravidade é chamada de catenária."
+    },
+    {
+      "pergunta": "Como é definida a função cosseno hiperbólico, cosh(x)?",
+      "opcoes": [
+        "(e^x - e^-x) / (e^x + e^-x)",
+        "1 / (e^x + e^-x)",
+        "(e^x + e^-x) / 2",
+        "(e^x - e^-x) / 2"
+      ],
+      "correta": 3,
+      "explicacao": "Por definição, a função cosseno hiperbólico é dada pela combinação e^x mais e^-x dividido por 2."
+    },
+    {
+      "pergunta": "Qual é a relação fundamental entre cosh(x) e senh(x)?",
+      "opcoes": [
+        "senh²(x) - cosh²(x) = 1",
+        "cosh²(x) - senh²(x) = 1",
+        "cosh²(x) + senh²(x) = 1",
+        "cosh(x) + senh(x) = 1"
+      ],
+      "correta": 2,
+      "explicacao": "A identidade fundamental das funções hiperbólicas é cosh²(x) - senh²(x) = 1, demonstrada a partir de suas definições exponenciais."
+    },
+    {
+      "pergunta": "Qual é a derivada da função seno hiperbólico, (senh x)'?",
+      "opcoes": [
+        "-cosh x",
+        "tgh x",
+        "sech² x",
+        "cosh x"
+      ],
+      "correta": 4,
+      "explicacao": "A derivada do seno hiperbólico é o cosseno hiperbólico positivo: (senh x)' = cosh x."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-02",
+  "iaModelo": "gemini-3.6-flash"
 }

@@ -3,15 +3,75 @@
   "disciplina": "matematica",
   "tema": "",
   "youtube": "WGtRum1wzLQ",
-  "professor": "",
+  "professor": "Reginaldo Demarque",
   "data": "",
   "views": null,
   "duracao": 2058,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Resolução detalhada do exercício 62 da seção 2.5 do livro de Cálculo de James Stewart, demonstrando a existência de raízes pelo Teorema do Valor Intermediário.",
+  "resumo": [
+    {
+      "rotulo": "Enunciado do problema",
+      "texto": "Apresentação do exercício que pede para demonstrar que uma equação racional possui pelo menos uma solução no intervalo (-1, 1)."
+    },
+    {
+      "rotulo": "Análise de descontinuidade",
+      "texto": "Estudo do domínio da função para verificar onde os denominadores se anulam e onde ocorrem pontos de descontinuidade."
+    },
+    {
+      "rotulo": "Fatoração dos denominadores",
+      "texto": "Uso de divisão polinomial e da fórmula de Bhaskara para decompor os polinômios de terceiro grau em fatores de primeiro e segundo grau."
+    },
+    {
+      "rotulo": "Cálculo de limites laterais",
+      "texto": "Determinação dos limites laterais nos pontos de descontinuidade para identificar regiões onde a função tende a infinito positivo e negativo."
+    },
+    {
+      "rotulo": "Aplicação do TVI",
+      "texto": "Seleção de um subintervalo contínuo com troca de sinal dos valores da função para aplicar o Teorema do Valor Intermediário e concluir a existência da solução."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a principal dificuldade do exercício em relação aos problemas comuns do Teorema do Valor Intermediário (TVI)?",
+      "opcoes": [
+        "O intervalo fornecido é aberto e infinito.",
+        "A função é um polinômio de grau ímpar sem raízes reais.",
+        "A função apresenta um ponto de descontinuidade dentro do intervalo informado.",
+        "A equação não possui parâmetros constantes positivos."
+      ],
+      "correta": 3,
+      "explicacao": "Diferente dos problemas usuais em que a função é contínua em todo o intervalo fechado, a função estudada possui um ponto de descontinuidade dentro de (-1, 1), exigindo restringir a análise a um subintervalo contínuo."
+    },
+    {
+      "pergunta": "Qual raiz do denominador do segundo termo da equação pertence ao intervalo (-1, 1)?",
+      "opcoes": [
+        "x = -1 - sqrt(5)",
+        "x = 1 + sqrt(5)",
+        "x = (-1 - sqrt(5)) / 2",
+        "x = (-1 + sqrt(5)) / 2"
+      ],
+      "correta": 4,
+      "explicacao": "Ao resolver a equação de segundo grau x² + x - 1 = 0 obtida da fatoração, encontra-se x2 = (-1 + sqrt(5)) / 2, cujo valor numérico pertence ao intervalo (1/2, 1) e portanto está dentro de (-1, 1)."
+    },
+    {
+      "pergunta": "Ao calcular o limite de f(x) quando x tende a x2 pela direita e quando x tende a 1 pela esquerda, quais resultados foram obtidos?",
+      "opcoes": [
+        "-infinito e 0",
+        "+infinito e -infinito",
+        "0 e +infinito",
+        "-infinito e +infinito"
+      ],
+      "correta": 2,
+      "explicacao": "Quando x tende a x2 pela direita, o limite resulta em +infinito; quando x tende a 1 pela esquerda, o limite resulta em -infinito, garantindo a existência de pontos com f(x) > 0 e f(x) < 0 no intervalo entre eles."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-02",
+  "iaModelo": "gemini-3.6-flash"
 }
