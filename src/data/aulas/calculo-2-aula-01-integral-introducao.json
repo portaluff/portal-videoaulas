@@ -3,15 +3,86 @@
   "disciplina": "matematica",
   "tema": "",
   "youtube": "YN90YsnWcBA",
-  "professor": "",
+  "professor": "Reginaldo Demarque da Rocha",
   "data": "",
   "views": null,
   "duracao": 1747,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Esta aula apresenta a motivação histórica e geométrica para a definição da integral definida, abordando o método da exaustão e as somas superiores e inferiores.",
+  "resumo": [
+    {
+      "rotulo": "Apresentação da Disciplina",
+      "texto": "O professor introduz a estrutura da disciplina de Cálculo II, destacando a divisão do conteúdo entre cálculo integral e equações diferenciais ordinárias."
+    },
+    {
+      "rotulo": "Contexto Histórico",
+      "texto": "Explora o Método da Exaustão, desenvolvido na Grécia Antiga e aperfeiçoado por Arquimedes, como precursor histórico do cálculo de áreas e volumes."
+    },
+    {
+      "rotulo": "Aproximação Geométrica",
+      "texto": "Demonstra como a área abaixo do gráfico de uma função pode ser aproximada por somas de áreas de retângulos inscritos e circunscritos."
+    },
+    {
+      "rotulo": "Somas Inferiores e Superiores",
+      "texto": "Formaliza o conceito de partição de um intervalo e define algebricamente as somas inferiores e superiores de uma função contínua."
+    },
+    {
+      "rotulo": "Cálculo de Área por Limite",
+      "texto": "Resolve um exemplo prático calculando a área sob a parábola f(x) = x² no intervalo de 0 a 1 por meio do limite da soma inferior quando o número de retângulos tende ao infinito."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Quem aperfeiçoou o Método da Exaustão na Grécia Antiga para determinar a área de figuras planas?",
+      "opcoes": [
+        "Gottfried Leibniz",
+        "Arquimedes",
+        "Eudoxo",
+        "Isaac Newton"
+      ],
+      "correta": 2,
+      "explicacao": "Segundo a introdução histórica apresentada na aula, Arquimedes aperfeiçoou o método da exaustão originalmente criado por Eudoxo."
+    },
+    {
+      "pergunta": "O que ocorre com a aproximação da área sob a curva à medida que o número de retângulos aumenta?",
+      "opcoes": [
+        "A área total calculada tende a zero.",
+        "A aproximação perde precisão devido ao acúmulo de erros.",
+        "A aproximação se torna mais precisa e converge para o valor real da área.",
+        "O valor da soma inferior passa a ser maior que o da soma superior."
+      ],
+      "correta": 3,
+      "explicacao": "Ao subdividir o intervalo em um número cada vez maior de retângulos, o erro da aproximação diminui e a soma das áreas dos retângulos se aproxima do valor exato da área sob a curva."
+    },
+    {
+      "pergunta": "Como é definido o comprimento Delta x_i do subintervalo [x_{i-1}, x_i] em uma partição de um intervalo?",
+      "opcoes": [
+        "Delta x_i = (x_i - x_{i-1}) / n",
+        "Delta x_i = x_i · x_{i-1}",
+        "Delta x_i = x_i - x_{i-1}",
+        "Delta x_i = x_i + x_{i-1}"
+      ],
+      "correta": 3,
+      "explicacao": "O comprimento de um subintervalo é a diferença entre a sua extremidade direita x_i e sua extremidade esquerda x_{i-1}."
+    },
+    {
+      "pergunta": "Qual é o valor exato da área sob o gráfico de f(x) = x² no intervalo [0, 1], obtido na aula pelo limite da soma inferior?",
+      "opcoes": [
+        "1/4",
+        "1/2",
+        "1/3",
+        "1"
+      ],
+      "correta": 3,
+      "explicacao": "Ao calcular o limite da soma das áreas dos retângulos inscritos quando n tende a infinito, o resultado obtido foi 2/6, que simplificado equivale a 1/3."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-04",
+  "iaModelo": "gemini-3.6-flash"
 }

@@ -3,15 +3,86 @@
   "disciplina": "matematica",
   "tema": "",
   "youtube": "7HjNrlnDJTU",
-  "professor": "",
+  "professor": "Reginaldo Demarque",
   "data": "",
   "views": null,
   "duracao": 2676,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Nesta aula, apresenta-se a definição formal de integral por meio das somas de Riemann, demonstrando exemplos de funções integráveis e não integráveis, além de discutir suas principais propriedades.",
+  "resumo": [
+    {
+      "rotulo": "Somas de Riemann",
+      "texto": "As somas de Riemann generalizam as somas inferiores e superiores ao escolher um ponto c_i qualquer dentro de cada subintervalo do pontilhamento de uma partição."
+    },
+    {
+      "rotulo": "Norma da Partição",
+      "texto": "A norma de uma partição P é definida como o maior comprimento entre os subintervalos delta x_i que compõem essa partição."
+    },
+    {
+      "rotulo": "Definição de Integral",
+      "texto": "Uma função limitada é dita integrável quando o limite das somas de Riemann existe e é único quando a norma da partição tende a zero."
+    },
+    {
+      "rotulo": "Integrabilidade e Continuidade",
+      "texto": "Toda função contínua em um intervalo fechado é integrável; no entanto, existem funções descontínuas que são integráveis e funções não integráveis, como a função de Dirichlet."
+    },
+    {
+      "rotulo": "Propriedades das Integrais",
+      "texto": "Apresentam-se propriedades fundamentais, como a integral da constante, a linearidade da integral, a aditividade sobre subintervalos e a preservação de desigualdades."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Como é definida a norma de uma partição P em um intervalo [a, b]?",
+      "opcoes": [
+        "Como a quantidade total de subintervalos da partição.",
+        "Como o menor comprimento dentre os subintervalos da partição.",
+        "Como o maior comprimento dentre todos os subintervalos da partição.",
+        "Como a soma dos comprimentos de todos os subintervalos."
+      ],
+      "correta": 3,
+      "explicacao": "A norma da partição, denotada por ||P||, é o maior dos comprimentos dos subintervalos delta x_i da partição."
+    },
+    {
+      "pergunta": "Segundo o Teorema 2 apresentado na aula, qual condição garante que uma função f é integrável em um intervalo fechado?",
+      "opcoes": [
+        "A função f ser derivável em todo o intervalo.",
+        "A função f ser uma constante igual a zero.",
+        "A função f ser contínua no intervalo fechado.",
+        "A função f ser estritamente crescente."
+      ],
+      "correta": 3,
+      "explicacao": "O Teorema 2 afirma que toda função contínua definida em um intervalo fechado é integrável."
+    },
+    {
+      "pergunta": "Por que a função de Dirichlet não é integrável no intervalo [0, 1]?",
+      "opcoes": [
+        "Porque ela é ilimitada no intervalo [0, 1].",
+        "Porque o limite das somas de Riemann depende do pontilhamento escolhido, variando entre 0 e 1.",
+        "Porque ela não possui valores definidos para números irracionais.",
+        "Porque ela é contínua em quase todos os pontos do intervalo."
+      ],
+      "correta": 2,
+      "explicacao": "Ao escolher pontos racionais no pontilhamento, a soma de Riemann converge para 1; ao escolher irracionais, converge para 0. Não havendo unicidade do limite, a função não é integrável."
+    },
+    {
+      "pergunta": "Qual é a propriedade da aditividade de subintervalos para a integral definida descrita na aula?",
+      "opcoes": [
+        "A integral de a até c de f(x)dx mais a integral de c até b de f(x)dx é igual à integral de a até b de f(x)dx.",
+        "A integral de a até b de f(x)dx é sempre o dobro da integral de a até c de f(x)dx.",
+        "A integral de a até a de f(x)dx é igual à integral de a até b de f(x)dx.",
+        "A integral de a até b de f(x)dx vezes a integral de b até c de f(x)dx é igual à integral de a até c de f(x)dx."
+      ],
+      "correta": 1,
+      "explicacao": "A propriedade de aditividade sobre subintervalos estabelece que integrar de a até c e depois de c até b equivale a integrar diretamente de a até b."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-04",
+  "iaModelo": "gemini-3.6-flash"
 }
