@@ -3,15 +3,75 @@
   "disciplina": "matematica",
   "tema": "",
   "youtube": "NyNUiinKSuY",
-  "professor": "",
+  "professor": "Reginaldo Demarque",
   "data": "",
   "views": null,
   "duracao": 963,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre equações diferenciais ordinárias (EDOs) de primeira ordem não lineares separáveis, apresentando a forma geral, a técnica de integração e a resolução completa de um problema de valor inicial (PVI).",
+  "resumo": [
+    {
+      "rotulo": "Conceito de EDO Separável",
+      "texto": "Uma EDO de primeira ordem é chamada de separável quando pode ser escrita na forma g(y)y' = f(x), isolando os termos dependentes de y e x em lados opostos."
+    },
+    {
+      "rotulo": "Método de Resolução",
+      "texto": "A resolução ocorre integrando ambos os lados em relação a x e aplicando a substituição de variável y' dx = dy, resultando na igualdade de integrais relativas a y e a x."
+    },
+    {
+      "rotulo": "Resolução do PVI",
+      "texto": "Para resolver um PVI, encontra-se primeiro a solução geral contendo a constante C e, em seguida, aplicam-se as condições iniciais dadas para determinar a constante."
+    },
+    {
+      "rotulo": "Intervalo de Validade",
+      "texto": "O intervalo de validade da solução é o maior intervalo que contém a condição inicial x0 no qual tanto a solução quanto sua derivada permanecem bem definidas."
+    },
+    {
+      "rotulo": "Análise do Gráfico da Solução",
+      "texto": "A determinação dos pontos críticos onde a derivada se anula e o estudo das descontinuidades da derivada permitem esboçar com precisão o comportamento gráfico da solução."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a forma geral de uma equação diferencial ordinária de 1ª ordem separável?",
+      "opcoes": [
+        "f(x, y) = c",
+        "y' + p(x)y = q(x)",
+        "g(y) · (dy/dx) = f(x)",
+        "y'' + a y' + b y = 0"
+      ],
+      "correta": 3,
+      "explicacao": "Conforme apresentado na aula, uma EDO de 1ª ordem é separável quando pode ser escrita na forma g(y)y' = f(x), separando os termos em y e x."
+    },
+    {
+      "pergunta": "No exemplo resolvido na aula (y' = (2x - 1) / (3y² - 3)), para quais valores de y a derivada y' deixa de estar definida?",
+      "opcoes": [
+        "y = 1 e y = 2",
+        "y = 1/2",
+        "y = 1 e y = -1",
+        "y = 0"
+      ],
+      "correta": 3,
+      "explicacao": "A derivada possui um denominador 3y² - 3, que se anula quando 3y² - 3 = 0, ou seja, para y = 1 ou y = -1."
+    },
+    {
+      "pergunta": "Qual foi o maior intervalo de validade obtido para o PVI com condição inicial x0 = 1 na aula?",
+      "opcoes": [
+        "[-1, 2]",
+        "(-1, 2)",
+        "(-∞, +∞)",
+        "(0, 1)"
+      ],
+      "correta": 2,
+      "explicacao": "A curva intercepta a reta y = -1 nos pontos x = -1 e x = 2, tornando a derivada indefinida nesses pontos. Portanto, o maior intervalo aberto contendo a condição inicial x0 = 1 é (-1, 2)."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-05",
+  "iaModelo": "gemini-3.6-flash"
 }

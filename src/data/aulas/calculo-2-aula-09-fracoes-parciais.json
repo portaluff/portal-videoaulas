@@ -3,15 +3,75 @@
   "disciplina": "matematica",
   "tema": "",
   "youtube": "GLTCKkeA_1Y",
-  "professor": "",
+  "professor": "Reginaldo Demarque",
   "data": "",
   "views": null,
   "duracao": 2750,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aprenda a integrar funções racionais através do método das frações parciais, cobrindo diferentes casos de fatores no denominador.",
+  "resumo": [
+    {
+      "rotulo": "Divisão de Polinômios",
+      "texto": "Quando o grau do numerador é maior ou igual ao do denominador, realiza-se primeiramente a divisão polinomial para simplificar a expressão."
+    },
+    {
+      "rotulo": "Fatores Lineares Distintos",
+      "texto": "Se o denominador é produto de fatores lineares distintos, decompõe-se a função em uma soma de frações simples com constantes nos numeradores."
+    },
+    {
+      "rotulo": "Fatores Lineares Repetidos",
+      "texto": "Para fatores lineares com multiplicidade, criam-se frações parciais com potências sucessivas do fator no denominador."
+    },
+    {
+      "rotulo": "Fatores Quadráticos Irredutíveis",
+      "texto": "Quando o denominador contém um fator quadrático irredutível, a fração parcial correspondente deve ter um numerador do primeiro grau."
+    },
+    {
+      "rotulo": "Fatores Quadráticos Repetidos",
+      "texto": "Fatores quadráticos irredutíveis e repetidos demandam numeradores de primeiro grau sob potências crescentes do fator quadrático."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Quando é necessário realizar a divisão de polinômios antes de aplicar o método das frações parciais?",
+      "opcoes": [
+        "Quando o grau do numerador é estritamente menor que o do denominador.",
+        "Apenas quando o denominador possui fatores quadráticos.",
+        "Sempre que a função racional for indeterminada.",
+        "Quando o grau do numerador é maior ou igual ao do denominador."
+      ],
+      "correta": 4,
+      "explicacao": "Segundo a aula, se o grau do numerador for maior ou igual ao grau do denominador, o primeiro passo é efetuar a divisão polinomial."
+    },
+    {
+      "pergunta": "Como deve ser montada a decomposição em frações parciais para o fator linear repetido (x + 1)³ no denominador?",
+      "opcoes": [
+        "(Ax + B)/(x + 1)³",
+        "A/(x + 1) + (Bx + C)/(x + 1)³",
+        "A/(x + 1) + B/(x + 1)² + C/(x + 1)³",
+        "A/(x + 1)³"
+      ],
+      "correta": 3,
+      "explicacao": "Para um fator linear repetido de grau 3, montam-se frações parciais com potências de 1 a 3 no denominador e constantes nos numeradores."
+    },
+    {
+      "pergunta": "Qual é o formato do numerador associado a um fator quadrático irredutível x² + 1 no denominador?",
+      "opcoes": [
+        "Apenas uma constante A.",
+        "Não é possível decompor frações com fatores quadráticos.",
+        "Um polinômio de segundo grau Ax² + Bx + C.",
+        "Um polinômio de primeiro grau Ax + B."
+      ],
+      "correta": 4,
+      "explicacao": "Para fatores quadráticos irredutíveis no denominador, o numerador da fração parcial deve ser um polinômio de primeiro grau (linear)."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-05",
+  "iaModelo": "gemini-3.6-flash"
 }

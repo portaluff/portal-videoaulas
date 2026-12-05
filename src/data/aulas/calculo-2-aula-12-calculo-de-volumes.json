@@ -3,15 +3,75 @@
   "disciplina": "matematica",
   "tema": "",
   "youtube": "vzKOIciYsOk",
-  "professor": "",
+  "professor": "Reginaldo Demarque da Rocha",
   "data": "",
   "views": null,
   "duracao": 2768,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Esta aula apresenta a aplicação da integral definida no cálculo de volumes de sólidos por fatiamento e de sólidos de revolução.",
+  "resumo": [
+    {
+      "rotulo": "Seção transversal",
+      "texto": "A seção transversal de um sólido representa a região plana formada pela interseção desse sólido com um plano."
+    },
+    {
+      "rotulo": "Volume por fatiamento",
+      "texto": "O volume de um sólido limitado por planos perpendiculares ao eixo x entre x=a e x=b é dado pela integral da função área da seção transversal A(x)."
+    },
+    {
+      "rotulo": "Dedução por Somas de Riemann",
+      "texto": "Aproxima-se o volume somando cilindros finos de altura delta x e área de base A(x), onde o limite da soma quando a partição tende a zero resulta na integral definida."
+    },
+    {
+      "rotulo": "Exemplo da pirâmide e da cunha",
+      "texto": "Demonstra-se a determinação da área transversal por semelhança de triângulos ou geometria do sólido para integrar e calcular seus volumes."
+    },
+    {
+      "rotulo": "Sólidos de revolução",
+      "texto": "Na rotação de uma região em torno do eixo x, as seções transversais são discos ou anéis circulares cuja área é expressa em termos da distância das curvas ao eixo de rotação."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Como se define formalmente o volume V de um sólido S cujas seções transversais têm área A(x) no intervalo [a, b]?",
+      "opcoes": [
+        "V = integral de a até b de A(x) dx",
+        "V = derivada de A(x) no ponto b menos no ponto a",
+        "V = integral de a até b de (A(x))^2 dx",
+        "V = A(b) multiplicada por (b - a)"
+      ],
+      "correta": 1,
+      "explicacao": "O volume por fatiamento é obtido integrando a função área da seção transversal A(x) ao longo do intervalo [a, b]."
+    },
+    {
+      "pergunta": "Na rotação da região sob a curva y = sqrt(x) em torno do eixo x de x = 0 a x = 1, qual é a área da seção transversal A(x)?",
+      "opcoes": [
+        "A(x) = pi * sqrt(x)",
+        "A(x) = pi * x^2",
+        "A(x) = 2 * pi * x",
+        "A(x) = pi * x"
+      ],
+      "correta": 4,
+      "explicacao": "A seção transversal é um disco circular de raio r(x) = y = sqrt(x). Portanto, a área é A(x) = pi * [r(x)]^2 = pi * (sqrt(x))^2 = pi * x."
+    },
+    {
+      "pergunta": "Qual é a fórmula da área da seção transversal A(x) ao calcular o volume do sólido gerado pela rotação em torno do eixo x da região compreendida entre y = x e y = x^2?",
+      "opcoes": [
+        "A(x) = pi * (x^4 - x^2)",
+        "A(x) = pi * (x - x^2)",
+        "A(x) = pi * (x^2 - x^4)",
+        "A(x) = 2 * pi * (x - x^2)"
+      ],
+      "correta": 3,
+      "explicacao": "A seção transversal forma um anel circular com raio externo R(x) = x e raio interno r(x) = x^2. Assim, A(x) = pi * R(x)^2 - pi * r(x)^2 = pi * (x^2 - x^4)."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-05",
+  "iaModelo": "gemini-3.6-flash"
 }

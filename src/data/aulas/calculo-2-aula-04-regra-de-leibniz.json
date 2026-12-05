@@ -3,15 +3,75 @@
   "disciplina": "matematica",
   "tema": "",
   "youtube": "DNNRkqoLBnk",
-  "professor": "",
+  "professor": "Reginaldo Demarque da Rocha",
   "data": "",
   "views": null,
   "duracao": 803,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Nesta aula, apresentamos a Regra de Leibniz, que permite calcular a derivada de funções definidas por integrais cujos limites de integração também dependem da variável.",
+  "resumo": [
+    {
+      "rotulo": "Funções definidas por integrais",
+      "texto": "Exemplificação de funções relevantes na física e engenharia, como a função de Fresnel e a função erro, que são expressas na forma de integrais."
+    },
+    {
+      "rotulo": "Limitação do Teorema Fundamental",
+      "texto": "Discussão sobre a impossibilidade de aplicar diretamente o Teorema Fundamental do Cálculo convencional quando os limites de integração são funções da variável em vez de constantes simples."
+    },
+    {
+      "rotulo": "Enunciado da Regra de Leibniz",
+      "texto": "Apresentação da regra geral para derivar integrais com limites de integração $u(x)$ e $v(x)$ dependentes da variável $x$."
+    },
+    {
+      "rotulo": "Demonstração da regra",
+      "texto": "Demonstração passo a passo da Regra de Leibniz utilizando a definição de uma primitiva, propriedades das integrais e a regra da cadeia."
+    },
+    {
+      "rotulo": "Aplicação em exemplos",
+      "texto": "Resolução de um exemplo prático calculando a derivada de uma integral sem a necessidade de encontrar previamente a sua primitiva."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é o principal objetivo da Regra de Leibniz apresentada na aula?",
+      "opcoes": [
+        "Calcular numericamente o valor exato de integrais impróprias complexas.",
+        "Encontrar a primitiva exata de funções trigonométricas sem integração.",
+        "Derivar funções definidas por integrais cujos limites de integração são funções de x.",
+        "Avaliar a convergência de séries numéricas com limites variáveis."
+      ],
+      "correta": 3,
+      "explicacao": "A Regra de Leibniz estende o Teorema Fundamental do Cálculo para casos em que os limites de integração são funções deriváveis da variável x."
+    },
+    {
+      "pergunta": "Qual regra do cálculo diferencial é indispensável para a demonstração da Regra de Leibniz?",
+      "opcoes": [
+        "Decomposição em frações parciais.",
+        "Regra da cadeia.",
+        "Regra de L'Hôpital.",
+        "Integração por partes."
+      ],
+      "correta": 2,
+      "explicacao": "Como os limites de integração $u(x)$ e $v(x)$ entram como argumentos da função primitiva $G$, utiliza-se a regra da cadeia para derivar a composição $G(v(x))$ e $G(u(x))$."
+    },
+    {
+      "pergunta": "Qual foi a derivada obtida para a função $g(x) = \\int_{\\sqrt{x}}^{2\\sqrt{x}} \\sin(t^2) \\, dt$ utilizando a Regra de Leibniz?",
+      "opcoes": [
+        "g'(x) = 2\\sqrt{x}\\sin(4x) - \\sqrt{x}\\sin(x)",
+        "g'(x) = \\frac{\\cos(4x)}{\\sqrt{x}} - \\frac{\\cos(x)}{\\sqrt{x}}",
+        "g'(x) = \\sin(4x) - \\sin(x)",
+        "g'(x) = \\frac{\\sin(4x)}{\\sqrt{x}} - \\frac{\\sin(x)}{2\\sqrt{x}}"
+      ],
+      "correta": 4,
+      "explicacao": "Aplicando a regra, substitui-se o limite superior $2\\sqrt{x}$ no integrando e multiplica-se pela sua derivada ($1/\\sqrt{x}$), subtraindo a substituição do limite inferior $\\sqrt{x}$ multiplicada por sua derivada ($1/(2\\sqrt{x})$)."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-05",
+  "iaModelo": "gemini-3.6-flash"
 }

@@ -3,15 +3,71 @@
   "disciplina": "matematica",
   "tema": "",
   "youtube": "oyOGj_NM7xc",
-  "professor": "",
+  "professor": "Reginaldo Demarque",
   "data": "",
   "views": null,
   "duracao": 1231,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aprenda a aplicar a técnica de substituição da tangente do ângulo metade para integrar funções racionais de seno e cosseno.",
+  "resumo": [
+    {
+      "rotulo": "Substituição do ângulo metade",
+      "texto": "A aula introduz a substituição z = tg(x/2) usada para integrar expressões racionais de seno e cosseno."
+    },
+    {
+      "rotulo": "Deduções geométricas e analíticas",
+      "texto": "O professor ilustra a interpretação geométrica do círculo trigonométrico e deduz analiticamente as expressões de cos(x), sen(x) e dx em função de z."
+    },
+    {
+      "rotulo": "Resolução de integrais",
+      "texto": "A técnica é aplicada em exemplos práticos, reduzindo integrais trigonométricas complexas a integrais racionais polinomiais simples de z."
+    },
+    {
+      "rotulo": "Exercício proposto",
+      "texto": "Ao final, é proposto um exercício para calcular a integral da secante de x utilizando a substituição z = tg(x/2)."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a substituição utilizada para integrar funções racionais de seno e cosseno apresentada na aula?",
+      "opcoes": [
+        "z = sen(x/2)",
+        "z = tg(x)",
+        "z = cos(x/2)",
+        "z = tg(x/2)"
+      ],
+      "correta": 4,
+      "explicacao": "A técnica central demonstrada na aula é fazer a mudança de variável z = tg(x/2)."
+    },
+    {
+      "pergunta": "Qual é a expressão de cos(x) em termos de z após a substituição z = tg(x/2)?",
+      "opcoes": [
+        "2z / (1 + z²)",
+        "(1 + z²) / (1 - z²)",
+        "(1 - z²) / (1 + z²)",
+        "2dz / (1 + z²)"
+      ],
+      "correta": 3,
+      "explicacao": "Através da dedução apresentada no vídeo, demonstra-se que cos(x) é equivalente a (1 - z²) / (1 + z²)."
+    },
+    {
+      "pergunta": "Qual é a expressão para o diferencial dx em função de z?",
+      "opcoes": [
+        "dx = dz / (1 + z²)",
+        "dx = (1 - z²) dz",
+        "dx = 2 dz / (1 + z²)",
+        "dx = 2z dz / (1 + z²)"
+      ],
+      "correta": 3,
+      "explicacao": "Derivando z = tg(x/2) em relação a x e isolando dx, obtém-se dx = 2 dz / (1 + z²)."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-05",
+  "iaModelo": "gemini-3.6-flash"
 }

@@ -3,15 +3,75 @@
   "disciplina": "matematica",
   "tema": "",
   "youtube": "wM-biggXLcg",
-  "professor": "",
+  "professor": "Reginaldo Demarque",
   "data": "",
   "views": null,
   "duracao": 2632,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre o conceito de integrais impróprias, abordando intervalos infinitos, descontinuidades no domínio da função e o paradoxo da Trombeta de Gabriel.",
+  "resumo": [
+    {
+      "rotulo": "Introdução às Integrais Impróprias",
+      "texto": "Apresenta a extensão da integral definida para casos em que o intervalo de integração é infinito ou a função não é contínua no intervalo."
+    },
+    {
+      "rotulo": "Intervalos Infinitos e Limites",
+      "texto": "Define formalmente as integrais impróprias com limites infinitos utilizando a noção de limite de integrais definidas em intervalos finitos."
+    },
+    {
+      "rotulo": "Convergência e Divergência",
+      "texto": "Explica que a integral imprópria converge quando o limite correspondente existe e é finito, e diverge quando o limite não existe ou é infinito."
+    },
+    {
+      "rotulo": "Descontinuidade no Intervalo",
+      "texto": "Aborda o cálculo de integrais impróprias de funções descontínuas em um ponto do intervalo de integração, utilizando limites laterais."
+    },
+    {
+      "rotulo": "A Trombeta de Gabriel",
+      "texto": "Demonstra o cálculo do volume e da área de superfície de um sólido de revolução ilimitado, apresentando o paradoxo de possuir volume finito e área de superfície infinita."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Quando uma integral imprópria é dita convergente?",
+      "opcoes": [
+        "Quando a função integrada é constante em todo o intervalo.",
+        "Quando o resultado da integração é igual a zero.",
+        "Quando o limite da integral definida existe e é um número finito.",
+        "Quando o limite da integral resulta em mais ou menos infinito."
+      ],
+      "correta": 3,
+      "explicacao": "Segundo a definição apresentada na aula, se o limite associado à integral imprópria existe e resulta em um valor finito, dizemos que a integral converge."
+    },
+    {
+      "pergunta": "Para quais valores de p a integral imprópria de 1 a +infinito de (1 / x^p) dx converge?",
+      "opcoes": [
+        "p <= 1",
+        "p = 1",
+        "p > 1",
+        "p < 1"
+      ],
+      "correta": 3,
+      "explicacao": "Na aula é demonstrado que a integral de 1 a +infinito de 1/x^p dx converge para 1/(p-1) quando p > 1 e diverge para +infinito quando p <= 1."
+    },
+    {
+      "pergunta": "Qual propriedade surpreendente é demonstrada sobre o sólido de revolução conhecido como Trombeta de Gabriel?",
+      "opcoes": [
+        "Possui volume finito igual a pi, mas área de superfície infinita.",
+        "Possui tanto volume quanto área de superfície infinitos.",
+        "Possui volume infinito e área de superfície finita.",
+        "Possui volume e área de superfície ambos iguais a pi."
+      ],
+      "correta": 1,
+      "explicacao": "A rotação da curva y = 1/x de 1 a +infinito gera a Trombeta de Gabriel, que possui volume finito (V = pi), porém área de superfície infinita."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-05",
+  "iaModelo": "gemini-3.6-flash"
 }

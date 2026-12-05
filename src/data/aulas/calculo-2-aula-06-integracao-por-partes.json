@@ -3,15 +3,79 @@
   "disciplina": "matematica",
   "tema": "",
   "youtube": "FgEC9iJRNq4",
-  "professor": "",
+  "professor": "Reginaldo Demarque",
   "data": "",
   "views": null,
   "duracao": 1994,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Apresentação da técnica de integração por partes, sua dedução matemática e a resolução de diversos exercícios práticos.",
+  "resumo": [
+    {
+      "rotulo": "Fórmula e Dedução",
+      "texto": "A fórmula da integração por partes é derivada da regra do produto de derivadas e é expressa como a integral de u dv sendo igual a u vezes v menos a integral de v du."
+    },
+    {
+      "rotulo": "Aplicações Iniciais",
+      "texto": "A técnica é demonstrada em integrais de produto de funções, como x cos(x), e em casos onde o produto é implícito, como na integral de ln(x)."
+    },
+    {
+      "rotulo": "Aplicação Sucessiva",
+      "texto": "Em integrais como x² e^x, o método de integração por partes deve ser aplicado sucessivamente para reduzir gradualmente o grau do termo polinomial."
+    },
+    {
+      "rotulo": "Integrais Cíclicas",
+      "texto": "Para integrais envolvendo e^x e cos(x), após aplicar o método duas vezes, a integral original reaparece na equação e é isolada algebricamente."
+    },
+    {
+      "rotulo": "Integrais Definidas",
+      "texto": "Demonstra-se a aplicação da integração por partes em integrais definidas com limites de integração, aplicando o Teorema Fundamental do Cálculo."
+    },
+    {
+      "rotulo": "Fórmulas de Recorrência",
+      "texto": "É deduzida uma fórmula de recorrência para calcular a integral de cos^n(x), permitindo resolver integrais de potências elevadas de funções trigonométricas."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a fórmula fundamental da integração por partes na forma diferencial?",
+      "opcoes": [
+        "∫ u dv = (u/v) - ∫ v du",
+        "∫ u dv = uv + ∫ v du",
+        "∫ u dv = u'v - ∫ v'du",
+        "∫ u dv = uv - ∫ v du"
+      ],
+      "correta": 4,
+      "explicacao": "A fórmula da integração por partes decorre diretamente da regra do produto para derivadas, expressando-se como ∫ u dv = uv - ∫ v du."
+    },
+    {
+      "pergunta": "Como deve ser feita a escolha das variáveis u e dv ao integrar ∫ ln(x) dx por partes?",
+      "opcoes": [
+        "u = dx e dv = ln(x)",
+        "u = 1 e dv = ln(x) dx",
+        "u = ln(x) e dv = dx",
+        "u = x e dv = (1/x) dx"
+      ],
+      "correta": 3,
+      "explicacao": "Atribui-se u = ln(x) para derivar (du = 1/x dx) e dv = dx para integrar (v = x), permitindo resolver a integral facilmente."
+    },
+    {
+      "pergunta": "O que caracteriza a resolução de uma integral cíclica como ∫ e^x cos(x) dx?",
+      "opcoes": [
+        "Ela exige uma substituição trigonométrica para eliminar a função exponencial.",
+        "As escolhas de u e dv devem ser invertidas na segunda integração por partes para cancelar a integral.",
+        "A integral sempre resulta em zero devido à simetria das funções envolvidas.",
+        "A integral original reaparece após duas integrações por partes e é resolvida isolando-a algebricamente."
+      ],
+      "correta": 4,
+      "explicacao": "Ao aplicar a integração por partes duas vezes mantendo a coerência na escolha de u e dv, a integral inicial reaparece no lado direito e pode ser somada ao lado esquerdo para isolar o resultado."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-05",
+  "iaModelo": "gemini-3.6-flash"
 }

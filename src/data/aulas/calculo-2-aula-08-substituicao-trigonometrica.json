@@ -3,15 +3,90 @@
   "disciplina": "matematica",
   "tema": "",
   "youtube": "9aPOkALTQcs",
-  "professor": "",
+  "professor": "Reginaldo Demarque",
   "data": "",
   "views": null,
   "duracao": 1650,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre a técnica de integração por substituição trigonométrica com resolução detalhada de exemplos práticos.",
+  "resumo": [
+    {
+      "rotulo": "Aplicações da substituição",
+      "texto": "A substituição trigonométrica é utilizada para calcular integrais contendo radicais das formas raiz de a^2 - x^2, raiz de a^2 + x^2 e raiz de x^2 - a^2."
+    },
+    {
+      "rotulo": "Substituição com tangente",
+      "texto": "Para radicais da forma raiz de a^2 + x^2, emprega-se a substituição x/a = tg(theta), fundamentada na identidade sec^2(theta) = 1 + tg^2(theta)."
+    },
+    {
+      "rotulo": "Invertibilidade e domínio",
+      "texto": "Restringe-se o ângulo theta a um intervalo onde a função trigonométrica é bijetora, garantindo que seja possível retornar à variável x no final."
+    },
+    {
+      "rotulo": "Substituição com seno",
+      "texto": "Para radicais do tipo raiz de a^2 - x^2, utiliza-se a substituição com a função seno, baseando-se na relação cos^2(theta) = 1 - sen^2(theta)."
+    },
+    {
+      "rotulo": "Substituição com secante",
+      "texto": "Para radicais no formato raiz de x^2 - a^2, faz-se a substituição usando a secante, aproveitando a identidade tg^2(theta) = sec^2(theta) - 1."
+    },
+    {
+      "rotulo": "Triângulo de referência",
+      "texto": "O triângulo retângulo de referência é uma ferramenta gráfica que facilita a conversão das funções trigonométricas da solução de volta para a variável x."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Quais formatos de radicais no integrando justificam o emprego da substituição trigonométrica?",
+      "opcoes": [
+        "Raiz de a^2 - x^2, raiz de a^2 + x^2 e raiz de x^2 - a^2",
+        "Raiz de a + x, raiz de a - x e raiz de x - a",
+        "Raiz de a*x, raiz de a/x e raiz de x/a",
+        "Raiz de a^3 - x^3, raiz de a^3 + x^3 e raiz de x^3 - a^3"
+      ],
+      "correta": 1,
+      "explicacao": "A técnica de substituição trigonométrica é indicada para calcular integrais que envolvem expressões com radicais das formas raiz de a^2 - x^2, raiz de a^2 + x^2 e raiz de x^2 - a^2."
+    },
+    {
+      "pergunta": "Qual substituição trigonométrica deve ser usada para simplificar integrais com o radical raiz de a^2 + x^2?",
+      "opcoes": [
+        "x = a * sec(theta)",
+        "x = a * sen(theta)",
+        "x = a * cos(theta)",
+        "x = a * tg(theta)"
+      ],
+      "correta": 4,
+      "explicacao": "Utiliza-se x = a * tg(theta) porque a identidade 1 + tg^2(theta) = sec^2(theta) permite eliminar o radical ao transformar a expressão interna em um quadrado perfeito."
+    },
+    {
+      "pergunta": "Por que é fundamental limitar o intervalo do ângulo theta durante a substituição trigonométrica?",
+      "opcoes": [
+        "Para evitar a ocorrência de números complexos durante o cálculo.",
+        "Para anular a constante de integração no resultado final.",
+        "Para garantir que a função trigonométrica seja bijetora e invertível no intervalo escolhido.",
+        "Para converter a integral indefinida diretamente em uma integral definida."
+      ],
+      "correta": 3,
+      "explicacao": "A restrição do intervalo assegura que a função trigonométrica utilizada tenha inversa, permitindo retornar da variável auxiliar theta para a variável original x."
+    },
+    {
+      "pergunta": "De que maneira o triângulo retângulo de referência auxilia na resolução da integral?",
+      "opcoes": [
+        "Determinando os limites de integração para integrais indefinidas.",
+        "Substituindo o cálculo do diferencial dx.",
+        "Eliminando termos constantes que surgem na integração.",
+        "Facilitando a conversão do resultado expresso em theta de volta para a variável original x."
+      ],
+      "correta": 4,
+      "explicacao": "Montando um triângulo retângulo com base na relação trigonométrica usada na substituição, é possível determinar visualmente todas as demais funções trigonométricas em termos de x."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-05",
+  "iaModelo": "gemini-3.6-flash"
 }

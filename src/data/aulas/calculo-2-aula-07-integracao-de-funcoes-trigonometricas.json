@@ -3,15 +3,90 @@
   "disciplina": "matematica",
   "tema": "",
   "youtube": "VdnbFDNL4PM",
-  "professor": "",
+  "professor": "Reginaldo Demarque",
   "data": "",
   "views": null,
   "duracao": 1593,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Nesta aula, são apresentadas técnicas e métodos para resolver integrais que envolvem potências e produtos de funções trigonométricas.",
+  "resumo": [
+    {
+      "rotulo": "Potências de senos e cossenos com expoente ímpar",
+      "texto": "Quando pelo menos um dos expoentes de seno ou cosseno é ímpar, separa-se um fator linear para a substituição u e expressa-se o restante em função da outra variável usando a identidade fundamental."
+    },
+    {
+      "rotulo": "Potências pares de seno e cosseno",
+      "texto": "Caso ambos os expoentes sejam inteiros pares não negativos, utilizam-se as identidades de arco metade para reduzir as potências das funções trigonométricas."
+    },
+    {
+      "rotulo": "Potências de tangente e secante",
+      "texto": "Para integrais envolvendo produtos de tangentes e secantes, analisa-se a paridade dos expoentes para escolher a substituição adequada e utilizar a relação sec²(x) - tg²(x) = 1."
+    },
+    {
+      "rotulo": "Integração por partes da secante cúbica",
+      "texto": "A integral de sec³(x) é resolvida dividindo o integrando em sec(x)sec²(x) e aplicando integração por partes, o que faz a integral original reaparecer no lado direito para ser isolada."
+    },
+    {
+      "rotulo": "Fórmula de recorrência para tangente",
+      "texto": "Deduce-se uma fórmula de recorrência para a integral de tg^m(x), permitindo resolver integrais de potências mais altas de tangente, como tg⁵(x), passo a passo."
+    },
+    {
+      "rotulo": "Produtos com argumentos distintos",
+      "texto": "Para integrais de produtos como sen(mx)cos(nx), utilizam-se as fórmulas de produto em soma para transformar a expressão em integrais simples de seno e cosseno."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Como deve ser resolvida uma integral do tipo ∫ sen³(x) cos²(x) dx, na qual um dos expoentes é ímpar?",
+      "opcoes": [
+        "Separando um fator sen(x), convertendo sen²(x) em 1 - cos²(x) e fazendo a substituição u = cos(x).",
+        "Utilizando exclusivamente as fórmulas de arco metade para sen³(x) e cos²(x).",
+        "Substituindo u = tg(x) e alterando os limites de integração.",
+        "Aplicando diretamente a integração por partes sem reescrever o integrando."
+      ],
+      "correta": 1,
+      "explicacao": "Ao destacar um fator sen(x), o termo restante sen²(x) pode ser reescrito como (1 - cos²(x)), permitindo que a substituição u = cos(x) transforme o integrando em um polinômio simples."
+    },
+    {
+      "pergunta": "Qual técnica é recomendada quando ambos os expoentes de seno e cosseno em uma integral são pares e não negativos?",
+      "opcoes": [
+        "Uso das identidades de arco metade, tais como sen²(x) = (1 - cos(2x))/2 e cos²(x) = (1 + cos(2x))/2.",
+        "Divisão do integrando por sec²(x).",
+        "Substituição simples u = sen(x) sem alterar os expoentes.",
+        "Aplicação direta da fórmula de recorrência da secante."
+      ],
+      "correta": 1,
+      "explicacao": "Quando ambos os expoentes são pares, a estratégia é usar as fórmulas do arco metade para reduzir o grau dos termos trigonométricos."
+    },
+    {
+      "pergunta": "Na resolução de ∫ sec³(x) dx, qual recurso matemático permite obter a solução final?",
+      "opcoes": [
+        "Substituição simples u = sec(x).",
+        "Mudança de variáveis para coordenadas polares.",
+        "Integração por partes, fazendo u = sec(x) e dv = sec²(x) dx, seguida do isolamento da integral que reaparece na equação.",
+        "Frações parciais após substituir u = tg(x)."
+      ],
+      "correta": 3,
+      "explicacao": "Reescreve-se sec³(x) como sec(x)sec²(x) e aplica-se integração por partes; a integral ∫ sec³(x) dx reaparece no membro direito e é isolada na equação."
+    },
+    {
+      "pergunta": "Para integrar expressões como ∫ sen(4x) cos(5x) dx, qual das identidades a seguir é utilizada?",
+      "opcoes": [
+        "Substituição trigonométrica de triângulos retângulos.",
+        "Fórmula de produto em soma: sen(a)cos(b) = 1/2 [sen(a - b) + sen(a + b)].",
+        "Relação fundamental da trigonometria sen²(x) + cos²(x) = 1.",
+        "Fórmula do arco duplo cos(2x) = cos²(x) - sen²(x)."
+      ],
+      "correta": 2,
+      "explicacao": "A fórmula de produto em soma transforma a multiplicação de seno e cosseno com argumentos diferentes na soma/subtração de dois senos simples, facilitando a integração."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-05",
+  "iaModelo": "gemini-3.6-flash"
 }

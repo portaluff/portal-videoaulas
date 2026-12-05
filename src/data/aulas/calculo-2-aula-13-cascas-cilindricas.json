@@ -3,15 +3,79 @@
   "disciplina": "matematica",
   "tema": "",
   "youtube": "GqIUuUbyLQs",
-  "professor": "",
+  "professor": "Reginaldo Demarque da Rocha",
   "data": "",
   "views": null,
   "duracao": 1892,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Apresentação e dedução do método das cascas cilíndricas para calcular o volume de sólidos de revolução através de integrais, com resolução de exemplos.",
+  "resumo": [
+    {
+      "rotulo": "Conceito de cascas cilíndricas",
+      "texto": "O método das cascas cilíndricas oferece uma alternativa ao método dos discos para calcular o volume de sólidos gerados pela rotação de uma região plana em torno de um eixo."
+    },
+    {
+      "rotulo": "Dedução via somas de Riemann",
+      "texto": "Considera-se uma partição do intervalo [a, b] e constroem-se retângulos que, ao girarem em torno do eixo de rotação, formam cascas cilíndricas cujos volumes somados aproximam o volume total."
+    },
+    {
+      "rotulo": "Fórmula da integral",
+      "texto": "No limite em que a norma da partição tende a zero, a soma de Riemann resulta na integral de 2*pi*x*f(x) dx de a até b para o cálculo do volume."
+    },
+    {
+      "rotulo": "Aplicação com limite no eixo Y",
+      "texto": "No primeiro exemplo, a rotação da região sob a curva y = 2x^2 - x^3 no intervalo [0, 2] em torno do eixo Y resulta na integral de 2*pi*x*(2x^2 - x^3) dx, cujo valor é 16*pi/5."
+    },
+    {
+      "rotulo": "Região entre duas curvas",
+      "texto": "Para a região limitada por y = x e y = x^2 rotacionada em torno do eixo Y, a altura da casca cilíndrica é a diferença entre as funções (x - x^2), resultando em um volume de pi/6."
+    },
+    {
+      "rotulo": "Eixo de rotação deslocado",
+      "texto": "Quando a rotação ocorre em torno de uma reta paralela como x = 2, o raio da casca cilíndrica é adaptado para a distância entre o ponto x e a reta, valendo (2 - x)."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a fórmula geral para o volume de um sólido de revolução usando cascas cilíndricas ao girar em torno do eixo Y a região sob f(x) em [a, b]?",
+      "opcoes": [
+        "V = integral de a até b de pi * x * f(x) dx",
+        "V = integral de a até b de 2 * pi * (f(x))^2 dx",
+        "V = integral de a até b de pi * (f(x))^2 dx",
+        "V = integral de a até b de 2 * pi * x * f(x) dx"
+      ],
+      "correta": 4,
+      "explicacao": "A fórmula do método das cascas cilíndricas em torno do eixo Y é V = integral de a até b de 2 * pi * x * f(x) dx, onde 2*pi*x representa o perímetro da casca e f(x) a sua altura."
+    },
+    {
+      "pergunta": "Ao rotacionar a região entre as curvas y = x e y = x^2 em torno do eixo Y, qual é a expressão da altura h(x) da casca cilíndrica no intervalo [0, 1]?",
+      "opcoes": [
+        "h(x) = x + x^2",
+        "h(x) = x - x^2",
+        "h(x) = 2x",
+        "h(x) = x^2 - x"
+      ],
+      "correta": 2,
+      "explicacao": "No intervalo [0, 1], a reta y = x está acima da parábola y = x^2, portanto a altura da casca cilíndrica é dada pela diferença h(x) = x - x^2."
+    },
+    {
+      "pergunta": "Como se altera o raio r(x) da casca cilíndrica se a região no intervalo [0, 1] for rotacionada em torno da reta vertical x = 2 em vez do eixo Y?",
+      "opcoes": [
+        "r(x) = x - 2",
+        "r(x) = 2x",
+        "r(x) = x",
+        "r(x) = 2 - x"
+      ],
+      "correta": 4,
+      "explicacao": "O raio r(x) é a distância de cada ponto x ao eixo de rotação x = 2. Como x varia entre 0 e 1, a distância é r(x) = 2 - x."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-05",
+  "iaModelo": "gemini-3.6-flash"
 }

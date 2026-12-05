@@ -3,15 +3,90 @@
   "disciplina": "matematica",
   "tema": "",
   "youtube": "C3wNBh7DDMs",
-  "professor": "",
+  "professor": "Reginaldo Demarque da Rocha",
   "data": "",
   "views": null,
   "duracao": 2317,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula apresenta os testes de comparação direta e de comparação no limite para analisar a convergência ou divergência de integrais impróprias.",
+  "resumo": [
+    {
+      "rotulo": "Teste de Comparação",
+      "texto": "Apresenta o Teorema de Comparação para funções contínuas e não negativas, no qual a convergência da função maior garante a convergência da menor e a divergência da menor implica na divergência da maior."
+    },
+    {
+      "rotulo": "Ideia da Demonstração",
+      "texto": "Explica informalmente a justificativa do teste de comparação aplicando desigualdades de integrais definidas e limites com ponto intermediário c tendendo ao limite do intervalo."
+    },
+    {
+      "rotulo": "Exemplos de Comparação",
+      "texto": "Aplica o teste de comparação direta para verificar a convergência da integral de e^(-x^2) no intervalo [1, +inf) e de uma função racional com raiz no denominador no intervalo [0, 1]."
+    },
+    {
+      "rotulo": "Comparação no Limite",
+      "texto": "Enuncia o Teste de Comparação no Limite, avaliando o limite de f(x)/g(x) quando x tende ao infinito para determinar se duas integrais impróprias possuem o mesmo comportamento."
+    },
+    {
+      "rotulo": "Casos Especiais no Limite",
+      "texto": "Aborda o caso em que o limite do quociente é igual a zero, onde a convergência da integral de g(x) implica a convergência da integral de f(x), e analisa quando o limite resulta em infinito."
+    },
+    {
+      "rotulo": "Convergência Absoluta",
+      "texto": "Apresenta a proposição de que, se a integral do módulo de f(x) converge, então a integral da própria função f(x) também converge, permitindo analisar funções que assumem valores negativos."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "No Teste de Comparação Direta para funções f(x) >= g(x) >= 0 no intervalo [a, +inf), qual conclusão é verdadeira?",
+      "opcoes": [
+        "Se a integral de g(x) converge, então a integral de f(x) diverge.",
+        "Se a integral de g(x) diverge, então a integral de f(x) converge.",
+        "Se a integral de f(x) diverge, então a integral de g(x) converge.",
+        "Se a integral de f(x) converge, então a integral de g(x) também converge."
+      ],
+      "correta": 4,
+      "explicacao": "Pelo Teste de Comparação, por f ser a função maior que g, a convergência da integral da função maior (f) limita a menor (g) e garante que ela também convirja."
+    },
+    {
+      "pergunta": "Se o limite do quociente f(x)/g(x) quando x tende ao +infinito resulta em um número L tal que 0 < L < +infinito, o que se pode concluir sobre as integrais impróprias de f(x) e g(x)?",
+      "opcoes": [
+        "Ambas as integrais possuem o mesmo comportamento: ou ambas convergem ou ambas divergem.",
+        "Ambas as integrais obrigatoriamente convergem para o valor L.",
+        "Nenhuma conclusão pode ser tirada sem calcular o valor exato das primitivas.",
+        "A integral de f(x) sempre converge e a de g(x) sempre diverge."
+      ],
+      "correta": 1,
+      "explicacao": "Quando o limite L é finito e estritamente positivo, as funções f(x) e g(x) têm comportamento assintótico similar, fazendo com que suas integrais sejam ambas convergentes ou ambas divergentes."
+    },
+    {
+      "pergunta": "Como foi avaliada a convergência da integral imprópria de sen(x)/x^3 de 1 até +infinito?",
+      "opcoes": [
+        "Utilizando o módulo |sen(x)/x^3| <= 1/x^3 e comparando com a p-integral convergente integral de 1/x^3.",
+        "Calculando a primitiva de sen(x)/x^3 por partes.",
+        "Aplicando a regra de L'Hôpital diretamente na integral.",
+        "Mostrando que a integral do módulo diverge, o que implica divergência da integral original."
+      ],
+      "correta": 1,
+      "explicacao": "Como sen(x) assume valores negativos, tomou-se o módulo da função, limitado por 1/x^3. Como a p-integral de 1/x^3 converge (p = 3 > 1), a integral em módulo e a integral original também convergem."
+    },
+    {
+      "pergunta": "Se o limite de f(x)/g(x) quando x tende ao +infinito é igual a 0 e a integral imprópria de g(x) converge, o que ocorre com a integral imprópria de f(x)?",
+      "opcoes": [
+        "A integral de f(x) oscila e não possui limite.",
+        "A integral de f(x) diverge para +infinito.",
+        "O teste é inconclusivo.",
+        "A integral de f(x) também converge."
+      ],
+      "correta": 4,
+      "explicacao": "Pelo item (ii) do Teste de Comparação no Limite, se L = 0 e a integral do denominador g(x) converge, f(x) cresce mais devagar que g(x) no infinito, garantindo a convergência da integral de f(x)."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-05",
+  "iaModelo": "gemini-3.6-flash"
 }

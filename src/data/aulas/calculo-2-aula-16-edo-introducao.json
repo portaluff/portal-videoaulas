@@ -3,15 +3,86 @@
   "disciplina": "matematica",
   "tema": "",
   "youtube": "-1vfX_vZZuk",
-  "professor": "",
+  "professor": "Reginaldo Demarque da Rocha",
   "data": "",
   "views": null,
   "duracao": 1279,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Uma aula introdutória sobre Equações Diferenciais Ordinárias (EDOs), abordando suas motivações físicas, classificações quanto a tipo, ordem e linearidade, e o conceito de solução.",
+  "resumo": [
+    {
+      "rotulo": "Conceito de Equação Diferencial",
+      "texto": "Diferente de uma equação algébrica, cujas incógnitas são números, uma equação diferencial possui como incógnita uma função e envolve derivadas dessa função."
+    },
+    {
+      "rotulo": "Exemplos Físicos de EDOs",
+      "texto": "Fenômenos físicos como o movimento de um pêndulo simples e de um sistema massa-mola são modelados matematicamente por equações diferenciais."
+    },
+    {
+      "rotulo": "Classificação quanto ao Tipo",
+      "texto": "Uma equação diferencial é dita ordinária (EDO) quando envolve funções de apenas uma variável, e parcial (EDP) quando envolve funções de múltiplas variáveis e suas derivadas parciais."
+    },
+    {
+      "rotulo": "Ordem e Linearidade",
+      "texto": "A ordem da EDO é determinada pela ordem da maior derivada presente na equação. Ela é linear se for dada por uma soma de produtos entre coeficientes dependentes apenas da variável independente e as derivadas da função incógnita."
+    },
+    {
+      "rotulo": "Solução de uma EDO",
+      "texto": "Uma solução de uma EDO de ordem n em um intervalo I é uma função cujas derivadas até ordem n estão definidas no intervalo e satisfazem a equação."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a principal diferença entre uma equação algébrica e uma equação diferencial?",
+      "opcoes": [
+        "A equação algébrica não possui ordem, enquanto a equação diferencial depende exclusivamente de constantes físicas.",
+        "A equação algébrica é resolvida em intervalos de tempo, enquanto a equação diferencial é sempre linear.",
+        "A equação algébrica possui incógnitas numéricas, enquanto a equação diferencial tem funções como incógnitas e envolve suas derivadas.",
+        "A equação algébrica só possui soluções reais, enquanto a equação diferencial só possui soluções complexas."
+      ],
+      "correta": 3,
+      "explicacao": "Na equação algébrica as incógnitas são números, enquanto na equação diferencial as incógnitas são funções e a equação envolve derivadas dessas funções."
+    },
+    {
+      "pergunta": "Como é classificada uma equação diferencial que envolve apenas funções de uma única variável independente?",
+      "opcoes": [
+        "Equação Algébrica de Segunda Ordem",
+        "Equação Diferencial Parcial (EDP)",
+        "Equação Diferencial Ordinária (EDO)",
+        "Equação Diferencial Não Linear"
+      ],
+      "correta": 3,
+      "explicacao": "Quando a equação diferencial envolve somente funções de uma única variável, ela é classificada como Equação Diferencial Ordinária (EDO)."
+    },
+    {
+      "pergunta": "O que determina a ordem de uma equação diferencial?",
+      "opcoes": [
+        "O número total de termos presentes na equação.",
+        "A ordem da maior derivada presente na equação.",
+        "O valor do maior exponente atribuído à variável independente.",
+        "A quantidade de variáveis independentes da função."
+      ],
+      "correta": 2,
+      "explicacao": "A ordem de uma equação diferencial é dada pela maior ordem de derivada que aparece na equação."
+    },
+    {
+      "pergunta": "Por que a equação y * y' + sin(t) = 0 é classificada como não linear?",
+      "opcoes": [
+        "Porque apresenta um produto entre a função incógnita y e sua derivada y'.",
+        "Porque envolve a função trigonométrica seno.",
+        "Porque a ordem da derivada é igual a dois.",
+        "Porque a variável independente t não é constante."
+      ],
+      "correta": 1,
+      "explicacao": "Uma EDO é linear apenas se for uma combinação linear das derivadas de y multiplicadas por funções de t. O produto y * y' viola essa estrutura linear."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-05",
+  "iaModelo": "gemini-3.6-flash"
 }

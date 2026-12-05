@@ -3,15 +3,75 @@
   "disciplina": "matematica",
   "tema": "",
   "youtube": "7gFEipBu4Y4",
-  "professor": "",
+  "professor": "Reginaldo Demarque da Rocha",
   "data": "",
   "views": null,
   "duracao": 1204,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula aborda a definição de equações diferenciais ordinárias de primeira ordem, problemas de valor inicial (PVI), soluções gerais e o método do fator integrante para EDOs lineares.",
+  "resumo": [
+    {
+      "rotulo": "EDO de 1ª Ordem",
+      "texto": "Define-se uma equação diferencial ordinária de primeira ordem como uma equação na qual a derivada de maior ordem presente é a primeira derivada."
+    },
+    {
+      "rotulo": "PVI e Solução Geral",
+      "texto": "Um problema de valor inicial combina uma EDO com uma condição inicial, enquanto a solução geral representa uma família de soluções dependentes de uma constante arbitrária."
+    },
+    {
+      "rotulo": "Exemplo por Integração Direta",
+      "texto": "Demonstra-se a resolução de uma EDO simples integrando diretamente ambos os lados e determinando a constante específica com base na condição inicial do PVI."
+    },
+    {
+      "rotulo": "EDOs Lineares de 1ª Ordem",
+      "texto": "Apresenta-se a forma padrão de uma EDO linear de primeira ordem e destaca-se que, caso o termo p(t) seja nulo, a equação pode ser resolvida por integração direta."
+    },
+    {
+      "rotulo": "Método do Fator Integrante",
+      "texto": "Para o caso em que p(t) não é nulo, multiplica-se a EDO por uma função mu(t), chamada de fator integrante, que transforma o membro esquerdo da equação na derivada de um produto."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "O que caracteriza a solução geral de uma EDO de primeira ordem?",
+      "opcoes": [
+        "É uma família de soluções que depende de uma constante arbitrária.",
+        "É uma solução que só existe se p(t) for identicamente nulo.",
+        "É um ponto específico do gráfico da função derivada.",
+        "É uma função única sem nenhuma constante arbitrária."
+      ],
+      "correta": 1,
+      "explicacao": "A solução geral de uma EDO de 1ª ordem é definida como uma família de soluções que dependem de uma constante arbitrária, da qual toda solução particular pode ser obtida por uma escolha apropriada dessa constante."
+    },
+    {
+      "pergunta": "Como pode ser resolvida uma EDO linear de primeira ordem na forma y' + p(t)y = q(t) quando p(t) = 0?",
+      "opcoes": [
+        "Somente através da regra da cadeia para derivadas.",
+        "Por integração direta de q(t) em relação a t.",
+        "A EDO não possui solução nesse caso.",
+        "Apenas com o uso de um fator integrante exponencial."
+      ],
+      "correta": 2,
+      "explicacao": "Quando p(t) = 0, a EDO reduz-se a y' = q(t), cuja solução é obtida diretamente integrando q(t) em relação a t e adicionando uma constante."
+    },
+    {
+      "pergunta": "Qual é a fórmula do fator integrante mu(t) utilizado para resolver EDOs lineares de 1ª ordem?",
+      "opcoes": [
+        "mu(t) = integral de p(t) dt",
+        "mu(t) = p(t) * q(t)",
+        "mu(t) = exp(integral de p(t) dt)",
+        "mu(t) = exp(integral de q(t) dt)"
+      ],
+      "correta": 3,
+      "explicacao": "O fator integrante mu(t) é obtido pela exponencial da integral da função p(t) em relação a t, ou seja, mu(t) = e^(integral p(t) dt)."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-05",
+  "iaModelo": "gemini-3.6-flash"
 }

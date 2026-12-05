@@ -3,18 +3,84 @@
   "disciplina": "cardiologia",
   "tema": "",
   "youtube": "JrnZfjqub-E",
-  "professor": "",
+  "professor": "Antônio Alves de Couto",
   "data": "",
   "views": null,
   "duracao": 253,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Uma aula explicativa sobre o mecanismo fisiopatológico, ausculta e significado clínico do sopro de Austin Flint no contexto da insuficiência aórtica.",
+  "resumo": [
+    {
+      "rotulo": "Mecanismo Fisiopatológico",
+      "texto": "Na insuficiência aórtica, o sangue regurgita da aorta para o ventrículo esquerdo durante a diástole, atingindo o folheto anterior da válvula mitral."
+    },
+    {
+      "rotulo": "Estenose Mitral Relativa",
+      "texto": "O impacto da corrente de refluxo aórtico sobre a folheto anterior da mitral dificulta sua abertura total, gerando uma estenose mitral relativa."
+    },
+    {
+      "rotulo": "Características Auscultatórias",
+      "texto": "Trata-se de um rufiar diastólico de baixa frequência audível no foco mitral, que ocorre após a abertura da válvula mitral e não começa com a segunda bulha."
+    },
+    {
+      "rotulo": "Significado Clínico",
+      "texto": "O sopro de Austin Flint é um importante critério de gravidade da insuficiência aórtica, estando presente em casos severos e ausente em insuficiências leves."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual a alteração valvar primária que origina o sopro de Austin Flint?",
+      "opcoes": [
+        "Insuficiência aórtica",
+        "Insuficiência tricúspide",
+        "Estenose mitral anatômica",
+        "Estenose pulmonar"
+      ],
+      "correta": 1,
+      "explicacao": "O sopro de Austin Flint ocorre em pacientes com insuficiência aórtica devido ao refluxo de sangue para o ventrículo esquerdo."
+    },
+    {
+      "pergunta": "Como a regurgitação aórtica leva à formação do sopro de Austin Flint?",
+      "opcoes": [
+        "A pressão ventricular aumentada fecha prematuramente a válvula aórtica durante a sístole.",
+        "O sangue regurgitado dilata o átrio esquerdo, provocando estenose aórtica grave.",
+        "O refluxo de sangue destrói anatomicamente o folheto posterior da válvula mitral.",
+        "O sangue refluxado atinge a folheto anterior da mitral, impedindo sua abertura completa e causando estenose mitral relativa."
+      ],
+      "correta": 4,
+      "explicacao": "O jato de refluxo aórtico incide sobre a folheto anterior da válvula mitral, opondo-se à sua abertura e criando uma limitação funcional (estenose mitral relativa)."
+    },
+    {
+      "pergunta": "Onde e em que fase do ciclo cardíaco é auscultado o sopro de Austin Flint?",
+      "opcoes": [
+        "No foco aórtico durante a sístole",
+        "No foco tricúspide durante a sístole",
+        "No foco pulmonar durante a diástole",
+        "No foco mitral durante a diástole"
+      ],
+      "correta": 4,
+      "explicacao": "O sopro de Austin Flint é caracterizado por um rufiar diastólico auscultado no foco mitral."
+    },
+    {
+      "pergunta": "Qual é a relevância clínica do sopro de Austin Flint na insuficiência aórtica?",
+      "opcoes": [
+        "Confirma que a patologia principal é a estenose mitral reumática.",
+        "Indica que a lesão aórtica é sempre leve e benigna.",
+        "Sinaliza o momento de interrupção imediata da propulsação ventricular.",
+        "Representa um importante critério de gravidade da insuficiência aórtica."
+      ],
+      "correta": 4,
+      "explicacao": "Apenas insuficiências aórticas graves geram refluxo suficiente para impedir a abertura do folheto mitral e produzir o sopro de Austin Flint."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
   "idioma": "en",
   "tituloOriginal": "Austin Flint's Murmur",
-  "tituloAutomatico": "Sopro de Austin Flint"
+  "tituloAutomatico": "Sopro de Austin Flint",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-05",
+  "iaModelo": "gemini-3.6-flash"
 }
