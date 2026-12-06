@@ -3,15 +3,86 @@
   "disciplina": "matematica",
   "tema": "",
   "youtube": "PTCUjrEBc4g",
-  "professor": "",
+  "professor": "Reginaldo Demarque",
   "data": "",
   "views": null,
   "duracao": 3077,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre a definição de integral indefinida e a aplicação da regra da substituição para o cálculo de integrais definidas e indefinidas.",
+  "resumo": [
+    {
+      "rotulo": "Integral Indefinida",
+      "texto": "Define-se a integral indefinida de uma função f como o conjunto ou família de todas as suas primitivas, denotada adicionando-se uma constante arbitrária ao resultado da primitiva."
+    },
+    {
+      "rotulo": "Regra da Substituição Indefinida",
+      "texto": "Apresenta-se o teorema baseado na regra da cadeia da diferenciação, permitindo transformar uma integral complexa na variável x em uma integral mais simples na variável u."
+    },
+    {
+      "rotulo": "Substituição em Integrais Definidas",
+      "texto": "Aplica-se a mudança de variável a integrais definidas, mostrando que os limites de integração devem ser atualizados para os valores da nova variável u nos extremos do intervalo."
+    },
+    {
+      "rotulo": "Simetria de Pares e Ímpares",
+      "texto": "Aborda-se a propriedade de integração em intervalos simétricos, onde a integral de uma função par de -a a a é o dobro da integral de 0 a a, e a integral de uma função ímpar é zero."
+    },
+    {
+      "rotulo": "Técnicas e Exemplos Importantes",
+      "texto": "Demonstra-se a resolução de integrais que exigem completar o quadrado, divisão de polinômios e o artifício para integrar a função secante."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "O que representa formalmente a integral indefinida de uma função f(x)?",
+      "opcoes": [
+        "O conjunto de todas as primitivas da função f(x).",
+        "A taxa de variação instantânea da função f(x).",
+        "O limite da soma de Riemann quando o número de subintervalos tende ao infinito.",
+        "A área sob o gráfico de f(x) em um intervalo determinado."
+      ],
+      "correta": 1,
+      "explicacao": "A integral indefinida de f em relação a x representa a família ou conjunto de todas as primitivas da função f."
+    },
+    {
+      "pergunta": "A regra da substituição para integração é fundamentada em qual regra da diferenciação?",
+      "opcoes": [
+        "Regra do Produto.",
+        "Regra da Potência.",
+        "Regra do Quociente.",
+        "Regra da Cadeia."
+      ],
+      "correta": 4,
+      "explicacao": "A regra da substituição é a versão em integração da regra da cadeia usada no cálculo diferencial."
+    },
+    {
+      "pergunta": "Ao aplicar a regra da substituição u = g(x) em uma integral definida no intervalo [a, b], quais são os novos limites de integração na variável u?",
+      "opcoes": [
+        "Permanecem sendo a e b.",
+        "Passam a ser g'(a) e g'(b).",
+        "Tendem a 0 e a 1.",
+        "Passam a ser g(a) e g(b)."
+      ],
+      "correta": 4,
+      "explicacao": "Pelo Corolário 7, ao trocar a variável x por u = g(x), os limites de integração passam a ser g(a) e g(b)."
+    },
+    {
+      "pergunta": "Se f é uma função ímpar e contínua no intervalo simétrico [-a, a], qual é o valor da integral de -a a a de f(x) dx?",
+      "opcoes": [
+        "1.",
+        "Zero.",
+        "2 vezes a integral de 0 a a de f(x) dx.",
+        "Depende do valor de a."
+      ],
+      "correta": 2,
+      "explicacao": "Devido à simetria do gráfico em relação à origem, as áreas acima e abaixo do eixo x se cancelam, resultando em zero."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-06",
+  "iaModelo": "gemini-3.6-flash"
 }
