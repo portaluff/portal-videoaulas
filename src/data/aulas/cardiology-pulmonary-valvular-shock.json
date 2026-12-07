@@ -1,20 +1,75 @@
 {
-  "titulo": "Choque valvar pulmonar",
+  "titulo": "Choque Valvar Pulmonar - Prof. Antônio Alves de Couto",
   "disciplina": "cardiologia",
   "tema": "",
   "youtube": "k9IY-V_2qZM",
-  "professor": "",
+  "professor": "Antônio Alves de Couto",
   "data": "",
   "views": null,
   "duracao": 156,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre a definição de choque valvar, a palpação da primeira e segunda bulhas cardíacas e suas principais correlações clínicas.",
+  "resumo": [
+    {
+      "rotulo": "Conceito de choque valvar",
+      "texto": "O choque valvar consiste na percepção tátil ou palpação de uma bulha cardíaca hipercinética na parede torácica."
+    },
+    {
+      "rotulo": "Choque valvar na base",
+      "texto": "A palpação da segunda bulha na base do coração é um achado característico da hipertensão arterial pulmonar."
+    },
+    {
+      "rotulo": "Sinal de Bardi",
+      "texto": "A palpação da primeira bulha na ponta do coração é denominada Sinal de Bardi e está associada à estenose mitral."
+    },
+    {
+      "rotulo": "Restrição do termo",
+      "texto": "O termo choque valvar aplica-se apenas à palpação da primeira e segunda bulhas, não se aplicando à terceira ou quarta bulhas."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "O que caracteriza o choque valvar segundo a aula?",
+      "opcoes": [
+        "A percepção de estalidos de abertura na ausculta",
+        "A ausculta de um sopro diastólico intenso",
+        "A palpação de uma bulha cardíaca",
+        "A palpação de uma terceira ou quarta bulha"
+      ],
+      "correta": 3,
+      "explicacao": "O professor define o choque valvar exatamente como a palpação de uma bulha cardíaca."
+    },
+    {
+      "pergunta": "A palpação da segunda bulha na base do coração é um sinal clínico característico de qual condição?",
+      "opcoes": [
+        "Insuficiência aórtica",
+        "Estenose mitral",
+        "Pericardite constritiva",
+        "Hipertensão arterial pulmonar"
+      ],
+      "correta": 4,
+      "explicacao": "A palpação da segunda bulha na base (choque valvar pulmonar) é indicativa de hipertensão arterial pulmonar."
+    },
+    {
+      "pergunta": "Como é chamada a palpação da primeira bulha na ponta do coração?",
+      "opcoes": [
+        "Sinal de Bardi",
+        "Sinal de Quincke",
+        "Sinal de De Musset",
+        "Sinal de Rivero-Carvallo"
+      ],
+      "correta": 1,
+      "explicacao": "A palpação da primeira bulha na ponta do coração é conhecida como Sinal de Bardi, associado à estenose mitral."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
   "idioma": "en",
   "tituloOriginal": "Pulmonary Valvular Shock",
-  "tituloAutomatico": "Choque valvar pulmonar"
+  "tituloAutomatico": "Choque Valvar Pulmonar - Prof. Antônio Alves de Couto",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-07",
+  "iaModelo": "gemini-3.6-flash"
 }

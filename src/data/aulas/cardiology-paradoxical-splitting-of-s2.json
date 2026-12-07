@@ -3,18 +3,73 @@
   "disciplina": "cardiologia",
   "tema": "",
   "youtube": "Dxa-iTd6Gko",
-  "professor": "",
+  "professor": "Antônio Alves de Couto",
   "data": "",
   "views": null,
   "duracao": 368,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula explica os mecanismos fisiopatológicos e a identificação semiológica do desdobramento paradoxal da segunda bulha cardíaca (B2) no bloqueio de ramo esquerdo e na insuficiência tricúspide.",
+  "resumo": [
+    {
+      "rotulo": "Conceito de desdobramento paradoxal",
+      "texto": "Trata-se de um desdobramento da segunda bulha cardíaca que está presente durante a expiração e desaparece ou diminui durante a inspiração profunda."
+    },
+    {
+      "rotulo": "Efeito da manobra respiratória",
+      "texto": "Ao solicitar que o paciente respire fundo e prenda a respiração (manobra inspiratória), o componente pulmonar (P2) se atrasa, aproximando-se do componente aórtico (A2) e fazendo o desdobramento desaparecer."
+    },
+    {
+      "rotulo": "Mecanismo no bloqueio de ramo esquerdo",
+      "texto": "No bloqueio de ramo esquerdo, o atraso na condução para o ventrículo esquerdo retarda o fechamento aórtico (A2), fazendo com que A2 ocorra após P2."
+    },
+    {
+      "rotulo": "Mecanismo na insuficiência tricúspide",
+      "texto": "Na insuficiência tricúspide, o ventrículo direito ejeta sangue também para o átrio direito, fazendo com que a artéria pulmonar receba menos sangue e o fechamento pulmonar (P2) ocorra precocemente, antes de A2."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "O que caracteriza o desdobramento paradoxal da segunda bulha (B2)?",
+      "opcoes": [
+        "Aparece apenas durante a inspiração profunda.",
+        "Ocorre exclusivamente devido ao atraso fixo do componente pulmonar P2.",
+        "Permanece inalterado independentemente das manobras respiratórias.",
+        "Está presente no repouso/expiração e desaparece com a inspiração profunda."
+      ],
+      "correta": 4,
+      "explicacao": "O desdobramento é chamado de paradoxal porque, ao contrário do fisiológico, ele está presente na expiração e desaparece ou atenua durante a inspiração."
+    },
+    {
+      "pergunta": "Como o bloqueio de ramo esquerdo (BRE) causa o desdobramento paradoxal de B2?",
+      "opcoes": [
+        "Antecipa o fechamento da válvula aórtica em relação à pulmonar.",
+        "Atrasa a ativação do ventrículo esquerdo, fazendo o componente A2 ocorrer após o P2.",
+        "Atrasa a condução no ventrículo direito, retardando o componente P2.",
+        "Impede o fechamento completo da válvula mitral durante a sístole."
+      ],
+      "correta": 2,
+      "explicacao": "No BRE, o estímulo elétrico demora para atingir o ventrículo esquerdo, o que atrasa a sístole ventricular esquerda e faz com que o componente aórtico (A2) ocorra depois do pulmonar (P2)."
+    },
+    {
+      "pergunta": "Por que a insuficiência tricúspide provoca o desdobramento paradoxal de B2?",
+      "opcoes": [
+        "Porque o ventrículo esquerdo recebe sobrecarga de volume, atrasando A2.",
+        "Porque a artéria pulmonar recebe menos sangue e a válvula pulmonar se fecha mais cedo (antecipação de P2).",
+        "Porque a manobra inspiratória não altera o tempo de ejeção do ventrículo direito.",
+        "Porque o fluxo retrógrado para a artéria pulmonar atrasa o fechamento de P2."
+      ],
+      "correta": 2,
+      "explicacao": "Na insuficiência tricúspide, parte do sangue regurgita para o átrio direito, reduzindo o volume ejetado na artéria pulmonar. Isso faz com que a válvula pulmonar se feche mais cedo (P2 antecipado em relação a A2)."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
   "idioma": "en",
   "tituloOriginal": "Paradoxical Splitting of S2",
-  "tituloAutomatico": "Desdobramento paradoxal de B2"
+  "tituloAutomatico": "Desdobramento paradoxal de B2",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-07",
+  "iaModelo": "gemini-3.6-flash"
 }

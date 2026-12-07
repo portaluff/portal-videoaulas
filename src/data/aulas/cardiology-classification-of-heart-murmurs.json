@@ -1,20 +1,75 @@
 {
-  "titulo": "Classificação dos sopros cardíacos",
+  "titulo": "Classificação dos Sopros",
   "disciplina": "cardiologia",
   "tema": "",
   "youtube": "yzLPjkfRV6g",
-  "professor": "",
+  "professor": "Antônio Alves de Couto",
   "data": "",
   "views": null,
   "duracao": 95,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula aborda os critérios fundamentais para a classificação dos sopros cardíacos durante o exame físico.",
+  "resumo": [
+    {
+      "rotulo": "Momento no ciclo",
+      "texto": "A primeira caracterização do sopro avalia se ele ocorre na sístole, na diástole, se é sistodiastólico ou contínuo."
+    },
+    {
+      "rotulo": "Intensidade e frêmito",
+      "texto": "A gradação da intensidade varia de uma a seis cruzes, sendo a presença de frêmito o divisor entre 3 e 4 cruzes que caracteriza a organicidade."
+    },
+    {
+      "rotulo": "Origem do sopro",
+      "texto": "Determina-se se o sopro é cardiopático ou não cardiopático, diferenciando lesões estruturais de alterações funcionais por dilatação."
+    },
+    {
+      "rotulo": "Significado clínico",
+      "texto": "Sopros sistólicos podem ser inocentes ou funcionais, enquanto os sopros diastólicos geralmente são patológicos."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual achado semiológico é apontado como divisor entre 3 e 4 cruzes de intensidade e indica organicidade do sopro?",
+      "opcoes": [
+        "B3 acessória",
+        "Irradiação axilar",
+        "Frêmito",
+        "Clique sistólico"
+      ],
+      "correta": 3,
+      "explicacao": "Segundo a aula, o frêmito é a divisória de 3 para 4 cruzes e caracteriza a organicidade do sopro."
+    },
+    {
+      "pergunta": "Quais são as possibilidades de classificação do sopro em relação ao ciclo cardíaco apresentadas na aula?",
+      "opcoes": [
+        "Primário, secundário, terciário ou misto",
+        "Central, periférico, apical ou basal",
+        "Curto, médio, longo ou permanente",
+        "Sistólico, diastólico, sistodiastólico ou contínuo"
+      ],
+      "correta": 4,
+      "explicacao": "O professor lista que a primeira etapa é verificar se o sopro é sistólico, diastólico, sistodiastólico ou contínuo."
+    },
+    {
+      "pergunta": "De acordo com a aula, qual é a principal diferença de significado clínico entre sopros sistólicos e diastólicos?",
+      "opcoes": [
+        "Sopros sistólicos frequentemente são inocentes ou funcionais, enquanto sopros diastólicos geralmente são patológicos",
+        "Sopros sistólicos são sempre patológicos, enquanto os diastólicos são sempre fisiológicos",
+        "Sopros sistólicos ocorrem apenas fora do coração e diastólicos no coração",
+        "Sopros diastólicos nunca apresentam frêmito, ao contrário dos sistólicos"
+      ],
+      "correta": 1,
+      "explicacao": "O professor explica que sopros sistólicos podem ser inocentes ou funcionais, enquanto sopros diastólicos são geralmente patológicos."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
   "idioma": "en",
   "tituloOriginal": "Classification of Heart Murmurs",
-  "tituloAutomatico": "Classificação dos sopros cardíacos"
+  "tituloAutomatico": "Classificação dos Sopros",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-07",
+  "iaModelo": "gemini-3.6-flash"
 }

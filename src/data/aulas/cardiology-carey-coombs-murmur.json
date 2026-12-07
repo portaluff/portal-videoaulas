@@ -1,20 +1,75 @@
 {
-  "titulo": "Sopro de Carey Coombs",
+  "titulo": "Sopro de Carey Coombs Grant - Prof. Antônio Alves de Couto",
   "disciplina": "cardiologia",
   "tema": "",
   "youtube": "KvOTRIYTN7w",
-  "professor": "",
+  "professor": "Antônio Alves de Couto",
   "data": "",
   "views": null,
   "duracao": 159,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre as características, mecanismo patofisiológico e comportamento clínico do sopro diastólico de Carey Coombs Grant.",
+  "resumo": [
+    {
+      "rotulo": "Conceito e importância",
+      "texto": "O sopro de Carey Coombs Grant é um sopro diastólico especial com grande relevância clínica na avaliação cardiológica."
+    },
+    {
+      "rotulo": "Mecanismo patofisiológico",
+      "texto": "Na febre reumática ativa, um processo autoimune causa edema nos folhetos da valva mitral."
+    },
+    {
+      "rotulo": "Estenose mitral funcional",
+      "texto": "O inchaço provocado pelo edema diminui o orifício da valva mitral, gerando uma estenose mitral funcional responsável pelo sopro diastólico."
+    },
+    {
+      "rotulo": "Evolução com o tratamento",
+      "texto": "Com a administração de cortisona para tratar a febre reumática, o edema regride e o sopro diastólico desaparece."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "O sopro diastólico de Carey Coombs Grant é uma manifestação característica de qual patologia?",
+      "opcoes": [
+        "Estenose aórtica congênita",
+        "Febre reumática ativa",
+        "Insuficiência aórtica grave",
+        "Pericardite aguda"
+      ],
+      "correta": 2,
+      "explicacao": "Segundo a aula, o sopro de Carey Coombs Grant é um sopro diastólico característico do primeiro surto da febre reumática ativa."
+    },
+    {
+      "pergunta": "Qual é a causa do sopro de Carey Coombs Grant segundo a aula?",
+      "opcoes": [
+        "Calcificação severa dos folhetos mitrais",
+        "Dilatação aneurismática do ventrículo esquerdo",
+        "Ruptura de cordas tendíneas",
+        "Estenose mitral funcional por edema da valva mitral"
+      ],
+      "correta": 4,
+      "explicacao": "A febre reumática ativa promove edema dos folhetos da valva mitral, reduzindo o orifício valvar e causando uma estenose mitral funcional."
+    },
+    {
+      "pergunta": "O que ocorre com o sopro de Carey Coombs Grant quando o paciente é tratado com cortisona?",
+      "opcoes": [
+        "O sopro se irradia para a região carotídea",
+        "O sopro desaparece com a regressão do edema",
+        "O sopro se intensifica devido ao aumento do fluxo",
+        "O sopro se torna sistólico e permanente"
+      ],
+      "correta": 2,
+      "explicacao": "A corticoterapia combate a inflamação e retira o edema da valva mitral, fazendo com que o sopro desapareça."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
   "idioma": "en",
   "tituloOriginal": "Carey Coombs murmur",
-  "tituloAutomatico": "Sopro de Carey Coombs"
+  "tituloAutomatico": "Sopro de Carey Coombs Grant - Prof. Antônio Alves de Couto",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-07",
+  "iaModelo": "gemini-3.6-flash"
 }

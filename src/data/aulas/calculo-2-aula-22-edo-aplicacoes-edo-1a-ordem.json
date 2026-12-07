@@ -3,15 +3,75 @@
   "disciplina": "matematica",
   "tema": "",
   "youtube": "sHpSLonNEb0",
-  "professor": "",
+  "professor": "Reginaldo Demarque da Rocha",
   "data": "",
   "views": null,
   "duracao": 1978,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula apresenta três modelos clássicos de aplicação de equações diferenciais ordinárias de primeira ordem: a Lei de Resfriamento de Newton, a Lei de Torricelli e a resistência em fluidos aplicada à queda livre.",
+  "resumo": [
+    {
+      "rotulo": "Lei de Resfriamento de Newton",
+      "texto": "Estabelece que a taxa de variação da temperatura de um corpo em resfriamento é proporcional à diferença entre a temperatura atual do corpo e a temperatura do meio ambiente."
+    },
+    {
+      "rotulo": "Lei de Torricelli",
+      "texto": "Modela o escoamento de líquidos em orifícios, estabelecendo que a variação do volume em relação ao tempo é proporcional à raiz quadrada da altura da coluna de líquido."
+    },
+    {
+      "rotulo": "Modelo de Resistência em Fluidos",
+      "texto": "Demonstra que a força de resistência exercida por um fluido sobre um corpo em movimento é proporcional à sua velocidade e atua em sentido oposto ao deslocamento."
+    },
+    {
+      "rotulo": "Queda Livre sem Resistência",
+      "texto": "Analisa a primeira fase do salto de um paraquedista nos primeiros segundos antes da abertura do paraquedas, considerando que a resistência do ar pode ser desprezada."
+    },
+    {
+      "rotulo": "Queda Livre com Resistência e Velocidade Limite",
+      "texto": "Modela a segunda fase do salto após a abertura do paraquedas utilizando EDOs lineares de primeira ordem e analisa o conceito de velocidade limite à medida que o tempo tende ao infinito."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "De acordo com a Lei de Resfriamento de Newton, a taxa de variação da temperatura de um corpo é proporcional a qual grandeza?",
+      "opcoes": [
+        "Ao quadrado da temperatura do corpo.",
+        "À razão entre o tempo de resfriamento e a massa do corpo.",
+        "À temperatura do meio ambiente.",
+        "À diferença entre a temperatura do corpo e a temperatura ambiente."
+      ],
+      "correta": 4,
+      "explicacao": "A Lei de Resfriamento de Newton estabelece que dT/dt = k(T - Tm), ou seja, a taxa de variação da temperatura é proporcional à diferença entre a temperatura do corpo T e a do ambiente Tm."
+    },
+    {
+      "pergunta": "Segundo a Lei de Torricelli, a taxa com que um líquido escoa por um orifício é proporcional a qual valor?",
+      "opcoes": [
+        "Ao volume total do líquido no recipiente.",
+        "À constante de gravidade multiplicada pelo tempo.",
+        "Ao quadrado do raio da base do recipiente.",
+        "À raiz quadrada da altura do líquido acima do orifício."
+      ],
+      "correta": 4,
+      "explicacao": "A Lei de Torricelli estabelece que dV/dt = k*sqrt(h), ou seja, a taxa de variação do volume é proporcional à raiz quadrada da profundidade h."
+    },
+    {
+      "pergunta": "Como é resolvida a EDO do movimento de um corpo sob resistência em fluidos (m*v' + k*v = -m*g) após a abertura do paraquedas?",
+      "opcoes": [
+        "Através do método de transformação de Laplace para termos exponenciais.",
+        "Por separação direta de variáveis simples sem constantes adicionais.",
+        "Tratando-a como uma EDO linear de 1ª ordem e utilizando o método do fator integrante.",
+        "Por integração de equações diferenciais exatas de 2ª ordem."
+      ],
+      "correta": 3,
+      "explicacao": "A equação v' + (k/m)v = -g é uma EDO linear de primeira ordem na variável v, cuja solução é obtida calculando o fator integrante mu = exp(integral((k/m) dt))."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-07",
+  "iaModelo": "gemini-3.6-flash"
 }

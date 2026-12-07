@@ -1,20 +1,94 @@
 {
-  "titulo": "Sopro da estenose mitral orgânica",
+  "titulo": "Sopro da Estenose Mitral Orgânica",
   "disciplina": "cardiologia",
   "tema": "",
   "youtube": "-G_rIkuOCy0",
-  "professor": "",
+  "professor": "Antônio Alves de Couto",
   "data": "",
   "views": null,
   "duracao": 556,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre a fisiopatologia e os achados auscultatórios do sopro da estenose mitral orgânica, abordando seus fenômenos acústicos e a Síndrome de Lutembacher.",
+  "resumo": [
+    {
+      "rotulo": "Estenose Mitral Orgânica",
+      "texto": "A estenose mitral orgânica decorre de um dano estrutural na valva mitral cuja causa principal é a febre reumática. A área valvar normal mede de 4 a 6 cm², tornando-se sintomática em grandes esforços ao atingir 2,5 cm² e grave quando menor que 1 cm²."
+    },
+    {
+      "rotulo": "Geração do Sopro e Estalido",
+      "texto": "O estreitamento valvar eleva a pressão no átrio esquerdo enquanto a pressão no ventrículo esquerdo permanece normal ou diminuída. Na abertura valvar sob alta pressão surge o estalido de abertura, seguido pelo ruflar diastólico devido à turbulência do fluxo."
+    },
+    {
+      "rotulo": "Reforço Pré-Sistólico",
+      "texto": "No final da diástole, a contração atrial projeta sangue de forma ativa para o ventrículo, aumentando a turbulência através da valva estenosada. Esse fenômeno intensifica o sopro diastólico, caracterizando o reforço pré-sistólico."
+    },
+    {
+      "rotulo": "Efeitos da Fibrilação Atrial",
+      "texto": "Na fibrilação atrial ocorre perda da contração atrial ativa. Com isso, o paciente deixa de apresentar tanto o reforço pré-sistólico quanto a quarta bulha (B4)."
+    },
+    {
+      "rotulo": "Ausência de B4 de VE",
+      "texto": "Mesmo em ritmo sinusal com contração atrial vigorosa, a estenose mitral impede a ocorrência da 4ª bulha no ventrículo esquerdo. O estreitamento da valva reduz a passagem de sangue e impede a vibração da parede ventricular."
+    },
+    {
+      "rotulo": "Síndrome de Lutembacher",
+      "texto": "É a associação de estenose mitral com comunicação interatrial (CIA). Nessa condição, o sangue do átrio esquerdo desvia para o átrio direito, impedindo o aumento excessivo da pressão atrial esquerda."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a causa principal da estenose mitral orgânica mencionada na aula?",
+      "opcoes": [
+        "Aterosclerose coronariana",
+        "Febre reumática",
+        "Endocardite infecciosa aguda",
+        "Hipertensão arterial sistêmica"
+      ],
+      "correta": 2,
+      "explicacao": "Segundo a aula, a causa principal do dano estrutural valvar na estenose mitral orgânica é a febre reumática."
+    },
+    {
+      "pergunta": "Qual fenômeno auscultatório ocorre no final da diástole em decorrência da contração atrial na estenose mitral em ritmo sinusal?",
+      "opcoes": [
+        "Sopro sistólico de ejeção",
+        "Reforço pré-sistólico",
+        "Bulhas abafadas",
+        "Quarta bulha ventricular esquerda"
+      ],
+      "correta": 2,
+      "explicacao": "A contração atrial no final da diástole aumenta a turbulência do sangue ao passar pela valva estreitada, originando o reforço pré-sistólico."
+    },
+    {
+      "pergunta": "Por que um paciente em fibrilação atrial não apresenta o reforço pré-sistólico nem a quarta bulha (B4)?",
+      "opcoes": [
+        "Porque o fluxo sanguíneo se torna laminar",
+        "Porque a valva mitral permanece totalmente fechada",
+        "Porque na fibrilação atrial não há contração atrial ativa",
+        "Porque a pressão no ventrículo esquerdo se eleva excessivamente"
+      ],
+      "correta": 3,
+      "explicacao": "Tanto o reforço pré-sistólico quanto a B4 dependem da contração atrial ativa, a qual está ausente na fibrilação atrial."
+    },
+    {
+      "pergunta": "O que caracteriza a Síndrome de Lutembacher?",
+      "opcoes": [
+        "Insuficiência tricúspide associada a bloqueio de ramo",
+        "Associação de estenose aórtica com insuficiência mitral",
+        "Estenose pulmonar congênita com comunicação interventricular",
+        "Associação de estenose mitral com comunicação interatrial (CIA)"
+      ],
+      "correta": 4,
+      "explicacao": "A Síndrome de Lutembacher consiste na associação de estenose mitral com comunicação interatrial (CIA)."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
   "idioma": "en",
   "tituloOriginal": "Murmur of Organic Mitral Stenosis",
-  "tituloAutomatico": "Sopro da estenose mitral orgânica"
+  "tituloAutomatico": "Sopro da Estenose Mitral Orgânica",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-07",
+  "iaModelo": "gemini-3.6-flash"
 }

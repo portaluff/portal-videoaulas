@@ -1,20 +1,98 @@
 {
-  "titulo": "Sopro protodiastólico",
+  "titulo": "Sopros protodiastólicos",
   "disciplina": "cardiologia",
   "tema": "",
   "youtube": "8U5mG1oBlKg",
-  "professor": "",
+  "professor": "Antônio Alves de Couto",
   "data": "",
   "views": null,
   "duracao": 768,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula apresenta a classificação e o diagnóstico clínico dos sopros diastólicos, com ênfase nos sopros protodiastólicos causados por insuficiência aórtica e pulmonar.",
+  "resumo": [
+    {
+      "rotulo": "Conceito de sopro diastólico",
+      "texto": "O sopro diastólico ocorre na diástole e se diferencia do sistólico por não coincidir com a subida do pulso carotídeo durante a palpação."
+    },
+    {
+      "rotulo": "Sopros protodiastólicos",
+      "texto": "Iniciam-se logo após a segunda bulha cardíaca (B2) e possuem caráter decrescente, sendo o exemplo clássico a insuficiência aórtica ou pulmonar."
+    },
+    {
+      "rotulo": "Ausculta e manobras na insuficiência aórtica",
+      "texto": "O sopro da insuficiência aórtica é aspirativo e de alta frequência, aumentando de intensidade com manobras que elevam a resistência periférica, como o agachamento (squatting) ou handgrip."
+    },
+    {
+      "rotulo": "Ausculta monoaural",
+      "texto": "Para sopros de altíssima frequência na insuficiência aórtica, encostar o ouvido diretamente no tórax do paciente (audicao monoaural) pode permitir uma percepção superior à do estetoscópio."
+    },
+    {
+      "rotulo": "Diferenciação topográfica",
+      "texto": "O sopro por doença da parede aórtica (como no Marfan ou sífilis) é melhor audível à direita do esterno, enquanto o por doença da valva aórtica (como na febre reumática) é melhor auscultado no foco aórtico acessório."
+    },
+    {
+      "rotulo": "Insuficiência pulmonar e Sopro de Graham Steel",
+      "texto": "A insuficiência pulmonar gera um sopro diastólico no foco pulmonar, geralmente secundário à hipertensão arterial pulmonar, denominado sopro de Graham Steel."
+    },
+    {
+      "rotulo": "Alerta sobre medicamentos anorexígenos",
+      "texto": "Fórmulas manipuladas contendo substâncias como fenproporex podem induzir hipertensão arterial pulmonar grave e irreversível."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Como o médico identifica que um sopro cardíaco é diastólico no exame físico?",
+      "opcoes": [
+        "Palpando o ictu cordis enquanto escuta a primeira bulha cardíaca.",
+        "Observando se o sopro coincide com o pico de elevação do pulso carotídeo.",
+        "Verificando se o sopro desaparece totalmente durante a inspiração profunda.",
+        "Auscultando o sopro em um momento que não coincide com a subida do pulso carotídeo."
+      ],
+      "correta": 4,
+      "explicacao": "O sopro diastólico é caracterizado por não coincidir com a subida do pulso carotídeo ao ser auscultado."
+    },
+    {
+      "pergunta": "Qual manobra propedêutica é capaz de aumentar a intensidade do sopro da insuficiência aórtica?",
+      "opcoes": [
+        "Inspiração profunda mantida.",
+        "Manobra de Valsalva.",
+        "Agachamento (squatting) ou exercício de preensão manual (handgrip).",
+        "Decúbito dorsal simples com elevação das pernas."
+      ],
+      "correta": 3,
+      "explicacao": "O agachamento e o handgrip aumentam a resistência vascular periférica (pós-carga), o que facilita o refluxo do sangue e acentua o sopro da insuficiência aórtica."
+    },
+    {
+      "pergunta": "Como se diferencia o sopro de insuficiência aórtica provocado por doença na parede aórtica daquele provocado por doença na própria valva?",
+      "opcoes": [
+        "Não existe diferença de localização na ausculta entre essas duas origens.",
+        "O sopro de doença de parede é melhor auscultado à direita do esterno, enquanto o de doença valvar é melhor ouvido no foco aórtico acessório.",
+        "O sopro de doença de parede ocorre na sístole e o valvar na diástole.",
+        "O sopro de doença valvar é mais grave e o de parede aórtica é mais agudo."
+      ],
+      "correta": 2,
+      "explicacao": "Quando a causa é doença da parede aórtica (que dilata a aorta), o sopro é mais audível à direita do esterno; quando a causa é lesão na própria valva, ele é mais audível no foco aórtico acessório."
+    },
+    {
+      "pergunta": "O que caracteriza o sopro de Graham Steel?",
+      "opcoes": [
+        "Sopro sistólico de ejeção em foco aórtico.",
+        "Sopro diastólico de insuficiência pulmonar decorrente de hipertensão arterial pulmonar.",
+        "Sopro holossistólico de insuficiência mitral por prolapso.",
+        "Sopro pré-sistólico provocado por estenose tricuspídea."
+      ],
+      "correta": 2,
+      "explicacao": "O sopro de Graham Steel é um sopro diastólico provocado pela insuficiência da valva pulmonar secundária à hipertensão arterial pulmonar."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
   "idioma": "en",
   "tituloOriginal": "Protodiastolic Murmur",
-  "tituloAutomatico": "Sopro protodiastólico"
+  "tituloAutomatico": "Sopros protodiastólicos",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-07",
+  "iaModelo": "gemini-3.6-flash"
 }

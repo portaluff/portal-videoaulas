@@ -1,20 +1,79 @@
 {
-  "titulo": "Pulso tardus e pulso parvus",
+  "titulo": "Pulso arterial parvus tardus - Prof. Antônio Couto",
   "disciplina": "cardiologia",
   "tema": "",
   "youtube": "AeeukkKzbS0",
-  "professor": "",
+  "professor": "Antônio Alves de Couto",
   "data": "",
   "views": null,
   "duracao": 295,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre as características do pulso arterial parvus tardus na estenose aórtica e suas particularidades no paciente idoso com aterosclerose.",
+  "resumo": [
+    {
+      "rotulo": "Características do pulso",
+      "texto": "Na estenose aórtica, o pulso arterial apresenta amplitude diminuída (parvus) e tempo de duração aumentado (tardus), excedendo 320 milissegundos."
+    },
+    {
+      "rotulo": "Anacrotismo",
+      "texto": "As vibrações observadas na ascensão do pulso refletem a dificuldade de saída do sangue pelo ventrículo esquerdo, caracterizando o pulso anacrótico."
+    },
+    {
+      "rotulo": "Particularidade no idoso",
+      "texto": "Pacientes idosos com aterosclerose aórtica associada podem apresentar aumento da amplitude da onda de pulso, mascarando o padrão parvus tardus."
+    },
+    {
+      "rotulo": "Sinais comemorativos",
+      "texto": "Em casos onde o pulso arterial não é tipicamente parvus tardus devido à aterosclerose, deve-se buscar o desdobramento paradoxal da segunda bulha para confirmação diagnóstica."
+    },
+    {
+      "rotulo": "Ausculta de B2",
+      "texto": "O desdobramento paradoxal da segunda bulha é identificado na ausculta quando o desdobramento desaparece ao pedir ao paciente que inspire fundo e prenda a respiração."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "O que definem os termos 'parvus' e 'tardus' no contexto do pulso arterial da estenose aórtica?",
+      "opcoes": [
+        "Aumento da amplitude da onda e encurtamento do tempo de ejecção.",
+        "Aumento do ritmo cardíaco e diminuição da pressão sistólica.",
+        "Irregularidade no ritmo de pulsação e hipofonese das bulhas.",
+        "Diminuição da amplitude da onda de pulso e retardo na sua duração."
+      ],
+      "correta": 4,
+      "explicacao": "O termo 'parvus' refere-se à amplitude reduzida da onda de pulso, enquanto 'tardus' refere-se à sua maior duração temporal (acima de 320 ms)."
+    },
+    {
+      "pergunta": "Qual fator pode fazer com que um paciente idoso com estenose aórtica grave apresente um pulso amplo em vez de parvus?",
+      "opcoes": [
+        "Presença de aterosclerose com endurecimento das artérias.",
+        "Insuficiência cardíaca de alto débito.",
+        "Uso de medicação inotrópica positiva.",
+        "Diminuição da frequência cardíaca basal."
+      ],
+      "correta": 1,
+      "explicacao": "A infiltração de gordura e o endurecimento das artérias pela aterosclerose no paciente idoso fazem com que o sangue vibre mais e aumente a amplitude do pulso."
+    },
+    {
+      "pergunta": "Como o examinador confirma à beira do leito o achado de desdobramento paradoxal de B2?",
+      "opcoes": [
+        "Solicitando que o paciente faça uma expiração forçada rápida.",
+        "Auscultando o paciente em posição de decúbito ventral mantida.",
+        "Pedindo ao paciente para inspirar fundo e segurar o ar, momento em que o desdobramento desaparece.",
+        "Observando se o desdobramento surge apenas durante o esforço físico."
+      ],
+      "correta": 3,
+      "explicacao": "Na manobra descrita pelo professor, ao mandar o paciente inspirar fundo e prender a respiração, o desdobramento paradoxal da segunda bulha desaparece."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
   "idioma": "en",
   "tituloOriginal": "Pulsus Tardus and Pulsus Parvus",
-  "tituloAutomatico": "Pulso tardus e pulso parvus"
+  "tituloAutomatico": "Pulso arterial parvus tardus - Prof. Antônio Couto",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-07",
+  "iaModelo": "gemini-3.6-flash"
 }

@@ -3,15 +3,86 @@
   "disciplina": "matematica",
   "tema": "",
   "youtube": "n3h1781ePS8",
-  "professor": "",
+  "professor": "Reginaldo Demarque",
   "data": "",
   "views": null,
   "duracao": 1978,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula teórica sobre o Teorema de Existência e Unicidade de Soluções para Problemas de Valor Inicial (PVI) em Equações Diferenciais Ordinárias de primeira ordem.",
+  "resumo": [
+    {
+      "rotulo": "Questões fundamentais em PVI",
+      "texto": "Ao analisar um Problema de Valor Inicial (PVI), surgem duas perguntas fundamentais: se o problema sempre possui solução e se essa solução é única."
+    },
+    {
+      "rotulo": "Múltiplas soluções em PVI",
+      "texto": "A análise do PVI y' = 2√y com y(0) = 0 exemplifica que um problema pode admitir infinitas soluções, demonstrando que nem todo PVI possui solução única."
+    },
+    {
+      "rotulo": "Teorema de Existência e Unicidade",
+      "texto": "O teorema estabelece que se a função f(t,y) e sua derivada parcial em relação a y forem contínuas em um retângulo contendo a condição inicial (t0, y0), existe uma única solução em um intervalo em torno de t0."
+    },
+    {
+      "rotulo": "Intervalo de validade da solução",
+      "texto": "A solução única garantida pelo teorema é válida em um intervalo local contendo o instante t0, não sendo necessariamente definida para toda a reta real."
+    },
+    {
+      "rotulo": "Importância para métodos numéricos",
+      "texto": "Mesmo quando uma EDO não pode ser resolvida analiticamente, o teorema permite comprovar a existência e a unicidade da solução, respaldando a aplicação de métodos numéricos aproximados."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Quais são as duas questões teóricas fundamentais investigadas ao analisar um Problema de Valor Inicial (PVI)?",
+      "opcoes": [
+        "A linearidade da equação e o método de integração adequado.",
+        "A separabilidade de variáveis e a continuidade do domínio.",
+        "O grau da derivada e o número de constantes arbitrárias.",
+        "A existência de solução e a unicidade dessa solução."
+      ],
+      "correta": 4,
+      "explicacao": "Na introdução do estudo teórico dos PVIs, busca-se responder se o problema sempre possui solução e se essa solução é única."
+    },
+    {
+      "pergunta": "Quais hipóteses devem ser satisfeitas para que o Teorema de Existência e Unicidade garanta solução única para o PVI y' = f(t,y), y(t0) = y0?",
+      "opcoes": [
+        "A função f(t,y) e sua derivada parcial ∂f/∂y devem ser contínuas em um retângulo contendo (t0, y0).",
+        "A condição inicial y(t0) deve ser obrigatoriamente igual a zero.",
+        "A função f(t,y) deve ser estritamente positiva em toda a reta real.",
+        "A equação diferencial precisa ser necessariamente de variáveis separáveis."
+      ],
+      "correta": 1,
+      "explicacao": "O teorema exige a continuidade tanto da função f(t,y) quanto de sua derivada parcial ∂f/∂y em uma região retangular em torno da condição inicial."
+    },
+    {
+      "pergunta": "No PVI y' = 2√y com y(0) = 0, por que o Teorema de Existência e Unicidade não garante uma solução única?",
+      "opcoes": [
+        "Porque o PVI não admite nenhuma solução real.",
+        "Porque a equação diferencial é de segunda ordem.",
+        "Porque a função f(t,y) não é contínua no ponto (0,0).",
+        "Porque a derivada parcial ∂f/∂y = 1/√y não está definida nem é contínua em y = 0."
+      ],
+      "correta": 4,
+      "explicacao": "A derivada parcial ∂f/∂y resulta em 1/√y, que não se encontra definida na condição inicial y = 0, violando as hipóteses do teorema."
+    },
+    {
+      "pergunta": "O que o Teorema de Existência e Unicidade garante sobre o intervalo de validade da solução de um PVI?",
+      "opcoes": [
+        "Garante que a solução é válida para toda a reta dos números reais.",
+        "Garante que o intervalo de solução sempre começa na origem t = 0.",
+        "Garante que a solução existe em um intervalo aberto contendo o instante inicial t0.",
+        "Garante que a solução é válida apenas no ponto inicial t0."
+      ],
+      "correta": 3,
+      "explicacao": "O teorema assegura a existência e unicidade de solução em um intervalo local situado em torno do instante t0, não necessariamente em toda a reta real."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-07",
+  "iaModelo": "gemini-3.6-flash"
 }

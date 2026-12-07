@@ -1,20 +1,94 @@
 {
-  "titulo": "Sopro de ejeção",
+  "titulo": "Sopros sistólicos de ejeção - Prof. Antônio Alves de Couto",
   "disciplina": "cardiologia",
   "tema": "",
   "youtube": "HXkh2ymLo6Y",
-  "professor": "",
+  "professor": "Antônio Alves de Couto",
   "data": "",
   "views": null,
   "duracao": 454,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre as características fisiopatológicas, acústicas e semiológicas dos sopros sistólicos de ejeção, abordando diagnósticos diferenciais e manobras clínicas.",
+  "resumo": [
+    {
+      "rotulo": "Protótipos e timing",
+      "texto": "O sopro sistólico de ejeção tem como protótipos a estenose aórtica no lado esquerdo e a estenose pulmonar no lado direito. Ele se inicia logo após a abertura da válvula semilunar, após o período de contração isovolumétrica."
+    },
+    {
+      "rotulo": "Morfologia do sopro",
+      "texto": "Possui padrão crescendo-decrescendo (em formato de diamante ou naipe de ouro), refletindo a variação do gradiente de pressão entre o ventrículo e a grande artéria durante a sístole."
+    },
+    {
+      "rotulo": "Irradiação e diferenciação",
+      "texto": "O sopro da estenose aórtica irradia tipicamente para as artérias carótidas e fúrcula esternal, auxiliando no diagnóstico topográfico."
+    },
+    {
+      "rotulo": "Manobra de Handgrip",
+      "texto": "A manobra isométrica de handgrip aumenta a pós-carga. Isso eleva o sopro da insuficiência mitral, mas diminui ou não altera a intensidade do sopro da estenose aórtica."
+    },
+    {
+      "rotulo": "Fenômeno de Gallavardin",
+      "texto": "Ocorre em idosos com estenose aórtica quando o sopro irradia para o foco mitral com timbre musical ou piante, simulando uma insuficiência mitral secundária."
+    },
+    {
+      "rotulo": "Frêmito e organicidade",
+      "texto": "A identificação de frêmito tátil à palpação do precórdio indica a presença de dano estrutural orgânico no aparelho cardiovascular."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é o padrão auditivo e fonocardiográfico característico do sopro sistólico de ejeção?",
+      "opcoes": [
+        "Crescendo-decrescendo (em diamante)",
+        "Presistólico em ruflar",
+        "Holossistólico em faixa constante",
+        "Decrescendo proto-diastólico"
+      ],
+      "correta": 1,
+      "explicacao": "O sopro de ejeção tem formato crescendo-decrescendo (em diamante), acompanhando o gradiente de pressão que aumenta e decresce na sístole."
+    },
+    {
+      "pergunta": "Como se comporta o sopro da estenose aórtica durante a realização da manobra de handgrip?",
+      "opcoes": [
+        "Diminui ou não se altera em intensidade",
+        "Desaparece completamente",
+        "Adquire timbre diastólico",
+        "Aumenta significativamente de intensidade"
+      ],
+      "correta": 1,
+      "explicacao": "Como o handgrip aumenta a pressão aórtica (pós-carga), o gradiente transvalvar sistólico não aumenta, fazendo com que o sopro da estenose aórtica diminua ou não aumente."
+    },
+    {
+      "pergunta": "O que caracteriza o Fenômeno de Gallavardin na ausculta cardíaca do paciente idoso?",
+      "opcoes": [
+        "O surgimento de um sopro diastólico de regurgitação após o exercício",
+        "O desdobramento constante e fixo da segunda bulha cardíaca",
+        "A irradiação do sopro da estenose aórtica para o foco mitral com timbre musical ou piante",
+        "A atenuação de todos os sopros durante a inspiração profunda"
+      ],
+      "correta": 3,
+      "explicacao": "O Fenômeno de Gallavardin consiste na irradiação do componente de alta frequência (musical/piante) do sopro da estenose aórtica em direção ao ápice/foco mitral."
+    },
+    {
+      "pergunta": "Segundo o professor, a presença de frêmito tátil associado ao sopro indica:",
+      "opcoes": [
+        "Comprometimento exclusivo do lado direito do coração",
+        "Insuficiência cardíaca grave com indicação cirúrgica imediata",
+        "Um sopro puramente funcional ou inocente",
+        "A presença de lesão estrutural orgânica no coração"
+      ],
+      "correta": 4,
+      "explicacao": "A presença de frêmito tátil no exame clínico define que a alteração é orgânica, indicando dano estrutural no aparelho cardiovascular."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
   "idioma": "en",
   "tituloOriginal": "Ejection Murmur",
-  "tituloAutomatico": "Sopro de ejeção"
+  "tituloAutomatico": "Sopros sistólicos de ejeção - Prof. Antônio Alves de Couto",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-07",
+  "iaModelo": "gemini-3.6-flash"
 }

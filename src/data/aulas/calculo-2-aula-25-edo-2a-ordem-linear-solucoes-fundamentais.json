@@ -3,15 +3,86 @@
   "disciplina": "matematica",
   "tema": "",
   "youtube": "sMEjQUHjyCw",
-  "professor": "",
+  "professor": "Reginaldo Demarque",
   "data": "",
   "views": null,
   "duracao": 1738,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula apresenta o conceito de soluções fundamentais para equações diferenciais ordinárias lineares de segunda ordem homogêneas e estabelece o critério do Wronskiano para independência linear.",
+  "resumo": [
+    {
+      "rotulo": "Solução de PVI",
+      "texto": "Exemplo de determinação da solução de um PVI a partir de combinações lineares de soluções conhecidas de uma EDO homogênea."
+    },
+    {
+      "rotulo": "Condição Geral para PVI",
+      "texto": "Formulação matricial do sistema linear que determina as constantes da combinação linear de soluções."
+    },
+    {
+      "rotulo": "Independência Linear",
+      "texto": "Definição formal de soluções linearmente dependentes (LD) e linearmente independentes (LI) no espaço vetorial de soluções."
+    },
+    {
+      "rotulo": "O Wronskiano",
+      "texto": "Definição do determinante Wronskiano como critério necessário e suficiente para verificar a dependência linear entre duas soluções."
+    },
+    {
+      "rotulo": "Soluções Fundamentais",
+      "texto": "Caracterização de soluções fundamentais como um par de soluções LI que geram todo o espaço de soluções de dimensão dois."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "O que são soluções fundamentais de uma EDO linear de 2ª ordem homogênea?",
+      "opcoes": [
+        "Duas soluções que possuem derivadas nulas em todo o domínio.",
+        "Duas soluções que se anulam no ponto inicial.",
+        "Duas soluções em que uma é a derivada da outra.",
+        "Duas soluções linearmente independentes (LI) da EDO."
+      ],
+      "correta": 4,
+      "explicacao": "Duas soluções y1 e y2 de uma EDO de segunda ordem são ditas soluções fundamentais quando são linearmente independentes (LI)."
+    },
+    {
+      "pergunta": "Como é definido o Wronskiano W(y1, y2)(x) de duas soluções y1 e y2?",
+      "opcoes": [
+        "Como o determinante da matriz contendo as funções na primeira linha e suas derivadas na segunda linha.",
+        "Como a soma das funções y1(x) + y2(x).",
+        "Como o produto simples y1(x) vezes y2(x).",
+        "Como a diferença entre as derivadas segundas de y1 e y2."
+      ],
+      "correta": 1,
+      "explicacao": "O Wronskiano é o determinante da matriz 2x2 cujos elementos da primeira linha são y1(x) e y2(x), e da segunda linha são as derivadas y1'(x) e y2'(x)."
+    },
+    {
+      "pergunta": "Qual é a condição necessária e suficiente para que duas soluções de uma EDO homogênea com coeficientes contínuos sejam LD?",
+      "opcoes": [
+        "A EDO admitir apenas a solução trivial.",
+        "O Wronskiano ser estritamente positivo em todo o intervalo.",
+        "O Wronskiano se anular em pelo menos um ponto x0 do intervalo.",
+        "As condições iniciais do PVI serem nulas."
+      ],
+      "correta": 3,
+      "explicacao": "A aula demonstra que duas soluções são linearmente dependentes (LD) se, e somente se, o seu Wronskiano se anula em algum ponto do intervalo considerado."
+    },
+    {
+      "pergunta": "Qual é a dimensão do espaço vetorial das soluções de uma EDO linear de 2ª ordem homogênea com coeficientes contínuos?",
+      "opcoes": [
+        "Dimensão 2",
+        "Dimensão infinita",
+        "Dimensão 3",
+        "Dimensão 1"
+      ],
+      "correta": 1,
+      "explicacao": "Segundo o Teorema apresentado na aula, o conjunto das soluções de uma EDO linear homogênea de 2ª ordem forma um espaço vetorial de dimensão dois."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-07",
+  "iaModelo": "gemini-3.6-flash"
 }

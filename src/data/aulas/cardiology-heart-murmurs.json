@@ -1,20 +1,90 @@
 {
-  "titulo": "Sopros cardíacos",
+  "titulo": "Sopros cardíacos — Prof. Antônio Alves do Couto",
   "disciplina": "cardiologia",
   "tema": "",
   "youtube": "w6aVB3CtPaU",
-  "professor": "",
+  "professor": "Antônio Alves do Couto",
   "data": "",
   "views": null,
   "duracao": 511,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula aborda a fisiopatologia da formação dos sopros cardíacos, a graduação em cruzes, o significado do frêmito e as classificações dos sopros.",
+  "resumo": [
+    {
+      "rotulo": "Mecanismo de formação do sopro",
+      "texto": "O sopro surge quando o fluxo sanguíneo deixa de ser laminar e passa a ser turbilhonar ao atingir uma velocidade crítica no vaso ou coração, conceituada pelo Número de Reynolds."
+    },
+    {
+      "rotulo": "Graduação em cruzes",
+      "texto": "A intensidade dos sopros é classificada em uma escala de 1 a 6 cruzes, variando desde sopros muito difíceis de auditar até sopros extremamente intensos."
+    },
+    {
+      "rotulo": "Relação com o frêmito",
+      "texto": "Sopros de 1 a 3 cruzes não possuem frêmito, enquanto sopros de 4 a 6 cruzes apresentam frêmito, que é a percepção tátil da vibração do sopro."
+    },
+    {
+      "rotulo": "Significado clínico do frêmito",
+      "texto": "A presença de frêmito geralmente indica organicidade ou dano estrutural, exceto em situações hiperdinâmicas como anemia e tireotoxicose."
+    },
+    {
+      "rotulo": "Classificação dos sopros",
+      "texto": "Os sopros dividem-se em cardiopáticos e não-cardiopáticos, além de serem classificados de acordo com o ciclo cardíaco em sistólicos, diastólicos, sisto-diastólicos ou contínuos."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "O que condiciona a mudança do fluxo sanguíneo laminar para turbilhonar e a consequente formação do sopro?",
+      "opcoes": [
+        "O aumento do diâmetro arterial sistêmico",
+        "A diminuição súbita da pressão diastólica final",
+        "A atração eletrostática entre os glóbulos vermelhos",
+        "Atingir uma velocidade crítica representada pelo Número de Reynolds"
+      ],
+      "correta": 4,
+      "explicacao": "Conforme explicado na aula, o Número de Reynolds representa a velocidade crítica em que o fluxo laminar passa a ser turbilhonar, gerando o sopro."
+    },
+    {
+      "pergunta": "A partir de qual graduação de intensidade o sopro cardíaco passa a apresentar frêmito?",
+      "opcoes": [
+        "3 cruzes",
+        "2 cruzes",
+        "4 cruzes",
+        "1 cruz"
+      ],
+      "correta": 3,
+      "explicacao": "Na escala de 1 a 6 cruzes, sopros de 1 a 3 cruzes não possuem frêmito, enquanto sopros de 4 a 6 cruzes obrigatoriamente apresentam frêmito."
+    },
+    {
+      "pergunta": "O frêmito geralmente indica dano estrutural (organicidade). Quais são as duas exceções mencionadas pelo professor?",
+      "opcoes": [
+        "Hipertensão arterial e diabetes",
+        "Anemia e tireotoxicose",
+        "Insuficiência renal e hepatopatia",
+        "Estenose mitral e insuficiência aórtica"
+      ],
+      "correta": 2,
+      "explicacao": "O professor ressalta que o frêmito indica lesão orgânica, exceto nos casos excepcionais de anemia e tireotoxicose."
+    },
+    {
+      "pergunta": "Qual é a principal característica auscultatória descrita para o sopro contínuo?",
+      "opcoes": [
+        "Aparece somente durante o repouso absoluto do paciente",
+        "Coincide estritamente com a pulsação da carótida",
+        "Faz um pico na segunda bulha (B2), apagando-a, e assemelha-se a ruído de maquinaria",
+        "É audível apenas com o estetoscópio levemente encostado no tórax"
+      ],
+      "correta": 3,
+      "explicacao": "O sopro contínuo atinge seu pico na segunda bulha (B2), cobrindo-a, e tem sonoridade comparada a ruído de locomotiva ou maquinaria."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
   "idioma": "en",
   "tituloOriginal": "Heart Murmurs",
-  "tituloAutomatico": "Sopros cardíacos"
+  "tituloAutomatico": "Sopros cardíacos — Prof. Antônio Alves do Couto",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-07",
+  "iaModelo": "gemini-3.6-flash"
 }

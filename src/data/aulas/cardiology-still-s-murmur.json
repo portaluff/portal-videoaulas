@@ -3,18 +3,73 @@
   "disciplina": "cardiologia",
   "tema": "",
   "youtube": "CO9wvRUopfo",
-  "professor": "",
+  "professor": "Antônio Alves de Couto",
   "data": "",
   "views": null,
   "duracao": 182,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula aborda as características do sopro de Still, destacando sua natureza fisiológica e inocente em crianças e a diferenciação propedêutica.",
+  "resumo": [
+    {
+      "rotulo": "Definição e natureza",
+      "texto": "O sopro de Still é um sopro funcional e inocente bastante comum na infância, decorrente da dinâmica circulatória normal."
+    },
+    {
+      "rotulo": "Localização e ausculta",
+      "texto": "Trata-se de um sopro sistólico de timbre musical, auscultado predominantemente na região mesocárdica, entre os focos mitral e tricúspide."
+    },
+    {
+      "rotulo": "Manobras propedêuticas",
+      "texto": "A intensidade do sopro diminui ou até mesmo desaparece com a mudança para a posição ortostática (de pé) ou com a realização de handgrip."
+    },
+    {
+      "rotulo": "Relevância clínica",
+      "texto": "O correto diagnóstico do sopro de Still evita investigações desnecessárias, encaminhamentos indevidos a especialistas e ansiedade na família."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a natureza clínica do sopro de Still?",
+      "opcoes": [
+        "É uma manifestação patológica associada à insuficiência aórtica.",
+        "Trata-se de um sopro fisiológico benigno, muito comum em crianças.",
+        "É um sopro contínuo característico de persistência do canal arterial.",
+        "Trata-se de um sopro diastólico indicativo de estenose mitral."
+      ],
+      "correta": 2,
+      "explicacao": "O sopro de Still é um sopro sistólico funcional e inocente, típico da infância, sem associação com alterações estruturais cardíacas."
+    },
+    {
+      "pergunta": "Em qual região da parede torácica o sopro de Still é tipicamente auscultado?",
+      "opcoes": [
+        "No foco aórtico, no segundo espaço intercostal direito.",
+        "Na região infraclavicular direita.",
+        "Na área mesocárdica, entre os focos mitral e tricúspide.",
+        "No foco pulmonar com irradiação para a axila esquerda."
+      ],
+      "correta": 3,
+      "explicacao": "A ausculta do sopro de Still ocorre preferencialmente na área mesocárdica, situada entre os focos mitral e tricúspide."
+    },
+    {
+      "pergunta": "O que acontece com a intensidade do sopro de Still quando a criança fica em pé?",
+      "opcoes": [
+        "O sopro diminui de intensidade ou desaparece.",
+        "O sopro passa de sistólico para holodiastólico.",
+        "O sopro muda seu timbre de musical para sopro áspero.",
+        "O sopro aumenta acentuadamente de intensidade."
+      ],
+      "correta": 1,
+      "explicacao": "Uma das manobras que confirmam a inocência do sopro de Still é a redução ou o desaparecimento de sua intensidade na posição ortostática (de pé)."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
   "idioma": "en",
   "tituloOriginal": "Still's murmur",
-  "tituloAutomatico": "Sopro de Still"
+  "tituloAutomatico": "Sopro de Still",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-07",
+  "iaModelo": "gemini-3.6-flash"
 }

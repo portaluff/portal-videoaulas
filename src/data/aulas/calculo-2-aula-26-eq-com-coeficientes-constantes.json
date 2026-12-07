@@ -3,15 +3,79 @@
   "disciplina": "matematica",
   "tema": "",
   "youtube": "AiDhzEBfdUM",
-  "professor": "",
+  "professor": "Reginaldo Demarque",
   "data": "",
   "views": null,
   "duracao": 2917,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre a resolução de equações diferenciais ordinárias lineares de segunda ordem homogêneas com coeficientes constantes e equações de Euler-Cauchy.",
+  "resumo": [
+    {
+      "rotulo": "Equações Homogêneas de 2ª Ordem",
+      "texto": "Apresenta-se a estrutura das EDOs lineares homogêneas de segunda ordem com coeficientes constantes ay'' + by' + cy = 0 e a obtenção da sua equação característica aλ² + bλ + c = 0."
+    },
+    {
+      "rotulo": "Raízes Reais Distintas",
+      "texto": "Quando a equação característica possui duas raízes reais distintas λ1 e λ2, a solução geral é uma combinação linear de exponenciais e^(λ1 x) e e^(λ2 x)."
+    },
+    {
+      "rotulo": "Raízes Reais e Iguais",
+      "texto": "No caso de uma única raiz real com multiplicidade dois, constrói-se a segunda solução fundamental por redução de ordem, obtendo y(x) = c1 e^(αx) + c2 x e^(αx)."
+    },
+    {
+      "rotulo": "Raízes Complexas Conjugadas",
+      "texto": "Para raízes complexas α ± iβ, utiliza-se a fórmula de Euler para expressar a solução geral em termos de funções reais envolvendo e^(αx), cosseno e seno."
+    },
+    {
+      "rotulo": "Método de Redução de Ordem",
+      "texto": "Explica-se o procedimento geral para obter uma segunda solução linearmente independente y2(x) = u(x)y1(x) a partir de uma solução conhecida y1(x)."
+    },
+    {
+      "rotulo": "Equação de Euler-Cauchy",
+      "texto": "Apresenta-se a EDO x²y'' + axy' + by = 0 e a equação algébrica r² + (a-1)r + b = 0 obtida ao propor soluções na forma de potências y(x) = x^r."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a equação característica associada à EDO linear homogênea ay'' + by' + cy = 0?",
+      "opcoes": [
+        "aλ + b = 0",
+        "aλ² + bλ + c = 0",
+        "r² + (a-1)r + b = 0",
+        "aλ² - bλ + c = 0"
+      ],
+      "correta": 2,
+      "explicacao": "Ao supor soluções do tipo y(x) = e^(λx) e substituir na EDO ay'' + by' + cy = 0, obtém-se a equação característica aλ² + bλ + c = 0."
+    },
+    {
+      "pergunta": "Quando a equação característica de uma EDO de 2ª ordem com coeficientes constantes possui raízes reais e iguais λ1 = λ2 = α, qual é a forma da solução geral?",
+      "opcoes": [
+        "y(x) = c1 e^(αx) + c2 x e^(αx)",
+        "y(x) = e^(αx) (c1 cos(αx) + c2 sen(αx))",
+        "y(x) = c1 e^(αx) + c2 e^(-αx)",
+        "y(x) = c1 x^α + c2 x^α ln(x)"
+      ],
+      "correta": 1,
+      "explicacao": "No caso de raízes reais iguais, o método de redução de ordem fornece a segunda solução linearmente independente x e^(αx), resultando na combinação linear y(x) = c1 e^(αx) + c2 x e^(αx)."
+    },
+    {
+      "pergunta": "Ao propor uma solução da forma y(x) = x^r para a equação de Euler-Cauchy x²y'' + axy' + by = 0, qual equação algébrica é obtida?",
+      "opcoes": [
+        "ar² + br + c = 0",
+        "r² + (a+1)r + b = 0",
+        "r² + ar + b = 0",
+        "r² + (a-1)r + b = 0"
+      ],
+      "correta": 4,
+      "explicacao": "Substituindo y = x^r, y' = r x^(r-1) e y'' = r(r-1) x^(r-2) na EDO de Euler-Cauchy e simplificando por x^r, obtém-se r(r-1) + ar + b = 0, ou seja, r² + (a-1)r + b = 0."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-07",
+  "iaModelo": "gemini-3.6-flash"
 }

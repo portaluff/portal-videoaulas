@@ -1,20 +1,90 @@
 {
-  "titulo": "Cardiomiopatia hipertrófica",
+  "titulo": "Miocardiopatia Hipertrófica",
   "disciplina": "cardiologia",
   "tema": "",
   "youtube": "k8alZCJBvvU",
-  "professor": "",
+  "professor": "Antônio Alves de Couto",
   "data": "",
   "views": null,
   "duracao": 688,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre a fisiopatologia, semiologia do pulso arterial e implicações clínicas da miocardiopatia hipertrófica.",
+  "resumo": [
+    {
+      "rotulo": "Conceito e Etiologia",
+      "texto": "A miocardiopatia hipertrófica é uma enfermidade cardíaca de origem eminentemente genética provocada por mutações conhecidas."
+    },
+    {
+      "rotulo": "Relevância em Atletas",
+      "texto": "Trata-se da causa mais frequente de parada cardíaca e morte súbita em atletas jovens durante ou logo após o exercício físico."
+    },
+    {
+      "rotulo": "Alterações Anatômicas",
+      "texto": "Caracteriza-se por uma hipertrofia assimétrica com espessamento acentuado do septo interventricular em relação à parede livre do ventrículo esquerdo (relação SIV/PPVE >= 1,5)."
+    },
+    {
+      "rotulo": "Pulso Digitiforme",
+      "texto": "A ejeção contrátil inicial forte seguida da prolapsagem do folheto anterior da valva mitral (efeito Venturi) gera o pulso arterial digitiforme, com tempo de ascensão diminuído e tempo de ejeção aumentado."
+    },
+    {
+      "rotulo": "Mecanismo Pós-Esforço e Drogas",
+      "texto": "A vasodilatação periférica pós-esforço reduz o volume ventricular e acentua a obstrução; pelo mesmo motivo, medicamentos como nitratos e digitais são contraindicados."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a denominação característica do pulso arterial observado na miocardiopatia hipertrófica?",
+      "opcoes": [
+        "Pulso digitiforme",
+        "Pulso parvus et tardus",
+        "Pulso dicroto",
+        "Pulso bisferiens"
+      ],
+      "correta": 1,
+      "explicacao": "O pulso arterial típico da miocardiopatia hipertrófica é denominado digitiforme, decorrente da ejeção inicial rápida seguida por uma interrupção súbita causada pela obstrução mitral."
+    },
+    {
+      "pergunta": "Qual relação entre a espessura do septo interventricular (SIV) e a parede posterior do ventrículo esquerdo (PPVE) define a hipertrofia assimétrica da doença?",
+      "opcoes": [
+        "SIV / PPVE < 0,5",
+        "SIV / PPVE = 1,0",
+        "SIV / PPVE = 0,8",
+        "SIV / PPVE >= 1,5"
+      ],
+      "correta": 4,
+      "explicacao": "Na miocardiopatia hipertrófica, a hipertrofia do septo interventricular é desproporcionalmente maior do que a da parede livre, resultando numa razão SIV/PPVE igual ou superior a 1,5."
+    },
+    {
+      "pergunta": "Por que a utilização de vasodilatadores como os nitratos é contraindicada na miocardiopatia hipertrófica?",
+      "opcoes": [
+        "Porque reduzem o retorno venoso e o volume ventricular, facilitando a obstrução da via de saída.",
+        "Porque reduzem a contratilidade do miocárdio de forma irreversível.",
+        "Porque provocam bloqueio atrioventricular total.",
+        "Porque aumentam bruscamente a pressão arterial sistêmica."
+      ],
+      "correta": 1,
+      "explicacao": "Ao reduzir o retorno venoso, os nitratos diminuem o volume sanguíneo dentro do ventrículo esquerdo, o que aproxima as paredes e a valva mitral, agravando a obstrução da via de saída."
+    },
+    {
+      "pergunta": "Como se comportam o tempo de ascensão (upstroke time) e o tempo de ejeção no pulso digitiforme?",
+      "opcoes": [
+        "Tempo de ascensão aumentado e tempo de ejeção diminuído.",
+        "Ambos os tempos encontram-se aumentados.",
+        "Tempo de ascensão diminuído e tempo de ejeção aumentado.",
+        "Ambos os tempos encontram-se diminuídos."
+      ],
+      "correta": 3,
+      "explicacao": "A hipertrofia gera uma força de contração inicial rápida (reduzindo o tempo de ascensão), mas a obstrução gerada pela valva mitral prolonga a expulsão total do sangue (aumentando o tempo de ejeção)."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
   "idioma": "en",
   "tituloOriginal": "Hypertrophic Cardiomyopathy",
-  "tituloAutomatico": "Cardiomiopatia hipertrófica"
+  "tituloAutomatico": "Miocardiopatia Hipertrófica",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-07",
+  "iaModelo": "gemini-3.6-flash"
 }

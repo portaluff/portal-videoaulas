@@ -3,18 +3,77 @@
   "disciplina": "cardiologia",
   "tema": "",
   "youtube": "fY75i6rgjrw",
-  "professor": "",
+  "professor": "Antônio Alves de Couto",
   "data": "",
   "views": null,
   "duracao": 272,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre os componentes fisiológicos, o local de ausculta e as variações de intensidade da segunda bulha cardíaca.",
+  "resumo": [
+    {
+      "rotulo": "Componentes da 2ª bulha",
+      "texto": "A segunda bulha cardíaca é constituída pelo fechamento da valva aórtica (A2) e da valva pulmonar (P2), ocorrendo A2 antes de P2."
+    },
+    {
+      "rotulo": "Identificação clínica",
+      "texto": "Para confirmar que o ruído auscultado é a segunda bulha, realiza-se a palpação da artéria carótida, visto que a segunda bulha não coincide com o pulso carotídeo."
+    },
+    {
+      "rotulo": "Foco de ausculta ideal",
+      "texto": "A avaliação completa da segunda bulha deve ser feita no foco pulmonar, pois é o único local onde se auscultam normalmente os dois componentes (A2 e P2)."
+    },
+    {
+      "rotulo": "Aumento de intensidade",
+      "texto": "A hiperfonese da segunda bulha pode ser decorrente do aumento de A2 (como na hipertensão arterial sistêmica) ou de P2 (como na hipertensão arterial pulmonar)."
+    },
+    {
+      "rotulo": "Diminuição de intensidade",
+      "texto": "A hipofonese do componente aórtico (A2) da segunda bulha ocorre em condições clínicas como a estenose aórtica."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Quais eventos valvares formam a segunda bulha cardíaca?",
+      "opcoes": [
+        "Abertura das valvas atrioventriculares",
+        "Abertura das valvas semilunares",
+        "Fechamento mitral (M1) e fechamento tricúspide (T1)",
+        "Fechamento aórtico (A2) e fechamento pulmonar (P2)"
+      ],
+      "correta": 4,
+      "explicacao": "A segunda bulha corresponde ao fechamento das valvas aórtica e pulmonar, no qual o fechamento aórtico antecede o pulmonar."
+    },
+    {
+      "pergunta": "Por que o foco pulmonar é o mais indicado para analisar a segunda bulha cardíaca?",
+      "opcoes": [
+        "Porque é o único local em que habitualmente estão presentes os componentes A2 e P2",
+        "Porque evita a interferência dos batimentos ventriculares",
+        "Porque é o único foco em que a 2ª bulha coincide com a carótida",
+        "Porque nele só é possível ouvir o fechamento da valva mitral"
+      ],
+      "correta": 1,
+      "explicacao": "Nos demais focos auscultatórios, a segunda bulha é representada quase exclusivamente pelo componente aórtico; apenas no foco pulmonar auscultam-se ambos os componentes (A2 e P2)."
+    },
+    {
+      "pergunta": "O aumento de intensidade do componente A2 da segunda bulha está associado a qual destas condições?",
+      "opcoes": [
+        "Estenose aórtica",
+        "Hipertensão arterial sistêmica",
+        "Insuficiência tricúspide",
+        "Hipertensão arterial pulmonar"
+      ],
+      "correta": 2,
+      "explicacao": "A elevação da pressão arterial sistêmica aumenta a pressão retrograda sobre a valva aórtica no momento do fechamento, intensificando o componente A2."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
   "idioma": "en",
   "tituloOriginal": "Second Heart Sound",
-  "tituloAutomatico": "Segunda bulha cardíaca"
+  "tituloAutomatico": "Segunda bulha cardíaca",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-07",
+  "iaModelo": "gemini-3.6-flash"
 }

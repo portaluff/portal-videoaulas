@@ -1,20 +1,79 @@
 {
-  "titulo": "Introdução ao ciclo cardíaco",
+  "titulo": "Ciclo Cardíaco - Prof. Antônio Alves de Couto",
   "disciplina": "cardiologia",
   "tema": "",
   "youtube": "s2fNkAF4bxQ",
-  "professor": "",
+  "professor": "Antônio Alves de Couto",
   "data": "",
   "views": null,
   "duracao": 288,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula introdutória sobre as fases da sístole e diástole no ciclo cardíaco e a relação entre os regimes de pressão das cavidades cardíacas.",
+  "resumo": [
+    {
+      "rotulo": "Sístole e Diástole",
+      "texto": "O ciclo cardíaco é constituído pela sístole (contração) e pela diástole (relaxamento). Como a sístole dura menos tempo, é chamada de pequeno silêncio, enquanto a diástole é o grande silêncio."
+    },
+    {
+      "rotulo": "Subdivisões da Sístole",
+      "texto": "A sístole divide-se em pré-ejeção (composta por QB1/QM1 e contração isovolumétrica) e ejeção (dividida em ejeção rápida e ejeção lenta)."
+    },
+    {
+      "rotulo": "Subdivisões da Diástole",
+      "texto": "A diástole divide-se em relaxamento isovolumétrico, enchimento rápido, enchimento lento e contração atrial, esta última também chamada de pré-sístole ou telediástole."
+    },
+    {
+      "rotulo": "Protodiástole e Relaxamento Ativo",
+      "texto": "A protodiástole abrange o final da ejeção e o início do relaxamento isovolumétrico. O relaxamento ativo engloba o final do relaxamento isovolumétrico e o início do enchimento rápido."
+    },
+    {
+      "rotulo": "Regime de Pressões",
+      "texto": "As pressões no lado direito do coração (ventrículo direito, artéria pulmonar e átrio direito) correspondem a 1/4 a 1/5 das pressões observadas no lado esquerdo."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Por que a sístole é denominada 'pequeno silêncio' no ciclo cardíaco?",
+      "opcoes": [
+        "Porque a pressão ventricular cai a zero.",
+        "Porque não produz ruídos audíveis no estetoscópio.",
+        "Porque ocorre com as valvas totalmente abertas.",
+        "Porque possui duração menor do que a diástole."
+      ],
+      "correta": 4,
+      "explicacao": "A sístole é chamada de pequeno silêncio por durar menos tempo em comparação com a diástole, que é o grande silêncio."
+    },
+    {
+      "pergunta": "Quais fases compõem a pré-ejeção durante a sístole ventricular?",
+      "opcoes": [
+        "Relaxamento isovolumétrico e enchimento rápido.",
+        "Ejeção rápida e ejeção lenta.",
+        "Fase QB1/QM1 e contração isovolumétrica.",
+        "Contração atrial e telediástole."
+      ],
+      "correta": 3,
+      "explicacao": "Na aula, a pré-ejeção é dividida nas fases de QB1/QM1 (pré-isovolumétrica) e contração isovolumétrica."
+    },
+    {
+      "pergunta": "Qual é a proporção do regime de pressões do lado direito em relação ao lado esquerdo do coração?",
+      "opcoes": [
+        "1/4 a 1/5 do regime do lado esquerdo.",
+        "O dobro do regime do lado esquerdo.",
+        "1/2 a 1/3 do regime do lado esquerdo.",
+        "Pressões iguais em ambos os lados."
+      ],
+      "correta": 1,
+      "explicacao": "O professor explica que o regime de pressões no ventrículo e cavidades do lado direito equivale a 1/4 a 1/5 das pressões do lado esquerdo."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
   "idioma": "en",
   "tituloOriginal": "Introduction to the Cardiac Cycle",
-  "tituloAutomatico": "Introdução ao ciclo cardíaco"
+  "tituloAutomatico": "Ciclo Cardíaco - Prof. Antônio Alves de Couto",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-07",
+  "iaModelo": "gemini-3.6-flash"
 }

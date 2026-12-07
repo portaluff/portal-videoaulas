@@ -3,18 +3,73 @@
   "disciplina": "cardiologia",
   "tema": "",
   "youtube": "5ZGozPVcX8w",
-  "professor": "",
+  "professor": "Antônio Alves de Couto",
   "data": "",
   "views": null,
   "duracao": 185,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre o mecanismo fisiopatológico do desdobramento fixo da segunda bulha cardíaca (B2) na comunicação interatrial.",
+  "resumo": [
+    {
+      "rotulo": "Comunicação Interatrial",
+      "texto": "A comunicação interatrial (CIA) é uma cardiopatia mais comum em mulheres, caracterizada por uma abertura no septo interatrial."
+    },
+    {
+      "rotulo": "Fluxo sanguíneo aumentado",
+      "texto": "Devido à maior pressão no átrio esquerdo, o sangue passa para o átrio direito, fazendo o ventrículo direito receber mais volume do que o normal."
+    },
+    {
+      "rotulo": "Atraso no fechamento da válvula pulmonar",
+      "texto": "O aumento substancial do volume de sangue ejetado na artéria pulmonar faz com que a válvula pulmonar demore mais para fechar, atrasando o componente P2."
+    },
+    {
+      "rotulo": "Conceito de desdobramento fixo",
+      "texto": "O desdobramento fixo da segunda bulha é aquele em que a distância entre A2 e P2 permanece constante e invariável com a respiração."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual alteração no fluxo sanguíneo ocorre na Comunicação Interatrial (CIA)?",
+      "opcoes": [
+        "O volume de sangue no ventrículo direito diminui drasticamente.",
+        "O sangue flui exclusivamente do ventrículo direito para o átrio esquerdo.",
+        "O sangue passa do átrio esquerdo para o átrio direito devido à diferença de pressão.",
+        "A artéria pulmonar deixa de receber sangue vindo do ventrículo direito."
+      ],
+      "correta": 3,
+      "explicacao": "Na CIA, como a pressão no átrio esquerdo é maior, o fluxo de sangue é direcionado do átrio esquerdo para o átrio direito."
+    },
+    {
+      "pergunta": "Por que o componente P2 se atrasa no desdobramento de B2 da CIA?",
+      "opcoes": [
+        "Porque a respiração altera diretamente a pressão do átrio esquerdo.",
+        "Porque o ventrículo esquerdo hipertrofia e retém o fluxo sanguíneo.",
+        "Porque a artéria pulmonar recebe um volume de sangue muito maior, retardando o fechamento pulmonar.",
+        "Porque a válvula aórtica fecha prematuramente durante a expiração."
+      ],
+      "correta": 3,
+      "explicacao": "O excesso de sangue que chega ao ventrículo direito e passa para a artéria pulmonar faz com que a válvula pulmonar demore mais para se fechar."
+    },
+    {
+      "pergunta": "O que caracteriza o desdobramento ser classificado como 'fixo'?",
+      "opcoes": [
+        "Ser um desdobramento de B2 invariável com os ciclos da respiração.",
+        "Variar exclusivamente durante a inspiração profunda.",
+        "Desaparecer por completo quando o paciente fica em pé.",
+        "Inverter a ordem natural de fechamento entre A2 e P2 na expiração."
+      ],
+      "correta": 1,
+      "explicacao": "O desdobramento fixo de B2 caracteriza-se por não sofrer variações no intervalo entre A2 e P2 durante a inspiração ou expiração."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
   "idioma": "en",
   "tituloOriginal": "Fixed Splitting of S2",
-  "tituloAutomatico": "Desdobramento fixo de B2"
+  "tituloAutomatico": "Desdobramento fixo de B2",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-07",
+  "iaModelo": "gemini-3.6-flash"
 }

@@ -3,15 +3,75 @@
   "disciplina": "matematica",
   "tema": "",
   "youtube": "XXQebhcxcNI",
-  "professor": "",
+  "professor": "Reginaldo Demarque",
   "data": "",
   "views": null,
   "duracao": 1763,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre equações diferenciais ordinárias (EDOs) lineares de 2ª ordem, o princípio da superposição de soluções e o teorema de existência e unicidade.",
+  "resumo": [
+    {
+      "rotulo": "Definição de EDOs Lineares",
+      "texto": "Apresentação da forma geral das EDOs lineares de segunda ordem, diferenciando casos homogêneos daqueles não homogêneos."
+    },
+    {
+      "rotulo": "Princípio da Superposição",
+      "texto": "Demonstração de que qualquer combinação linear de duas soluções de uma EDO linear homogênea também é uma solução, formando um espaço vetorial."
+    },
+    {
+      "rotulo": "Limitações da Superposição",
+      "texto": "Exemplificação de como o princípio da superposição falha quando aplicado a EDOs não homogêneas ou EDOs não lineares."
+    },
+    {
+      "rotulo": "Teorema TEUS",
+      "texto": "Apresentação do Teorema de Existência e Unicidade de Soluções para Problemas de Valor Inicial (PVIs) de EDOs lineares de segunda ordem."
+    },
+    {
+      "rotulo": "Intervalo Máximo de Validade",
+      "texto": "Aplicação do TEUS para determinar o maior intervalo de existência da solução de um PVI sem a necessidade de resolvê-lo explicitamente."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Quando uma EDO de segunda ordem linear é considerada homogênea?",
+      "opcoes": [
+        "Quando todos os seus coeficientes são números inteiros.",
+        "Quando possui coeficientes constantes em todas as derivadas.",
+        "Quando o termo independente f(t) é identicamente nulo.",
+        "Quando a solução é nula para todo o domínio da função."
+      ],
+      "correta": 3,
+      "explicacao": "Uma EDO linear de segunda ordem é dita homogênea quando o termo independente f(t) que não depende da função y ou de suas derivadas é igual a zero."
+    },
+    {
+      "pergunta": "O Princípio da Superposição de Soluções garante que a combinação linear de soluções também é uma solução para quais tipos de EDO?",
+      "opcoes": [
+        "EDOs lineares não homogêneas.",
+        "Apenas EDOs não lineares de qualquer ordem.",
+        "Qualquer EDO de segunda ordem.",
+        "EDOs lineares homogêneas."
+      ],
+      "correta": 4,
+      "explicacao": "Conforme demonstrado na aula, o princípio da superposição de soluções é válido exclusivamente para EDOs lineares homogêneas."
+    },
+    {
+      "pergunta": "O que caracteriza o Teorema de Existência e Unicidade (TEUS) para EDOs lineares de segunda ordem?",
+      "opcoes": [
+        "Não exige condições iniciais para determinar uma única solução.",
+        "Garante a existência e unicidade de solução em todo o intervalo onde os coeficientes são contínuos.",
+        "Garante existência de solução única apenas no ponto inicial t0.",
+        "Apenas se aplica se a equação diferencial possuir coeficientes constantes."
+      ],
+      "correta": 2,
+      "explicacao": "Para EDOs lineares, a solução única do PVI existe em todo o intervalo no qual as funções coeficientes p(t), q(t) e f(t) são contínuas."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-07",
+  "iaModelo": "gemini-3.6-flash"
 }

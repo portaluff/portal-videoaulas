@@ -3,15 +3,75 @@
   "disciplina": "matematica",
   "tema": "",
   "youtube": "N-SYl9IUVbk",
-  "professor": "",
+  "professor": "Reginaldo Demarque",
   "data": "",
   "views": null,
   "duracao": 1206,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre equações diferenciais ordinárias (EDOs) de primeira ordem exatas, abordando o critério de exatidão, a relação com a função potencial e o método de resolução.",
+  "resumo": [
+    {
+      "rotulo": "Conceito de EDO exata",
+      "texto": "Uma EDO de primeira ordem M(x,y) + N(x,y)y' = 0 é exata se a derivada parcial ∂M/∂y for igual a ∂N/∂x em um domínio onde as funções e suas derivadas são contínuas."
+    },
+    {
+      "rotulo": "Verificação de exatidão",
+      "texto": "O professor reescreve o exemplo proposto na forma padrão e calcula as derivadas parciais ∂M/∂y e ∂N/∂x para comprovar a exatidão da equação."
+    },
+    {
+      "rotulo": "Fundamentação teórica",
+      "texto": "Se existe uma função potencial Ψ(x,y) tal que ∂Ψ/∂x = M e ∂Ψ/∂y = N, a derivada total de Ψ(x,y(x)) em relação a x resulta na própria EDO."
+    },
+    {
+      "rotulo": "Método de integração",
+      "texto": "Para encontrar a função Ψ(x,y), integra-se N em relação a y somando uma função arbitrária g(x), a qual é determinada comparando a derivada ∂Ψ/∂x com M."
+    },
+    {
+      "rotulo": "Obtenção da solução geral",
+      "texto": "Após determinar a função potencial Ψ(x,y), a solução geral da EDO exata é expressa implicitamente pela família de curvas Ψ(x,y) = C."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a condição necessária para que a EDO M(x,y) + N(x,y)y' = 0 seja classificada como exata num retângulo do plano?",
+      "opcoes": [
+        "A equação deve ser redutível a uma EDO de variáveis separáveis.",
+        "A derivada parcial ∂M/∂y deve ser igual à derivada parcial ∂N/∂x, com M, N e suas derivadas sendo contínuas.",
+        "A derivada parcial de M em relação a x deve ser igual à derivada de N em relação a y.",
+        "A função M(x,y) deve ser estritamente igual à função N(x,y)."
+      ],
+      "correta": 2,
+      "explicacao": "Uma EDO de primeira ordem é exata quando ∂M/∂y = ∂N/∂x na região considerada e as funções envolvidas são contínuas."
+    },
+    {
+      "pergunta": "Como se expressa a solução geral de uma EDO exata após encontrar a função potencial Ψ(x,y)?",
+      "opcoes": [
+        "Por meio da integração direta y = ∫ M(x,y) dx.",
+        "Através do produto y · Ψ(x,y) = C.",
+        "Explicitamente por y(x) = Ψ(x,y) + C.",
+        "Implicitamente pela família de curvas Ψ(x,y) = C."
+      ],
+      "correta": 4,
+      "explicacao": "A solução geral de uma EDO exata é representada de forma implícita pela família de curvas de nível Ψ(x,y) = C."
+    },
+    {
+      "pergunta": "Ao integrar N(x,y) em relação a y para determinar Ψ(x,y), por que se adiciona um termo g(x) em vez de uma constante numérica?",
+      "opcoes": [
+        "Porque ao derivar parcialmente Ψ em relação a y, qualquer função dependente apenas de x se anula como uma constante.",
+        "Porque a variável x é tratada como incógnita principal da EDO.",
+        "Porque g(x) atua como o fator integrante da equação.",
+        "Porque N(x,y) não pode ser integrado sem uma função de suporte."
+      ],
+      "correta": 1,
+      "explicacao": "Na integração parcial em relação a y, qualquer termo que depende exclusivamente de x tem derivada parcial nula em relação a y, atuando como constante de integração."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-07",
+  "iaModelo": "gemini-3.6-flash"
 }

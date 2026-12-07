@@ -3,18 +3,73 @@
   "disciplina": "cardiologia",
   "tema": "",
   "youtube": "GFKF0S02pCo",
-  "professor": "",
+  "professor": "Antônio Alves de Couto",
   "data": "",
   "views": null,
   "duracao": 255,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre os mecanismos e causas clínicas associados ao desdobramento patológico da segunda bulha cardíaca (B2).",
+  "resumo": [
+    {
+      "rotulo": "Bloqueio de ramo direito",
+      "texto": "Atrasa a condução elétrica para o ventrículo direito, fazendo com que a válvula pulmonar demore mais para fechar (atraso de P2) e gerando desdobramento patológico de B2."
+    },
+    {
+      "rotulo": "Estenose pulmonar",
+      "texto": "O estreitamento da via de saída do ventrículo direito prolonga o tempo de ejeção sanguínea, atrasando o fechamento da válvula pulmonar (P2) e diminuindo sua intensidade."
+    },
+    {
+      "rotulo": "Insuficiência mitral",
+      "texto": "Devido ao refluxo de sangue para o átrio esquerdo, menos sangue é ejetado para a aorta, antecipando o fechamento da válvula aórtica (A2) e desdobrando B2."
+    },
+    {
+      "rotulo": "Mecanismos de desdobramento",
+      "texto": "O desdobramento patológico de B2 pode ser provocado tanto pelo atraso do componente pulmonar (P2) quanto pela antecipação do componente aórtico (A2)."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é o mecanismo responsável pelo desdobramento patológico de B2 no bloqueio de ramo direito (BRD)?",
+      "opcoes": [
+        "Encurtamento da sístole do ventrículo esquerdo",
+        "Atraso no fechamento da válvula pulmonar (P2)",
+        "Antecipação do componente aórtico (A2)",
+        "Diminuição do retorno venoso para o ventrículo direito"
+      ],
+      "correta": 2,
+      "explicacao": "No BRD, o potencial de ação demora a chegar ao ventrículo direito, o que atrasa o fechamento da válvula pulmonar (P2) e gera o desdobramento."
+    },
+    {
+      "pergunta": "Qual condição patológica abordada na aula causa desdobramento de B2 por antecipação do componente A2?",
+      "opcoes": [
+        "Insuficiência mitral",
+        "Hipertensão pulmonar",
+        "Estenose pulmonar",
+        "Bloqueio de ramo direito"
+      ],
+      "correta": 1,
+      "explicacao": "Na insuficiência mitral, a regurgitação de sangue para o átrio esquerdo reduz a quantidade de sangue ejetada para a aorta, fazendo com que a válvula aórtica se feche mais cedo."
+    },
+    {
+      "pergunta": "Por que a estenose pulmonar causa o atraso da segunda bulha na componente P2?",
+      "opcoes": [
+        "Porque o estreitamento da válvula exige mais tempo para o sangue sair do ventrículo direito",
+        "Porque aumenta o volume sistólico do ventrículo esquerdo",
+        "Porque bloqueia o feixe de His no ramo esquerdo",
+        "Porque antecipa a sístole ventricular direita"
+      ],
+      "correta": 1,
+      "explicacao": "Com a estenose da válvula pulmonar, há uma resistência que prolonga o tempo de ejeção do ventrículo direito, atrasando o fechamento da válvula pulmonar."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
   "idioma": "en",
   "tituloOriginal": "Pathological Splitting of S2",
-  "tituloAutomatico": "Desdobramento patológico de B2"
+  "tituloAutomatico": "Desdobramento patológico de B2",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-07",
+  "iaModelo": "gemini-3.6-flash"
 }

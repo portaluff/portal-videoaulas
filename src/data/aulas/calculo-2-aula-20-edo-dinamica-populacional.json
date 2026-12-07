@@ -3,15 +3,75 @@
   "disciplina": "matematica",
   "tema": "",
   "youtube": "h5-fnJbTrA0",
-  "professor": "",
+  "professor": "Reginaldo Demarque",
   "data": "",
   "views": null,
   "duracao": 1667,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Esta aula apresenta a aplicação de equações diferenciais ordinárias (EDO) na modelagem de dinâmica populacional utilizando o modelo de crescimento logístico.",
+  "resumo": [
+    {
+      "rotulo": "Modelo simples de crescimento",
+      "texto": "Apresenta-se o modelo mais simples de crescimento populacional, no qual a taxa de crescimento da população é diretamente proporcional à quantidade de indivíduos presentes no instante t."
+    },
+    {
+      "rotulo": "Crescimento logístico",
+      "texto": "Apresenta-se o modelo logístico, que considera a capacidade máxima sustentável do ambiente e reduz a taxa de crescimento à medida que a população se aproxima desse limite."
+    },
+    {
+      "rotulo": "Classificação da EDO",
+      "texto": "A equação diferencial correspondente ao crescimento logístico é classificada como uma EDO de primeira ordem e não linear."
+    },
+    {
+      "rotulo": "Resolução por separação",
+      "texto": "A EDO é resolvida pelo método de separação de variáveis, utilizando a decomposição em frações parciais para integrar a expressão do termo populacional."
+    },
+    {
+      "rotulo": "Aplicação a um problema",
+      "texto": "Aplica-se o modelo a um problema prático com peixes em um lago para determinar a expressão do tamanho populacional e o tempo necessário para atingir 5.000 indivíduos."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a principal diferença entre o modelo de crescimento populacional simples e o modelo de crescimento logístico?",
+      "opcoes": [
+        "O modelo simples aplica-se apenas a populações de bactérias",
+        "O modelo logístico não utiliza equações diferenciais ordinárias",
+        "O modelo logístico leva em consideração a capacidade máxima sustentável do ambiente",
+        "O modelo simples assume uma taxa de crescimento constante e independente da população"
+      ],
+      "correta": 3,
+      "explicacao": "O modelo logístico insere o conceito de população máxima sustentável, fazendo com que a taxa de crescimento diminua à medida que a população se aproxima desse valor limite."
+    },
+    {
+      "pergunta": "Como é classificada a EDO da dinâmica populacional logística apresentada na aula?",
+      "opcoes": [
+        "EDO linear de segunda ordem",
+        "EDO linear de primeira ordem",
+        "EDO não linear de primeira ordem",
+        "EDO não linear de segunda ordem"
+      ],
+      "correta": 3,
+      "explicacao": "A equação envolve apenas a primeira derivada da função populacional (primeira ordem) e contém termos quadráticos em y, o que a torna não linear."
+    },
+    {
+      "pergunta": "Qual método de integração foi utilizado para resolver a integral racional em y na solução da EDO?",
+      "opcoes": [
+        "Integração por partes",
+        "Frações parciais",
+        "Regra do trapézio",
+        "Substituição trigonométrica"
+      ],
+      "correta": 2,
+      "explicacao": "A expressão racional 1 / [y * (10^4 - y)] foi decomposta em frações parciais simples do tipo A/y + B/(10^4 - y) para facilitar a integração."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-07",
+  "iaModelo": "gemini-3.6-flash"
 }

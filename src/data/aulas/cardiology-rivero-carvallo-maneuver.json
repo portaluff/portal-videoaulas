@@ -1,20 +1,86 @@
 {
-  "titulo": "Manobra de Rivero-Carvallo",
+  "titulo": "Manobra de Rivero Carvallo",
   "disciplina": "cardiologia",
   "tema": "",
   "youtube": "DxATYOMBr6E",
-  "professor": "",
+  "professor": "Antônio Alves de Couto",
   "data": "",
   "views": null,
   "duracao": 72,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula explica o funcionamento e a aplicação clínica da manobra de Rivero-Carvallo na identificação de sopros cardíacos do lado direito.",
+  "resumo": [
+    {
+      "rotulo": "Identificação de sopros tricúspides",
+      "texto": "A manobra de Rivero-Carvallo é apresentada como a forma mais adequada de confirmar a origem de sopros diastólicos ou sistólicos relacionados à válvula tricúspide."
+    },
+    {
+      "rotulo": "Execução da manobra",
+      "texto": "A manobra consiste em solicitar ao paciente que realize uma inspiração profunda seguida de retenção da respiração (apneia pós-inspiratória)."
+    },
+    {
+      "rotulo": "Mecanismo fisiológico",
+      "texto": "A realização da apneia pós-inspiratória promove um aumento no retorno venoso para as câmaras direitas do coração."
+    },
+    {
+      "rotulo": "Efeito nos sopros direitos",
+      "texto": "Devido ao maior volume venoso nas câmaras direitas, sopros como os de estenose ou insuficiência tricúspide apresentam aumento de sua intensidade."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a principal indicação da manobra de Rivero-Carvallo segundo a aula?",
+      "opcoes": [
+        "Identificar sopros cardíacos originados na válvula tricúspide.",
+        "Diminuir a frequência cardíaca para ausculta da válvula mitral.",
+        "Avaliar a presença de sopros exclusivamente na aorta.",
+        "Reduzir o retorno venoso para atenuar sopros esquerdos."
+      ],
+      "correta": 1,
+      "explicacao": "A manobra de Rivero-Carvallo serve para confirmar se um sopro cardíaco tem origem na válvula tricúspide (câmaras direitas)."
+    },
+    {
+      "pergunta": "Como deve ser executada a manobra de Rivero-Carvallo pelo paciente?",
+      "opcoes": [
+        "Realizando uma tossem guiada após expiração profunda.",
+        "Com expirações curtas e rápidas repetidas vezes.",
+        "Através de uma inspiração profunda seguida de apneia.",
+        "Com uma expiração forçada mantendo a boca fechada."
+      ],
+      "correta": 3,
+      "explicacao": "O paciente respira fundo e sustenta a respiração, caracterizando uma apneia pós-inspiratória."
+    },
+    {
+      "pergunta": "Qual efeito hemodinâmico direto é provocado pela manobra de Rivero-Carvallo?",
+      "opcoes": [
+        "Redução da pressão no átrio esquerdo.",
+        "Aumento da pressão arterial sistêmica.",
+        "Diminuição do fluxo de sangue para os pulmões.",
+        "Aumento do retorno venoso para as câmaras direitas."
+      ],
+      "correta": 4,
+      "explicacao": "A apneia pós-inspiratória eleva o retorno venoso de sangue para o lado direito do coração."
+    },
+    {
+      "pergunta": "O que ocorre com os sopros de estenose ou insuficiência tricúspide durante a manobra?",
+      "opcoes": [
+        "Permanecem inalterados.",
+        "Aumentam de intensidade.",
+        "Diminuem de intensidade.",
+        "Desaparecem completamente durante a apneia."
+      ],
+      "correta": 2,
+      "explicacao": "Como há maior retorno venoso para as câmaras direitas, a intensidade dos sopros direitos (tricúspides) aumenta."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
   "idioma": "en",
   "tituloOriginal": "Rivero Carvallo maneuver",
-  "tituloAutomatico": "Manobra de Rivero-Carvallo"
+  "tituloAutomatico": "Manobra de Rivero Carvallo",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-07",
+  "iaModelo": "gemini-3.6-flash"
 }

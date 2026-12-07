@@ -3,15 +3,86 @@
   "disciplina": "matematica",
   "tema": "",
   "youtube": "8j4nZRDbeR4",
-  "professor": "",
+  "professor": "Reginaldo Demarque da Rocha",
   "data": "",
   "views": null,
   "duracao": 1072,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Apresenta a aplicação de equações diferenciais ordinárias de primeira ordem no problema de datação de fósseis por carbono-14, demonstrando a resolução detalhada de um exemplo prático.",
+  "resumo": [
+    {
+      "rotulo": "Modelo do Carbono-14",
+      "texto": "Explica que a proporção entre carbono-14 e carbono-12 é constante nos seres vivos, mas cessa após a morte, quando o carbono-14 desintegra-se a uma taxa proporcional à sua quantidade presente."
+    },
+    {
+      "rotulo": "Formulação da EDO",
+      "texto": "Define o modelo de decaimento radiativo pela equação diferencial ordinária de primeira ordem y'(t) = -k y(t), com k > 0, em que y(t) representa a quantidade de carbono-14 no tempo t."
+    },
+    {
+      "rotulo": "Resolução da Equação",
+      "texto": "Resolve a EDO separável por integração, obtendo a solução geral exponencial na forma y(t) = M e^(-kt)."
+    },
+    {
+      "rotulo": "Uso da Meia-Vida",
+      "texto": "Aplica a condição inicial y(0) = y0 e o conceito de meia-vida do carbono-14 (5.600 anos) para determinar as constantes e reescrever a solução como y(t) = y0 * 2^(-t / 5600)."
+    },
+    {
+      "rotulo": "Cálculo da Idade",
+      "texto": "Resolve o Exemplo 8 para determinar a idade de um pedaço de madeira contendo 1/500 da quantidade inicial de carbono-14, resultando em aproximadamente 50.208 anos."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Como é representada a EDO que modela a taxa de decaimento do carbono-14 em um organismo morto?",
+      "opcoes": [
+        "y'(t) = -k t, com k > 0",
+        "y'(t) = k / y(t), com k > 0",
+        "y'(t) = -k y(t), com k > 0",
+        "y''(t) = -k y(t), com k > 0"
+      ],
+      "correta": 3,
+      "explicacao": "Como a taxa de desintegração do carbono-14 é proporcional à quantidade presente no instante t e está diminuindo, o modelo é expresso por y'(t) = -k y(t)."
+    },
+    {
+      "pergunta": "O que significa a meia-vida do carbono-14 ser de 5.600 anos?",
+      "opcoes": [
+        "Que em 5.600 anos todo o carbono-14 da amostra terá desaparecido.",
+        "Que o carbono-14 leva 5.600 anos para começar a se transformar em carbono-12.",
+        "Que a precisão da datagem por carbono-14 é de até 5.600 anos.",
+        "Que em 5.600 anos a quantidade de carbono-14 reduz-se à metade da quantidade inicial."
+      ],
+      "correta": 4,
+      "explicacao": "A meia-vida indica o tempo necessário para que metade da quantidade de carbono-14 presente se transforme em carbono-12, ou seja, y(5600) = y0 / 2."
+    },
+    {
+      "pergunta": "Após determinar a constante k usando a meia-vida de 5.600 anos, qual forma simplificada foi obtida para y(t)?",
+      "opcoes": [
+        "y(t) = y0 - 5600 k t",
+        "y(t) = y0 * 2^(-t / 5600)",
+        "y(t) = y0 * (1/2)^(t)",
+        "y(t) = y0 * e^(-5600 t)"
+      ],
+      "correta": 2,
+      "explicacao": "Substituindo k = ln(2) / 5600 na solução exponencial e aplicando propriedades de potências e logaritmos, obtém-se a expressão simplificada y(t) = y0 * 2^(-t / 5600)."
+    },
+    {
+      "pergunta": "No Exemplo 8, qual foi a idade aproximada calculada para a amostra de madeira que possuía 1/500 da quantidade original de carbono-14?",
+      "opcoes": [
+        "5.600 anos",
+        "28.000 anos",
+        "500.000 anos",
+        "50.208 anos"
+      ],
+      "correta": 4,
+      "explicacao": "Igualando y(T) = y0 / 500 na solução particular e isolando T = 5600 * ln(500) / ln(2), o cálculo resultou em aproximadamente 50.208 anos."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-07",
+  "iaModelo": "gemini-3.6-flash"
 }

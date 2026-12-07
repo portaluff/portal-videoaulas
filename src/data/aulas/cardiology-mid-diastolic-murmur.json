@@ -1,20 +1,79 @@
 {
-  "titulo": "Sopro mesodiastólico",
+  "titulo": "Sopros mesodiastólicos",
   "disciplina": "cardiologia",
   "tema": "",
   "youtube": "-53b3Ls5IFQ",
-  "professor": "",
+  "professor": "Antônio Alves de Couto",
   "data": "",
   "views": null,
   "duracao": 283,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula explica as características dos sopros mesodiastólicos, detalhando as causas relacionadas ao hiperfluxo mitral e a fisiopatologia da Síndrome de Eisenmenger.",
+  "resumo": [
+    {
+      "rotulo": "Definição do sopro mesodiastólico",
+      "texto": "O sopro mesodiastólico ocorre no meio do período diastólico, posicionado entre a segunda bulha e a primeira bulha do ciclo seguinte."
+    },
+    {
+      "rotulo": "Mecanismo de hiperfluxo",
+      "texto": "Trata-se geralmente de um sopro de hiperfluxo na valva mitral, originado pelo aumento do volume sanguíneo e consequente turbulência na passagem da aurícula para o ventrículo."
+    },
+    {
+      "rotulo": "Condições associadas",
+      "texto": "Pode ser observado em situações de insuficiência mitral ou em cardiopatias congênitas como comunicação interventricular (CIV), persistência do canal arterial (PCA) e comunicação interatrial (CIA)."
+    },
+    {
+      "rotulo": "Hipertensão arterial pulmonar",
+      "texto": "Condições de hiperfluxo pulmonar crônico podem levar ao desenvolvimento de hipertensão arterial pulmonar grave ao longo do tempo."
+    },
+    {
+      "rotulo": "Síndrome de Eisenmenger",
+      "texto": "Caracteriza-se pela inversão do shunt (do lado direito para o esquerdo) quando a pressão do lado direito supera a do esquerdo, resultando em cianose central."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Em qual momento do ciclo cardíaco situa-se o sopro mesodiastólico?",
+      "opcoes": [
+        "No meio da diástole, após a segunda bulha",
+        "Durante toda a fase sistólica",
+        "Durante a fase de contração isovolumétrica",
+        "Imediatamente antes da primeira bulha, na pré-sístole"
+      ],
+      "correta": 1,
+      "explicacao": "Segundo a explicação do professor no quadro, o sopro mesodiastólico ocorre no meio da diástole, entre a segunda e a primeira bulha cardíaca."
+    },
+    {
+      "pergunta": "Qual das seguintes etiologias está associada à geração de um sopro mesodiastólico por hiperfluxo mitral?",
+      "opcoes": [
+        "Insuficiência mitral",
+        "Coarctação da aorta",
+        "Hipertensão arterial sistêmica",
+        "Estenose aórtica grave"
+      ],
+      "correta": 1,
+      "explicacao": "Na insuficiência mitral, o maior volume de sangue acumulado no átrio esquerdo gera hiperfluxo e turbulência ao passar para o ventrículo na diástole."
+    },
+    {
+      "pergunta": "O que define a fisiopatologia da Síndrome de Eisenmenger descrita na aula?",
+      "opcoes": [
+        "Diminuição progressiva das pressões nas cavidades do lado direito do coração",
+        "Inversão do fluxo sanguíneo (direita para esquerda) por hipertensão arterial pulmonar, provocando cianose central",
+        "Aumento da pressão aórtica que impede o enchimento ventricular",
+        "Redução do fluxo de sangue vindo das veias pulmonares para o átrio esquerdo"
+      ],
+      "correta": 2,
+      "explicacao": "A Síndrome de Eisenmenger se estabelece quando a hipertensão pulmonar eleva a pressão do lado direito acima da do lado esquerdo, fazendo o sangue não desoxigenado ir para o lado esquerdo e causar cianose central."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
   "idioma": "en",
   "tituloOriginal": "Mid-diastolic Murmur",
-  "tituloAutomatico": "Sopro mesodiastólico"
+  "tituloAutomatico": "Sopros mesodiastólicos",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-07",
+  "iaModelo": "gemini-3.6-flash"
 }

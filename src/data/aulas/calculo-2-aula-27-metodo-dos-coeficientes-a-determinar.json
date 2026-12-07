@@ -3,15 +3,82 @@
   "disciplina": "matematica",
   "tema": "",
   "youtube": "RKcsTO5Bam4",
-  "professor": "",
+  "professor": "Reginaldo Demarque",
   "data": "",
   "views": null,
   "duracao": 2692,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Nesta aula é apresentado o Método dos Coeficientes a Determinar para encontrar soluções particulares de equações diferenciais ordinárias lineares não homogêneas de segunda ordem.",
+  "resumo": [
+    {
+      "rotulo": "Solução Geral Não Homogênea",
+      "texto": "A solução geral de uma EDO de segunda ordem linear não homogênea é obtida somando-se uma solução particular com a solução geral da EDO homogênea correspondente."
+    },
+    {
+      "rotulo": "Método dos Coeficientes",
+      "texto": "O método dos coeficientes a determinar é aplicável quando o termo não homogêneo é composto por combinações de exponenciais, polinômios, senos e cossenos."
+    },
+    {
+      "rotulo": "Ajuste com Fator Multiplicativo",
+      "texto": "Para evitar que parcelas da solução particular proposta sejam também soluções da equação homogênea, multiplica-se a proposta por t elevado a uma potência adequada s."
+    },
+    {
+      "rotulo": "Princípio da Superposição",
+      "texto": "Quando o termo não homogêneo é a soma de duas ou mais funções, a solução particular total é dada pela soma das soluções particulares calculadas para cada termo individualmente."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Como se obtém a solução geral de uma EDO linear de segunda ordem não homogênea?",
+      "opcoes": [
+        "Integrando-se a função do termo não homogêneo duas vezes consecutivas.",
+        "Somando-se uma solução particular da EDO não homogênea com a solução geral da EDO homogênea correspondente.",
+        "Multiplicando-se a solução geral da EDO homogênea por um polinômio de grau arbitrário.",
+        "Derivando-se duas vezes a solução geral da EDO homogênea correspondente."
+      ],
+      "correta": 2,
+      "explicacao": "Segundo demonstrado no vídeo, a diferença entre qualquer solução da EDO não homogênea e uma solução particular conhecida resulta em uma solução da EDO homogênea associada, portanto a solução geral é a soma da particular com a homogênea."
+    },
+    {
+      "pergunta": "Para quais tipos de termos não homogêneos o método dos coeficientes a determinar é aplicável?",
+      "opcoes": [
+        "Somente para termos constantes ou de grau zero.",
+        "Combinações de exponenciais, polinômios, senos e cossenos.",
+        "Qualquer função contínua não periódica.",
+        "Apenas para funções racionais e logarítmicas."
+      ],
+      "correta": 2,
+      "explicacao": "O método funciona especificamente para EDOs com coeficientes constantes cujo termo não homogêneo é da forma exponencial multiplicada por polinômios e funções trigonométricas (seno/cosseno)."
+    },
+    {
+      "pergunta": "Por que é necessário multiplicar a proposta de solução particular por t^s em certos casos?",
+      "opcoes": [
+        "Para garantir que o grau da equação diferencial seja reduzido.",
+        "Para garantir que nenhuma parcela da solução particular seja solução da EDO homogênea associada.",
+        "Para transformar a EDO em uma equação algébrica linear simples.",
+        "Para converter termos de seno e cosseno em termos exponenciais simples."
+      ],
+      "correta": 2,
+      "explicacao": "O parâmetro s é o menor inteiro não negativo escolhido de modo a garantir que nenhuma parcela da solução particular proposta coincida com soluções da equação homogênea associada."
+    },
+    {
+      "pergunta": "De acordo com o Princípio da Superposição para EDOs não homogêneas, se f(t) = f1(t) + f2(t), como encontramos uma solução particular?",
+      "opcoes": [
+        "Encontrando soluções particulares y1 para f1(t) e y2 para f2(t) e somando-as (y1 + y2).",
+        "Calculando a média aritmética entre as soluções homogêneas e não homogêneas.",
+        "Dividindo a solução homogênea por f1(t) + f2(t).",
+        "Multiplicando as soluções particulares y1 e y2 obtidas para f1(t) e f2(t)."
+      ],
+      "correta": 1,
+      "explicacao": "O teorema do Princípio da Superposição estabelece que, pela linearidade da EDO, se y1 resolve a equação com f1(t) e y2 resolve a equação com f2(t), então y1 + y2 resolve a equação com f1(t) + f2(t)."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-07",
+  "iaModelo": "gemini-3.6-flash"
 }

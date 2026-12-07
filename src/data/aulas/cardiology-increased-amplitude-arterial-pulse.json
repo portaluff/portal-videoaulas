@@ -3,18 +3,73 @@
   "disciplina": "cardiologia",
   "tema": "",
   "youtube": "bbE3dOrZ3tU",
-  "professor": "",
+  "professor": "Antônio Alves de Couto",
   "data": "",
   "views": null,
   "duracao": 482,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre as características, fisiopatologia e condições associadas ao pulso arterial de amplitude aumentada, incluindo o pulso de Corrigan e o pulso bisferiens.",
+  "resumo": [
+    {
+      "rotulo": "Pulso de Corrigan",
+      "texto": "Também chamado de pulso em martelo d'água, apresenta amplitude aumentada e fuga rápida, sendo sentido como uma chicotada na palpação arterial."
+    },
+    {
+      "rotulo": "Causas e Fisiopatologia",
+      "texto": "É observado em síndromes hipercinéticas (como gravidez, anemia, tireotoxicose e doença de Paget) e na insuficiência aórtica devido ao volume sistólico aumentado e pós-carga reduzida."
+    },
+    {
+      "rotulo": "Sinais Clínicos",
+      "texto": "Na insuficiência aórtica, é comum encontrar o sinal de Musset (movimentos involuntários da cabeça com a sístole) e a dança das artérias (pulsações visíveis em várias regiões do corpo)."
+    },
+    {
+      "rotulo": "Pulso Bisferiens",
+      "texto": "Caracteriza-se por um topo amplo com um pequeno platô ou duplo pico na sístole, ocorrendo na insuficiência aórtica grave e na dupla lesão aórtica devido à estenose aórtica relativa."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Quais são as características fundamentais do pulso arterial de Corrigan (ou em martelo d'água)?",
+      "opcoes": [
+        "Duplo pico diastólico e amplitude reduzida",
+        "Amplitude aumentada e fuga rápida",
+        "Frequência baixa e ritmo irregular",
+        "Amplitude diminuída e ascensão lenta"
+      ],
+      "correta": 2,
+      "explicacao": "O pulso de Corrigan é caracterizado por ter uma amplitude muito aumentada e uma queda (fuga) rápida da onda de pulso."
+    },
+    {
+      "pergunta": "O sinal de Musset é uma manifestação clínica caracterizada por movimentação involuntária da cabeça, associada a qual valvopatia?",
+      "opcoes": [
+        "Insuficiência tricúspide",
+        "Insuficiência aórtica",
+        "Estenose mitral",
+        "Estenose pulmonar"
+      ],
+      "correta": 2,
+      "explicacao": "Segundo a aula, o sinal de Musset ocorre devido à elevada pressão sistólica encontrada especificamente na insuficiência aórtica."
+    },
+    {
+      "pergunta": "Em quais condições clínicas pode ser encontrado o pulso bisferiens?",
+      "opcoes": [
+        "Insuficiência aórtica grave e dupla lesão aórtica",
+        "Choque hipovolêmico e insuficiência cardíaca grave",
+        "Hipertensão arterial sistêmica leve e bradicardia",
+        "Estenose mitral pura e pericardite constritiva"
+      ],
+      "correta": 1,
+      "explicacao": "O pulso bisferiens é observado na insuficiência aórtica grave e na dupla lesão aórtica devido ao grande volume sistólico e à estenose aórtica relativa."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
   "idioma": "en",
   "tituloOriginal": "Increased Amplitude Arterial Pulse",
-  "tituloAutomatico": "Pulso arterial de amplitude aumentada"
+  "tituloAutomatico": "Pulso arterial de amplitude aumentada",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-07",
+  "iaModelo": "gemini-3.6-flash"
 }
