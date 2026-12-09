@@ -1,17 +1,88 @@
 {
   "titulo": "Cerebelo e tronco encefálico",
-  "disciplina": "a-classificar",
+  "disciplina": "anatomia-veterinaria",
   "tema": "",
   "youtube": "gEhwU5SUQHI",
   "professor": "",
   "data": "",
   "views": null,
   "duracao": 218,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula prática demonstrativa sobre a neuroanatomia macroscópica do cerebelo, tronco encefálico e sulcos cerebrais em peças anatômicas veterinárias.",
+  "resumo": [
+    {
+      "rotulo": "Lóbulos e fissuras cerebelares",
+      "texto": "A fissura prima divide o cerebelo em lóbulo rostral e lóbulo caudal. A fissura posterolateral delimita o lóbulo floculonodular, associado ao equilíbrio."
+    },
+    {
+      "rotulo": "Fascículos e tratos dorsais",
+      "texto": "Na face dorsal do tronco encefálico, observam-se os fascículos grácil e cuneiforme, além do trato espinhal do trigêmeo."
+    },
+    {
+      "rotulo": "Fossa romboide e sulcos",
+      "texto": "Com a remoção do cerebelo, expõe-se a fossa romboide (quarto ventrículo), evidenciando o sulco mediano e os sulcos limitantes."
+    },
+    {
+      "rotulo": "Colículos e pedúnculos",
+      "texto": "Identificam-se os colículos rostradores e caudais, além dos pedúnculos cerebelares onde o cerebelo se fixa."
+    },
+    {
+      "rotulo": "Sulcos da superfície cerebral",
+      "texto": "São apresentados os sulcos silviano, ectosilviano, suprasilviano, ectomarginal, longitudinal, cruzado, ansiforme e coronal."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual estrutura anatômica divide o cerebelo em lóbulo rostral e lóbulo caudal?",
+      "opcoes": [
+        "Fissura prima",
+        "Sulco cruzado",
+        "Fissura posterolateral",
+        "Sulco mediano"
+      ],
+      "correta": 1,
+      "explicacao": "Na aula é demonstrado que a fissura prima é a estrutura responsável por separar o lóbulo rostral do lóbulo caudal no cerebelo."
+    },
+    {
+      "pergunta": "Qual região cerebelar é responsável pelo equilíbrio e é delimitada pela fissura posterolateral?",
+      "opcoes": [
+        "Lóbulo caudal",
+        "Lóbulo floculonodular",
+        "Fascículo grácil",
+        "Lóbulo rostral"
+      ],
+      "correta": 2,
+      "explicacao": "A fissura posterolateral delimita o lóbulo floculonodular, estrutura associada ao equilíbrio e uma das primeiras a se desenvolver."
+    },
+    {
+      "pergunta": "Ao remover o cerebelo, qual estrutura do tronco encefálico fica visível na vista dorsal?",
+      "opcoes": [
+        "Fossa romboide (quarto ventrículo)",
+        "Sulco silviano",
+        "Terceiro ventrículo",
+        "Aqueduto mesencefálico"
+      ],
+      "correta": 1,
+      "explicacao": "Retirando o cerebelo, é possível visualizar a fossa romboide, também chamada de quarto ventrículo."
+    },
+    {
+      "pergunta": "Qual sulco cerebral divide o cérebro ao meio em sentido central e longitudinal?",
+      "opcoes": [
+        "Sulco longitudinal",
+        "Sulco cruzado",
+        "Sulco ectomarginal",
+        "Sulco silviano"
+      ],
+      "correta": 1,
+      "explicacao": "O sulco central do cérebro demonstrado é o sulco longitudinal, sobre o qual o sulco cruzado fica perpendicular."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "disciplinaPelaIA": true,
+  "idioma": "pt",
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-09",
+  "iaModelo": "gemini-3.6-flash"
 }

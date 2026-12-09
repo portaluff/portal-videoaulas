@@ -1,17 +1,78 @@
 {
   "titulo": "Coloração de Esfregaço Sanguíneo",
-  "disciplina": "a-classificar",
+  "disciplina": "semiologia",
   "tema": "",
   "youtube": "5UsljAxHV34",
-  "professor": "",
+  "professor": "Isabela Resende Pereira",
   "data": "",
   "views": null,
   "duracao": 206,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Demonstração prática do protocolo de coloração hematológica May-Grünwald-Giemsa em esfregaços sanguíneos.",
+  "resumo": [
+    {
+      "rotulo": "Método May-Grünwald-Giemsa",
+      "texto": "Utiliza corantes neutros contendo agentes fixadores (metanol e glicerol) que coram moléculas ácidas e básicas nas células sanguíneas."
+    },
+    {
+      "rotulo": "Aplicação do May-Grünwald",
+      "texto": "Após a secagem da distensão sanguínea, a lâmina é coberta com corante de May-Grünwald por cerca de 2 minutos."
+    },
+    {
+      "rotulo": "Adição de Água Destilada",
+      "texto": "Acrescenta-se 1 mL de água destilada sobre a lâmina, deixando agir por 1 minuto e homogeneizando antes de escorrer sem lavar."
+    },
+    {
+      "rotulo": "Coloração com Giemsa",
+      "texto": "Cobre-se a lâmina com corante de Giemsa previamente diluído, deixando atuar de 5 a 10 minutos até a formação de uma película iridescente."
+    },
+    {
+      "rotulo": "Lavagem e Secagem",
+      "texto": "Lava-se a lâmina com água destilada, limpa-se o verso e posiciona-se a lâmina na vertical para secar antes da observação ao microscópio."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual agente fixador está presente na composição dos corantes de May-Grünwald e Giemsa?",
+      "opcoes": [
+        "Formaldeído",
+        "Metanol",
+        "Clofórmio",
+        "Acetona"
+      ],
+      "correta": 2,
+      "explicacao": "Segundo a aula, ambos os corantes possuem metanol em sua formulação, atuando como agente fixador das células."
+    },
+    {
+      "pergunta": "O que deve ser feito após a adição de água destilada sobre o corante de May-Grünwald?",
+      "opcoes": [
+        "Secar a lâmina diretamente no fogo.",
+        "Aplicar imediatamente o Giemsa concentrado sem escorrer.",
+        "Deixar agir por 1 minuto, homogeneizar e escorrer a água sem lavar.",
+        "Lavar a lâmina em água corrente vigorosa."
+      ],
+      "correta": 3,
+      "explicacao": "O procedimento indicado é deixar a água agir por 1 minuto, homogeneizar com o corante e escorrer o líquido sem lavar a lâmina."
+    },
+    {
+      "pergunta": "Qual é o tempo de atuação recomendado na prática para o corante de Giemsa evitar queima da amostra?",
+      "opcoes": [
+        "De 5 a 10 minutos.",
+        "De 1 a 2 minutos.",
+        "Mais de 1 hora.",
+        "De 20 a 30 minutos."
+      ],
+      "correta": 1,
+      "explicacao": "O vídeo explica que, para evitar o risco de queimar o esfregaço por tempo excessivo, o ideal é deixar o Giemsa atuar entre 5 e 10 minutos."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "disciplinaPelaIA": true,
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-09",
+  "iaModelo": "gemini-3.6-flash"
 }

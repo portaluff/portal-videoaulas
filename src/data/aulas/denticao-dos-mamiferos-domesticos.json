@@ -1,17 +1,89 @@
 {
   "titulo": "Dentição dos Mamíferos Domésticos",
-  "disciplina": "a-classificar",
+  "disciplina": "anatomia-veterinaria",
   "tema": "",
   "youtube": "8uGHus5hUP8",
-  "professor": "",
+  "professor": "Renato Luiz Silveira",
   "data": "",
   "views": null,
   "duracao": 272,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Uma aula sobre a estrutura anatômica dos dentes, classificações dentárias e fórmulas dentárias dos principais mamíferos domésticos.",
+  "resumo": [
+    {
+      "rotulo": "Estrutura Anatômica Dentária",
+      "texto": "Os dentes dividem-se em coroa, colo e raiz, sendo formados por quatro camadas: esmalte, dentina, polpa e cemento."
+    },
+    {
+      "rotulo": "Estruturas Específicas dos Equinos",
+      "texto": "Os equinos apresentam infundíbulo, uma invaginação do esmalte recoberta por cemento, e a estrela dentária, formada pelo desgaste da dentina."
+    },
+    {
+      "rotulo": "Classificação quanto ao Tipo e Troca",
+      "texto": "Os mamíferos domésticos são heterodontes, por possuírem diferentes tipos de dentes (incisivos, caninos, pré-molares e molares), e difiodontes, por apresentarem dentição decídua e permanente."
+    },
+    {
+      "rotulo": "Classificação de Crescimento",
+      "texto": "Dentes braquiodontes possuem crescimento interrompido e coroa curta, enquanto dentes hipsodontes têm coroa alta, ausência de colo e erupção contínua conforme o desgaste."
+    },
+    {
+      "rotulo": "Fórmulas Dentárias das Espécies",
+      "texto": "A quantidade total de dentes varia por espécie: cães possuem 42 dentes, felinos 30, suínos 44, ruminantes 32 e equinos entre 36 e 44 dentes."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Quais são as quatro camadas constitutivas da estrutura dentária apresentadas na aula?",
+      "opcoes": [
+        "Esmalte, dentina, polpa e cemento",
+        "Infundíbulo, estrela dentária, esmalte e dentina",
+        "Coroa, colo, raiz e alvéolo",
+        "Polpa, canal radicular, osso alveolar e gengiva"
+      ],
+      "correta": 1,
+      "explicacao": "Segundo a aula, os dentes são compostos por quatro camadas: o esmalte, a dentina, a polpa e o cemento."
+    },
+    {
+      "pergunta": "Qual das seguintes características diferencia os dentes hipsodontes dos braquiodontes?",
+      "opcoes": [
+        "São formados exclusivamente por esmalte e carecem de cemento na superfície",
+        "Possuem coroa alta, ausência de colo e contínua erupção compensatória ao desgaste",
+        "Possuem coroa curta e presença bem definida de colo",
+        "Possuem crescimento interrompido ao contato com a outra arcada"
+      ],
+      "correta": 2,
+      "explicacao": "Os dentes hipsodontes caracterizam-se por apresentar coroa alta, ausência de colo e contínua movimentação/erupção para fora dos alvéolos à medida que sofrem desgaste."
+    },
+    {
+      "pergunta": "Qual é a razão de os ruminantes (bovinos, ovinos e caprinos) não apresentarem incisivos superiores?",
+      "opcoes": [
+        "Presença de um dente de lobo vestigial",
+        "Atrofia decorrente do hábito estritamente carnívoro",
+        "Fusão dos incisivos aos caninos superiores",
+        "Presença de um pulvilo dentário na arcada superior"
+      ],
+      "correta": 4,
+      "explicacao": "Os ruminantes não possuem incisivos na arcada superior devido à presença do pulvilo dentário (coxim dentário)."
+    },
+    {
+      "pergunta": "Em equinos, o que é o chamado 'dente de lobo'?",
+      "opcoes": [
+        "Uma deformidade no infundíbulo do incisivo central",
+        "O canino inferior proeminente encontrado em machos adultas",
+        "O primeiro pré-molar vestigial, geralmente localizado na arcada superior",
+        "O último molar permanente de crescimento contínuo"
+      ],
+      "correta": 3,
+      "explicacao": "O dente de lobo nos equinos é o primeiro pré-molar vestigial, comumente encontrado na arcada superior."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "disciplinaPelaIA": true,
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-09",
+  "iaModelo": "gemini-3.6-flash"
 }

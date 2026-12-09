@@ -1,17 +1,82 @@
 {
   "titulo": "Charque e Jerked Beef - Fluxograma comparados [Tecnologia de carne e derivados]",
-  "disciplina": "a-classificar",
+  "disciplina": "nutricao-animal",
   "tema": "",
   "youtube": "cvyFHjlW6KU",
-  "professor": "",
+  "professor": "Alfredo Tavares Fernandez",
   "data": "",
   "views": null,
   "duracao": 435,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre a origem, definição e comparação das etapas de produção industrial e laboratorial do charque e do jerked beef.",
+  "resumo": [
+    {
+      "rotulo": "Origem histórica",
+      "texto": "A produção de charque no Brasil surgiu por influência inca e se expandiu no século XVIII para abastecer regiões de infraestrutura precária com proteína de qualidade."
+    },
+    {
+      "rotulo": "Definição e diferenças",
+      "texto": "O charque é carne bovina salgada e dessecada com até 45% de umidade, enquanto o jerked beef é salgado, curado e dessecado com até 55% de umidade e adição de nitrito ou nitrato."
+    },
+    {
+      "rotulo": "Cortes e manteação",
+      "texto": "Utilizam-se preferencialmente cortes como ponta de agulha e traseiro (ou paleta), que passam pela manteação para padronizar espessuras de até 5 cm."
+    },
+    {
+      "rotulo": "Salga úmida e batedura",
+      "texto": "Injeta-se 20% de salmoura na carne, seguida de batedura manual ou no tumbler industrial para favorecer a penetração homogênea dos sais."
+    },
+    {
+      "rotulo": "Salga seca e tombagem",
+      "texto": "As peças são empilhadas com camadas generosas de sal grosso e passam por tombagens periódicas a cada 24 horas para uniformizar a perda de umidade."
+    },
+    {
+      "rotulo": "Lavagem, secagem e embalagem",
+      "texto": "Após lavar o excesso de sal superficial, a dessecação ocorre em estufas ou varais ao sol, finalizando com embalagem a vácuo ou filme plástico."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual adição química diferencia a produção do jerked beef em relação ao charque tradicional?",
+      "opcoes": [
+        "Sais de cura (nitrito e/ou nitrato de sódio).",
+        "Ácido acético na água de lavagem.",
+        "Cloreto de potássio na salga seca.",
+        "Bicarbonato de sódio na salmoura."
+      ],
+      "correta": 1,
+      "explicacao": "O jerked beef recebe a adição de sais de cura (nitrito/nitrato de sódio), o que confere a coloração rosa-avermelhada característica da nitrosomioglobina e prolonga a vida útil."
+    },
+    {
+      "pergunta": "Quais são os limites máximos de umidade estabelecidos para o charque e o jerked beef, respectivamente?",
+      "opcoes": [
+        "50% e 60%",
+        "35% e 45%",
+        "55% e 45%",
+        "45% e 55%"
+      ],
+      "correta": 4,
+      "explicacao": "Conforme a legislação descrita na aula, o charque possui teor máximo de umidade de 45%, enquanto o jerked beef permite até 55% de umidade."
+    },
+    {
+      "pergunta": "Qual é a finalidade da etapa de tombagem durante a salga seca?",
+      "opcoes": [
+        "Inverter a posição das mantas na pilha para equalizar a pressão e a desidratação.",
+        "Aquecer a carne para acelerar a secagem antes de ir ao varal.",
+        "Remover totalmente a gordura superficial das mantas de carne.",
+        "Injetar salmoura sob alta pressão no tecido muscular."
+      ],
+      "correta": 1,
+      "explicacao": "A tombagem altera a disposição das peças (as mantas do topo vão para a base e vice-versa), igualando a pressão ejercida e garantindo remoção uniforme de água."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "disciplinaPelaIA": true,
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-09",
+  "iaModelo": "gemini-3.6-flash"
 }

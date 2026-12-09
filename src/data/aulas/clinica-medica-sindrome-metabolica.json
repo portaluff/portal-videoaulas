@@ -3,15 +3,75 @@
   "disciplina": "clinica-medica",
   "tema": "",
   "youtube": "xoxG2o3_jAs",
-  "professor": "",
+  "professor": "Ronaldo Altenburg Gismondi",
   "data": "",
   "views": null,
   "duracao": 648,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Esta aula aborda a fisiopatologia, os critérios diagnósticos segundo o IDF e as estratégias terapêuticas da síndrome metabólica.",
+  "resumo": [
+    {
+      "rotulo": "Fisiopatologia",
+      "texto": "A obesidade visceral leva ao acúmulo de substâncias que promovem a resistência insulínica e a inflamação vascular. Esse processo desencadeia hipertensão, dislipidemia aterogênica e aterosclerose, elevando o risco de eventos cardiovasculares."
+    },
+    {
+      "rotulo": "Critérios Diagnósticos",
+      "texto": "Segundo o critério do IDF adotado pela Sociedade Brasileira de Cardiologia, exige-se a presença de obesidade abdominal associada a pelo menos dois outros critérios metabólicos ou hemodinâmicos."
+    },
+    {
+      "rotulo": "Avaliação Inicial",
+      "texto": "O primeiro passo no manejo do paciente é estabelecer o risco cardiovascular atual e investigar a presença de lesões em órgãos-alvo."
+    },
+    {
+      "rotulo": "Mudança de Hábitos",
+      "texto": "Recomenda-se uma meta realista de perda de 10% do peso corporal nos primeiros seis meses por meio de dieta hipocalórica e prática regular de exercícios físicos."
+    },
+    {
+      "rotulo": "Tratamento Medicamentoso",
+      "texto": "O manejo farmacológico inclui drogas para perda ponderal, anti-hipertensivos com perfil metabólico neutro, metformina para intolerância à glicose e estatinas para redução do risco cardiovascular."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "De acordo com os critérios do IDF para síndrome metabólica apresentados na aula, qual achado é obrigatório para o diagnóstico?",
+      "opcoes": [
+        "Uso prévio de insulina para controle glicêmico",
+        "Pressão arterial sistólica maior ou igual a 140 mmHg",
+        "Triglicérides maiores que 500 mg/dL",
+        "Obesidade visceral definida pelo aumento da circunferência abdominal"
+      ],
+      "correta": 4,
+      "explicacao": "Segundo a definição do IDF apresentada no vídeo, o diagnóstico de síndrome metabólica exige obrigatoriamente a presença de obesidade visceral somada a pelo menos dois outros critérios."
+    },
+    {
+      "pergunta": "Qual é a meta inicial de perda de peso recomendada nos primeiros 6 meses de tratamento?",
+      "opcoes": [
+        "Redução drástica do peso com dietas inferiores a 800 kcal/dia",
+        "Perda de 10% do peso corporal",
+        "Perda de 50% do excesso de gordura corporal",
+        "Atingir imediatamente um IMC entre 18 e 25 kg/m²"
+      ],
+      "correta": 2,
+      "explicacao": "A aula destaca que a perda de 10% do peso corporal nos primeiros seis meses é uma meta realista e com impacto direto importante na redução do risco cardiovascular."
+    },
+    {
+      "pergunta": "Por que os bloqueadores dos canais de cálcio e os inibidores do SRAA são indicados como primeira linha para hipertensão na síndrome metabólica?",
+      "opcoes": [
+        "Por causarem perda ponderal acentuada em curto prazo",
+        "Porque promovem redução direta da circunferência abdominal",
+        "Por apresentarem perfil metabólico neutro, não piorando a dislipidemia nem a intolerância à glicose",
+        "Porque substituem a necessidade de estatinas no tratamento do colesterol"
+      ],
+      "correta": 3,
+      "explicacao": "Essas classes de anti-hipertensivos são preferidas porque têm perfil metabólico neutro, ao contrário de certos diuréticos em doses altas e betabloqueadores que podem induzir dislipidemia ou piorar a glicemia."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-09",
+  "iaModelo": "gemini-3.6-flash"
 }

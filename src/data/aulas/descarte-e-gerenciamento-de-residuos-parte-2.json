@@ -1,17 +1,88 @@
 {
   "titulo": "Descarte e gerenciamento de resíduos Parte 2",
-  "disciplina": "a-classificar",
+  "disciplina": "saude-coletiva",
   "tema": "",
   "youtube": "hdNiyc913d4",
   "professor": "",
   "data": "",
   "views": null,
   "duracao": 183,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre a classificação dos resíduos de serviços de saúde segundo a RDC 222/2018 da Anvisa e boas práticas para o seu descarte correto.",
+  "resumo": [
+    {
+      "rotulo": "Classificação por grupos",
+      "texto": "A RDC 222/2018 da Anvisa divide os resíduos de serviços de saúde nos grupos A, B, C, D e E."
+    },
+    {
+      "rotulo": "Grupos A, B e C",
+      "texto": "O Grupo A abrange resíduos biológicos, acondicionados em sacos vermelhos ou brancos. O Grupo B refere-se a produtos químicos descartados em galões específicos, enquanto o Grupo C abrange rejeitos radioativos acondicionados em caixas blindadas."
+    },
+    {
+      "rotulo": "Grupos D e E",
+      "texto": "O Grupo D compreende resíduos semelhantes aos domiciliários, descartados em sacos pretos. O Grupo E abrange materiais perfurocortantes e vidrarias descartados em coletores específicos."
+    },
+    {
+      "rotulo": "Subgrupos do Grupo A",
+      "texto": "Os resíduos biológicos dividem-se nos subgrupos A1 (amostras e meios de cultura), A2 (peças de animais inoculados), A3 (peças anatômicas humanas) e A4 (excreções, secreções e carcaças sem inoculação)."
+    },
+    {
+      "rotulo": "Recomendações de descarte",
+      "texto": "Lixo radioativo jamais deve ser colocado em locais não autorizados, e materiais perfurocortantes ou vidrarias quebradas devem ser descartados em caixas rígidas e resistentes."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Segundo a RDC 222/2018 da Anvisa, em qual grupo estão classificados os resíduos químicos que apresentam perigo à saúde pública ou ao meio ambiente?",
+      "opcoes": [
+        "Grupo D",
+        "Grupo C",
+        "Grupo B",
+        "Grupo A"
+      ],
+      "correta": 3,
+      "explicacao": "O Grupo B compreende resíduos que contêm produtos químicos com riscos à saúde ou ao meio ambiente, devendo ser descartados em galões ou coletores específicos."
+    },
+    {
+      "pergunta": "Como devem ser acondicionados os resíduos biológicos do Grupo A que necessitam de tratamento prévio ao descarte?",
+      "opcoes": [
+        "Em sacos brancos",
+        "Em sacos pretos de lixo comum",
+        "Em recipientes de papelão simples",
+        "Em sacos vermelhos"
+      ],
+      "correta": 4,
+      "explicacao": "Conforme apresentado na aula, os resíduos do Grupo A que necessitam de tratamento devem ser acondicionados em sacos vermelhos, enquanto os já tratados ou que não precisam de tratamento vão para sacos brancos."
+    },
+    {
+      "pergunta": "Quais materiais pertencem ao Grupo E da classificação de resíduos de serviços de saúde?",
+      "opcoes": [
+        "Resíduos equiparados aos resíduos domiciliários",
+        "Peças anatômicas humanas e vísceras",
+        "Materiais perfurocortantes, escarificantes e vidrarias de laboratório",
+        "Rejeitos contendo radionucleídeos"
+      ],
+      "correta": 3,
+      "explicacao": "O Grupo E engloba materiais perfurocortantes ou escarificantes, como pipetas, tubos de coleta de sangue, lâminas e vidrarias quebradas."
+    },
+    {
+      "pergunta": "Qual é a recomendação correta para o descarte de objetos pontiagudos e vidrarias quebradas?",
+      "opcoes": [
+        "Acondicionar em caixas de materiais perfurocortantes de paredes rígidas e resistentes",
+        "Descartar no lixo comum em sacos pretos",
+        "Descartar temporariamente em galões químicos abertos",
+        "Guardar em sacos plásticos vermelhos sem proteção rígida"
+      ],
+      "correta": 1,
+      "explicacao": "Esses materiais nunca devem ir para o lixo comum; devem ser depositados em caixas de materiais perfurocortantes com paredes rígidas e resistentes aos processos de descontaminação."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "disciplinaPelaIA": true,
+  "idioma": "pt",
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-09",
+  "iaModelo": "gemini-3.6-flash"
 }

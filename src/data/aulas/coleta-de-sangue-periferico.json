@@ -1,17 +1,93 @@
 {
   "titulo": "Coleta de Sangue Periférico",
-  "disciplina": "a-classificar",
+  "disciplina": "enfermagem",
   "tema": "",
   "youtube": "mb266ztFH0w",
-  "professor": "",
+  "professor": "Isabela Resende Pereira",
   "data": "",
   "views": null,
   "duracao": 833,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Esta aula apresenta a ordem dos tubos de coleta de sangue, a função dos aditivos e o procedimento prático de punção venosa periférica.",
+  "resumo": [
+    {
+      "rotulo": "Ordem dos tubos",
+      "texto": "Explica a importância da sequência correta dos tubos de amostragem para prevenir a contaminação cruzada por aditivos."
+    },
+    {
+      "rotulo": "Função dos aditivos",
+      "texto": "Detalha a indicação de cada recipiente, como o citrato para testes de coagulação, EDTA para hematologia e fluoreto para dosagem de glicose."
+    },
+    {
+      "rotulo": "Hemocultura",
+      "texto": "Destaca que os frascos de hemocultura devem ser colhidos antes de qualquer outro tubo para garantir a esterilidade da amostra."
+    },
+    {
+      "rotulo": "Garroteamento e antissepsia",
+      "texto": "Aborda o posicionamento do garrote a 3-4 cm do local da punção por até 1 minuto e a antissepsia da pele com álcool."
+    },
+    {
+      "rotulo": "Técnica de punção venosa",
+      "texto": "Demonstra o passo a passo da venopunção com sistema a vácuo e com scalp acoplado à seringa, mantendo o bisel voltado para cima em ângulo de 10° a 30°."
+    },
+    {
+      "rotulo": "Transferência e homogeneização",
+      "texto": "Orienta o preenchimento dos tubos por vácuo sem pressionar o êmbolo para evitar hemólise, seguido da homogeneização adequada das amostras."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é o principal objetivo de seguir a ordem recomendada dos tubos durante a coleta de sangue?",
+      "opcoes": [
+        "Facilitar a identificação dos tubos pelo laboratório.",
+        "Reduzir o tempo total do procedimento de punção.",
+        "Aumentar o fluxo de sangue coletado pela agulha.",
+        "Evitar a contaminação cruzada de aditivos nos tubos subsequentes."
+      ],
+      "correta": 4,
+      "explicacao": "Atentar-se à ordem dos tubos evita que resíduos do aditivo de um recipiente passem para o tubo seguinte, alterando os resultados dos exames."
+    },
+    {
+      "pergunta": "Qual é o tempo máximo recomendado para manter o garrote aplicado no membro do paciente?",
+      "opcoes": [
+        "30 segundos.",
+        "1 minuto.",
+        "2 minutos.",
+        "5 minutos."
+      ],
+      "correta": 2,
+      "explicacao": "O tempo de garroteamento não deve exceder 1 minuto para prevenir o fenômeno de hemoconcentração e alteração nos analitos."
+    },
+    {
+      "pergunta": "Se houver pedido de hemocultura, em qual momento da amostragem esse frasco deve ser coletado?",
+      "opcoes": [
+        "Após a coleta dos tubos secos.",
+        "Antes de todos os demais tubos de coleta.",
+        "Por último, após o tubo de fluoreto de sódio.",
+        "Após o tubo de citrato de sódio."
+      ],
+      "correta": 2,
+      "explicacao": "O frasco de hemocultura deve anteceder todos os tubos para garantir uma amostra totalmente livre de interferências e contaminações."
+    },
+    {
+      "pergunta": "Por que não se deve empurrar o êmbolo da seringa ao transferir sangue para os tubos a vácuo?",
+      "opcoes": [
+        "Porque impedirá a separação adequada do soro pelo gel.",
+        "Porque o tubo perderá sua pressão negativa interna permanentemente.",
+        "Porque inviabiliza a ação anticoagulante do EDTA ou do citrato.",
+        "Porque a pressão forçada pode romper os eritrócitos e causar hemólise."
+      ],
+      "correta": 4,
+      "explicacao": "Pressionar o êmbolo gera uma força e pressão excessivas que podem provocar a destruição das células sanguíneas (hemólise), devendo-se permitir que a aspiração ocorra naturalmente pelo vácuo do tubo."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "disciplinaPelaIA": true,
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-09",
+  "iaModelo": "gemini-3.6-flash"
 }

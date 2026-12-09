@@ -1,17 +1,78 @@
 {
   "titulo": "Coxal de Equino",
-  "disciplina": "a-classificar",
+  "disciplina": "anatomia-veterinaria",
   "tema": "",
   "youtube": "LL098uPmmuA",
-  "professor": "",
+  "professor": "Hildebrando Benedicto",
   "data": "",
   "views": null,
   "duracao": 321,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula prática demonstrativa sobre a anatomia e as estruturas constituintes do osso coxal em animais.",
+  "resumo": [
+    {
+      "rotulo": "Composição do osso coxal",
+      "texto": "O osso coxal é constituído pela fusão de três ossos: o ílio na região cranial, o ísquio na região caudal e o púbis colocado ventralmente."
+    },
+    {
+      "rotulo": "Acidentes do ílio",
+      "texto": "No ílio observam-se a tuberosidade coxal, a tuberosidade sacral, a asa e o corpo do ílio, além da face auricular para articulação com a asa do sacro."
+    },
+    {
+      "rotulo": "Acidentes do ísquio",
+      "texto": "No ísquio destaca-se a tuberosidade isquiática, que apresenta três cúspides nos bovinos e duas nos equinos."
+    },
+    {
+      "rotulo": "Sínfises e articulações",
+      "texto": "A junção da sínfise púbica com a sínfise isquiática forma a sínfise pélvica, que tem grande importância no momento do parto."
+    },
+    {
+      "rotulo": "Púbis e acetábulo",
+      "texto": "Na região ventral encontram-se o púbis, o forame obturado e o acetábulo, contendo a face lunata, a fossa do acetábulo e a fóvea do acetábulo."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Quais três ossos se fundem para formar o osso coxal?",
+      "opcoes": [
+        "Sacro, cóccix e ílio.",
+        "Fêmur, patela e tíbia.",
+        "Ílio, ísquio e púbis.",
+        "Ílio, fêmur e ísquio."
+      ],
+      "correta": 3,
+      "explicacao": "O osso coxal resulta da fusão do ílio (cranial), ísquio (caudal) e púbis (ventral)."
+    },
+    {
+      "pergunta": "Qual estrutura anatômica do coxal articula-se diretamente com o fêmur?",
+      "opcoes": [
+        "Sínfise pélvica",
+        "Forame obturado",
+        "Tuberosidade sacral",
+        "Acetábulo"
+      ],
+      "correta": 4,
+      "explicacao": "O acetábulo é a cavidade articular do osso coxal destinada a articular-se com a cabeça do fêmur."
+    },
+    {
+      "pergunta": "Como é formada a sínfise pélvica?",
+      "opcoes": [
+        "Pela união da sínfise púbica com a sínfise isquiática.",
+        "Pela articulação da asa do ílio com a coluna vertebral.",
+        "Pela fusão da tuberosidade sacral com o fêmur.",
+        "Pela fusão do púbis com a tuberosidade coxal."
+      ],
+      "correta": 1,
+      "explicacao": "A sínfise pélvica é constituída pela junção entre a sínfise púbica e a sínfise isquiática."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "disciplinaPelaIA": true,
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-09",
+  "iaModelo": "gemini-3.6-flash"
 }

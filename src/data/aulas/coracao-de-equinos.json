@@ -1,17 +1,88 @@
 {
   "titulo": "Coração de equinos",
-  "disciplina": "a-classificar",
+  "disciplina": "anatomia-veterinaria",
   "tema": "",
   "youtube": "V8CaRiut0Uc",
   "professor": "",
   "data": "",
   "views": null,
   "duracao": 365,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula prática de anatomia veterinária demonstrando as estruturas externas e internas do coração de equinos em peça anatômica.",
+  "resumo": [
+    {
+      "rotulo": "Posicionamento e sulcos",
+      "texto": "O coração do equino é achatado látero-lateralmente e possui o sulco coronário separando átrios e ventrículos, além dos sulcos subsinuoso (direito) e paraconal (esquerdo)."
+    },
+    {
+      "rotulo": "Pericárdio",
+      "texto": "São identificados o pericárdio parietal (subdividido em seroso e fibroso) e o pericárdio visceral (epicárdio) que recobre diretamente o miocárdio."
+    },
+    {
+      "rotulo": "Átrio direito e seio venoso",
+      "texto": "Mostra-se a aurícula direita com músculos pectíneos, as entradas da veia cava cranial, veia ázigos e veia cava caudal, o tubérculo intervenoso, a fossa oval e o óstio do seio venoso."
+    },
+    {
+      "rotulo": "Ventrículo direito",
+      "texto": "Apresentam-se a valva atrioventricular direita (tricúspide), cordas tendíneas, músculos papilares, trabéculas septomarginais e cristas em relevo."
+    },
+    {
+      "rotulo": "Cone arterioso e grandes vasos",
+      "texto": "Demonstra-se o tubérculo supraventricular separando o ventrículo do cone arterioso, a origem da artéria pulmonar, a aorta e o tronco braquiocefálico."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a orientação anatômica do sulco paraconal no coração de equinos?",
+      "opcoes": [
+        "Localiza-se na face esquerda do coração.",
+        "Localiza-se na face direita do coração.",
+        "Percorre a margem caudal entre os dois átrios.",
+        "Encontra-se exclusivamente no interior do ventrículo esquerdo."
+      ],
+      "correta": 1,
+      "explicacao": "Segundo a explicação da aula, o sulco paraconal fica posicionado do lado esquerdo do coração, enquanto o sulco subsinuoso fica do lado direito."
+    },
+    {
+      "pergunta": "Qual estrutura observada no átrio direito representa o remanescente embrionário do forame oval?",
+      "opcoes": [
+        "Óstio do seio venoso",
+        "Crista supraventricular",
+        "Tubérculo intervenoso",
+        "Fossa oval"
+      ],
+      "correta": 4,
+      "explicacao": "A fossa oval é identificada na parede do átrio direito como o remanescente embrionário do forame oval."
+    },
+    {
+      "pergunta": "O que conecta as cúspides da valva atrioventricular aos músculos papilares no ventrículo?",
+      "opcoes": [
+        "Cordas tendíneas",
+        "Cristas em relevo",
+        "Músculos pectíneos",
+        "Trabéculas septomarginais"
+      ],
+      "correta": 1,
+      "explicacao": "As valvas ou cúspides são fixadas e mantidas presas aos músculos papilares por meio das cordas tendíneas."
+    },
+    {
+      "pergunta": "Qual estrutura no ventrículo direito separa a cavidade ventricular do cone arterioso?",
+      "opcoes": [
+        "Fossa oval",
+        "Tubérculo supraventricular",
+        "Tubérculo intervenoso",
+        "Sulco coronário"
+      ],
+      "correta": 2,
+      "explicacao": "O tubérculo supraventricular é a elevação miocárdica que delimita a separação entre a cavidade do ventrículo e o cone arterioso."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "disciplinaPelaIA": true,
+  "idioma": "pt",
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-09",
+  "iaModelo": "gemini-3.6-flash"
 }

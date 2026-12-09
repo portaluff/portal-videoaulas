@@ -7,11 +7,85 @@
   "data": "",
   "views": null,
   "duracao": 519,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula de neuroanatomia que apresenta a anatomia do diencéfalo e o estudo dos limites e estruturas do terceiro ventrículo em peças anatômicas cerebrais.",
+  "resumo": [
+    {
+      "rotulo": "Introdução ao Dencéfalo",
+      "texto": "O estudo anatômico do diencéfalo baseia-se no reconhecimento das paredes do terceiro ventrículo. O expressivo crescimento do telencéfalo na espécie humana recobre as estruturas diencefálicas, exigindo corte sagital medianos para visualização."
+    },
+    {
+      "rotulo": "Sulco Hipotalâmico",
+      "texto": "O sulco hipotalâmico é o marco referencial que vai do forame interventricular ao aqueduto cerebral no mesencéfalo. Ele delimita o tálamo localizado superiormente e o hipotálamo inferiormente."
+    },
+    {
+      "rotulo": "Limite Anterior e Assoalho",
+      "texto": "O limite anterior é composto pela comissura anterior e pela lâmina terminal. O assoalho é constituído por estruturas hipotalâmicas como o quiasma óptico, o tuber cinereum, o infundíbulo e o corpo mamilar."
+    },
+    {
+      "rotulo": "Limite Posterior e Epitálamo",
+      "texto": "O limite posterior do terceiro ventrículo é formado por elementos do epitálamo, incluindo a glândula pineal, a comissura posterior e a região da habênula."
+    },
+    {
+      "rotulo": "Teto do Terceiro Ventrículo",
+      "texto": "No teto observam-se a estria medular do tálamo, a tela coróide e o plexo coróide. O plexo coróide é responsável pela produção do líquido cefalorraquidiano."
+    },
+    {
+      "rotulo": "Aderência Intertalâmica",
+      "texto": "A aderência intertalâmica é uma ponte de substância cinzenta que conecta os dois tálamos na linha média. Além disso, a piamáter invagina no teto formando a fissura transversa do cérebro."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual marco anatômico separa o tálamo superiormente do hipotálamo inferiormente?",
+      "opcoes": [
+        "Sulco hipotalâmico",
+        "Fissura transversa do cérebro",
+        "Estria medular do tálamo",
+        "Aqueduto cerebral"
+      ],
+      "correta": 1,
+      "explicacao": "O sulco hipotalâmico estende-se do forame interventricular até o aqueduto cerebral, dividindo a parede lateral em tálamo (superior) e hipotálamo (inferior)."
+    },
+    {
+      "pergunta": "Quais estruturas constituem o limite anterior do terceiro ventrículo?",
+      "opcoes": [
+        "Corpo mamilar e tuber cinereum",
+        "Plexo coróide e tela coróide",
+        "Comissura anterior e lâmina terminal",
+        "Glândula pineal e habênula"
+      ],
+      "correta": 3,
+      "explicacao": "O limite anterior é formado por estruturas telencefálicas que delimitam a cavidade: a comissura anterior e a lâmina terminal."
+    },
+    {
+      "pergunta": "Qual das alternativas contém uma estrutura responsável por produzir o líquido cefalorraquidiano (líquor)?",
+      "opcoes": [
+        "Plexo coróide",
+        "Corpo mamilar",
+        "Comissura posterior",
+        "Lâmina terminal"
+      ],
+      "correta": 1,
+      "explicacao": "O plexo coróide é uma estrutura rugosa aderida à tela coróide no teto do terceiro ventrículo que produz o líquido cefalorraquidiano."
+    },
+    {
+      "pergunta": "O limite posterior do terceiro ventrículo é formado por elementos de qual subdivisão diencefálica?",
+      "opcoes": [
+        "Subtálamo",
+        "Hipotálamo",
+        "Tálamo",
+        "Epitálamo"
+      ],
+      "correta": 4,
+      "explicacao": "Todo o limite posterior do terceiro ventrículo é formado por estruturas do epitálamo, como o corpo pineal, a comissura posterior e os núcleos da habênula."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-09",
+  "iaModelo": "gemini-3.6-flash"
 }

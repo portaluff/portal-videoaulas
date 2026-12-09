@@ -3,15 +3,75 @@
   "disciplina": "cardiologia",
   "tema": "",
   "youtube": "_TteaT-qLDU",
-  "professor": "",
+  "professor": "Antônio Alves de Couto",
   "data": "",
   "views": null,
   "duracao": 166,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula explica as características e os mecanismos da fase de contração isovolumétrica no ciclo cardíaco.",
+  "resumo": [
+    {
+      "rotulo": "Válvulas Fechadas",
+      "texto": "Durante a fase de contração isovolumétrica, todas as válvulas do coração permanecem fechadas."
+    },
+    {
+      "rotulo": "Consumo de Oxigênio",
+      "texto": "Esta é a fase do ciclo cardíaco responsável pelo maior consumo de oxigênio pelo miocárdio."
+    },
+    {
+      "rotulo": "Pressão nos Ventrículos",
+      "texto": "Os ventrículos cheios de sangue aumentam a pressão interna para conseguir ejetar o sangue para as artérias."
+    },
+    {
+      "rotulo": "Abertura das Válvulas Semilunares",
+      "texto": "A válvula pulmonar abre primeiro com 15 mmHg de pressão, enquanto a válvula aórtica abre em seguida com 80 mmHg."
+    },
+    {
+      "rotulo": "Onda C e Colapso X",
+      "texto": "O levantamento do assoalho da aurícula no início da fase gera a onda C, e o subsequente rebaixamento produz o colapso X."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a situação das válvulas cardíacas durante a contração isovolumétrica?",
+      "opcoes": [
+        "Todas as válvulas encontram-se fechadas.",
+        "Apenas as válvulas semilunares estão abertas.",
+        "Apenas as válvulas atrioventriculares estão abertas.",
+        "Todas as válvulas estão abertas."
+      ],
+      "correta": 1,
+      "explicacao": "Na fase de contração isovolumétrica, todas as válvulas cardíacas permanecem completamente fechadas."
+    },
+    {
+      "pergunta": "Quais são as pressões necessárias para a abertura da válvula pulmonar e da válvula aórtica, respectivamente?",
+      "opcoes": [
+        "15 mmHg e 80 mmHg",
+        "80 mmHg e 15 mmHg",
+        "5 mmHg e 30 mmHg",
+        "120 mmHg e 80 mmHg"
+      ],
+      "correta": 1,
+      "explicacao": "A válvula pulmonar abre-se ao atingir 15 mmHg de pressão, e a válvula aórtica abre-se com 80 mmHg."
+    },
+    {
+      "pergunta": "O que causa o aparecimento da onda C na aurícula esquerda durante o início da contração isovolumétrica?",
+      "opcoes": [
+        "O rebaixamento do assoalho da aurícula",
+        "O levantamento do assoalho da aurícula",
+        "O fechamento da artéria pulmonar",
+        "A abertura da válvula aórtica"
+      ],
+      "correta": 2,
+      "explicacao": "No início da contração isovolumétrica, ocorre uma leve subida de pressão causada pelo levantamento do assoalho da aurícula, originando a onda C."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-09",
+  "iaModelo": "gemini-3.6-flash"
 }

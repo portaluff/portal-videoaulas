@@ -3,15 +3,86 @@
   "disciplina": "nutricao",
   "tema": "",
   "youtube": "rk6su4DdilM",
-  "professor": "",
+  "professor": "Josiane Roberto Domingues",
   "data": "",
   "views": null,
   "duracao": 386,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula prática sobre técnicas de inativação enzimática associadas ao congelamento para conservação de frutas e hortaliças.",
+  "resumo": [
+    {
+      "rotulo": "Objetivos do congelamento",
+      "texto": "O congelamento conserva o alimento ao transformar a água em estado sólido, retardando reações químicas, atividade enzimática e desenvolvimento microbiano."
+    },
+    {
+      "rotulo": "Limitação do congelamento",
+      "texto": "O método isolado de congelamento não previne o escurecimento enzimático, exigindo a aplicação de técnicas complementares de conservação."
+    },
+    {
+      "rotulo": "Técnica de branqueamento",
+      "texto": "Consiste em inativar a enzima peroxidase pelo aquecimento das amostras (batata e cenoura) por 5 minutos, seguido de banho de gelo para cessar o cozimento."
+    },
+    {
+      "rotulo": "Sulfitagem e xarope",
+      "texto": "A sulfitagem com metabissulfito de sódio indisponibiliza o substrato da peroxidase, enquanto o xarope de sacarose (35° Brix) impede o contato do alimento com o oxigênio."
+    },
+    {
+      "rotulo": "Resultados e segurança",
+      "texto": "As técnicas evitam o escurecimento nas amostras tratadas. Para a banana, prefere-se o xarope de sacarose ao sulfito devido ao risco toxicológico deste último."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a principal limitação do congelamento isolado na conservação de frutos e hortaliças apresentada na aula?",
+      "opcoes": [
+        "Provoca o cozimento excessivo do produto.",
+        "Não reduz o crescimento de micro-organismos.",
+        "Destrói completamente a estrutura celular vegetal.",
+        "Não previne o escurecimento enzimático do alimento."
+      ],
+      "correta": 4,
+      "explicacao": "O congelamento isolado não é eficaz para evitar a ação enzimática de escurecimento, sendo necessário associar outras técnicas antes de congelar."
+    },
+    {
+      "pergunta": "Como a técnica de branqueamento atua na conservação de hortaliças como a batata e a cenoura?",
+      "opcoes": [
+        "Inativa a enzima peroxidase por aquecimento seguido de resfriamento rápido.",
+        "Altera a concentração de sacarose nos tecidos.",
+        "Substitui a água interna do alimento por metabissulfito de sódio.",
+        "Elimina completamente a necessidade de congelamento posterior."
+      ],
+      "correta": 1,
+      "explicacao": "O branqueamento inativa a enzima peroxidase através do calor (5 minutos de fervura), interrompendo o processo logo em seguida com banho de gelo."
+    },
+    {
+      "pergunta": "De que forma o xarope de sacarose previne o escurecimento enzimático nas bananas?",
+      "opcoes": [
+        "Impede o contato direto do alimento com o oxigênio.",
+        "Inativa quimicamente a peroxidase por acidez.",
+        "Reage com o metabissulfito presente na casca.",
+        "Substitui a água celular por gelo de sacarose."
+      ],
+      "correta": 1,
+      "explicacao": "O xarope de sacarose atua criando uma barreira física que impede o contato do ar (oxigênio) com o alimento."
+    },
+    {
+      "pergunta": "Caso o xarope de sacarose e a sulfitagem sejam igualmente eficazes na banana, por que se deve optar pelo xarope?",
+      "opcoes": [
+        "Porque a sulfitagem altera a cor natural da banana.",
+        "Porque a sacarose reduz o tempo de congelamento.",
+        "Porque o uso de sulfito apresenta risco toxicológico.",
+        "Porque a sulfitagem é um processo muito mais demorado."
+      ],
+      "correta": 3,
+      "explicacao": "A aula ressalta que deve-se dar preferência ao xarope de sacarose pelo risco toxicológico associado ao uso do sulfito."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-09",
+  "iaModelo": "gemini-3.6-flash"
 }

@@ -3,15 +3,79 @@
   "disciplina": "clinica-medica",
   "tema": "",
   "youtube": "EJd_iKPmhKE",
-  "professor": "",
+  "professor": "Ronaldo Altenburg Gismondi",
   "data": "",
   "views": null,
   "duracao": 389,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Esta aula aborda o diagnóstico diferencial e a conduta clínica diante de pacientes com queixa de tontura, vertigem, desequilíbrio e hipotensão postural.",
+  "resumo": [
+    {
+      "rotulo": "Apresentação Clínica",
+      "texto": "A queixa mais comum descrita pelo paciente é a tonteira, sendo necessário ao clínico diferenciar causas inespecíficas, vestibulares e circulatórias."
+    },
+    {
+      "rotulo": "Causas Inespecíficas",
+      "texto": "Comuns em idosos devido a múltiplos déficits sensoriais, manifestam-se como sensações vagas ou de cabeça oca, sem grande alteração ao exame neurológico."
+    },
+    {
+      "rotulo": "Desequilíbrio",
+      "texto": "Pacientes com alteração de marcha e tendência a quedas apresentam piora ao fechar os olhos, devendo-se investigar o cordão posterior da medula e o cerebelo."
+    },
+    {
+      "rotulo": "Vestibulopatias",
+      "texto": "A vertigem é caracterizada por sensação rotatória e piora com o movimento da cabeça, sendo fundamental testar pares cranianos para diferenciar causas centrais de periféricas."
+    },
+    {
+      "rotulo": "Causas Circulatórias",
+      "texto": "Apresentam piora ao ficar de pé com sintomas de lipotimia, tendo como marco no exame físico a constatação de hipotensão postural."
+    },
+    {
+      "rotulo": "Opções de Tratamento",
+      "texto": "O manejo inclui fisioterapia para reabilitação vestibular, manobras de reposicionamento na VPPB (como a de Epley) e medicamentos específicos para vestibulopatias periféricas."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é o principal achado de exame físico nas tonteiras de causa circulatória?",
+      "opcoes": [
+        "Hipotensão postural",
+        "Nistagmo vertical",
+        "Sinal de Romberg positivo por lesão cerebelar",
+        "Paralisia de pares cranianos"
+      ],
+      "correta": 1,
+      "explicacao": "Nas causas circulatórias, o grande sinal encontrado no exame físico é a hipotensão postural, caracterizada pela queda da pressão arterial sistólica ao assumir a posição de pé."
+    },
+    {
+      "pergunta": "Como se diferenciam clinicamente as vestibulopatias centrais das periféricas?",
+      "opcoes": [
+        "A vestibulopatia periférica apresenta nistagmo exclusivamente vertical.",
+        "A vestibulopatia periférica não piora com a movimentação da cabeça.",
+        "A vestibulopatia central é sempre acompanhada por vômitos intensos e hipoacusia.",
+        "A vestibulopatia central cursa com disfunção de outros pares cranianos devido a lesões no tronco cerebral."
+      ],
+      "correta": 4,
+      "explicacao": "A alteração em outros pares cranianos sinaliza comprometimento do tronco cerebral, o que indica uma etiologia central da vertigem."
+    },
+    {
+      "pergunta": "Qual tratamento é especificamente indicado para a Vertigem Posicional Paroxística Benigna (VPPB)?",
+      "opcoes": [
+        "Manobras de reposicionamento canalicular, como a manobra de Epley",
+        "Fisioterapia focada apenas em propriocepção de membros superiores",
+        "Uso contínuo de anti-hipertensivos",
+        "Repouso absoluto na cama por 30 dias"
+      ],
+      "correta": 1,
+      "explicacao": "Na VPPB, o tratamento de escolha envolve manobras de reposicionamento (ex.: manobra de Epley) para descolocar os detritos nos canalículos do labirinto."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-09",
+  "iaModelo": "gemini-3.6-flash"
 }

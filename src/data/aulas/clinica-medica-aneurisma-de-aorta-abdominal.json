@@ -3,15 +3,71 @@
   "disciplina": "clinica-medica",
   "tema": "",
   "youtube": "w8VbxvUZlDI",
-  "professor": "",
+  "professor": "Ronaldo Gismondi",
   "data": "",
   "views": null,
   "duracao": 494,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "AULA sobre definição, fatores de risco, diagnóstico, tratamento clínico e indicações para intervenção no aneurisma de aorta abdominal.",
+  "resumo": [
+    {
+      "rotulo": "Definição e Epidemiologia",
+      "texto": "O aneurisma de aorta abdominal é definido pela dilatação do vaso em mais de 50% do diâmetro normal. A aterosclerose é a causa mais comum e a localização infra-renal responde pela maioria dos casos."
+    },
+    {
+      "rotulo": "Quadro Clínico e Diagnóstico",
+      "texto": "A maioria dos pacientes é assintomática, sendo o achado ocasional em exames. O ultrassom é utilizado para rastreamento e a angiotomografia permite a definição anatômica precisa para o planejamento terapêutico."
+    },
+    {
+      "rotulo": "Tratamento Clínico",
+      "texto": "Todos os pacientes devem receber tratamento clínico, centrado na cessação do tabagismo, uso de estatinas, antiagregantes plaquetários e controle pressórico com inibidores do sistema renina-angiotensina."
+    },
+    {
+      "rotulo": "Tratamento Intervencionista",
+      "texto": "A intervenção é indicada para aneurismas maiores que 5,5 cm, com crescimento acima de 1 cm/ano ou presença de dor, podendo ser realizada por abordagem cirúrgica aberta ou endovascular."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Como é definido o aneurisma de aorta abdominal segundo a aula?",
+      "opcoes": [
+        "Redução do fluxo sanguíneo renal por placa de ateroma",
+        "Qualquer dilatação da aorta acompanhada de sintomas dolorosos",
+        "Dilatação da aorta superior a 50% do seu diâmetro normal",
+        "Formação de trombo intramural independente do diâmetro do vaso"
+      ],
+      "correta": 3,
+      "explicacao": "Por definição, o aneurisma é caracterizado pela dilatação do vaso sanguíneo em mais de 50% acima do seu diâmetro normal."
+    },
+    {
+      "pergunta": "Qual é a etiologia mais frequente e a localização mais comum do aneurisma de aorta abdominal?",
+      "opcoes": [
+        "Aterosclerose e aorta infra-renal",
+        "Vasculite autoimune e tronco celíaco",
+        "Dissecção traumática e artérias ilíacas",
+        "Infecção fúngica e aorta supra-renal"
+      ],
+      "correta": 1,
+      "explicacao": "A aterosclerose é a causa mais comum do aneurisma de aorta abdominal, e a localização infra-renal compreende cerca de 90% a 95% dos casos."
+    },
+    {
+      "pergunta": "Quais são os critérios indicativos para tratamento intervencionista (cirúrgico ou endovascular)?",
+      "opcoes": [
+        "Diâmetro maior que 3,0 cm ou idade acima de 65 anos",
+        "Diâmetro maior que 5,5 cm, dor ou crescimento maior que 1 cm/ano",
+        "Presença de placa de ateroma calcificada isolada",
+        "Uso concomitante de anticoagulante oral"
+      ],
+      "correta": 2,
+      "explicacao": "O tratamento intervencionista está indicado quando o aneurisma ultrapassa 5,5 cm de diâmetro, apresenta crescimento superior a 1 cm por ano ou provoca dor devido ao risco aumentado de ruptura."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-09",
+  "iaModelo": "gemini-3.6-flash"
 }

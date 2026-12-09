@@ -3,15 +3,79 @@
   "disciplina": "clinica-medica",
   "tema": "",
   "youtube": "nnE8SpQ9aPw",
-  "professor": "",
+  "professor": "Ronaldo Altenburg Gismondi",
   "data": "",
   "views": null,
   "duracao": 552,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula aborda o diagnóstico diferencial, anamnese, exame físico e critérios de estratificação de risco na abordagem clínica do paciente com síncope.",
+  "resumo": [
+    {
+      "rotulo": "Diferenciação inicial",
+      "texto": "O primeiro passo é confirmar a perda transitória da consciência e diferenciar a síncope de outras condições, principalmente de crises convulsivas."
+    },
+    {
+      "rotulo": "Síncope versus Convulsão",
+      "texto": "Na síncope, os abalos são tardios, o despertar é rápido e não há confusão mental pós-ictal, ao contrário do observado na convulsão."
+    },
+    {
+      "rotulo": "Sinais de alerta",
+      "texto": "História de doença cardiovascular, síncope ao exercício ou deitado, palpitações prévias e histórico familiar de morte súbita indicam maior gravidade."
+    },
+    {
+      "rotulo": "Exame físico",
+      "texto": "Devem-se medir pressão arterial e frequência cardíaca deitado e em pé durante três minutos para investigar hipotensão postural, além de pesquisar sinais de cardiopatia."
+    },
+    {
+      "rotulo": "Eletrocardiograma",
+      "texto": "O ECG é recomendado para todos os pacientes no primeiro episódio de síncope a fim de rastrear alterações estruturais ou elétricas de alto risco."
+    },
+    {
+      "rotulo": "Classificação etiológica",
+      "texto": "Os pacientes são divididos entre causas neurocardiogênicas (de curso mais benigno) e cardiovasculares (como arritmias e obstruções, que exigem investigação aprofundada)."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual característica clínica é mais sugestiva de síncope do que de uma crise convulsiva?",
+      "opcoes": [
+        "Presença de abalos musculares precoces",
+        "Liberação esfincteriana frequente",
+        "Despertar lento e gradual com confusão mental",
+        "Despertar rápido e sem confusão mental pós-evento"
+      ],
+      "correta": 4,
+      "explicacao": "Na síncope, o paciente costuma acordar rapidamente e lúcido, enquanto na convulsão o despertar é lento e acompanhado de estado pós-ictal com confusão mental."
+    },
+    {
+      "pergunta": "Para a correta definição de hipotensão postural durante o exame físico, como deve ser feita a aferição da pressão arterial?",
+      "opcoes": [
+        "Nas posições deitada e em pé, mantendo o paciente em pé por até 3 minutos",
+        "Apenas após a realização de teste de esforço ergométrico",
+        "Apenas na posição em pé imediatamente após levantar",
+        "Apenas na posição sentada após cinco minutos de repouso"
+      ],
+      "correta": 1,
+      "explicacao": "A pressão arterial e a frequência cardíaca devem ser avaliadas deitado e em pé por até 3 minutos, pois a hipotensão postural pode levar de 1 a 2 minutos para se manifestar."
+    },
+    {
+      "pergunta": "Qual dos seguintes achados na história clínica é considerado um sinal de alerta para etiologia cardiovascular da síncope?",
+      "opcoes": [
+        "Síncope desencadeada por tempo prolongado em pé",
+        "Síncope ocorrida na posição deitada",
+        "Pródromos claros como tontura e suor frio",
+        "Histórico de desmaios semelhantes na juventude"
+      ],
+      "correta": 2,
+      "explicacao": "Síncope na posição deitada ou durante o exercício é um sinal de alerta que sugere causa cardiovascular subjacente e pior prognóstico."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-09",
+  "iaModelo": "gemini-3.6-flash"
 }

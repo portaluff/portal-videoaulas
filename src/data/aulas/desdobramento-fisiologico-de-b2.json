@@ -3,15 +3,75 @@
   "disciplina": "cardiologia",
   "tema": "",
   "youtube": "lBvrPp04kfE",
-  "professor": "",
+  "professor": "Antônio Alves de Couto",
   "data": "",
   "views": null,
   "duracao": 127,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula explica o mecanismo fisiológico responsável pelo desdobramento da segunda bulha cardíaca durante a inspiração profunda e sua ocorrência por faixa etária.",
+  "resumo": [
+    {
+      "rotulo": "Ausculta de B2",
+      "texto": "O desdobramento da segunda bulha (B2) é audível na base do coração como um som característico do tipo 'tra'."
+    },
+    {
+      "rotulo": "Componentes A2 e P2",
+      "texto": "B2 é formada pelo fechamento da válvula aórtica (A2) seguido pelo fechamento da válvula pulmonar (P2)."
+    },
+    {
+      "rotulo": "Mecanismo inspiratório",
+      "texto": "Ao inspirar profundamente, aumenta o retorno venoso para as câmaras direitas, exigindo maior tempo para o esvaziamento do ventrículo direito."
+    },
+    {
+      "rotulo": "Atraso de P2",
+      "texto": "O maior volume de sangue no ventrículo direito atrasa o fechamento da válvula pulmonar (P2), afastando-a do componente A2."
+    },
+    {
+      "rotulo": "Ocorrência por idade",
+      "texto": "O desdobramento fisiológico é encontrado em crianças e adultos jovens, tornando-se raro em idosos devido à perda de complacência do ventrículo direito."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "O que caracteriza o desdobramento fisiológico da segunda bulha (B2)?",
+      "opcoes": [
+        "A aproximação entre A2 e P2 provocada pela expiração.",
+        "O afastamento entre os componentes A2 e P2 durante a inspiração profunda.",
+        "O fechamento precoce do componente aórtico A2 na expiração.",
+        "A ausência completa do componente pulmonar P2 na ausculta."
+      ],
+      "correta": 2,
+      "explicacao": "Durante a inspiração profunda, o componente P2 se afasta de A2 devido ao atraso no fechamento da válvula pulmonar, gerando o desdobramento fisiológico."
+    },
+    {
+      "pergunta": "Qual fator fisiológico causa o atraso do componente P2 durante a inspiração profunda?",
+      "opcoes": [
+        "A diminuição da frequência cardíaca durante a respiração.",
+        "A redução do volume sanguíneo ejetado pelo ventrículo direito.",
+        "O aumento do retorno venoso para as câmaras direitas do coração.",
+        "A elevação da pressão sistólica na artéria aorta."
+      ],
+      "correta": 3,
+      "explicacao": "A inspiração profunda aumenta o retorno venoso ao ventrículo direito, o que exige mais tempo para a ejeção do sangue e retarda o fechamento da válvula pulmonar (P2)."
+    },
+    {
+      "pergunta": "Em quais populações é comum encontrar o desdobramento fisiológico de B2?",
+      "opcoes": [
+        "Em crianças e adultos jovens.",
+        "Exclusivamente em pacientes com cardiopatia congênita.",
+        "Em idosos com hipertrofia ventricular esquerda.",
+        "Apenas em idosos com alteração arterial."
+      ],
+      "correta": 1,
+      "explicacao": "Com o passar dos anos, o ventrículo direito torna-se menos complacente, fazendo com que esse fenômeno fisiológico seja presenciado em crianças e adultos jovens."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-09",
+  "iaModelo": "gemini-3.6-flash"
 }

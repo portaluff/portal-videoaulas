@@ -1,17 +1,77 @@
 {
   "titulo": "Conceito de Biossegurança",
-  "disciplina": "a-classificar",
+  "disciplina": "saude-coletiva",
   "tema": "",
   "youtube": "zzQXLlwICYA",
   "professor": "",
   "data": "",
   "views": null,
   "duracao": 114,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Apresentação sobre o conceito de biossegurança, classificação de risco dos agentes biológicos, níveis de biossegurança e elementos de contenção.",
+  "resumo": [
+    {
+      "rotulo": "Conceito de Biossegurança",
+      "texto": "Trata-se do conjunto de ações para prevenir, minimizar ou eliminar riscos à saúde do homem ou do ambiente, permitindo a manipulação segura de agentes biológicos."
+    },
+    {
+      "rotulo": "Riscos no Laboratório",
+      "texto": "Além do risco biológico de infecções, deve-se observar os agentes de risco físico, como altas temperaturas, e químico, como materiais corrosivos."
+    },
+    {
+      "rotulo": "Classificação de Risco",
+      "texto": "Os microrganismos são divididos em quatro classes crescentes de risco para a saúde do trabalhador e para a saúde pública."
+    },
+    {
+      "rotulo": "Níveis de Biossegurança",
+      "texto": "Existem quatro níveis de biossegurança (NB1 a NB4), estabelecidos em ordem crescente do grau de proteção oferecido no ambiente de trabalho."
+    },
+    {
+      "rotulo": "Elementos da Biossegurança",
+      "texto": "A biossegurança apoia-se nos equipamentos de proteção (EPI e EPC), nas condutas laboratoriais e nas instalações, dividindo-se em contenções primária e secundária."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a definição de biossegurança apresentada na aula?",
+      "opcoes": [
+        "Conjunto de ações para prevenção, minimização ou eliminação de riscos que possam comprometer a saúde ou o ambiente.",
+        "Manual de procedimentos focado no uso de altas temperaturas em autoclaves.",
+        "Treinamento obrigatório focado apenas na manipulação de materiais químicos corrosivos.",
+        "Conjunto de normas voltadas exclusivamente para desinfecção de hospitais."
+      ],
+      "correta": 1,
+      "explicacao": "A biossegurança é definida como o conjunto de ações voltadas para a prevenção, minimização ou eliminação de riscos em atividades que possam comprometer a saúde do homem ou do ambiente."
+    },
+    {
+      "pergunta": "Em quantas classes de risco os microrganismos são agrupados?",
+      "opcoes": [
+        "3 classes de risco.",
+        "2 classes de risco.",
+        "4 classes crescentes de risco.",
+        "5 classes decrescentes de risco."
+      ],
+      "correta": 3,
+      "explicacao": "Os microrganismos são agrupados em quatro classes crescentes de risco, considerando os impactos na saúde do trabalhador e na saúde pública."
+    },
+    {
+      "pergunta": "Quais são os três elementos fundamentais em que a biossegurança é apoiada?",
+      "opcoes": [
+        "Contenção primária, contenção secundária e contenção terciária.",
+        "Vacinação, desinfecção e esterilização.",
+        "Altas temperaturas, materiais corrosivos e agentes virais.",
+        "EPI e EPC, condutas laboratoriais e instalações laboratoriais."
+      ],
+      "correta": 4,
+      "explicacao": "Segundo a aula, a biossegurança apoia-se em equipamentos de proteção individual e coletiva (EPI e EPC), condutas laboratoriais e instalações laboratoriais."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "disciplinaPelaIA": true,
+  "idioma": "pt",
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-09",
+  "iaModelo": "gemini-3.6-flash"
 }

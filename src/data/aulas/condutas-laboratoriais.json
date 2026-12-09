@@ -1,17 +1,77 @@
 {
   "titulo": "Condutas Laboratoriais",
-  "disciplina": "a-classificar",
+  "disciplina": "saude-coletiva",
   "tema": "",
   "youtube": "01BkwMemG6g",
   "professor": "",
   "data": "",
   "views": null,
   "duracao": 181,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Apresentação sobre normas de biossegurança, controle de riscos e boas práticas de conduta no ambiente laboratorial.",
+  "resumo": [
+    {
+      "rotulo": "Acesso e Sinalização",
+      "texto": "O acesso ao laboratório deve ser restrito a pessoal autorizado, e a porta deve conter informações claras sobre os riscos, nível de biossegurança e contato do responsável."
+    },
+    {
+      "rotulo": "Planejamento e Vidrarias",
+      "texto": "É necessário realizar treinamentos prévios e planejar as atividades, além de inspecionar a vidraria antes do uso para descartar peças trincadas ou quebradas."
+    },
+    {
+      "rotulo": "Equipamentos de Proteção",
+      "texto": "O uso de luvas, óculos de proteção e calçados fechados é obrigatório ao manusear materiais de risco, mantendo o cabelo preso e evitando tocar o rosto ou maçanetas com luvas."
+    },
+    {
+      "rotulo": "Higiene e Proibições",
+      "texto": "É proibido comer, beber ou fumar no laboratório, assim como sair do ambiente vestindo jaleco ou luvas. As mãos devem ser lavadas após a remoção dos EPIs."
+    },
+    {
+      "rotulo": "Rotulagem e Descarte",
+      "texto": "Soluções e amostras devem ser identificadas com nome, responsável e data; resíduos perfurocortantes vão em coletores rígidos e biológicos em sacos padronizados."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Quem tem permissão para acessar o ambiente de laboratório segundo as normas apresentadas?",
+      "opcoes": [
+        "Apenas o pesquisador responsável pelo projeto",
+        "Qualquer estudante da instituição portando crachá",
+        "Somente profissionais e estudantes previamente autorizados",
+        "Qualquer visitante acompanhado de um funcionário"
+      ],
+      "correta": 3,
+      "explicacao": "A aula determina que apenas os profissionais e estudantes devidamente autorizados devem ter acesso ao laboratório."
+    },
+    {
+      "pergunta": "Qual é a recomendação correta referente ao manuseio e remoção de luvas de proteção?",
+      "opcoes": [
+        "Tocar no rosto e no cabelo para ajustar os equipamentos enquanto as veste",
+        "Reutilizar as luvas após lavagem com detergente comum",
+        "Removê-las cuidadosamente após o uso para evitar aerossóis e lavar as mãos em seguida",
+        "Usá-las ao circular pelos corredores fora do laboratório"
+      ],
+      "correta": 3,
+      "explicacao": "As luvas devem ser removidas com cuidado ao final do procedimento para evitar a formação de aerossóis, lavando-se as mãos logo em seguida."
+    },
+    {
+      "pergunta": "Onde devem ser descartados os materiais perfurocortantes utilizados durante os procedimentos?",
+      "opcoes": [
+        "Em sacos plásticos vermelhos desprovidos de rigidez",
+        "Em coletores rígidos e padronizados",
+        "No lixo comum em sacos pretos reforçados",
+        "Em pias de laboratório devidamente higienizadas"
+      ],
+      "correta": 2,
+      "explicacao": "Materiais perfurocortantes devem ser descartados exclusivamente em coletores rígidos e padronizados para biossegurança."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "disciplinaPelaIA": true,
+  "idioma": "pt",
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-09",
+  "iaModelo": "gemini-3.6-flash"
 }

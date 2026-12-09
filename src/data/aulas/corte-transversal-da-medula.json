@@ -3,15 +3,90 @@
   "disciplina": "neuroanatomia",
   "tema": "",
   "youtube": "0VJNv99PjKQ",
-  "professor": "",
+  "professor": "Roberto Godofredo Fabri",
   "data": "",
   "views": null,
   "duracao": 627,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula prática sobre a neuroanatomia da medula espinhal em corte transversal, abordando a organização da substância cinzenta e branca e suas variações nos diferentes níveis medulares.",
+  "resumo": [
+    {
+      "rotulo": "Pontos de Referência",
+      "texto": "A fissura mediana anterior é uma reentrância profunda que delimita a face anterior da medula, servindo como principal referência para orientação anatômica."
+    },
+    {
+      "rotulo": "Inversão de Cores no Formalismo",
+      "texto": "Em peças anatômicas preservadas em formol, ocorre uma inversão visual de cores: a substância branca periférica torna-se mais escura e a substância cinzenta central fica mais clara."
+    },
+    {
+      "rotulo": "Organização do H Medular",
+      "texto": "A substância cinzenta organiza-se em forma de H, apresentando colunas anteriores motoras, colunas posteriores sensitivas e uma região intermédia com componentes viscerais."
+    },
+    {
+      "rotulo": "Funículos da Substância Branca",
+      "texto": "A substância branca é dividida em funículos anterior, lateral e posterior, compostos por vias nervosas ascendentes, descendentes e de associação."
+    },
+    {
+      "rotulo": "Variação Caudal-Cranial",
+      "texto": "À medida que se sobe no eixo medular, a proporção de substância branca aumenta devido ao acúmulo de fibras sensitivas ascendentes e motoras descendentes."
+    },
+    {
+      "rotulo": "Intumescências e Grupos Laterais",
+      "texto": "Nas intumescências cervical e lombossacra, a coluna anterior expande-se lateralmente devido ao surgimento de grupos de neurônios motores para os membros."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual estrutura anatômica serve como a principal referência profunda para identificar a face anterior da medula em corte transversal?",
+      "opcoes": [
+        "Fissura mediana anterior",
+        "Sulco lateral posterior",
+        "Sulco mediano posterior",
+        "Septo mediano posterior"
+      ],
+      "correta": 1,
+      "explicacao": "A fissura mediana anterior é uma reentrância profunda que vai quase até o H medular, permitindo identificar claramente a porção anterior da medula."
+    },
+    {
+      "pergunta": "O que acontece com a coloração das substâncias branca e cinzenta em cortes de medula humana fixada em formol?",
+      "opcoes": [
+        "A substância branca fica amarelada e a cinzenta esverdeada",
+        "Ambas as substâncias passam a ter a mesma tonalidade cinza-claro",
+        "A substância branca torna-se mais escura e a cinzenta mais clara",
+        "A substância cinzenta desaparece completamente"
+      ],
+      "correta": 3,
+      "explicacao": "Pela ação do formol, ocorre uma inversão de cores na peça anatômica: a substância branca periférica fica mais escura e a substância cinzenta central torna-se mais clara."
+    },
+    {
+      "pergunta": "Por que a quantidade de substância branca aumenta nos níveis medulares mais craniais (como o nível cervical)?",
+      "opcoes": [
+        "Porque o canal central da medula se alarga consideravelmente na região cervical",
+        "Porque há um acúmulo progressivo de vias nervosas ascendentes e descendentes no trajeto cranial",
+        "Porque os corpos celulares dos neurônios motores se multiplicam nos níveis superiores",
+        "Porque a substância cinzenta é totalmente substituída por mielina nos níveis superiores"
+      ],
+      "correta": 2,
+      "explicacao": "Conforme se ascende no eixo medular em direção cranial, somam-se axônios que sobem e descendem pela substância branca, aumentando seu volume relativo."
+    },
+    {
+      "pergunta": "O que justifica o crescimento lateral da coluna anterior da substância cinzenta nas intumescências medulares?",
+      "opcoes": [
+        "A expansão exclusiva das vias sensitivas provenientes do tronco e da cabeça",
+        "A fusão dos funículos anteriores com os funículos laterais da substância branca",
+        "A presença de neurônios motores do grupo lateral responsáveis pela inervação dos membros",
+        "O aumento do fluxo de fibras simpáticas que se direcionam para os órgãos abdominais"
+      ],
+      "correta": 3,
+      "explicacao": "Nas intumescências (plexos braquial e lombossacro), surgem grupos neuronais motores laterais na coluna anterior para inervar a musculatura dos membros superiores e inferiores."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-09",
+  "iaModelo": "gemini-3.6-flash"
 }
