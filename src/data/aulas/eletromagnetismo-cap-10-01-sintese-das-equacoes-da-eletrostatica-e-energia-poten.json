@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "Eh5BqwqIOy4",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 1264,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Nesta aula, é apresentada uma síntese das relações fundamentais da eletrostática, o cálculo de condições de contorno para o campo elétrico e a dedução da energia potencial eletrostática para um sistema de duas cargas.",
+  "resumo": [
+    {
+      "rotulo": "Síntese da Eletrostática",
+      "texto": "Apresenta-se o diagrama de relações fundamentais ligando a densidade de carga (rho), o campo elétrico (E) e o potencial elétrico (V) através de integrais e diferenciais."
+    },
+    {
+      "rotulo": "Equação de Poisson",
+      "texto": "Demonstra-se a relação entre o laplaciano do potencial e a densidade volumétrica de carga, resultando na Equação de Poisson."
+    },
+    {
+      "rotulo": "Descontinuidade da Componente Normal",
+      "texto": "Utilizando a Lei de Gauss numa superfície imaginária em formato de pastilha, mostra-se que a componente normal do campo elétrico é descontínua na presença de uma densidade superficial de carga."
+    },
+    {
+      "rotulo": "Continuidade da Componente Tangencial",
+      "texto": "Através da integral de linha do campo elétrico em um circuito fechado (rotacional nulo), conclui-se que a componente tangencial do campo elétrico é sempre contínua na fronteira entre dois meios."
+    },
+    {
+      "rotulo": "Energia Potencial de Duas Cargas",
+      "texto": "Deduce-se o trabalho necessário para trazer uma segunda carga desde o infinito até uma distância r12, definindo a energia potencial eletrostática do sistema de duas cargas pontuais."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual das equações a seguir representa a Equação de Poisson para o potencial elétrico em um meio com densidade de carga rho?",
+      "opcoes": [
+        "Rotacional de E = -rho / epsilon_0",
+        "Divergencia de E = 0",
+        "Laplaciano de V = -rho / epsilon_0",
+        "Laplaciano de V = rho * epsilon_0"
+      ],
+      "correta": 3,
+      "explicacao": "Combinando a Lei de Gauss (divergência de E = rho/epsilon_0) com a relação E = -gradiente(V), obtém-se o Laplaciano de V = -rho / epsilon_0."
+    },
+    {
+      "pergunta": "O que acontece com a componente tangencial do campo elétrico ao atravessar uma superfície com carga eletrostática?",
+      "opcoes": [
+        "Ela se torna igual à componente normal.",
+        "Ela se anula obrigatoriamente.",
+        "Ela sofre uma descontinuidade igual a sigma / epsilon_0.",
+        "Ela permanece contínua ao longo da fronteira."
+      ],
+      "correta": 4,
+      "explicacao": "Pela lei de que a circulação do campo eletrostático é nula (rotacional de E = 0), a componente tangencial do campo elétrico é sempre contínua na interface entre dois meios."
+    },
+    {
+      "pergunta": "Como é definida a energia potencial eletrostática de um sistema de duas cargas pontuais q1 e q2 separadas por uma distância r12?",
+      "opcoes": [
+        "U12 = (1 / (4*pi*epsilon_0)) * (q1 * q2 / r12)",
+        "U12 = - (1 / (4*pi*epsilon_0)) * (q1 * q2 / r12)",
+        "U12 = q2 * gradiente(V)",
+        "U12 = (1 / (4*pi*epsilon_0)) * (q1 * q2 / r12^2)"
+      ],
+      "correta": 1,
+      "explicacao": "A energia potencial U12 é igual ao trabalho realizado por um agente externo para trazer q2 do infinito até r12, resultando em (1 / (4*pi*epsilon_0)) * (q1 * q2 / r12)."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-10",
+  "iaModelo": "gemini-3.6-flash"
 }

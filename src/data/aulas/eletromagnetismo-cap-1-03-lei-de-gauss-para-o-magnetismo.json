@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "WGoLj1mlEYc",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 465,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Nesta aula, o professor discute a generalidade da Lei de Gauss na eletrostática e apresenta a Lei de Gauss para o magnetismo em suas formas integral e diferencial.",
+  "resumo": [
+    {
+      "rotulo": "Generalidade da Lei de Gauss",
+      "texto": "Mesmo em superfícies fechadas de geometria irregular, onde o cálculo direto da integral de superfície é complexo, a Lei de Gauss garante que o fluxo elétrico depende apenas da carga interna envolvida."
+    },
+    {
+      "rotulo": "Cálculo de Campo vs. Validade",
+      "texto": "Diferencia-se a aplicação da Lei de Gauss para determinar o campo elétrico, útil apenas em distribuições com alta simetria, da validade geral da própria lei para qualquer superfície fechada."
+    },
+    {
+      "rotulo": "Fluxo Magnético em Superfícies Fechadas",
+      "texto": "Ao definir o fluxo magnético através de uma superfície fechada, faz-se uma analogia com a eletrostática em busca de uma densidade ou quantidade de carga magnética equivalente."
+    },
+    {
+      "rotulo": "Inexistência de Monopolos Magnéticos",
+      "texto": "Como nunca foram observadas cargas magnéticas isoladas na natureza, a integral de superfície fechada do campo magnético é nula, resultando na expressão integral da Lei de Gauss no magnetismo."
+    },
+    {
+      "rotulo": "Forma Diferencial da Lei de Gauss",
+      "texto": "Aplicando o Teorema da Divergência à forma integral do fluxo magnético nulo, obtém-se que a divergência do campo magnético é igual a zero."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Por que o fluxo do campo magnético através de qualquer superfície fechada é igual a zero?",
+      "opcoes": [
+        "Porque o campo magnético é sempre uniforme no espaço.",
+        "Porque não foram observadas cargas magnéticas isoladas (monopolos) na natureza.",
+        "Porque o Teorema da Divergência só se aplica ao campo elétrico.",
+        "Porque a constante de permissividade magnética do vácuo é nula."
+      ],
+      "correta": 2,
+      "explicacao": "Segundo a aula, como não existem cargas magnéticas isoladas identificadas, a carga magnética contida em qualquer volume é zero, resultando em fluxo magnético nulo através de uma superfície fechada."
+    },
+    {
+      "pergunta": "Qual é a forma diferencial da Lei de Gauss para o magnetismo apresentada na aula?",
+      "opcoes": [
+        "\\nabla \\cdot \\vec{B} = \\rho_{mag}",
+        "\\nabla \\cdot \\vec{E} = \\rho / \\varepsilon_0",
+        "\\nabla \\times \\vec{B} = \\mu_0 \\vec{J}",
+        "\\nabla \\cdot \\vec{B} = 0"
+      ],
+      "correta": 4,
+      "explicacao": "Ao aplicar o Teorema da Divergência à integral do fluxo magnético nulo sobre um volume arbitrário, conclui-se que a divergência do campo magnético (\\nabla \\cdot \\vec{B}) é igual a zero."
+    },
+    {
+      "pergunta": "De acordo com o professor, qual a diferença entre a validade da Lei de Gauss e a sua utilidade para calcular o campo elétrico?",
+      "opcoes": [
+        "A Lei de Gauss só é válida quando a superfície gaussiana é perfeitamente esférica.",
+        "A Lei de Gauss é sempre válida, mas só é prática para calcular o campo em sistemas com alta simetria.",
+        "A Lei de Gauss não pode ser usada para integrar distribuições de carga num volume.",
+        "A Lei de Gauss é útil para calcular o campo em qualquer sistema, mas não é universalmente válida."
+      ],
+      "correta": 2,
+      "explicacao": "O professor destaca que a Lei de Gauss é um princípio geral e sempre válido, porém sua utilidade para calcular o campo elétrico diretamente se restringe a situações que apresentam simetrias específicas."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-10",
+  "iaModelo": "gemini-3.6-flash"
 }

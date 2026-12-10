@@ -3,15 +3,82 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "ZnkIgC-tNPg",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 921,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Nesta aula, é apresentada a dedução da energia de um sistema com distribuição contínua de cargas e a formulação da energia expressa apenas em função do campo elétrico.",
+  "resumo": [
+    {
+      "rotulo": "Distribuições contínuas",
+      "texto": "A energia para montar uma distribuição contínua de cargas volumétrica, superficial ou linear é expressa por integrais do potencial eletrostático multiplicado pela respectiva densidade de carga."
+    },
+    {
+      "rotulo": "Energia em termos do campo",
+      "texto": "Substitui-se a densidade volumétrica de carga através da forma diferencial da Lei de Gauss, permitindo expressar a energia em termos do campo elétrico e do potencial."
+    },
+    {
+      "rotulo": "Integração por partes",
+      "texto": "Aplica-se uma identidade vetorial para reescrever a energia como a soma de uma integral de volume do módulo do campo elétrico ao quadrado com uma integral de superfície."
+    },
+    {
+      "rotulo": "Eliminação do termo de superfície",
+      "texto": "Ao estender a integração a todo o espaço, o termo de superfície vai a zero no infinito, resultando na energia total em função apenas da integral do quadrado do campo elétrico."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Como a densidade volumétrica de carga ρ é substituída na expressão da energia para formular o problema em termos do campo elétrico?",
+      "opcoes": [
+        "ρ = ε₀ E²",
+        "ρ = ε₀ (∇ · E)",
+        "ρ = ε₀ (∇ × E)",
+        "ρ = ε₀ ∇V"
+      ],
+      "correta": 2,
+      "explicacao": "Pela forma diferencial da Lei de Gauss, ∇ · E = ρ / ε₀, o que permite substituir a densidade volumétrica de carga ρ por ε₀ (∇ · E)."
+    },
+    {
+      "pergunta": "Qual identidade vetorial é empregada na integração por partes para transformar o termo V (∇ · E)?",
+      "opcoes": [
+        "∇ × (V E) = V (∇ × E) + (∇V) × E",
+        "∇ · (V E) = V (∇ · E) - E · ∇V",
+        "∇ (V · E) = (V · ∇)E + (E · ∇)V",
+        "∇ · (V E) = V (∇ · E) + E · ∇V"
+      ],
+      "correta": 4,
+      "explicacao": "A divergência do produto escalar-vetor ∇ · (V E) resulta em V (∇ · E) + E · ∇V, permitindo isolar a parcela V (∇ · E)."
+    },
+    {
+      "pergunta": "Por que o termo de integração de superfície anula-se quando a região de integração é estendida a todo o espaço?",
+      "opcoes": [
+        "Porque o campo elétrico E torna-se estritamente nulo em qualquer superfície distante.",
+        "Porque a área da superfície cresce com r², enquanto o produto V E decresce com 1/r³, fazendo a integral tender a zero no infinito.",
+        "Porque a permissividade do vácuo ε₀ cai a zero com a distância.",
+        "Porque o potencial V se cancela exatamente com o campo elétrico na superfície limite."
+      ],
+      "correta": 2,
+      "explicacao": "O produto do potencial V pelo campo E decai proporcionalmente a 1/r³, enquanto a área da esfera de integração cresce com r², fazendo com que o fluxo tenda a zero no limite r → ∞."
+    },
+    {
+      "pergunta": "Qual é a expressão final para a energia total de um sistema de cargas integrada em todo o espaço?",
+      "opcoes": [
+        "U = ε₀ ∫ V² dv",
+        "U = (ε₀ / 2) ∫ E² dv",
+        "U = (1 / 2) ∫ V E dv",
+        "U = ε₀ ∫ (∇ · E) dv"
+      ],
+      "correta": 2,
+      "explicacao": "Ao integrar em todo o espaço e anular a contribuição da superfície no infinito, resta apenas a expressão U = (ε₀ / 2) ∫ E² dv."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-10",
+  "iaModelo": "gemini-3.6-flash"
 }

@@ -3,15 +3,71 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "f8Bx2tyVFIc",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 629,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre o cálculo da energia eletrostática de uma casca esférica carregada, a não aditividade da energia e a dedução do raio clássico do elétron.",
+  "resumo": [
+    {
+      "rotulo": "Energia via potencial superficial",
+      "texto": "Demonstração do cálculo da energia de uma casca esférica de raio R e carga Q integrando o potencial com a densidade superficial de carga."
+    },
+    {
+      "rotulo": "Energia via campo elétrico",
+      "texto": "Cálculo alternativo da energia da casca esférica integrando a densidade de energia E² por todo o espaço externo, obtendo o mesmo resultado."
+    },
+    {
+      "rotulo": "Não aditividade da energia",
+      "texto": "Exposição de que o princípio da superposição não se aplica diretamente à energia eletrostática devido à presença do termo cruzado no quadrado do campo total."
+    },
+    {
+      "rotulo": "Raio clássico do elétron",
+      "texto": "Dedução da expressão do raio clássico do elétron ao igualar a energia do campo eletrostático à energia de repouso m c² da partícula."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é o valor da energia eletrostática armazenada por uma casca esférica de raio R com carga Q distribuída uniformemente?",
+      "opcoes": [
+        "U = Q² / (16 π ε₀ R)",
+        "U = Q² / (4 π ε₀ R)",
+        "U = Q / (8 π ε₀ R²)",
+        "U = Q² / (8 π ε₀ R)"
+      ],
+      "correta": 4,
+      "explicacao": "A integração do potencial na superfície ou a integração de ε₀ E²/2 por todo o espaço exterior à casca resulta em U = Q² / (8 π ε₀ R)."
+    },
+    {
+      "pergunta": "Por que o princípio da superposição não se aplica de maneira aditiva simples para a energia eletrostática?",
+      "opcoes": [
+        "Porque a constante permissividade do vácuo depende da presença de outras cargas.",
+        "Porque o campo elétrico não atende ao princípio da superposição.",
+        "Porque a energia depende de E², o que produz um termo de interferência cruzado (produto escalar dos campos).",
+        "Porque a energia depende do potencial elétrico elevado à terceira potência."
+      ],
+      "correta": 3,
+      "explicacao": "Ao calcular (E₁ + E₂)², surge o termo cruzado 2 E₁ · E₂, fazendo com que a energia total do sistema não seja simplesmente a soma das energias individuais."
+    },
+    {
+      "pergunta": "Como é obtida a fórmula do raio clássico do elétron apresentada na aula?",
+      "opcoes": [
+        "Igualando a força magnética sobre o elétron à força eletrostática.",
+        "Igualando a energia de campo eletrostático da esfera carregada à energia de repouso m c².",
+        "Calculando o raio da órbita do elétron no modelo atômico de Bohr.",
+        "Dividindo o comprimento de onda de Compton do elétron por 2 π."
+      ],
+      "correta": 2,
+      "explicacao": "Na abordagem clássica, supõe-se que toda a massa do elétron provém da energia do seu campo eletrostático, obtendo-se R = Q² / (8 π ε₀ m c²)."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-10",
+  "iaModelo": "gemini-3.6-flash"
 }

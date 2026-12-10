@@ -3,18 +3,88 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "wPA8I1J-wH0",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 719,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula de eletromagnetismo sobre a dedução e a aplicação das equações de Poisson e de Laplace na resolução de problemas eletrostáticos.",
+  "resumo": [
+    {
+      "rotulo": "Técnicas especiais em eletrostática",
+      "texto": "Apresentação da necessidade de métodos alternativos à integração direta quando se busca determinar o campo elétrico em problemas de geometria complexa."
+    },
+    {
+      "rotulo": "Potencial elétrico escalar",
+      "texto": "Discussão de como a propriedade de rotacional nulo do campo elétrico permite expressá-lo como o gradiente negativo de uma função escalar de potencial."
+    },
+    {
+      "rotulo": "Equação de Poisson",
+      "texto": "Dedução da Equação de Poisson relacionando o laplaciano do potencial à densidade volumétrica de carga dividida pela permissividade do vácuo."
+    },
+    {
+      "rotulo": "Verificação matemática da solução",
+      "texto": "Demonstração da consistência entre a expressão integral do potencial e a Equação de Poisson utilizando a propriedade filtrante da delta de Dirac."
+    },
+    {
+      "rotulo": "Equação de Laplace",
+      "texto": "Introdução da Equação de Laplace para regiões isentas de carga, enfatizando o papel das condições de contorno na determinação de suas soluções únicas."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é o problema fundamental da eletrostática abordado no início da aula?",
+      "opcoes": [
+        "Calcular a corrente elétrica gerada por cargas em movimento relativo",
+        "Medir a resistência elétrica de materiais condutores submetidos a uma diferença de potencial",
+        "Encontrar a aceleração de uma partícula carregada sob a ação de uma força magnética",
+        "Determinar o campo elétrico em qualquer ponto do espaço a partir de uma distribuição conhecida de cargas"
+      ],
+      "correta": 4,
+      "explicacao": "O professor destaca que o problema básico da eletrostática é encontrar o campo elétrico no espaço para uma distribuição dada de cargas."
+    },
+    {
+      "pergunta": "Por que o potencial elétrico é introduzido como um artifício útil na resolução de problemas eletrostáticos?",
+      "opcoes": [
+        "Porque se aplica exclusivamente a problemas sem qualquer simetria geométrica",
+        "Porque elimina a necessidade de considerar a permissividade elétrica do meio",
+        "Porque substitui a manipulação de campos vetoriais por uma função escalar mais simples de calcular",
+        "Porque o potencial possui existência física tangível enquanto o campo elétrico é puramente conceitual"
+      ],
+      "correta": 3,
+      "explicacao": "O potencial elétrico é uma grandeza escalar, e trabalhar com escalares é matematicamente mais conveniente do que lidar diretamente com vetores."
+    },
+    {
+      "pergunta": "Como se obtém a Equação de Poisson na eletrostática?",
+      "opcoes": [
+        "Pela aplicação da Lei de Ampère em circuitos condutores de formato circular",
+        "Pela substituição da relação E = -grad(V) na forma diferencial da Lei de Gauss",
+        "Pela igualdade entre o potencial elétrico e a densidade de energia eletrostática",
+        "Pela integração do campo magnético ao longo de uma superfície fechada"
+      ],
+      "correta": 2,
+      "explicacao": "Combinando a expressão do campo como gradiente negativo do potencial com a divergência do campo (Lei de Gauss), obtém-se o laplaciano do potencial igual a -rho/epsilon_0."
+    },
+    {
+      "pergunta": "Em qual situação a Equação de Poisson se reduz à Equação de Laplace?",
+      "opcoes": [
+        "Em regiões do espaço onde não há densidade volumétrica de carga livre (rho = 0)",
+        "Quando a permissividade do vácuo tende ao infinito",
+        "Em sistemas nos quais o rotacional do campo elétrico é diferente de zero",
+        "Quando o potencial elétrico é nulo em todos os pontos do espaço"
+      ],
+      "correta": 1,
+      "explicacao": "Quando a densidade volumétrica de carga rho é zero no domínio considerado, a Equação de Poisson torna-se grad^2(V) = 0, conhecida como Equação de Laplace."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
   "idioma": "en",
   "tituloOriginal": "Eletromagnetismo — Chapter 13.01 - Poisson and Laplace Equations",
-  "tituloAutomatico": "Eletromagnetismo — Cap. 13.01 - Equações de Poisson e de Laplace"
+  "tituloAutomatico": "Eletromagnetismo — Cap. 13.01 - Equações de Poisson e de Laplace",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-10",
+  "iaModelo": "gemini-3.6-flash"
 }

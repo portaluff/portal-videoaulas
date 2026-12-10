@@ -3,15 +3,86 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "69l7Iyla5lQ",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 515,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre a dedução da forma diferencial da Lei de Gauss utilizando o teorema da divergência e a demonstração de sua equivalência com a Lei de Coulomb.",
+  "resumo": [
+    {
+      "rotulo": "Carga total e densidade volumétrica",
+      "texto": "A carga elétrica total contida em um volume é obtida integrando a densidade volumétrica de carga ao longo do volume."
+    },
+    {
+      "rotulo": "Lei de Gauss em forma integral",
+      "texto": "O fluxo do campo elétrico através de uma superfície fechada é igual à integral volumétrica da densidade de carga dividida pela permissividade do vácuo."
+    },
+    {
+      "rotulo": "Teorema da Divergência",
+      "texto": "O Teorema de Gauss (da divergência) permite converter a integral de superfície do fluxo do campo elétrico em uma integral volumétrica da divergência do campo elétrico."
+    },
+    {
+      "rotulo": "Forma diferencial da Lei de Gauss",
+      "texto": "Igualando os integrandos das integrais volumétricas, obtém-se que o divergente do campo elétrico é igual à densidade de carga dividida pela permissividade do vácuo."
+    },
+    {
+      "rotulo": "Equivalência com a Lei de Coulomb",
+      "texto": "Aplicando a Lei de Gauss a uma superfície esférica centrada em uma carga pontual, recupera-se a expressão do campo elétrico dada pela Lei de Coulomb."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Como se calcula a carga total contida em um volume a partir da densidade volumétrica de carga ρ(r)?",
+      "opcoes": [
+        "Dividindo a densidade volumétrica pela permissividade elétrica do vácuo.",
+        "Calculando a integral de linha da densidade ao longo do raio.",
+        "Multiplicando a densidade pela área da superfície do volume.",
+        "Integrando a densidade volumétrica ρ(r) sobre todo o volume V."
+      ],
+      "correta": 4,
+      "explicacao": "A carga interior total é definida como a integral da densidade volumétrica de carga ρ(r) sobre todo o volume V considerado."
+    },
+    {
+      "pergunta": "Qual teorema matemático é utilizado para converter a integral de superfície do campo elétrico em uma integral de volume?",
+      "opcoes": [
+        "Regra da Cadeia.",
+        "Expansão em Séries de Fourier.",
+        "Teorema de Gauss (ou Teorema da Divergência).",
+        "Teorema de Stokes."
+      ],
+      "correta": 3,
+      "explicacao": "O Teorema de Gauss (Teorema da Divergência) estabelece a igualdade entre a integral de superfície do campo elétrico e a integral de volume da divergência desse campo."
+    },
+    {
+      "pergunta": "Qual é a expressão matemática da forma diferencial da Lei de Gauss (primeira equação de Maxwell)?",
+      "opcoes": [
+        "∇ · B = 0",
+        "∇ · E = ρ / ε₀",
+        "∇ × E = -∂B / ∂t",
+        "∇ × B = μ₀ J"
+      ],
+      "correta": 2,
+      "explicacao": "A forma diferencial da Lei de Gauss relaciona diretamente o divergente do campo elétrico (∇ · E) com a densidade local de carga (ρ) dividida por ε₀."
+    },
+    {
+      "pergunta": "Ao calcular o fluxo elétrico sobre uma superfície esférica de raio r ao redor de uma carga pontual Q, qual campo elétrico E é obtido?",
+      "opcoes": [
+        "E = Q / (4 π ε₀ r³)",
+        "E = ρ / ε₀",
+        "E = Q / (2 π ε₀ r)",
+        "E = 1 / (4 π ε₀) * (Q / r²)"
+      ],
+      "correta": 4,
+      "explicacao": "O fluxo E * (4 π r²) igualado a Q / ε₀ resulta na intensidade do campo elétrico E = 1 / (4 π ε₀) * (Q / r²), que é a expressão da Lei de Coulomb."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-10",
+  "iaModelo": "gemini-3.6-flash"
 }

@@ -3,15 +3,75 @@
   "disciplina": "anestesiologia",
   "tema": "",
   "youtube": "bUAt63tleZU",
-  "professor": "",
+  "professor": "Alberto",
   "data": "",
   "views": null,
   "duracao": 405,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "O Dr. Alberto discute aspectos práticos da anestesia venosa total (TIVA), incluindo escolha de acessos venosos, titulação de propofol e remifentanil em infusão alvo-controlada e o manejo da dor pós-operatória.",
+  "resumo": [
+    {
+      "rotulo": "Acesso venoso exclusivo",
+      "texto": "Recomenda-se utilizar um acesso venoso exclusivo para a infusão de anestésicos venosos totais, evitando a administração inadvertida de resíduos impregnados no cateter durante a recuperação pós-anestésica."
+    },
+    {
+      "rotulo": "Infusão alvo-controlada",
+      "texto": "Aborda a combinação de propofol e remifentanil em infusão alvo-controlada (TCI), ressaltando a importância do tempo de equilíbrio no sítio efetor antes de manobras como a intubação."
+    },
+    {
+      "rotulo": "Ajuste de dose de propofol",
+      "texto": "Explica que a dose-alvo inicial de propofol deve ser reduzida de 4 para 3 mcg/mL em populações mais sensíveis, como pacientes renais crônicos, para evitar episódios de hipotensão severa."
+    },
+    {
+      "rotulo": "Prevenção da rigidez torácica",
+      "texto": "Orienta evitar o uso de remifentanil em bolus rápido para diminuir o risco de rigidez torácica e instabilidade hemodinâmica, optando-se por uma indução em infusão contínua mais lenta."
+    },
+    {
+      "rotulo": "Manutenção e analgesia pós-operatória",
+      "texto": "Destaca a necessidade de manter concentrações adequadas de propofol para evitar o despertar intraoperatório e enfatiza o planejamento antecipado do controle da dor no pós-operatório."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Por que o Dr. Alberto recomenda um acesso venoso exclusivo para a anestesia venosa total?",
+      "opcoes": [
+        "Para reduzir a incidência de flebite causada por infusões concentradas de propofol.",
+        "Para evitar a lavagem inadvertida de anestésico remanescente no cateter na RPA, que pode causar depressão respiratória.",
+        "Para permitir a monitorização contínua da pressão venosa central durante a cirurgia.",
+        "Para acelerar o início de ação dos bloqueadores neuromusculares durante a indução."
+      ],
+      "correta": 2,
+      "explicacao": "Se o acesso não for exclusivo, medicamentos administrados na RPA podem empurrar resíduos de anestésico impregnados no tubo para a circulação, provocando depressão respiratória."
+    },
+    {
+      "pergunta": "Qual complicação é associada à administração de remifentanil em bolus rápido na indução anestésica?",
+      "opcoes": [
+        "Rigidez torácica",
+        "Hipertermia maligna",
+        "Broncoespasmo grave",
+        "Crise convulsiva"
+      ],
+      "correta": 1,
+      "explicacao": "O remifentanil administrado rapidamente em bolus de cerca de 1 mcg/kg pode causar rigidez torácica intensa, motivo pelo qual se prefere a infusão lenta."
+    },
+    {
+      "pergunta": "Durante a manutenção com propofol, qual é o limite de concentração-alvo abaixo do qual aumenta o risco de despertar intraoperatório?",
+      "opcoes": [
+        "Abaixo de 4 mcg/mL",
+        "Abaixo de 0,5 mcg/mL",
+        "Abaixo de 5 mcg/mL",
+        "Abaixo de 2 mcg/mL"
+      ],
+      "correta": 4,
+      "explicacao": "Raramente deve-se manter concentrações de propofol menores que 2 mcg/mL durante a manutenção, pois a chance de o paciente despertar aumenta significativamente."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-10",
+  "iaModelo": "gemini-3.6-flash"
 }

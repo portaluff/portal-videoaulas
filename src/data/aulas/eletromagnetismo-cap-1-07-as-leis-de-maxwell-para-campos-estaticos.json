@@ -3,15 +3,79 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "5bJhza4fdSE",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 317,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre a síntese das Leis de Maxwell e sua simplificação para os regimes da eletrostática e da magnetoestática.",
+  "resumo": [
+    {
+      "rotulo": "Leis de Maxwell",
+      "texto": "A teoria eletromagnética completa é resumida por quatro equações fundamentais conhecidas como as Leis de Maxwell."
+    },
+    {
+      "rotulo": "Ondas eletromagnéticas",
+      "texto": "A partir do conjunto completo das equações de Maxwell é possível inferir a existência de ondas eletromagnéticas."
+    },
+    {
+      "rotulo": "Aproximação estática",
+      "texto": "No regime estático, assumido na eletrostática e na magnetoestática, as variações temporais dos campos elétrico e magnético são nulas."
+    },
+    {
+      "rotulo": "Equações da eletrostática",
+      "texto": "A eletrostática é regida por uma divergência do campo elétrico proporcional à densidade de carga e por um rotacional nulo."
+    },
+    {
+      "rotulo": "Equações da magnetoestática",
+      "texto": "A magnetoestática é caracterizada por uma divergência nula do campo magnético e por um rotacional proporcional à densidade de corrente."
+    },
+    {
+      "rotulo": "Determinação dos campos",
+      "texto": "Conhecendo o rotacional e a divergência de um campo vetorial que tende a zero no infinito, o campo fica completamente determinado."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "O que acontece com as equações de Maxwell quando se estuda a eletrostática e a magnetoestática no regime estático?",
+      "opcoes": [
+        "O campo magnético deixa de ter dependência da densidade de corrente.",
+        "O rotacional do campo magnético passa a ser estritamente zero.",
+        "A densidade de carga elétrica torna-se infinitamente grande.",
+        "As derivadas temporais dos campos elétrico e magnético tornam-se nulas."
+      ],
+      "correta": 4,
+      "explicacao": "No regime estático não há variação temporal dos campos, tornando as derivadas em relação ao tempo iguais a zero."
+    },
+    {
+      "pergunta": "Quais são as duas equações diferenciais que definem o campo elétrico na eletrostática?",
+      "opcoes": [
+        "Divergência nula e rotacional igual a rho/epsilon_0.",
+        "Divergência nula e rotacional igual à densidade de corrente.",
+        "Divergência igual a rho/epsilon_0 e rotacional nulo.",
+        "Divergência igual à derivada temporal de B e rotacional nulo."
+      ],
+      "correta": 3,
+      "explicacao": "Na eletrostática, a divergência do campo elétrico é igual à densidade volumétrica de carga dividida pela permissividade elétrica do vácuo, e o seu rotacional é zero."
+    },
+    {
+      "pergunta": "Segundo o teorema exposto na aula, quais condições determinam completamente um campo vetorial no espaço?",
+      "opcoes": [
+        "Saber que o campo é constante em todos os pontos do espaço.",
+        "Conhecer sua divergência, seu rotacional e garantir que ele vá a zero no infinito.",
+        "Saber apenas a sua intensidade máxima e o seu valor na origem.",
+        "Conhecer sua derivada temporal e seu comportamento no infinito."
+      ],
+      "correta": 2,
+      "explicacao": "Se for dada a divergência e o rotacional em cada ponto do espaço para um campo vetorial que tende a zero no infinito, esse campo fica univocamente determinado."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-10",
+  "iaModelo": "gemini-3.6-flash"
 }

@@ -1,17 +1,82 @@
 {
   "titulo": "Distribuição e Biotransformação",
-  "disciplina": "a-classificar",
+  "disciplina": "farmacia",
   "tema": "",
   "youtube": "13vNhDBFXpg",
-  "professor": "",
+  "professor": "Filipe Fonseca e Marcelo Cossenza",
   "data": "",
   "views": null,
   "duracao": 963,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre os processos farmacocinéticos de distribuição e biotransformação de fármacos e os fatores que os influenciam.",
+  "resumo": [
+    {
+      "rotulo": "Conceito de Distribuição",
+      "texto": "A distribuição consiste na passagem do fármaco da corrente sanguínea para os tecidos e órgãos do organismo após a sua absorção."
+    },
+    {
+      "rotulo": "Volume de Distribuição",
+      "texto": "É a relação entre a dose administrada e a concentração plasmática do fármaco, permitindo estimar a quantidade da substância presente no sangue."
+    },
+    {
+      "rotulo": "Fatores na Distribuição",
+      "texto": "A velocidade e extensão da distribuição dependem do fluxo sanguíneo tecidual, lipossolubilidade, pH, pKa, barreiras biológicas e ligação às proteínas plasmáticas."
+    },
+    {
+      "rotulo": "Conceito de Biotransformação",
+      "texto": "Trata-se do conjunto de reações químicas enzimáticas, ocorridas principalmente no fígado, que alteram a estrutura do fármaco para torná-lo mais polar e facilitar sua excreção."
+    },
+    {
+      "rotulo": "Fases da Biotransformação",
+      "texto": "A Fase I envolve reações de oxidação, redução e hidrólise (frequentemente via citocromo P450), enquanto a Fase II envolve reações de conjugação e acetilação."
+    },
+    {
+      "rotulo": "Indução e Inibição Enzimática",
+      "texto": "A indução enzimática aumenta os níveis ou velocidade de ação de enzimas acelerando o metabolismo, enquanto a inibição reduz essa velocidade, prolongando o efeito do fármaco."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Como se conceitua o processo farmacocinético de distribuição de fármacos?",
+      "opcoes": [
+        "A passagem do fármaco da corrente sanguínea para os órgãos e tecidos corporais",
+        "A passagem da substância ativa do local de administração diretamente para o meio externo",
+        "A eliminação definitiva da molécula do fármaco através dos rins e pulmões",
+        "A alteração da estrutura química da molécula por ação de enzimas hepáticas"
+      ],
+      "correta": 1,
+      "explicacao": "Enquanto a absorção leva o fármaco ao sangue, a distribuição é caracterizada pela passagem da substância contida na corrente sanguínea para os órgãos e tecidos do corpo."
+    },
+    {
+      "pergunta": "Qual é a principal consequência das reações da Fase I da biotransformação hepática?",
+      "opcoes": [
+        "Impedir a excreção renal do fármaco através da formação de complexos insolúveis",
+        "Aumentar a ligação irreversível do fármaco às proteínas plasmáticas",
+        "Diminuir a polaridade da molécula para retê-la no tecido adiposo",
+        "Tornar a molécula mais hidrossolúvel, inativando-a ou preparando-a para a Fase II"
+      ],
+      "correta": 4,
+      "explicacao": "As reações de Fase I (oxidação, redução e hidrólise) alteram o fármaco para torná-lo mais polar e hidrossolúvel, inativando-o ou preparando a molécula para as reações de conjugação da Fase II."
+    },
+    {
+      "pergunta": "O que ocorre durante o processo de indução enzimática no metabolismo de fármacos?",
+      "opcoes": [
+        "Inibição competitiva dos sítios ativos do citocromo P450",
+        "Diminuição da velocidade de biotransformação e acúmulo da droga no organismo",
+        "Aumento da síntese ou atividade enzimática, acelerando o metabolismo do fármaco",
+        "Bloqueio da passagem de medicamentos lipossolúveis pelas membranas celulares"
+      ],
+      "correta": 3,
+      "explicacao": "A indução enzimática eleva os níveis ou a atividade das enzimas metabólicas, resultando em um metabolismo mais acelerado e maior velocidade de reação sobre o fármaco."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "disciplinaPelaIA": true,
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-10",
+  "iaModelo": "gemini-3.6-flash"
 }

@@ -7,11 +7,66 @@
   "data": "",
   "views": null,
   "duracao": 140,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Discussão clínica sobre a maleabilidade no manejo anestésico, titulação farmacológica e adaptação de condutas durante os procedimentos.",
+  "resumo": [
+    {
+      "rotulo": "Controle Anestésico",
+      "texto": "Aborda a importância da monitorização contínua e do controle da profundidade anestésica ao longo do procedimento."
+    },
+    {
+      "rotulo": "Titulação de Fármacos",
+      "texto": "Discute a necessidade de ajustar concentrações e doses conforme as variações hemodinâmicas e a resposta do paciente."
+    },
+    {
+      "rotulo": "Reconhecimento Farmacológico",
+      "texto": "Explica que o estudo de técnicas puras serve para compreender o comportamento farmacológico das drogas isoladas."
+    },
+    {
+      "rotulo": "Flexibilidade na Conduta",
+      "texto": "Ressalta que alterar doses ou associar fármacos no intraoperatório representa uma adaptação adequada e não um erro anestésico."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Segundo a discussão em sala, qual é a principal finalidade de se estudar técnicas anestésicas com drogas puras ou isoladas?",
+      "opcoes": [
+        "Permitir o correto reconhecimento do comportamento farmacológico da droga.",
+        "Substituir a necessidade de monitorização contínua do paciente.",
+        "Eliminar o risco de despertar intraoperatório em qualquer procedimento.",
+        "Garantir a ausência total de efeitos colaterais na cirurgia."
+      ],
+      "correta": 1,
+      "explicacao": "Conforme discutido na aula, as técnicas puras auxiliam no reconhecimento das propriedades farmacológicas e limites de cada substância."
+    },
+    {
+      "pergunta": "O que a necessidade de ajustar doses ou adicionar outro fármaco durante a anestesia indica?",
+      "opcoes": [
+        "Adequação maleável às necessidades hemodinâmicas e clínicas do paciente.",
+        "Inexperiência da equipe médica responsável pelo procedimento.",
+        "Falha grave no planejamento anestésico pré-operatório.",
+        "Necessidade de interrupção imediata da cirurgia."
+      ],
+      "correta": 1,
+      "explicacao": "Alterar a conduta anestésica durante o procedimento não significa erro, mas sim a adaptação contínua da anestesia às respostas do paciente."
+    },
+    {
+      "pergunta": "Qual conduta é defendida na aula quando o objetivo anestésico não está sendo alcançado com a droga inicial?",
+      "opcoes": [
+        "Manter a conduta inicial inalterada até o fim do procedimento.",
+        "Aumentar imediatamente a dose da droga inicial ao valor máximo permitido.",
+        "Suspender o uso de qualquer medicação adicional.",
+        "Ter maleabilidade para associar outros fármacos ou titular as doses."
+      ],
+      "correta": 4,
+      "explicacao": "Enfatiza-se a importância da maleabilidade do anestesiologista para reavaliar a conduta e associar novos fármacos se a resposta não for a ideal."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-10",
+  "iaModelo": "gemini-3.6-flash"
 }

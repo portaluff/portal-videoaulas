@@ -1,20 +1,75 @@
 {
-  "titulo": "Eletromagnetismo — Cap. 6.01 - Lei de Coulomb e campo elétrico (notação vetorial, cargas pontuais)",
+  "titulo": "Eletromagnetismo — Lei de Coulomb e Superposição - Parte 1",
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "bMAsGyYjUvg",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 732,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre a Lei de Coulomb, o princípio da superposição e o conceito de campo elétrico para cargas pontuais.",
+  "resumo": [
+    {
+      "rotulo": "Lei de Coulomb",
+      "texto": "Apresenta a lei fundamental da eletrostática para a interação entre duas cargas pontuais. A força vetorial é inversamente proporcional ao quadrado da distância e proporcional ao produto das cargas."
+    },
+    {
+      "rotulo": "Terceira Lei de Newton",
+      "texto": "Demonstra que a força exercida pela carga q sobre Q é igual em módulo e oposta em sentido à força exercida por Q sobre q."
+    },
+    {
+      "rotulo": "Princípio da Superposição",
+      "texto": "Explica que a força total sobre uma carga de prova exposta a um conjunto de cargas é dada pela soma vetorial das forças individuais exercidas por cada carga."
+    },
+    {
+      "rotulo": "Conceito de Campo Elétrico",
+      "texto": "Define o campo elétrico como uma propriedade do espaço gerada por uma distribuição de cargas, relacionando a força elétrica F à carga de prova Q através da equação F = Q * E."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Segundo a Lei de Coulomb apresentada na aula, como a força eletrostática entre duas cargas depende da distância entre elas?",
+      "opcoes": [
+        "Ela é inversamente proporcional ao quadrado da distância.",
+        "Ela é inversamente proporcional ao cubo da distância.",
+        "Ela é independente da distância.",
+        "Ela é diretamente proporcional à distância."
+      ],
+      "correta": 1,
+      "explicacao": "A Lei de Coulomb estabelece que o módulo da força de interação eletrostática entre duas cargas é inversamente proporcional ao quadrado da distância r entre elas."
+    },
+    {
+      "pergunta": "O que estabelece o Princípio da Superposição para um sistema de várias cargas pontuais?",
+      "opcoes": [
+        "A força resultante é calculada pela multiplicação de todas as forças individuais.",
+        "A força resultante sobre uma carga de prova é a média aritmética dos módulos das forças.",
+        "As forças individuais se anulam mutuamente, resultando sempre em força nula.",
+        "A força resultante sobre uma carga de prova é a soma vetorial de todas as forças individuais que atuam sobre ela."
+      ],
+      "correta": 4,
+      "explicacao": "O princípio da superposição afirma que a força total sobre uma carga Q é dada pela soma vetorial das forças exercidas por cada uma das cargas q_i individualmente."
+    },
+    {
+      "pergunta": "Na relação vetorial F = Q * E, o que acontece com a direção e o sentido da força F se a carga de prova Q for negativa?",
+      "opcoes": [
+        "F terá módulo nulo independentemente de E.",
+        "F será perpendicular a E.",
+        "F e E terão a mesma direção, porém sentidos opostos.",
+        "F e E terão a mesma direção e o mesmo sentido."
+      ],
+      "correta": 3,
+      "explicacao": "Se a carga de prova Q for negativa, a relação F = Q * E inverte o sentido do vetor força F em relação ao vetor campo elétrico E, mantendo a mesma direção."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
   "idioma": "en",
   "tituloOriginal": "Eletromagnetismo — Ch. 6.01 - Coulomb's Law, Electric Field (vector notation, point charges)",
-  "tituloAutomatico": "Eletromagnetismo — Cap. 6.01 - Lei de Coulomb e campo elétrico (notação vetorial, cargas pontuais)"
+  "tituloAutomatico": "Eletromagnetismo — Lei de Coulomb e Superposição - Parte 1",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-10",
+  "iaModelo": "gemini-3.6-flash"
 }

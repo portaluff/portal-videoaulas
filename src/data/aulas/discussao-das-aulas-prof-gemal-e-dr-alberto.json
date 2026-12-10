@@ -7,11 +7,70 @@
   "data": "",
   "views": null,
   "duracao": 526,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Uma discussão clínica sobre o uso, a farmacocinética e o manejo de opioides como remifentanil e sufentanil na anestesia e extubação.",
+  "resumo": [
+    {
+      "rotulo": "Manejo do Remifentanil",
+      "texto": "Discutem-se os tempos de infusão e ajustes de dose do remifentanil para permitir a extubação do paciente sem intercorrências respiratórias."
+    },
+    {
+      "rotulo": "Titulação e Apneia",
+      "texto": "Debate-se a dificuldade de titular o remifentanil na sedação consciente devido ao risco de apneia em concentrações muito baixas."
+    },
+    {
+      "rotulo": "Sufentanil vs. Alfentanil",
+      "texto": "Compara-se a resposta de infusão contínua do sufentanil e alfentanil, ressaltando o tempo necessário para antecipar bolus antes de estímulos dolorosos."
+    },
+    {
+      "rotulo": "Estabilidade e Analgesia",
+      "texto": "Destaca-se a excelente estabilidade hemodinâmica promovida pelo sufentanil e os cuidados com a analgesia residual pós-operatória."
+    },
+    {
+      "rotulo": "Avaliação da Depressão Ventilatória",
+      "texto": "Explica-se como a frequência ventilatória serve como o principal indicador clínico para identificar a depressão respiratória por opioides."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a principal limitação apontada para o uso do remifentanil em sedação sob ventilação espontânea?",
+      "opcoes": [
+        "A longa meia-vida que retarda a recuperação do paciente.",
+        "A ausência de efeito analgésico em doses terapêuticas.",
+        "O risco de apneia mesmo em concentrações plasmáticas muito baixas.",
+        "A necessidade de metabolização hepática lenta e complexa."
+      ],
+      "correta": 3,
+      "explicacao": "O remifentanil pode induzir apneia em concentrações muito baixas, o que dificulta sua titulação em pacientes sem ventilação controlada."
+    },
+    {
+      "pergunta": "Ao utilizar sufentanil em infusão contínua, com que antecedência recomenda-se administrar um bolus diante de um pico de estímulo cirúrgico?",
+      "opcoes": [
+        "Apenas no momento da extubação do paciente.",
+        "Cerca de 5 minutos antes do estímulo previsível.",
+        "Cerca de 30 minutos antes da incisão inicial.",
+        "Imediatamente após o estímulo ter ocorrido."
+      ],
+      "correta": 2,
+      "explicacao": "Como o tempo de equilíbrio entre o plasma e o local de ação do sufentanil leva cerca de 5 minutos, o bolus deve ser antecipado."
+    },
+    {
+      "pergunta": "Qual parâmetro clínico é ressaltado como o indicador mais direto de depressão ventilatória por opioides no pós-operatório?",
+      "opcoes": [
+        "Pressão arterial média.",
+        "Frequência ventilatória.",
+        "Saturação de oxigênio.",
+        "Frequência cardíaca."
+      ],
+      "correta": 2,
+      "explicacao": "A redução na frequência ventilatória é a alteração mais característica da depressão do centro respiratório induzida por opioides."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-10",
+  "iaModelo": "gemini-3.6-flash"
 }

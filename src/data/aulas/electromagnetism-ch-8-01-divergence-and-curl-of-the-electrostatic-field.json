@@ -1,20 +1,79 @@
 {
-  "titulo": "Eletromagnetismo — Cap. 8.01 - Divergente e rotacional do campo eletrostático",
+  "titulo": "Eletromagnetismo — O Potencial Elétrico - Parte 1",
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "AbDcMv9urOc",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 821,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula apresenta a dedução matemática do rotacional do campo eletrostático a partir da Lei de Coulomb, discutindo sua interpretação física.",
+  "resumo": [
+    {
+      "rotulo": "Lei de Coulomb",
+      "texto": "A Lei de Coulomb combinada ao princípio da superposição constitui a base fundamental para a descrição do campo eletrostático de uma distribuição contínua de cargas."
+    },
+    {
+      "rotulo": "Lei de Gauss",
+      "texto": "A divergência do campo elétrico é dada pela densidade volumétrica de carga dividida pela permissividade do vácuo, o que corresponde à forma diferencial da Lei de Gauss."
+    },
+    {
+      "rotulo": "Teorema de Helmholtz",
+      "texto": "Para determinar um campo vetorial de forma completa, o Teorema de Helmholtz exige o conhecimento da divergência, do rotacional e das condições de contorno do campo no infinito."
+    },
+    {
+      "rotulo": "Cálculo do Rotacional",
+      "texto": "Ao calcular o operador rotacional sobre a expressão do campo elétrico em coordenadas cartesianas, o determinante gerado resulta em componentes inteiramente nulas."
+    },
+    {
+      "rotulo": "Significado Físico",
+      "texto": "O rotacional nulo reflete o caráter central do campo eletrostático gerado por cargas, o que implica a ausência de torque ou rotação sobre corpos eletrizados imersos nesse campo."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Segundo a aula, quais condições são necessárias pelo Teorema de Helmholtz para definir completamente um campo vetorial?",
+      "opcoes": [
+        "Conhecer apenas o potencial escalar associado à distribuição de carga.",
+        "Conhecer apenas a divergência do campo e a permissividade do vácuo.",
+        "Conhecer a integral de superfície fechada e a força total de Lorentz.",
+        "Conhecer a divergência, o rotacional e o comportamento do campo no contorno/infinito."
+      ],
+      "correta": 4,
+      "explicacao": "Pelo Teorema de Helmholtz, para determinar completamente um campo vetorial é necessário informar sua divergência, seu rotacional e verificar se o campo vai a zero no infinito."
+    },
+    {
+      "pergunta": "Qual é o valor do rotacional do campo elétrico eletrostático gerado puramente por cargas estáticas?",
+      "opcoes": [
+        "Igual à densidade de carga dividida pela permissividade do vácuo.",
+        "Igual a zero.",
+        "Proporcional ao raio vetor ao cubo.",
+        "Dependente da velocidade de variação da carga."
+      ],
+      "correta": 2,
+      "explicacao": "A demonstração matemática apresentada no vídeo mostra que o rotacional do campo eletrostático gerado por cargas é identicamente nulo."
+    },
+    {
+      "pergunta": "Qual é a interpretação física de o rotacional do campo eletrostático ser nulo?",
+      "opcoes": [
+        "Significa que o campo é central e não produz torque nem rotação em um objeto eletrizado.",
+        "Indica que não há força elétrica atuando sobre qualquer carga de prova.",
+        "Implica que as linhas de campo são semicírculos fechados sobre si mesmos.",
+        "Mostra que a densidade volumétrica de carga deve ser constante em todo o espaço."
+      ],
+      "correta": 1,
+      "explicacao": "Como o campo eletrostático é central, ao posicionar um medidor de rotacional ou um corpo eletrizado nesse campo, não haverá torque capaz de fazê-lo girar."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
   "idioma": "en",
   "tituloOriginal": "Eletromagnetismo — Ch. 8.01 - Divergence and Curl of the Electrostatic Field",
-  "tituloAutomatico": "Eletromagnetismo — Cap. 8.01 - Divergente e rotacional do campo eletrostático"
+  "tituloAutomatico": "Eletromagnetismo — O Potencial Elétrico - Parte 1",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-10",
+  "iaModelo": "gemini-3.6-flash"
 }

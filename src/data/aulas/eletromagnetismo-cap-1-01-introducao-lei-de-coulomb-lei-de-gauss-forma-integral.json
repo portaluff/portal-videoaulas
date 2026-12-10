@@ -3,15 +3,71 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "EBjib5ABsM0",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 620,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Apresentação dos fundamentos da teoria eletromagnética, abordando a Lei de Coulomb e a formulação integral da Lei de Gauss para o campo elétrico.",
+  "resumo": [
+    {
+      "rotulo": "Leis do Eletromagnetismo",
+      "texto": "A teoria eletromagnética é estruturada sobre as quatro leis de Maxwell, que sintetizam os fenômenos elétricos e magnéticos a partir de bases experimentais."
+    },
+    {
+      "rotulo": "Lei de Coulomb",
+      "texto": "Descreve a força eletrostática entre duas cargas elétricas pontuais, mostrando que a intensidade da força é inversamente proporcional ao quadrado da distância."
+    },
+    {
+      "rotulo": "Fluxo do Campo Elétrico",
+      "texto": "Define-se o fluxo de campo elétrico por meio do produto escalar entre o vetor campo elétrico e o vetor elemento de área integrado sobre uma superfície fechada."
+    },
+    {
+      "rotulo": "Lei de Gauss na Forma Integral",
+      "texto": "Enuncia que o fluxo total do campo elétrico através de uma superfície fechada é diretamente proporcional à carga elétrica interna contida no volume circunscrito."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual lei experimental serve como base empírica fundamental para a Lei de Gauss?",
+      "opcoes": [
+        "Lei de Ampère",
+        "Lei de Faraday",
+        "Lei de Coulomb",
+        "Lei de Ohm"
+      ],
+      "correta": 3,
+      "explicacao": "O professor destaca que a Lei de Gauss é uma sofisticação matemática da Lei de Coulomb, que estabelece a interação entre cargas."
+    },
+    {
+      "pergunta": "Como a força eletrostática varia em relação à distância entre duas cargas de acordo com a Lei de Coulomb?",
+      "opcoes": [
+        "Inversamente proporcional à distância linear",
+        "Inversamente proporcional ao quadrado da distância",
+        "Independente da distância entre as cargas",
+        "Diretamente proporcional ao quadrado da distância"
+      ],
+      "correta": 2,
+      "explicacao": "A Lei de Coulomb é uma lei do inverso do quadrado da distância, onde a força cai proporcionalmente a 1/r²."
+    },
+    {
+      "pergunta": "O que estabelece a Lei de Gauss quanto ao fluxo elétrico através de uma superfície fechada?",
+      "opcoes": [
+        "Depende unicamente do vetor campo magnético externo",
+        "É sempre igual a zero para qualquer superfície",
+        "É proporcional à carga elétrica contida no interior da superfície",
+        "É proporcional à área externa total do volume"
+      ],
+      "correta": 3,
+      "explicacao": "A Lei de Gauss postula que a integral de superfície fechada do campo elétrico é igual à carga interna dividida pela permissividade do vácuo."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-10",
+  "iaModelo": "gemini-3.6-flash"
 }

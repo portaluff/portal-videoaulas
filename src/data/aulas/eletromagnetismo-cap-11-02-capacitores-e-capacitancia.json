@@ -3,15 +3,94 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "V3aKY8o55Xc",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 480,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula aborda a resolução de um problema de condutores com cavidades internas e introduz os conceitos de capacitores e capacitância.",
+  "resumo": [
+    {
+      "rotulo": "Problema do condutor com cavidades",
+      "texto": "Analisa-se um condutor metálico esférico maciço de raio R com duas cavidades esféricas internas contendo cargas pontuais em seus centros."
+    },
+    {
+      "rotulo": "Densidades de carga induzida",
+      "texto": "As cargas pontuais induzem cargas opostas nas superfícies internas das cavidades e uma carga total equivalente na superfície externa do condutor."
+    },
+    {
+      "rotulo": "Blindagem eletrostática",
+      "texto": "Demonstra-se que as cargas nas cavidades estão blindadas uma da outra porque as linhas de campo elétrico terminam na superfície da cavidade e o campo é nulo dentro do condutor."
+    },
+    {
+      "rotulo": "Campo elétrico externo",
+      "texto": "O campo elétrico fora do condutor é radial e depende exclusivamente da soma das cargas contidas nas cavidades internas."
+    },
+    {
+      "rotulo": "Conceito de capacitores",
+      "texto": "Apresentam-se os capacitores como componentes de circuitos destinados a armazenar carga e energia elétrica por meio de duas armaduras condutoras."
+    },
+    {
+      "rotulo": "Processo de carga",
+      "texto": "Explica-se o movimento de elétrons induzido por uma diferença de potencial externa até que a voltagem entre as placas do capacitor se iguale à da fonte."
+    },
+    {
+      "rotulo": "Definição de capacitância",
+      "texto": "A capacitância C é definida pela razão Q/V e depende estritamente dos parâmetros geométricos do capacitor e do meio entre as armaduras."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Em um condutor maciço com duas cavidades contendo cargas qa e qb, qual é a densidade superficial de carga sigma_R na superfície externa de raio R?",
+      "opcoes": [
+        "sigma_R = 0",
+        "sigma_R = (qa + qb) / (4 * pi * R^2)",
+        "sigma_R = (-qa - qb) / (4 * pi * R^2)",
+        "sigma_R = (qa * qb) / (4 * pi * R^2)"
+      ],
+      "correta": 2,
+      "explicacao": "A carga induzida na superfície externa é a soma positiva (qa + qb), resultando na densidade superficial dividida pela área da esfera de raio R."
+    },
+    {
+      "pergunta": "Por que duas cargas localizadas em cavidades distintas dentro do mesmo condutor não exercem força elétrica direta entre si?",
+      "opcoes": [
+        "Porque o metal se transforma em um isolante perfeito quando submetido a campos elétricos.",
+        "Porque as cargas pontuais dentro de um condutor perdem sua carga elétrica espontaneamente.",
+        "Porque a atração gravitacional entre as massas das cargas cancela a repulsão elétrica.",
+        "Porque o campo elétrico é nulo no interior do metal, promovendo a blindagem eletrostática entre as cavidades."
+      ],
+      "correta": 4,
+      "explicacao": "As linhas de campo morrem nas superfícies internas e o campo elétrico dentro do condutor é zero, fazendo com que as cargas não se enxerguem mutuamente."
+    },
+    {
+      "pergunta": "Como é definida a capacitância C de um capacitor em termos da carga Q e da voltagem V entre suas armaduras?",
+      "opcoes": [
+        "C = V / Q",
+        "C = Q / V",
+        "C = Q * V",
+        "C = Q + V"
+      ],
+      "correta": 2,
+      "explicacao": "A capacitância C é a razão entre a carga armazenada na armadura positiva (Q) e a diferença de potencial (V) entre as armaduras."
+    },
+    {
+      "pergunta": "De quais fatores depende fundamentalmente o valor da capacitância de um capacitor?",
+      "opcoes": [
+        "Apenas de fatores geométricos (como área das placas e distância) e das propriedades do meio entre as armaduras.",
+        "Da corrente elétrica que flui através do resistor de descarga.",
+        "Do tempo em que o capacitor permanece ligado à fonte de energia.",
+        "Exclusivamente da voltagem da bateria conectada ao circuito."
+      ],
+      "correta": 1,
+      "explicacao": "Embora C = Q/V, o resultado da capacitância para qualquer geometria depende unicamente de elementos geométricos (área, distância) e da presença de um dielétrico."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-10",
+  "iaModelo": "gemini-3.6-flash"
 }

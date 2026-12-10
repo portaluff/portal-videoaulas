@@ -3,15 +3,90 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "bdJzKZQCCPY",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 979,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula aborda o comportamento de campos elétricos em isolantes e condutores em equilíbrio eletrostático, o efeito de cavidades com carga e o cálculo de potencial elétrico.",
+  "resumo": [
+    {
+      "rotulo": "Isolantes e condutores",
+      "texto": "Em materiais isolantes submetidos a um campo elétrico externo, a matéria se polariza sem movimento livre de cargas; já nos condutores, os elétrons livres se redistribuem até anular o campo elétrico interno."
+    },
+    {
+      "rotulo": "Campo nulo no interior",
+      "texto": "No equilíbrio eletrostático, o campo elétrico no interior de um condutor é estritamente nulo, pois qualquer campo residual provocaria movimento de cargas."
+    },
+    {
+      "rotulo": "Cargas em cavidades",
+      "texto": "Ao colocar uma carga positiva dentro da cavidade de um condutor, uma carga induzida de mesmo módulo e sinal oposto surge na superfície interna da cavidade pela Lei de Gauss."
+    },
+    {
+      "rotulo": "Superfície equipotencial",
+      "texto": "A superfície de um condutor em equilíbrio eletrostático não possui componente tangencial do campo elétrico, constituindo assim uma superfície equipotencial."
+    },
+    {
+      "rotulo": "Distribuição em cascas",
+      "texto": "Em um sistema de esferas e cascas condutoras concêntricas, o campo elétrico varia por regiões, sendo nulo no interior de matérias condutoras e proporcional a 1/r² nas regiões de vácuo."
+    },
+    {
+      "rotulo": "Potencial elétrico na origem",
+      "texto": "O potencial elétrico na origem é calculado integrando-se o campo elétrico radial por partes desde a origem até o infinito, considerando a contribuição de cada região espacial."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "O que ocorre no interior de um condutor no equilíbrio eletrostático quando um campo elétrico externo é aplicado?",
+      "opcoes": [
+        "As cargas livres se redistribuem na superfície tornando o campo elétrico interno nulo.",
+        "As cargas se movem continuamente criando uma corrente permanente.",
+        "O campo elétrico interno é amplificado devido à indução.",
+        "O campo elétrico interno permanece idêntico ao campo elétrico aplicado."
+      ],
+      "correta": 1,
+      "explicacao": "No equilíbrio eletrostático, as cargas livres do condutor se redistribuem na superfície até que a superposição dos campos resulte em um campo elétrico interno estritamente nulo."
+    },
+    {
+      "pergunta": "Por que o campo elétrico na superfície de um condutor em equilíbrio eletrostático é sempre perpendicular à superfície?",
+      "opcoes": [
+        "Porque a Lei de Gauss impede a existência de superfícies equipotenciais.",
+        "Porque o campo elétrico externo cancela apenas a componente normal do campo.",
+        "Porque se houvesse componente tangencial, as cargas livres se moveriam ao longo da superfície, violando o equilíbrio eletrostático.",
+        "Porque os elétrons perdem a mobilidade ao atingirem a superfície externa."
+      ],
+      "correta": 3,
+      "explicacao": "Caso existisse uma componente de campo elétrico tangencial à superfície, haveria força sobre as cargas livres e consequentemente movimento de carga, o que contradiz a condição de equilíbrio eletrostático."
+    },
+    {
+      "pergunta": "Se uma carga +Q for colocada dentro da cavidade de um condutor neutro, qual será a carga induzida na superfície interna da cavidade?",
+      "opcoes": [
+        "-Q",
+        "+Q",
+        "Zero",
+        "-2Q"
+      ],
+      "correta": 1,
+      "explicacao": "Aplicando a Lei de Gauss a uma superfície gaussiana contida dentro do corpo do condutor onde o campo é nulo, o fluxo total deve ser zero, o que exige uma carga induzida de -Q na parede interna da cavidade."
+    },
+    {
+      "pergunta": "Como se comporta a intensidade do campo elétrico E(r) na região entre a superfície de uma esfera condutora de raio R carregada e a superfície interna a de uma casca condutora concêntrica?",
+      "opcoes": [
+        "Permanecerá constante em toda a região.",
+        "Crescerá linearmente com a distância r.",
+        "Será zero em toda a região.",
+        "Decrescerá com o quadrado da distância, proporcional a 1/r²."
+      ],
+      "correta": 4,
+      "explicacao": "Na região de espaço livre entre as duas superfícies condutoras (R < r < a), o campo elétrico gerado pela carga da esfera comporta-se como o de uma carga pontual, variando proporcionalmente a 1/r²."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-10",
+  "iaModelo": "gemini-3.6-flash"
 }

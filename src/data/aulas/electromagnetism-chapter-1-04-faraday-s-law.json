@@ -3,18 +3,77 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "TNxNVhVzgWs",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 671,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre a Lei de Faraday, abordando a variação do fluxo magnético através de superfícies abertas, a indução de força eletromotriz e a natureza não conservativa do campo elétrico induzido.",
+  "resumo": [
+    {
+      "rotulo": "Fluxo Magnético em Superfície Aberta",
+      "texto": "O fluxo magnético através de uma superfície aberta é calculado pela integral de superfície do campo magnético, diferenciando-se da superfície fechada usada na Lei de Gauss."
+    },
+    {
+      "rotulo": "Formulação da Lei de Faraday",
+      "texto": "A variação do fluxo magnético em relação ao tempo induz uma força eletromotriz ao longo do contorno que delimita a superfície."
+    },
+    {
+      "rotulo": "Conceito de Força Eletromotriz",
+      "texto": "A força eletromotriz corresponde à integral de linha do campo elétrico ao longo de um caminho fechado, sendo responsável por impulsionar as cargas elétricas."
+    },
+    {
+      "rotulo": "Campo Elétrico Não Conservativo",
+      "texto": "Diferente do campo eletrostático gerado por cargas pontuais, o campo elétrico induzido por variação de fluxo magnético possui integral de linha fechada não nula, caracterizando-se como não conservativo."
+    },
+    {
+      "rotulo": "Campo Induzido no Espaço",
+      "texto": "O campo elétrico induzido surge no espaço sempre que há variação de fluxo magnético, independentemente da presença física de um condutor ou espira."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "De acordo com a aula, o que estabelece a Lei de Faraday?",
+      "opcoes": [
+        "A força eletromotriz induzida depende exclusivamente da resistência elétrica do condutor.",
+        "A variação temporal do fluxo magnético induz uma força eletromotriz em um caminho fechado.",
+        "O fluxo magnético total em qualquer superfície fechada é sempre proporcional à carga magnética.",
+        "O campo elétrico gerado por variação magnética é estritamente conservativo."
+      ],
+      "correta": 2,
+      "explicacao": "A Lei de Faraday relaciona a variação do fluxo magnético no tempo à força eletromotriz induzida no contorno da superfície."
+    },
+    {
+      "pergunta": "Qual é a principal diferença entre o campo eletrostático e o campo elétrico induzido por variação de fluxo magnético?",
+      "opcoes": [
+        "O campo induzido é gerado por cargas em repouso, enquanto o eletrostático é gerado por polos magnéticos.",
+        "O campo eletrostático só existe em condutores, enquanto o induzido só existe no vácuo.",
+        "O campo induzido possui linhas de campo abertas que começam e terminam no mesmo ponto.",
+        "O campo eletrostático é conservativo (integral de linha fechada nula), enquanto o induzido é não conservativo (integral de linha fechada não nula)."
+      ],
+      "correta": 4,
+      "explicacao": "O professor explica que o campo eletrostático é conservativo, resultando em integral de linha nula em circuito fechado, enquanto o campo elétrico induzido é não conservativo."
+    },
+    {
+      "pergunta": "O que acontece no espaço quando um ímã se movimenta na ausência de uma espira condutora?",
+      "opcoes": [
+        "A força eletromotriz induzida torna-se nula em todo o espaço ao redor.",
+        "Campos elétricos induzidos continuam surgindo no espaço onde o fluxo magnético varia.",
+        "A variação de fluxo magnético deixa de ocorrer por falta de meio condutor.",
+        "O campo magnético é destruído imediatamente devido à falta de cargas elétricas."
+      ],
+      "correta": 2,
+      "explicacao": "O professor ressalta que o campo elétrico induzido não depende da presença da espira metálica para existir, surgindo em todo o espaço onde há variação de fluxo."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
   "idioma": "en",
   "tituloOriginal": "Eletromagnetismo — Chapter 1.04 - Faraday's Law",
-  "tituloAutomatico": "Eletromagnetismo — Cap. 1.04 - Lei de Faraday"
+  "tituloAutomatico": "Eletromagnetismo — Cap. 1.04 - Lei de Faraday",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-10",
+  "iaModelo": "gemini-3.6-flash"
 }

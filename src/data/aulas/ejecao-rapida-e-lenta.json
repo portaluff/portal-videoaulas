@@ -3,15 +3,86 @@
   "disciplina": "cardiologia",
   "tema": "",
   "youtube": "FTqmsnpKCFE",
-  "professor": "",
+  "professor": "Antônio Alves de Couto",
   "data": "",
   "views": null,
   "duracao": 197,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre a dinâmica fisiológica das fases de ejeção rápida e lenta do ciclo cardíaco e a formação da incisura dicrótica.",
+  "resumo": [
+    {
+      "rotulo": "Ejeção rápida",
+      "texto": "Fase inicial do ciclo em que o sangue sai do ventrículo para a aorta a favor de um grande gradiente de pressão."
+    },
+    {
+      "rotulo": "Ejeção lenta",
+      "texto": "Fase subsequente em que a pressão aórtica se iguala ou supera a ventricular, mantendo o fluxo sanguíneo pelo impulso inicial."
+    },
+    {
+      "rotulo": "Incisura dicrótica",
+      "texto": "Entalhe na curva de pressão aórtica decorrente do fechamento das válvulas semilunares aórtica e pulmonar."
+    },
+    {
+      "rotulo": "Protodiástole",
+      "texto": "Intervalo entre o término da ejeção ventricular e o início do relaxamento cardíaco."
+    },
+    {
+      "rotulo": "Tempo de ejeção",
+      "texto": "Duração normal de 280 a 320 ms entre a abertura e fechamento aórtico, diminuída na insuficiência cardíaca e aumentada na estenose aórtica."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "O que impulsiona o sangue durante a fase de ejeção rápida?",
+      "opcoes": [
+        "A sucção mecânica provocada pelas veias cavas.",
+        "O fechamento das válvulas semilunares.",
+        "Um grande gradiente de pressão entre o ventrículo e a aorta.",
+        "A contração atrial prévia."
+      ],
+      "correta": 3,
+      "explicacao": "No início da ejeção, a pressão ventricular é muito maior do que a pressão aórtica, impulsionando o sangue rapidamente a favor do gradiente."
+    },
+    {
+      "pergunta": "Qual evento fisiológico gera a incisura dicrótica na curva de pressão aórtica?",
+      "opcoes": [
+        "O pico de contração atrioventricular.",
+        "A abertura da válvula mitral.",
+        "O fechamento da válvula aórtica ou pulmonar.",
+        "O início da contração isovolumétrica."
+      ],
+      "correta": 3,
+      "explicacao": "A incisura dicrótica é o entalhe na curva de pressão provocado pelo fechamento da válvula aórtica (à esquerda) ou pulmonar (à direita)."
+    },
+    {
+      "pergunta": "Como o tempo de ejeção se comporta na insuficiência cardíaca e na estenose aórtica, respectivamente?",
+      "opcoes": [
+        "Aumenta em ambas as situações clínicas.",
+        "Permanece constante em ambos os casos fisiopatológicos.",
+        "Diminui na insuficiência cardíaca e aumenta na estenose aórtica.",
+        "Aumenta na insuficiência cardíaca e diminui na estenose aórtica."
+      ],
+      "correta": 3,
+      "explicacao": "Na insuficiência cardíaca o tempo de ejeção ventricular se encontra diminuído, enquanto na estenose aórtica esse tempo se encontra aumentado."
+    },
+    {
+      "pergunta": "Qual é a duração normal do tempo de ejeção ventricular?",
+      "opcoes": [
+        "150 a 200 ms",
+        "280 a 320 ms",
+        "80 a 120 ms",
+        "400 a 500 ms"
+      ],
+      "correta": 2,
+      "explicacao": "O tempo entre a abertura e o fechamento da válvula aórtica varia normalmente de 280 a 320 milissegundos."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-10",
+  "iaModelo": "gemini-3.6-flash"
 }

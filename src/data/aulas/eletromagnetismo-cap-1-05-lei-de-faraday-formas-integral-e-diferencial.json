@@ -3,15 +3,86 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "R6KdpaYkhFA",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 497,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula aborda a obtenção da forma diferencial da Lei de Faraday a partir da sua forma integral usando o Teorema de Stokes, além de discutir a Lei de Lenz.",
+  "resumo": [
+    {
+      "rotulo": "Mecanismos de Geração de Campo Elétrico",
+      "texto": "O campo elétrico pode ser produzido tanto por cargas elétricas estáticas quanto pela variação temporal do fluxo magnético através de uma superfície."
+    },
+    {
+      "rotulo": "Significado Físico da Lei de Lenz",
+      "texto": "O sinal negativo na equação de Faraday representa a oposição da corrente e do campo inducidos à variação do fluxo magnético que os originou."
+    },
+    {
+      "rotulo": "Forma Integral da Lei de Faraday",
+      "texto": "A força eletromotriz induzida é representada pela integral de linha do campo elétrico em uma curva fechada, igualada à variação temporal negativa do fluxo magnético."
+    },
+    {
+      "rotulo": "Aplicação do Teorema de Stokes",
+      "texto": "Utiliza-se o Teorema de Stokes para relacionar a integral de linha do campo elétrico ao longo do contorno com a integral de superfície do seu rotacional."
+    },
+    {
+      "rotulo": "Forma Diferencial da Lei de Faraday",
+      "texto": "Ao igualar os integrandos das integrais de superfície, obtém-se a relação em que o rotacional do campo elétrico equivale a menos a derivada parcial do campo magnético em relação ao tempo."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Segundo a aula, quais são as duas formas de gerar um campo elétrico?",
+      "opcoes": [
+        "Por cargas elétricas ou por variação de fluxo magnético",
+        "Por capacitores de placas paralelas ou por condutores neutros",
+        "Por dipolos magnéticos fixos ou por ondas de som",
+        "Por ímãs estáticos ou por correntes elétricas constantes"
+      ],
+      "correta": 1,
+      "explicacao": "O professor demonstra que um campo elétrico é originado por cargas elétricas (Lei de Gauss) ou pela variação do fluxo magnético no tempo (Lei de Faraday)."
+    },
+    {
+      "pergunta": "O que o sinal negativo na forma integral da Lei de Faraday representa fisicamente?",
+      "opcoes": [
+        "A diminuição constante da carga elétrica contida na espira",
+        "A inversão permanente do sentido da força gravitacional local",
+        "A Lei de Lenz, indicando oposição do efeito induzido à variação do fluxo magnético",
+        "A perda irrecuperável de energia no circuito elétrico"
+      ],
+      "correta": 3,
+      "explicacao": "O sinal negativo reflete a Lei de Lenz, garantindo a estabilidade ao fazer com que o campo gerado pela corrente induzida se oponha à alteração de fluxo magnético."
+    },
+    {
+      "pergunta": "Qual teorema matemático permite converter a integral de linha do campo elétrico em uma integral de superfície?",
+      "opcoes": [
+        "Teorema de Green",
+        "Teorema de Stokes",
+        "Teorema da Divergência de Gauss",
+        "Teorema do Valor Médio"
+      ],
+      "correta": 2,
+      "explicacao": "O Teorema de Stokes é aplicado para transformar a circulação do campo elétrico ao longo de um contorno fechado na integral de superfície do seu rotacional."
+    },
+    {
+      "pergunta": "Qual é a expressão matemática para a forma diferencial da Lei de Faraday?",
+      "opcoes": [
+        "∇ × E = - ∂B/∂t",
+        "∇ · B = 0",
+        "∇ × B = μ₀ J",
+        "∇ · E = ρ / ε₀"
+      ],
+      "correta": 1,
+      "explicacao": "A forma diferencial (ou terceira equação de Maxwell) expressa que o rotacional do campo elétrico (∇ × E) é igual a menos a variação parcial do campo magnético no tempo (- ∂B/∂t)."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-10",
+  "iaModelo": "gemini-3.6-flash"
 }

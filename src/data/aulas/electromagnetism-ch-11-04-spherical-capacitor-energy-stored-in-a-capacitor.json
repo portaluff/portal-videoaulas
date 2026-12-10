@@ -1,20 +1,94 @@
 {
-  "titulo": "Eletromagnetismo — Cap. 11.04 - Capacitor esférico; energia armazenada em um capacitor",
+  "titulo": "Eletromagnetismo — Cap. 11.04 - Capacitor esférico e energia armazenada",
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "X8mB5FN1RfA",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 552,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula apresenta o cálculo da capacitância de um capacitor esférico e a dedução da energia eletrostática armazenada em um capacitor.",
+  "resumo": [
+    {
+      "rotulo": "Capacitor esférico",
+      "texto": "Apresenta-se o problema de determinar a capacitância de um capacitor formado por duas esferas condutoras concêntricas de raios $a$ e $b$."
+    },
+    {
+      "rotulo": "Campo e ddp",
+      "texto": "Utiliza-se a lei de Gauss para calcular o campo elétrico radial no espaço entre as esferas e integra-se esse campo para encontrar a diferença de potencial."
+    },
+    {
+      "rotulo": "Cálculo da capacitância",
+      "texto": "Aplicando a definição $C = Q / V$, obtém-se a capacitância do capacitor esférico dada por $4\\pi\\varepsilon_0 \\frac{ab}{b-a}$."
+    },
+    {
+      "rotulo": "Energia no campo elétrico",
+      "texto": "Recorda-se a fórmula da energia armazenada no campo elétrico por meio da integração do quadrado do campo elétrico em todo o volume."
+    },
+    {
+      "rotulo": "Trabalho de carregamento",
+      "texto": "Calcula-se o trabalho elementar $dW = dq \\cdot V$ necessário para transferir um elemento de carga entre as armaduras do capacitor."
+    },
+    {
+      "rotulo": "Energia armazenada",
+      "texto": "A integração do trabalho ao longo do processo resulta na energia total $U = \\frac{1}{2}\\frac{Q^2}{C}$, equivalente a $U = \\frac{1}{2} Q V$."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a expressão da capacitância de um capacitor esférico com raio interno 'a' e raio externo 'b'?",
+      "opcoes": [
+        "C = 2 * pi * epsilon_0 * (a * b) / (a + b)",
+        "C = epsilon_0 * A / d",
+        "C = 4 * pi * epsilon_0 * (b - a) / (a * b)",
+        "C = 4 * pi * epsilon_0 * (a * b) / (b - a)"
+      ],
+      "correta": 4,
+      "explicacao": "Substituindo a ddp calculada entre as armaduras esféricas na fórmula C = Q / V, resulta em C = 4 * pi * epsilon_0 * (a * b) / (b - a)."
+    },
+    {
+      "pergunta": "Como se comporta o campo elétrico na região compreendida entre as duas esferas concêntricas?",
+      "opcoes": [
+        "É nulo em todos os pontos.",
+        "É constante e uniforme.",
+        "É radial e cresce proporcionalmente a r.",
+        "É radial e diminui proporcionalmente a 1/r^2."
+      ],
+      "correta": 4,
+      "explicacao": "Pela Lei de Gauss, a única carga envolvida pela superfície gaussiana interna é a carga da esfera interna, gerando um campo radial que varia com 1/r^2."
+    },
+    {
+      "pergunta": "Qual é o trabalho elementar dW realizado por um agente externo para transportar uma carga dq entre as placas com ddp V?",
+      "opcoes": [
+        "dW = V^2 * dq",
+        "dW = dq * V",
+        "dW = C * dq",
+        "dW = dq / V"
+      ],
+      "correta": 2,
+      "explicacao": "O trabalho efetuado para transferir uma quantidade de carga dq sob uma diferença de potencial V é dado diretamente por dW = dq * V."
+    },
+    {
+      "pergunta": "Quais são expressões equivalentes para a energia U armazenada em um capacitor carregado?",
+      "opcoes": [
+        "U = Q^2 / (2 * C^2) e U = Q * V^2",
+        "U = (1/2) * (Q^2 / C) e U = (1/2) * Q * V",
+        "U = (1/2) * C * Q e U = 2 * Q * V",
+        "U = Q / C e U = C * V"
+      ],
+      "correta": 2,
+      "explicacao": "Ao integrar dW = dq * (q / C) de 0 até Q, obtém-se U = (1/2) * (Q^2 / C), que também pode ser reescrito como U = (1/2) * Q * V."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
   "idioma": "en",
   "tituloOriginal": "Eletromagnetismo — Ch 11.04 - Spherical capacitor; energy stored in a capacitor",
-  "tituloAutomatico": "Eletromagnetismo — Cap. 11.04 - Capacitor esférico; energia armazenada em um capacitor"
+  "tituloAutomatico": "Eletromagnetismo — Cap. 11.04 - Capacitor esférico e energia armazenada",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-10",
+  "iaModelo": "gemini-3.6-flash"
 }

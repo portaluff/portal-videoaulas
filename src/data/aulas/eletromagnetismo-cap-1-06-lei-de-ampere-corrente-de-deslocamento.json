@@ -3,15 +3,86 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "EkGeYmSJc5s",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 504,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula aborda a Lei de Ampère-Maxwell, detalhando o conceito de corrente de deslocamento e a obtenção das formas integral e diferencial da quarta equação de Maxwell.",
+  "resumo": [
+    {
+      "rotulo": "Fontes do campo magnético",
+      "texto": "Explica-se que o campo magnético tem duas origens principais: as correntes elétricas e a variação do campo elétrico com o tempo."
+    },
+    {
+      "rotulo": "Lei de Ampère original",
+      "texto": "Apresenta-se a formulação clássica da Lei de Ampère, em que a integral de linha do campo magnético ao longo de uma espira fechada é proporcional à corrente elétrica que a atravessa."
+    },
+    {
+      "rotulo": "Corrente de deslocamento",
+      "texto": "Discute-se a correção proposta por Maxwell para garantir a conservação da carga elétrica, introduzindo o termo da corrente de deslocamento em regiões com campos elétricos variáveis."
+    },
+    {
+      "rotulo": "Exemplo do capacitor",
+      "texto": "Ilustra-se o carregamento de um capacitor, mostrando como a variação temporal do campo elétrico entre suas placas atua como fonte para a circulação do campo magnético."
+    },
+    {
+      "rotulo": "Forma diferencial da lei",
+      "texto": "Aplica-se o Teorema de Stokes à equação integral para deduzir a relação entre o rotacional do campo magnético, a densidade de corrente de condução e a variação do campo elétrico."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "De acordo com a aula, quais são as duas fontes geradoras de campo magnético?",
+      "opcoes": [
+        "Monopolos magnéticos e cargas elétricas em repouso.",
+        "Correntes elétricas e a variação do campo elétrico com o tempo.",
+        "Correntes magnéticas e a variação do campo gravitaional.",
+        "Apenas correntes elétricas contínuas em condutores."
+      ],
+      "correta": 2,
+      "explicacao": "O professor destaca que o campo magnético é produzido tanto por correntes elétricas (densidade de corrente) quanto por campos elétricos variáveis no tempo."
+    },
+    {
+      "pergunta": "Qual foi a principal razão para Maxwell introduzir o termo da corrente de deslocamento na Lei de Ampère?",
+      "opcoes": [
+        "Eliminar a necessidade da densidade de corrente de condução nas equações.",
+        "Garantir a conservação da carga elétrica em situações onde há campos elétricos variáveis.",
+        "Demontrar a invalidade do Teorema de Stokes para campos vetoriais.",
+        "Comprovar a existência de monopolos magnéticos no interior de capacitores."
+      ],
+      "correta": 2,
+      "explicacao": "Maxwell adicionou o termo de corrente de deslocamento para que a teoria mantivesse a consistência com o princípio de conservação da carga elétrica."
+    },
+    {
+      "pergunta": "Durante o processo de carga de um capacitor, o que origina a corrente de deslocamento entre as suas placas?",
+      "opcoes": [
+        "O fluxo de elétrons conduzidos fisicamente pelo vácuo entre as placas.",
+        "A variação do campo elétrico no tempo entre as placas.",
+        "A presença de um campo magnético constante previamente existente.",
+        "A resistência elétrica do material dielétrico contido no capacitor."
+      ],
+      "correta": 2,
+      "explicacao": "Conforme exemplificado na aula, a variação temporal do campo elétrico gerada pelo acúmulo de carga nas placas produz a corrente de deslocamento."
+    },
+    {
+      "pergunta": "Qual teorema matemático foi utilizado na aula para transformar a forma integral da Lei de Ampère-Maxwell em sua forma diferencial?",
+      "opcoes": [
+        "Teorema de Gauss.",
+        "Teorema de Stokes.",
+        "Teorema Fundamental do Cálculo.",
+        "Teorema da Divergência."
+      ],
+      "correta": 2,
+      "explicacao": "O Teorema de Stokes permite transformar a integral de linha fechada do campo magnético em uma integral de superfície do seu rotacional."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-10",
+  "iaModelo": "gemini-3.6-flash"
 }
