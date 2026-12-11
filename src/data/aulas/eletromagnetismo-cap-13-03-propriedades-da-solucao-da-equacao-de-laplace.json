@@ -3,15 +3,79 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "B4nM8pOm8DI",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 692,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Esta aula demonstra a propriedade da média para a Equação de Laplace em três dimensões e analisa as implicações dessa propriedade na ausência de máximos e mínimos locais.",
+  "resumo": [
+    {
+      "rotulo": "Equação de Laplace em 3D",
+      "texto": "Apresenta-se a demonstração tridimensional de que o potencial em um ponto é a média dos potenciais na superfície de uma esfera centrada nesse ponto."
+    },
+    {
+      "rotulo": "Configuração do Cálculo",
+      "texto": "Define-se a geometria de uma carga pontual posicionada no eixo Z e calcula-se o potencial gerado por ela nos pontos de uma esfera de raio R centrada na origem."
+    },
+    {
+      "rotulo": "Integração de Superfície",
+      "texto": "Realiza-se a integração da expressão do potencial sobre a área da superfície esférica, utilizando coordenadas esféricas e a lei dos cossenos."
+    },
+    {
+      "rotulo": "Resultado da Média",
+      "texto": "Mostra-se que a média do potencial na superfície esférica resulta exatamente no valor do potencial gerado pela carga no ponto central."
+    },
+    {
+      "rotulo": "Ausência de Extremos Locais",
+      "texto": "Explica-se que a propriedade da média impede que a solução da Equação de Laplace possua máximos ou mínimos locais no interior de uma região sem cargas."
+    },
+    {
+      "rotulo": "Interior de Equipotenciais",
+      "texto": "Demonstra-se que o potencial no interior de uma casca condutora equipotencial deve ser constante e igual ao valor da superfície."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "O que a propriedade demonstrada na aula estabelece sobre o potencial na origem em 3D?",
+      "opcoes": [
+        "É igual à soma total das cargas multiplicada pela área da superfície.",
+        "É igual à média do potencial calculada sobre uma superfície esférica ao redor do ponto.",
+        "É sempre nulo no interior de superfícies que contêm cargas externas.",
+        "Depende exclusivamente do ângulo azimutal φ da esfera."
+      ],
+      "correta": 2,
+      "explicacao": "A aula demonstra que o potencial no ponto central é igual à integral do potencial sobre a área da superfície esférica dividida pela área total da esfera, ou seja, a média."
+    },
+    {
+      "pergunta": "Qual é uma consequência direta da propriedade da média para as soluções da Equação de Laplace?",
+      "opcoes": [
+        "As soluções sempre possuem infinitos máximos e mínimos locais.",
+        "O campo elétrico é nulo em toda a superfície externa do sistema.",
+        "A solução não admite máximos nem mínimos locais no interior do domínio.",
+        "O potencial deve variar obrigatoriamente de forma senoidal."
+      ],
+      "correta": 3,
+      "explicacao": "Como o potencial em qualquer ponto é a média dos pontos ao seu redor, é impossível existir um valor estritamente maior ou menor que todos os vizinhos no interior da região."
+    },
+    {
+      "pergunta": "Se uma região delimitada é equipotencial nas bordas, qual é o comportamento do potencial no seu interior segundo a Equação de Laplace?",
+      "opcoes": [
+        "Decai a zero independentemente do valor da superfície.",
+        "Oscila entre valores máximos e mínimos positivos.",
+        "Permanece constante e igual ao potencial da borda.",
+        "Aumenta quadraticamente até alcançar o centro."
+      ],
+      "correta": 3,
+      "explicacao": "Para não violar a proibição de máximos e mínimos locais, qualquer variação no interior exigiria um extremo local; portanto, o potencial deve ser constante."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-11",
+  "iaModelo": "gemini-3.6-flash"
 }

@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "yk9nQN4HeVs",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 902,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula apresenta o método das imagens aplicado ao problema de uma carga pontual em frente a um plano condutor aterrado, determinando o potencial e a carga induzida.",
+  "resumo": [
+    {
+      "rotulo": "Conceito do método",
+      "texto": "O método das imagens consiste em substituir o plano condutor aterrado por uma configuração imaginária de cargas que reproduz exatamente a mesma superfície equipotencial."
+    },
+    {
+      "rotulo": "Carga imagem simétrica",
+      "texto": "Para uma carga pontual q localizada a uma distância d de um plano aterrado, coloca-se uma carga imagem de valor -q na posição -d para manter o potencial nulo no plano."
+    },
+    {
+      "rotulo": "Potencial no semi-espaço",
+      "texto": "O potencial elétrico no semi-espaço z >= 0 é calculado como a soma escalar dos potenciais produzidos pela carga real q e pela carga imagem -q."
+    },
+    {
+      "rotulo": "Densidade de carga induzida",
+      "texto": "Aplicando a condição de contorno da descontinuidade do campo elétrico normal no plano z = 0, obtém-se a densidade superficial de carga induzida no condutor."
+    },
+    {
+      "rotulo": "Carga induzida total",
+      "texto": "A integração da densidade superficial de carga sobre todo o plano condutor resulta em uma carga total induzida igual a -q, independentemente da distância d."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "No método das imagens para uma carga pontual q a uma distância d de um plano condutor aterrado em z = 0, qual é a carga imagem necessária?",
+      "opcoes": [
+        "Uma carga -q/2 posicionada em z = -d",
+        "Uma carga -q posicionada em z = -d",
+        "Uma carga -2q posicionada no plano z = 0",
+        "Uma carga +q posicionada em z = -d"
+      ],
+      "correta": 2,
+      "explicacao": "Para que o potencial no plano z = 0 seja nulo, a carga imagem deve ter sinal oposto (-q) e ser colocada simetricamente na posição z = -d."
+    },
+    {
+      "pergunta": "Qual relação é usada para determinar a densidade superficial de carga induzida σ(x,y) no plano condutor z = 0?",
+      "opcoes": [
+        "σ(x,y) = ε0 * (∂V/∂x) avaliado em z = 0",
+        "σ(x,y) = -ε0 * (∂V/∂z) avaliado em z = 0",
+        "σ(x,y) = -ε0 * V(x,y,0)",
+        "σ(x,y) = -ε0 * (∂²V/∂z²) avaliado em z = 0"
+      ],
+      "correta": 2,
+      "explicacao": "Pela condição de contorno da componente normal do campo elétrico na superfície condutora, E2n - E1n = σ/ε0, resultando em σ(x,y) = -ε0 * (∂V/∂z) em z = 0."
+    },
+    {
+      "pergunta": "Qual é o valor da carga total induzida no plano aterrado pela presença da carga pontual q?",
+      "opcoes": [
+        "Depende da distância d",
+        "-q",
+        "+q/2",
+        "Zero"
+      ],
+      "correta": 2,
+      "explicacao": "Ao integrar a densidade superficial de carga induzida σ(x,y) sobre todo o plano infinito, obtém-se o resultado -q, que independe da distância d."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-11",
+  "iaModelo": "gemini-3.6-flash"
 }

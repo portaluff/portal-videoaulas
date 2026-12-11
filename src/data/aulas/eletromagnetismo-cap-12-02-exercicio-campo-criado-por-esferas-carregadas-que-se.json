@@ -3,15 +3,86 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "PgXzQVVw1WA",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 320,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Resolução de exercício sobre a determinação do campo elétrico na região de intersecção de duas esferas uniformemente carregadas com densidades opostas.",
+  "resumo": [
+    {
+      "rotulo": "Enunciado do Problema",
+      "texto": "Apresentação do Problema 2.18, que trata de duas esferas de raio R com densidades uniformes de carga +rho e -rho sobrepostas por um vetor de deslocamento d entre seus centros."
+    },
+    {
+      "rotulo": "Campo de uma Esfera",
+      "texto": "Determinação do campo elétrico no interior de uma esfera uniformemente carregada em função da densidade volumétrica de carga rho."
+    },
+    {
+      "rotulo": "Princípio da Superposição",
+      "texto": "Aplicação do princípio da superposição para somar os campos elétricos produzidos individualmente pelas esferas positiva e negativa na região de intersecção."
+    },
+    {
+      "rotulo": "Relação Vetorial",
+      "texto": "Identificação de que a diferença entre os vetores de posição a partir dos centros das esferas corresponde ao vetor de separação d."
+    },
+    {
+      "rotulo": "Campo Elétrico Uniforme",
+      "texto": "Conclusão de que o campo elétrico na região de intersecção é constante, paralelo ao vetor d e dado por (rho / 3 epsilon_0) * d."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Como o campo elétrico no interior de uma esfera uniformemente carregada com densidade rho varia em relação ao raio r a partir do centro?",
+      "opcoes": [
+        "Decai exponencialmente com a distância ao centro.",
+        "Permanece constante e independente de r.",
+        "Cresce linearmente com a distância radial a partir do centro.",
+        "Varia inversamente com o quadrado do raio."
+      ],
+      "correta": 3,
+      "explicacao": "O campo no interior da esfera cresce radialmente de forma linear com a distância r em relação ao centro da esfera."
+    },
+    {
+      "pergunta": "Qual método é empregado para calcular o campo elétrico total na região de intersecção das duas esferas?",
+      "opcoes": [
+        "Lei de Ampère generalizada.",
+        "Transformação de coordenadas curvilíneas.",
+        "Método das imagens espectrais.",
+        "Princípio da superposição das contribuições de cada esfera."
+      ],
+      "correta": 4,
+      "explicacao": "Soma-se vetorialmente o campo criado pela esfera de carga positiva com o campo criado pela esfera de carga negativa utilizando o princípio da superposição."
+    },
+    {
+      "pergunta": "Qual é a expressão obtida para o campo elétrico na região de intersecção entre as duas esferas carregadas?",
+      "opcoes": [
+        "E = 0",
+        "E = (rho / (3 * epsilon_0)) * d",
+        "E = (3 * rho / epsilon_0) * d",
+        "E = (rho / (4 * pi * epsilon_0)) * d"
+      ],
+      "correta": 2,
+      "explicacao": "A soma vetorial das contribuições resulta em E = (rho / (3 * epsilon_0)) * d, sendo d o vetor que conecta o centro da esfera positiva ao centro da negativa."
+    },
+    {
+      "pergunta": "O que se pode constatar sobre as características do campo elétrico resultante na região de intersecção?",
+      "opcoes": [
+        "É um campo perfeitamente uniforme e constante em toda a região de intersecção.",
+        "É um campo nulo em toda a região.",
+        "É um campo que varia radialmente a partir do ponto médio de d.",
+        "É um campo circular com divergente nulo."
+      ],
+      "correta": 1,
+      "explicacao": "Como a expressão depende apenas do vetor d fixo entre os centros e de constantes físicas, o campo é perfeitamente constante e uniforme na região de intersecção."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-11",
+  "iaModelo": "gemini-3.6-flash"
 }

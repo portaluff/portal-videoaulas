@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "yMi1-ZvmRpA",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 741,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula de exercícios sobre o cálculo da força repulsiva eletrostática entre os hemisférios de uma esfera uniformemente carregada.",
+  "resumo": [
+    {
+      "rotulo": "Enunciado do problema",
+      "texto": "Apresentação do problema de encontrar a força eletrostática exercida por um hemisfério sobre o outro em uma esfera de raio R uniformemente carregada com carga total Q."
+    },
+    {
+      "rotulo": "Campo elétrico interno",
+      "texto": "Revisão da expressão do campo elétrico no interior de uma esfera carregada uniformemente, salientando que ele cresce linearmente com a distância r ao centro."
+    },
+    {
+      "rotulo": "Elemento de força eletrostática",
+      "texto": "Formulação da força infinitesimal dF exercida sobre um elemento de carga dq em termos da densidade volumétrica de carga e do campo elétrico interno."
+    },
+    {
+      "rotulo": "Análise de simetria vetorial",
+      "texto": "Decomposição do vetor posição em coordenadas esféricas e demonstração de que apenas a componente z contribui para a força resultante devido à simetria azimutal."
+    },
+    {
+      "rotulo": "Integração e resultado",
+      "texto": "Montagem e resolução da integração tripla no hemisfério superior para determinar o módulo da componente z da força eletrostática resultante."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Como varia o módulo do campo elétrico no interior de uma esfera com distribuição volumétrica uniforme de carga?",
+      "opcoes": [
+        "É diretamente proporcional à distância r a partir do centro.",
+        "Permanece constante em todos os pontos internos.",
+        "É inversamente proporcional ao quadrado da distância r.",
+        "É inversamente proporcional à distância r a partir do centro."
+      ],
+      "correta": 1,
+      "explicacao": "Pela Lei de Gauss, o campo elétrico interno de uma esfera com densidade de carga constante cresce linearmente com a distância r a partir do centro."
+    },
+    {
+      "pergunta": "Por que as componentes x e y da força resultante sobre o hemisfério superior são nulas?",
+      "opcoes": [
+        "Porque o campo elétrico é zero no plano xy.",
+        "Porque a carga está concentrada inteiramente na superfície da esfera.",
+        "Devido à simetria das integrações nos termos em sen(φ) e cos(φ) no intervalo de 0 a 2π.",
+        "Porque a densidade de carga varia com o ângulo polar."
+      ],
+      "correta": 3,
+      "explicacao": "A integração no ângulo azimutal φ de 0 a 2π dos termos cos(φ) e sen(φ) resulta em zero, restando apenas a componente z por simetria."
+    },
+    {
+      "pergunta": "Qual é o intervalo de integração do ângulo polar θ adotado para abranger apenas o hemisfério superior?",
+      "opcoes": [
+        "De π/2 a π.",
+        "De 0 a 2π.",
+        "De 0 a π/2.",
+        "De 0 a π."
+      ],
+      "correta": 3,
+      "explicacao": "O hemisfério superior corresponde à variação do ângulo polar θ desde o polo norte (θ = 0) até o equador (θ = π/2)."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-11",
+  "iaModelo": "gemini-3.6-flash"
 }

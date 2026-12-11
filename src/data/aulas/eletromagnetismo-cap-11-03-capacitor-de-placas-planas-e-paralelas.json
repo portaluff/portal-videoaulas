@@ -3,15 +3,90 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "dSQ_HfID8Cs",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 486,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Nesta aula, o professor calcula a capacitância de um capacitor ideal de placas planas e paralelas no vácuo a partir do campo elétrico e da diferença de potencial.",
+  "resumo": [
+    {
+      "rotulo": "Geometria do capacitor",
+      "texto": "O capacitor considerado é formado por duas placas planas e paralelas de área A, separadas por uma distância d com vácuo entre elas."
+    },
+    {
+      "rotulo": "Campo elétrico gerado",
+      "texto": "Usando a Lei de Gauss e o princípio da superposição, demonstra-se que o campo elétrico fora das placas é nulo e na região entre elas é E = σ / ε₀."
+    },
+    {
+      "rotulo": "Diferença de potencial",
+      "texto": "A diferença de potencial V entre as placas é dada pela integração do campo elétrico ao longo da distância d, resultando em V = σ d / ε₀."
+    },
+    {
+      "rotulo": "Substituição da carga",
+      "texto": "Ao substituir a densidade de carga σ por Q/A, obtém-se a diferença de potencial em função da carga total Q, dada por V = Q d / (A ε₀)."
+    },
+    {
+      "rotulo": "Cálculo da capacitância",
+      "texto": "Aplicando a relação C = Q/V, a carga Q é cancelada e resulta na expressão C = ε₀ A / d para placas planas e paralelas."
+    },
+    {
+      "rotulo": "Significado de capacitância",
+      "texto": "Uma capacitância elevada indica que o capacitor consegue armazenar uma grande quantidade de carga com uma pequena diferença de potencial aplicada."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Como se comporta o campo elétrico na região externa às placas de um capacitor ideal de placas planas e paralelas com cargas opostas?",
+      "opcoes": [
+        "É igual ao dobro do campo elétrico interno.",
+        "Varia inversamente com o quadrado da distância às placas.",
+        "É constante e igual a σ / (2 ε₀).",
+        "É nulo devido à superposição de campos de sentidos opostos gerados pelas duas placas."
+      ],
+      "correta": 4,
+      "explicacao": "Fora das placas, o campo de afastamento da placa positiva e o campo de aproximação da placa negativa possuem a mesma intensidade e sentidos opostos, anulando-se mutuamente."
+    },
+    {
+      "pergunta": "Qual é a intensidade do campo elétrico uniforme na região compreendida entre as placas do capacitor no vácuo?",
+      "opcoes": [
+        "E = σ / ε₀",
+        "E = 2 σ / ε₀",
+        "E = σ / (2 ε₀)",
+        "E = σ d / ε₀"
+      ],
+      "correta": 1,
+      "explicacao": "Entre as placas, os campos criados por cada placa têm o mesmo sentido, somando σ/(2ε₀) + σ/(2ε₀) = σ/ε₀."
+    },
+    {
+      "pergunta": "Qual é a fórmula da capacitância C para um capacitor de placas planas e paralelas de área A separadas por uma distância d no vácuo?",
+      "opcoes": [
+        "C = A d / ε₀",
+        "C = ε₀ A / d",
+        "C = ε₀ d / A",
+        "C = Q d / (A ε₀)"
+      ],
+      "correta": 2,
+      "explicacao": "Ao dividir a carga Q pela diferença de potencial V = (Q d)/(A ε₀), a carga Q cancela-se e resulta em C = ε₀ A / d."
+    },
+    {
+      "pergunta": "O que significa, do ponto de vista físico, um capacitor possuir uma capacitância grande?",
+      "opcoes": [
+        "O campo elétrico entre suas placas torna-se sempre nulo.",
+        "Ele necessita de uma alta diferença de potencial para armazenar pouca carga.",
+        "Ele consegue armazenar muita carga elétrica sob uma pequena diferença de potencial.",
+        "Ele descarrega a bateria instantaneamente sem armazenar energia."
+      ],
+      "correta": 3,
+      "explicacao": "Pela definição C = Q/V, uma capacitância C alta significa que uma grande quantidade de carga Q é armazenada para um determinado valor baixo de ddp V."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-11",
+  "iaModelo": "gemini-3.6-flash"
 }

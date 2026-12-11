@@ -3,15 +3,71 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "O5KJBVDvoNA",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 470,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula aborda a determinação dos coeficientes no método de separação de variáveis para a equação de Laplace tridimensional utilizando as propriedades de ortogonalidade das funções seno.",
+  "resumo": [
+    {
+      "rotulo": "Condição de contorno final",
+      "texto": "Aplica-se a última condição de contorno para determinar os coeficientes da solução da equação de Laplace quando a coordenada x é igual a zero."
+    },
+    {
+      "rotulo": "Propriedade de ortogonalidade",
+      "texto": "Utiliza-se a ortogonalidade das funções seno multiplicando e integrando os dois lados da equação nos intervalos das variáveis y e z."
+    },
+    {
+      "rotulo": "Cálculo dos coeficientes Cnm",
+      "texto": "As integrações resultam em deltas de Kronecker que eliminam os somatórios e fornecem a expressão final para os coeficientes da série dupla."
+    },
+    {
+      "rotulo": "Conexão com guias de onda",
+      "texto": "O problema estático estudado serve como protótipo para o estudo dinâmico de guias de onda eletromagnéticas com dependência temporal."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual propriedade matemática é aplicada para isolar e calcular os coeficientes Cnm na série de Fourier dupla?",
+      "opcoes": [
+        "Ortogonalidade das funções seno",
+        "Regra da cadeia para derivadas parciais",
+        "Expansão em série de Taylor",
+        "Teorema do valor médio para integrais"
+      ],
+      "correta": 1,
+      "explicacao": "A propriedade de ortogonalidade das funções seno no intervalo de integração transforma os somatórios em termos com deltas de Kronecker, isolando os coeficientes."
+    },
+    {
+      "pergunta": "Qual é o resultado da integração da propriedade de ortogonalidade da função seno no intervalo de 0 a a?",
+      "opcoes": [
+        "0",
+        "(a / 2) * delta(n, n')",
+        "(2 / a) * delta(n, n')",
+        "a * delta(n, n')"
+      ],
+      "correta": 2,
+      "explicacao": "A integração de sen(n*pi*y/a) * sen(n'*pi*y/a) de 0 a a resulta em (a/2) multiplicado pelo delta de Kronecker."
+    },
+    {
+      "pergunta": "Ao introduzir uma dependência temporal no potencial das paredes condutoras, a solução do problema passa a descrever qual dispositivo?",
+      "opcoes": [
+        "Um transformador ideal",
+        "Um capacitor plano perfeito",
+        "Um guia de onda eletromagnético",
+        "Um cabo coaxial estático"
+      ],
+      "correta": 3,
+      "explicacao": "Conforme explicado pelo professor, a variação temporal no potencial gera variação no campo elétrico, que induz campo magnético e resulta na propagação de ondas eletromagnéticas em um guia de onda."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-11",
+  "iaModelo": "gemini-3.6-flash"
 }

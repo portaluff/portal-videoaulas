@@ -3,15 +3,90 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "7EZj_ir7E3k",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 662,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre a solução da equação de Laplace em coordenadas cartesianas bidimensionais utilizando o método de separação de variáveis.",
+  "resumo": [
+    {
+      "rotulo": "Solução da Equação de Laplace",
+      "texto": "O professor introduz a resolução direta da equação de Laplace como um método geral e poderoso para resolver problemas de contorno em eletrostática."
+    },
+    {
+      "rotulo": "Formulação do Problema",
+      "texto": "Apresenta-se uma geometria com duas superfícies planas a potencial zero (y = 0 e y = a), um plano lateral mantido a potencial V0 (x = 0) e potencial nulo no infinito."
+    },
+    {
+      "rotulo": "Simetria em Z",
+      "texto": "A simetria do sistema em relação ao eixo z permite tratar o problema como bidimensional, onde o potencial V depende apenas de x e y."
+    },
+    {
+      "rotulo": "Separação de Variáveis",
+      "texto": "Aplica-se a técnica de separação de variáveis V(x,y) = X(x)Y(y) para transformar a equação diferencial parcial em duas equações diferenciais ordinárias de segunda ordem."
+    },
+    {
+      "rotulo": "Escolha das Constantes",
+      "texto": "Determina-se o sinal das constantes de separação com base nas condições físicas, obtendo soluções trigonométricas em y e exponenciais em x."
+    },
+    {
+      "rotulo": "Solução Geral do Potencial",
+      "texto": "Escreve-se a solução geral do potencial elétrico como o produto da combinação linear de exponenciais em x por termos trigonométricos em y."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Por que o problema de potencial eletrostático apresentado pode ser tratado como bidimensional V(x, y)?",
+      "opcoes": [
+        "Porque a equação de Laplace só possui solução válida em duas dimensões",
+        "Porque existe simetria de translação ao longo do eixo z",
+        "Porque o potencial varia senoidalmente ao longo do eixo z",
+        "Porque os planos condutores têm extensão finita no eixo z"
+      ],
+      "correta": 2,
+      "explicacao": "Devido à simetria ao longo do eixo z, cortes transversais em qualquer valor de z produzem o mesmo perfil de potencial, fazendo com que V não dependa de z."
+    },
+    {
+      "pergunta": "No método de separação de variáveis aplicado a V(x, y) = X(x)Y(y), qual é a estrutura das equações resultantes?",
+      "opcoes": [
+        "Uma única equação diferencial ordinária de primeira ordem",
+        "Duas equações diferenciais parciais de primeira ordem",
+        "Duas equações integrais não lineares",
+        "Duas equações diferenciais ordinárias de segunda ordem"
+      ],
+      "correta": 4,
+      "explicacao": "A separação de variáveis reduz a equação parcial de Laplace a duas equações diferenciais ordinárias de segunda ordem separadas para X(x) e Y(y)."
+    },
+    {
+      "pergunta": "Por que a direção y requer soluções compostas por funções trigonométricas (seno e cosseno)?",
+      "opcoes": [
+        "Para garantir que o potencial cresça de forma ilimitada ao longo de y",
+        "Porque a constante de separação nessa direção deve ser positiva",
+        "Para satisfazer as condições de contorno de potencial nulo em y = 0 e y = a",
+        "Para que o potencial permaneça constante e não nulo em todo o eixo y"
+      ],
+      "correta": 3,
+      "explicacao": "As funções trigonométricas permitem anular a solução nas posições de contorno y = 0 e y = a."
+    },
+    {
+      "pergunta": "Qual é o comportamento do potencial V(x, y) no limite em que a coordenada x tende ao infinito?",
+      "opcoes": [
+        "O potencial tende ao valor constante V0",
+        "O potencial cresce exponencialmente sem limite",
+        "O potencial tende a zero",
+        "O potencial oscila indefinidamente entre -V0 e V0"
+      ],
+      "correta": 3,
+      "explicacao": "Conforme estabelecido nas condições de contorno do problema, à medida que x se afasta da fonte no plano x = 0 indo para o infinito, o potencial se anula."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-11",
+  "iaModelo": "gemini-3.6-flash"
 }

@@ -3,15 +3,71 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "XX7ZzB147iI",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 887,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Resolução do cálculo da energia total armazenada em um sistema de duas cascas esféricas concêntricas utilizando a integração da densidade de energia do campo elétrico e comparando com a capacitância do capacitor esférico.",
+  "resumo": [
+    {
+      "rotulo": "Cálculo via Campo Elétrico",
+      "texto": "O professor determina o campo elétrico nas regiões interna, intermediária e externa às cascas esféricas de raios a e b para integrar a densidade de energia no volume onde o campo é não nulo."
+    },
+    {
+      "rotulo": "Energia Armazenada",
+      "texto": "A integração do campo no volume compreendido entre os raios a e b resulta na expressão formal da energia eletrostática total armazenada no sistema."
+    },
+    {
+      "rotulo": "Comparação com Capacitância",
+      "texto": "O resultado obtido pela integração do campo elétrico é verificado ao aplicar a fórmula de energia do capacitor utilizando a capacitância conhecida do capacitor esférico."
+    },
+    {
+      "rotulo": "Superposição de Campos",
+      "texto": "Demonstra-se como calcular a energia total considerando a superposição dos campos das duas cascas e o termo de interferência cruzado resultante do produto escalar dos campos."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Como é determinado o campo elétrico na região intermediária entre as cascas esféricas concêntricas de raios a e b?",
+      "opcoes": [
+        "É obtido pela soma de campos iguais e de mesmo sentido.",
+        "Corresponde ao campo gerado exclusivamente pela casca esférica interna.",
+        "É constante e independente da distância radial r.",
+        "Ele é nulo em toda a região intermediária."
+      ],
+      "correta": 2,
+      "explicacao": "Na região entre os raios a e b, apenas a casca interna contribui para o campo elétrico resultante segundo a Lei de Gauss."
+    },
+    {
+      "pergunta": "Qual é a relação observada entre a integração do campo elétrico e o cálculo da energia via capacitância?",
+      "opcoes": [
+        "O método do campo elétrico desconsidera o volume entre as cascas.",
+        "Ambos os métodos chegam exatamente ao mesmo resultado final.",
+        "A integração do campo fornece o dobro da energia obtida via capacitância.",
+        "A fórmula da capacitância só se aplica a placas planas e paralelas."
+      ],
+      "correta": 2,
+      "explicacao": "A aula mostra que a integração da densidade de energia no volume compreendido entre as cascas conduz à mesma expressão dada por U = (1/2) * q^2 / C."
+    },
+    {
+      "pergunta": "Por que a energia total de dois campos E1 e E2 não é dada simplesmente por U1 + U2?",
+      "opcoes": [
+        "Porque a constante de permissividade varia com a distância.",
+        "Porque o princípio da superposição não se aplica a vetores de campo elétrico.",
+        "Porque a energia depende do quadrado do campo total, gerando um termo cruzado.",
+        "Porque os campos elétricos se anulam no vácuo."
+      ],
+      "correta": 3,
+      "explicacao": "A densidade de energia é proporcional a (E1 + E2)^2 = E1^2 + E2^2 + 2(E1 . E2), introduzindo um termo cruzado de interação."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-11",
+  "iaModelo": "gemini-3.6-flash"
 }

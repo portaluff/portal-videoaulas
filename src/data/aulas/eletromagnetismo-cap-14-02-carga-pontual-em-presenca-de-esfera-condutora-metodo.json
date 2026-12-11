@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "QiftmEYuflc",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 566,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula apresenta a dedução matemática da densidade superficial de carga induzida em uma esfera condutora aterrada a partir da derivada do potencial elétrico obtido pelo método das imagens.",
+  "resumo": [
+    {
+      "rotulo": "Carga induzida na esfera",
+      "texto": "O professor introduz o problema de calcular a densidade superficial de carga induzida na superfície de uma esfera condutora aterrada por uma carga pontual externa."
+    },
+    {
+      "rotulo": "Condição de contorno",
+      "texto": "A densidade superficial de carga sigma é relacionada à derivada normal do potencial elétrico avaliada na superfície da esfera r = R."
+    },
+    {
+      "rotulo": "Diferenciação do potencial",
+      "texto": "Efetua-se a derivada parcial do potencial elétrico em relação à coordenada radial r para os termos correspondentes às cargas real e imagem."
+    },
+    {
+      "rotulo": "Simplificação algébrica",
+      "texto": "Através de fatorações convenientes dos termos angulares e radiais, a expressão da derivada é reduzida a um denominador comum."
+    },
+    {
+      "rotulo": "Resultado final",
+      "texto": "Obtém-se a expressão analítica final para a densidade de carga induzida, mostrando que ela depende exclusivamente do ângulo polar teta."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a relação fundamental utilizada para determinar a densidade superficial de carga induzida na esfera condutora?",
+      "opcoes": [
+        "Sigma é igual a menos epsilon zero vezes a derivada parcial do potencial em relação ao raio avaliada em r igual a R.",
+        "Sigma é igual a menos um sobre epsilon zero vezes a segunda derivada do potencial em relação a r.",
+        "Sigma é igual a epsilon zero vezes a derivada parcial do potencial em relação ao ângulo teta.",
+        "Sigma é constante e dada pelo potencial de superfície dividido pelo raio da esfera."
+      ],
+      "correta": 1,
+      "explicacao": "A densidade de carga superficial em um condutor é proporcional ao salto do campo elétrico normal à superfície, sendo expressa por minus epsilon zero vezes a derivada de V em relação a r avaliada na superfície r = R."
+    },
+    {
+      "pergunta": "Qual parâmetro variável determina a variação da densidade de carga induzida ao longo da superfície da esfera?",
+      "opcoes": [
+        "Apenas o ângulo polar teta.",
+        "O raio radial r e o tempo t.",
+        "A densidade é perfeitamente uniforme em toda a esfera.",
+        "Apenas o ângulo azimutal phi."
+      ],
+      "correta": 1,
+      "explicacao": "Como demonstrado na dedução final da aula, a densidade de carga induzida sigma depende apenas do ângulo teta medido em relação ao eixo que conecta o centro da esfera à carga pontual."
+    },
+    {
+      "pergunta": "Por que o potencial elétrico no interior da esfera condutora aterrada é constante e igual a zero?",
+      "opcoes": [
+        "Porque a superfície da esfera está aterrada (V = 0) e não há cargas em seu interior, garantindo potencial nulo por Laplace.",
+        "Porque o campo elétrico interno é infinito e cancela o potencial.",
+        "Porque a carga pontual externa se desloca para o centro da esfera.",
+        "Porque a constante dieletrica do condutor é igual a zero."
+      ],
+      "correta": 1,
+      "explicacao": "A esfera condutora aterrada possui potencial zero em sua superfície e, na ausência de cargas internas, a solução da equação de Laplace resulta em um potencial identicamente nulo em todo o interior."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-11",
+  "iaModelo": "gemini-3.6-flash"
 }

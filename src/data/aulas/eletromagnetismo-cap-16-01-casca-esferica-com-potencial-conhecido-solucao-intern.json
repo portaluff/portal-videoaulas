@@ -3,15 +3,79 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "AOkVmsRZutc",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 1168,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre a solução da Equação de Laplace em coordenadas esféricas com simetria azimutal para determinar o potencial eletrostático no interior de uma casca esférica.",
+  "resumo": [
+    {
+      "rotulo": "Equação de Laplace Esférica",
+      "texto": "Revisão da equação de Laplace em coordenadas esféricas e da simplificação para problemas com simetria azimutal, nos quais o potencial depende apenas do raio e do ângulo polar."
+    },
+    {
+      "rotulo": "Solução Geral e Ortogonalidade",
+      "texto": "Apresentação da expansão em série de termos radiais e polinômios de Legendre, além da propriedade de ortogonalidade desses polinômios."
+    },
+    {
+      "rotulo": "Fórmula de Rodrigues",
+      "texto": "Exposição da fórmula de Rodrigues como método gerador para determinar os polinômios de Legendre de qualquer ordem."
+    },
+    {
+      "rotulo": "Eliminação de Divergências",
+      "texto": "Na busca pela solução no interior de uma casca esférica de raio R, anulam-se os coeficientes Bl para evitar a divergência do potencial na origem."
+    },
+    {
+      "rotulo": "Cálculo dos Coeficientes",
+      "texto": "Aplicação da condição de contorno na superfície e uso da propriedade de ortogonalidade para determinar os coeficientes Al da série."
+    },
+    {
+      "rotulo": "Exemplo Prático",
+      "texto": "Análise do caso específico em que o potencial na superfície varia proporcionalmente a cos(theta), onde apenas o termo l=1 sobrevive na solução interna."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Por que os coeficientes Bl devem ser iguais a zero ao calcular o potencial no interior de uma esfera contendo a origem?",
+      "opcoes": [
+        "Porque os polinômios de Legendre são nulos no centro da esfera.",
+        "Para evitar a divergência dos termos 1/r^(l+1) quando r tende a zero.",
+        "Para garantir que o potencial na superfície seja constante.",
+        "Porque o potencial eletrostático precisa ser azimutalmente dependente."
+      ],
+      "correta": 2,
+      "explicacao": "No interior da esfera (incluindo a origem r=0), os termos com r no denominador divergiam se Bl fosse diferente de zero. Por isso, exige-se Bl = 0 para que o potencial permaneça finito."
+    },
+    {
+      "pergunta": "Qual propriedade matemática dos polinômios de Legendre é utilizada para isolar os coeficientes da expansão em série?",
+      "opcoes": [
+        "Propriedade de ortogonalidade no intervalo de 0 a pi.",
+        "Divergência nula do campo magnético.",
+        "Conservação do momento angular em sistemas isolados.",
+        "Invariância por transformações de Lorentz."
+      ],
+      "correta": 1,
+      "explicacao": "A integral do produto de dois polinômios de Legendre Pl(cos theta) e Pl'(cos theta) multiplicada por sin(theta) d(theta) resulta em zero quando l != l', permitindo isolar cada coeficiente Al."
+    },
+    {
+      "pergunta": "No caso em que o potencial na superfície é V0(theta) = k*cos(theta), qual termo da série de Legendre sobrevive na solução interna?",
+      "opcoes": [
+        "Infinitos termos da série.",
+        "Apenas os termos de ordem par.",
+        "Apenas o termo l = 1.",
+        "Nenhum termo, pois a solução interna é zero."
+      ],
+      "correta": 3,
+      "explicacao": "Como cos(theta) é exatamente o primeiro polinômio de Legendre P1(cos theta), a propriedade de ortogonalidade anula todos os termos da série, exceto aquele com l = 1."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-11",
+  "iaModelo": "gemini-3.6-flash"
 }

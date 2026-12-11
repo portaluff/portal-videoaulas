@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "jxQnHV-19tI",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 825,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula apresenta a resolução da Equação de Laplace em três dimensões utilizando o método de separação de variáveis em coordenadas cartesianas em um problema de contorno.",
+  "resumo": [
+    {
+      "rotulo": "Definição do Problema",
+      "texto": "O professor apresenta um paralelepípedo condutor semi-infinito com potencial nulo nas faces laterais, no fundo e no topo, e um potencial especificado na tampa em x=0."
+    },
+    {
+      "rotulo": "Equação de Laplace em 3D",
+      "texto": "A equação de Laplace tridimensional é formulada sem redução de variáveis, pois o potencial depende explicitamente de x, y e z."
+    },
+    {
+      "rotulo": "Separação de Variáveis",
+      "texto": "Assume-se que a solução é o produto de três funções independentes X(x), Y(y) e Z(z), resultando em três equações diferenciais ordinárias de segunda ordem."
+    },
+    {
+      "rotulo": "Escolha das Constantes",
+      "texto": "As constantes de separação em y e z são escolhidas como negativas para gerar soluções trigonométricas periódicas, enquanto em x a constante é positiva para produzir soluções exponenciais."
+    },
+    {
+      "rotulo": "Aplicação das Condições",
+      "texto": "Impondo que o potencial seja nulo nas bordas e no infinito, eliminam-se as exponenciais crescentes e os termos em cosseno, restando uma série de senos e exponenciais decrescentes."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Por que a equação de Laplace precisa ser resolvida em três dimensões nesse problema?",
+      "opcoes": [
+        "Porque o potencial elétrico em coordenadas cartesianas só pode ser definido em 3D.",
+        "Porque não há simetria no problema que permita eliminar a dependência de qualquer uma das três coordenadas cartesianas.",
+        "Porque a constante de separação associada ao eixo x é identicamente nula.",
+        "Porque as condições de contorno variam com o tempo em todos os eixos."
+      ],
+      "correta": 2,
+      "explicacao": "O professor explica que o potencial depende das três coordenadas (x, y e z) e não há simetria que permita descartar alguma delas."
+    },
+    {
+      "pergunta": "Qual é o tipo de função obtida para as direções y e z ao aplicar o método de separação de variáveis?",
+      "opcoes": [
+        "Funções hiperbólicas puras.",
+        "Funções exponenciais crescentes.",
+        "Funções trigonométricas (senos e cossenos).",
+        "Polinômios de grau superior."
+      ],
+      "correta": 3,
+      "explicacao": "Para que o potencial possa se anular nas paredes condutoras fixadas em zero, as equações em y e z exigem soluções trigonométricas periódicas."
+    },
+    {
+      "pergunta": "O que ocorre com a constante da exponencial crescente na direção x para atender às condições de contorno?",
+      "opcoes": [
+        "Ela é combinada com o termo em cosseno para formar um seno hiperbólico.",
+        "Ela é ajustada para ser igual ao potencial V0.",
+        "Ela tende ao infinito junto com a variável x.",
+        "Ela deve ser zerada para evitar que o potencial divirja quando x tende a infinito."
+      ],
+      "correta": 4,
+      "explicacao": "Como o potencial deve ir a zero quando x tende a infinito, o termo exponencial positivo deve ser anulado zerando seu coeficiente."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-11",
+  "iaModelo": "gemini-3.6-flash"
 }

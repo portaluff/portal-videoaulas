@@ -3,15 +3,79 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "t_lGW-IFm8A",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 894,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre a aplicação de condições de contorno na equação de Laplace em coordenadas cartesianas e a determinação do potencial elétrico por série de Fourier e solução em forma fechada.",
+  "resumo": [
+    {
+      "rotulo": "Condições de contorno iniciais",
+      "texto": "O professor aplica as duas primeiras condições de contorno para zerar as constantes de integração que levariam a comportamentos divergentes ou fisicamente inconsistentes."
+    },
+    {
+      "rotulo": "Quantização da constante k",
+      "texto": "A condição de potencial nulo na borda y = a estabelece que a constante k deve assumir valores discretos proporcionais a n pi sobre a."
+    },
+    {
+      "rotulo": "Superposição e série de Fourier",
+      "texto": "Como a equação é linear, o potencial elétrico geral é expresso como um somatório infinito de soluções fundamentais ponderadas por coeficientes C_n."
+    },
+    {
+      "rotulo": "Ortogonalidade das funções seno",
+      "texto": "A propriedade de ortogonalidade das funções trigonométricas é utilizada para isolar e calcular cada coeficiente C_n através de integração."
+    },
+    {
+      "rotulo": "Cálculo dos coeficientes C_n",
+      "texto": "Ao impor um potencial constante V0 em x = 0, obtém-se que os coeficientes C_n valem zero para n par e 4V0/(n pi) para n ímpar."
+    },
+    {
+      "rotulo": "Solução em forma fechada",
+      "texto": "A série de Fourier obtida para o potencial pode ser somada analiticamente em uma função fechada contendo arcotangente e seno hiperbólico."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "O que a condição de contorno V = 0 em y = a implica para a constante de separação k?",
+      "opcoes": [
+        "Determina que k independe das dimensões da geometria",
+        "Torna k uma constante complexa",
+        "Quantiza k em valores discretos k = n*pi/a para n inteiro",
+        "Exige que k seja nulo"
+      ],
+      "correta": 3,
+      "explicacao": "A condição de contorno exige que sin(ka) = 0, o que implica que ka = n*pi, resultando na quantização k = n*pi/a."
+    },
+    {
+      "pergunta": "Por que os coeficientes C_n se anulam para n par no problema resolvido?",
+      "opcoes": [
+        "Porque cos(n*pi) é igual a 1 para n par, anulando o fator (1 - cos(n*pi))",
+        "Porque a integral de um seno par é sempre divergente",
+        "Porque a exponencial se torna zero quando n é par",
+        "Porque o potencial V0 é nulo para n par"
+      ],
+      "correta": 1,
+      "explicacao": "A integração do termo seno resulta em (1 - cos(n*pi)). Para n par, cos(n*pi) = 1, o que torna esse fator igual a 0."
+    },
+    {
+      "pergunta": "Qual propriedade matemática permite isolar os coeficientes C_n na expansão do potencial?",
+      "opcoes": [
+        "Simetria esférica do potencial elétrico",
+        "Linearidade da função exponencial",
+        "Conservação da carga total do sistema",
+        "Ortogonalidade das funções seno no intervalo de contorno"
+      ],
+      "correta": 4,
+      "explicacao": "A ortogonalidade das funções seno garante que a integral do produto de senos de frequências diferentes seja zero, isolando apenas o coeficiente desejado."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-11",
+  "iaModelo": "gemini-3.6-flash"
 }

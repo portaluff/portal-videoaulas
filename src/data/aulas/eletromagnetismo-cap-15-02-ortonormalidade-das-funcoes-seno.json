@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "b9etH0E63r0",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 436,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Demonstração matemática detalhada da propriedade de ortonormalidade das funções seno utilizadas na solução de equações diferenciais por separação de variáveis.",
+  "resumo": [
+    {
+      "rotulo": "Propriedade de Ortogonalidade",
+      "texto": "Apresentação do conceito de ortogonalidade para o conjunto de funções seno no intervalo de 0 a a."
+    },
+    {
+      "rotulo": "Identidades Trigonométricas",
+      "texto": "Utilização da relação de diferença de cossenos para transformar o produto de dois senos em uma expressão integrável."
+    },
+    {
+      "rotulo": "Cálculo da Integral",
+      "texto": "Resolução da integral definida do produto de funções seno entre os limites 0 e a."
+    },
+    {
+      "rotulo": "Análise dos Casos n e n'",
+      "texto": "Estudo do comportamento da expressão quando n é diferente de n' (resultando em zero) e quando n é igual a n' (usando limite fundamental sen(x)/x)."
+    },
+    {
+      "rotulo": "Resultado com Delta de Kronecker",
+      "texto": "Formalização do resultado final proporcional a (a/2) multiplicado pelo Delta de Kronecker."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual identidade trigonométrica é utilizada para transformar o produto de dois senos em uma forma mais simples de integrar?",
+      "opcoes": [
+        "A soma de senos: sen(x) + sen(y)",
+        "A relação fundamental: sen²(x) + cos²(x) = 1",
+        "O produto de cossenos: cos(x) * cos(y)",
+        "A diferença de cossenos: cos(x - y) - cos(x + y)"
+      ],
+      "correta": 4,
+      "explicacao": "O professor utiliza a relação 2 * sen(x) * sen(y) = cos(x - y) - cos(x + y) para converter o produto de senos em uma diferença de cossenos."
+    },
+    {
+      "pergunta": "Qual é o valor da integral de 0 a a do produto sen(n*pi*x/a) * sen(n'*pi*x/a) dx quando n é diferente de n'?",
+      "opcoes": [
+        "0",
+        "a",
+        "1",
+        "a / 2"
+      ],
+      "correta": 1,
+      "explicacao": "Quando n é diferente de n', os termos do seno avaliados nos limites resultam em zero, confirmando a ortogonalidade."
+    },
+    {
+      "pergunta": "Quando n é igual a n', qual limite fundamental justifica que a indeterminação do tipo 0/0 resulta no valor correto?",
+      "opcoes": [
+        "lim (e^x / x) = 1 quando x tende a 0",
+        "lim (cos x / x) = 1 quando x tende a 0",
+        "lim (tan x / x) = 1 quando x tende a 0",
+        "lim (sen x / x) = 1 quando x tende a 0"
+      ],
+      "correta": 4,
+      "explicacao": "O termo indeterminado possui o formato sen(x)/x com x tendendo a 0, cujo limite fundamental é igual a 1."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-11",
+  "iaModelo": "gemini-3.6-flash"
 }

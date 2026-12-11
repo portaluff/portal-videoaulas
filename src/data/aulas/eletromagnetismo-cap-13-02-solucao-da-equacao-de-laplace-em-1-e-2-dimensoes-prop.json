@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "Fm0i14HRviY",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 810,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Esta aula aborda as soluções e propriedades da equação de Laplace em uma e duas dimensões, destacando a propriedade do valor médio e o Teorema de Earnshaw.",
+  "resumo": [
+    {
+      "rotulo": "Laplace em uma dimensão",
+      "texto": "Em uma dimensão, a equação de Laplace reduz-se a d²V/dx² = 0, cuja solução geral é uma função linear do tipo V(x) = ax + b."
+    },
+    {
+      "rotulo": "Propriedade do valor médio",
+      "texto": "O potencial elétrico em um ponto é exatamente a média aritmética dos valores de potencial em pontos vizinhos equidistantes."
+    },
+    {
+      "rotulo": "Extremos de potencial",
+      "texto": "A solução da equação de Laplace não admite máximos nem mínimos locais no interior do domínio, existindo extremos apenas nos contornos."
+    },
+    {
+      "rotulo": "Teorema de Earnshaw",
+      "texto": "Demonstra a impossibilidade de manter cargas elétricas prisioneiras em equilíbrio estável utilizando apenas campos eletrostáticos."
+    },
+    {
+      "rotulo": "Laplace em duas dimensões",
+      "texto": "Em 2D, a equação é uma EDP onde o potencial em um ponto equivale à média do potencial ao longo de uma circunferência em seu entorno."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a forma da solução geral da equação de Laplace em uma dimensão, d²V/dx² = 0?",
+      "opcoes": [
+        "V(x) = ax² + bx + c",
+        "V(x) = ax + b",
+        "V(x) = A sin(kx) + B cos(kx)",
+        "V(x) = A e^(kx)"
+      ],
+      "correta": 2,
+      "explicacao": "A integração dupla da equação diferencial ordinária de segunda ordem d²V/dx² = 0 resulta em uma equação linear da reta V(x) = ax + b."
+    },
+    {
+      "pergunta": "Segundo a aula, qual é a propriedade do valor médio para a solução da equação de Laplace?",
+      "opcoes": [
+        "O potencial em um ponto é a média dos potenciais nos pontos vizinhos equidistantes.",
+        "O potencial em um ponto é o valor máximo encontrado nas bordas da região.",
+        "O potencial em um ponto é igual ao produto dos potenciais nos contornos.",
+        "O potencial no interior é sempre nulo independente das condições de contorno."
+      ],
+      "correta": 1,
+      "explicacao": "As soluções harmônicas da equação de Laplace satisfazem a propriedade de que o potencial num ponto é a média dos potenciais do seu entorno imediato."
+    },
+    {
+      "pergunta": "O que afirma o Teorema de Earnshaw?",
+      "opcoes": [
+        "É impossível reter cargas elétricas em equilíbrio estável usando apenas campos eletrostáticos.",
+        "A densidade de carga no centro de qualquer condutor é sempre máxima.",
+        "O campo eletrostático é sempre conservativo apenas em regiões bidimensionais.",
+        "O potencial de uma distribuição de cargas é nulo em qualquer superfície fechada."
+      ],
+      "correta": 1,
+      "explicacao": "Como a equação de Laplace não permite mínimos ou máximos locais de potencial no interior de uma região sem cargas, não existem poços de potencial estáveis usando apenas campos eletrostáticos."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-11",
+  "iaModelo": "gemini-3.6-flash"
 }

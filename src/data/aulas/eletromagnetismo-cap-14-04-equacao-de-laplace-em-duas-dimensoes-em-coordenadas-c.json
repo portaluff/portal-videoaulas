@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "NDyVZEC4d9E",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 894,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre a aplicação das condições de contorno na solução da equação de Laplace bidimensional em coordenadas cartesianas.",
+  "resumo": [
+    {
+      "rotulo": "Primeiras condições de contorno",
+      "texto": "Ao aplicar as condições de contorno para y=0 e x tendendo ao infinito, eliminam-se os termos cujas constantes levariam à divergência ou a potenciais não nulos na origem."
+    },
+    {
+      "rotulo": "Quantização do parâmetro k",
+      "texto": "A condição V=0 em y=a exige que a constante k assuma valores discretos n*pi/a, estabelecendo a solução geral como um somatório de modos."
+    },
+    {
+      "rotulo": "Ortogonalidade das funções seno",
+      "texto": "A propriedade de ortogonalidade do conjunto de funções seno no intervalo de 0 a a é utilizada para isolar e determinar os coeficientes da série."
+    },
+    {
+      "rotulo": "Cálculo dos coeficientes C_n",
+      "texto": "Aplicando a condição de potencial constante V_0 em x=0, descobre-se que os coeficientes C_n se anulam para n par e assumem o valor 4V_0/(n*pi) para n ímpar."
+    },
+    {
+      "rotulo": "Solução em forma fechada",
+      "texto": "Ao realizar o somatório da série de Fourier obtida, chega-se a uma expressão exata contendo as funções arcotangente e seno hiperbólico."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Ao aplicar a condição de contorno em que o potencial V tende a zero quando x tende ao infinito, qual termo deve se anular?",
+      "opcoes": [
+        "A constante do termo exponencial crescente e^(kx)",
+        "O termo exponencial decrescente e^(-kx)",
+        "A constante associada ao potencial V_0",
+        "O termo dependente do seno de ky"
+      ],
+      "correta": 1,
+      "explicacao": "Para impedir que o potencial divirja quando x vai ao infinito, o coeficiente B associado à exponencial e^(kx) precisa ser igual a zero."
+    },
+    {
+      "pergunta": "Qual propriedade matemática das funções seno permite isolar cada coeficiente C_n na solução geral?",
+      "opcoes": [
+        "A propriedade de ortogonalidade no intervalo [0, a]",
+        "A periodicidade em todo o plano complexo",
+        "A derivabilidade contínua em coordenadas cartesianas",
+        "A simetria ímpar da função em relação ao eixo y"
+      ],
+      "correta": 1,
+      "explicacao": "A ortogonalidade das funções seno no intervalo [0, a] garante que a integral do produto de dois senos distintos seja zero, restando apenas o termo em que n é igual a m."
+    },
+    {
+      "pergunta": "Qual é o comportamento dos coeficientes C_n da série ao aplicar a condição V = V_0 em x = 0?",
+      "opcoes": [
+        "Eles valem zero para n ímpar e 2V_0/a para n par",
+        "Eles assumem o mesmo valor constante para qualquer n",
+        "Eles valem zero para n par e 4V_0/(n*pi) para n ímpar",
+        "Eles se anulam para todos os valores inteiros de n"
+      ],
+      "correta": 3,
+      "explicacao": "A integração da condição de contorno gera o termo (1 - cos(n*pi)), que resulta em 0 para n par e 2 para n ímpar, resultando em C_n = 4V_0/(n*pi) para índices ímpares."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-11",
+  "iaModelo": "gemini-3.6-flash"
 }

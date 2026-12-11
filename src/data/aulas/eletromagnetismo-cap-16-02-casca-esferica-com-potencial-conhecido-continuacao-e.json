@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "TuhsYSDwswo",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 993,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Nesta aula, o professor Kaled Dechoum conclui a resolução da equação de Laplace para uma casca esférica com potencial conhecido na superfície, determinando as soluções para as regiões interna e externa e analisando a interpretação física do resultado.",
+  "resumo": [
+    {
+      "rotulo": "Decomposição em Polinômios de Legendre",
+      "texto": "A condição de contorno na casca esférica, dada por V0(θ) = K sin²(θ/2), é reescrita como (K/2)[P0(cos θ) - P1(cos θ)] utilizando identidades trigonométricas."
+    },
+    {
+      "rotulo": "Solução para o Potencial Interno",
+      "texto": "Substituindo a decomposição da condição de contorno na solução geral da equação de Laplace, encontram-se os coeficientes A0 e A1, definindo o potencial elétrico no interior da esfera."
+    },
+    {
+      "rotulo": "Condições de Contorno Externa",
+      "texto": "Para o cálculo do potencial na região externa (r > R), impõe-se que o potencial deve anular-se no infinito, o que exige que os coeficientes Al sejam nulos."
+    },
+    {
+      "rotulo": "Cálculo dos Coeficientes Bl",
+      "texto": "Aplicando a continuidade do potencial na superfície r = R e a propriedade de ortogonalidade dos polinômios de Legendre, calculam-se os coeficientes B0 e B1."
+    },
+    {
+      "rotulo": "Interpretação Física do Potencial Externo",
+      "texto": "A solução externa obtida revela que o potencial fora da casca é a superposição de um termo monopolar (decaimento com 1/r) e um termo dipolar (decaimento com 1/r²)."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Como a condição de contorno V0(θ) = K sin²(θ/2) é simplificada para a resolução da equação de Laplace?",
+      "opcoes": [
+        "Igualando a função diretamente a uma constante escalar K na superfície.",
+        "Expressando-a como uma série infinita de senos e cossenos de ângulos múltiplos.",
+        "Reescrevendo-a como uma combinação linear dos polinômios de Legendre P0(cos θ) e P1(cos θ).",
+        "Convertendo as coordenadas esféricas em cartesianas para eliminar a dependência angular."
+      ],
+      "correta": 3,
+      "explicacao": "Através da identidade sin²(θ/2) = (1 - cos θ)/2, a condição de contorno pode ser escrita como K/2 [P0(cos θ) - P1(cos θ)], truncando a expansão em apenas dois termos."
+    },
+    {
+      "pergunta": "Ao resolver o potencial na região externa à casca esférica (r > R), por que os coeficientes Al devem ser nulos?",
+      "opcoes": [
+        "Devido à descontinuidade da derivada do potencial ao atravessar a casca.",
+        "Para garantir que o campo elétrico seja zero em r = R.",
+        "Porque o potencial elétrico deve tender a zero quando a distância r tende ao infinito.",
+        "Porque o potencial elétrico na superfície da casca é constante e nulo."
+      ],
+      "correta": 3,
+      "explicacao": "Como os termos r^l divergem quando r tende ao infinito, a condição física de contorno V -> 0 para r -> ∞ impõe obrigatoriamente que Al = 0 para todo l."
+    },
+    {
+      "pergunta": "Qual é a interpretação física dos termos que compõem o potencial elétrico fora da casca esférica (r > R)?",
+      "opcoes": [
+        "Trata-se de um potencial perfeitamente constante em todo o espaço exterior.",
+        "Representa a soma dos potenciais de duas cargas pontuais de mesmo sinal localizadas no centro.",
+        "É a superposição do potencial de uma casca uniformemente eletrizada (monopolo) com o potencial de um dipolo elétrico.",
+        "É a combinação de um campo elétrico uniforme com um campo quadrupolar."
+      ],
+      "correta": 3,
+      "explicacao": "O termo proporcional a 1/r representa o potencial monopolar de uma carga líquida distribuída na casca, enquanto o termo proporcional a cos(θ)/r² representa o potencial gerado por um dipolo elétrico."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-11",
+  "iaModelo": "gemini-3.6-flash"
 }

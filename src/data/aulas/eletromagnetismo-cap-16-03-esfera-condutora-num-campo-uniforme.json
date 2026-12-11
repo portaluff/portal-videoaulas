@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "dz8jooLmr_0",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 946,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre a determinação do potencial elétrico e da densidade de carga induzida em uma esfera condutora imersa em um campo elétrico uniforme utilizando a equação de Laplace.",
+  "resumo": [
+    {
+      "rotulo": "Formulação do Problema",
+      "texto": "Apresenta-se o problema de uma esfera condutora de raio R imersa em um campo elétrico uniforme, estabelecendo as condições de contorno necessárias para resolver a equação de Laplace."
+    },
+    {
+      "rotulo": "Primeira Condição de Contorno",
+      "texto": "Ao impor que o potencial na superfície da esfera condutora é nulo, encontra-se uma relação direta entre os coeficientes A_L e B_L da expansão em polinômios de Legendre."
+    },
+    {
+      "rotulo": "Segunda Condição de Contorno",
+      "texto": "Analisando o comportamento do potencial a uma distância infinita, verifica-se que ele deve convergir para a forma de um campo uniforme, o que isola o termo com L = 1."
+    },
+    {
+      "rotulo": "Superposição de Potenciais",
+      "texto": "A solução final para o potencial fora da esfera revela-se como a soma do potencial do campo uniforme original com o potencial de um dipolo elétrico induzido."
+    },
+    {
+      "rotulo": "Densidade de Carga Induzida",
+      "texto": "A partir da descontinuidade da componente normal do campo elétrico na superfície da esfera, calcula-se a densidade superficial de carga induzida."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual valor de potencial é adotado na superfície da esfera condutora (r = R) como condição de contorno?",
+      "opcoes": [
+        "V(R, θ) = infinito",
+        "V(R, θ) = 0",
+        "V(R, θ) = -E0 * z",
+        "V(R, θ) = E0 * R"
+      ],
+      "correta": 2,
+      "explicacao": "Como a superfície da esfera condutora é uma equipotencial, redefiniu-se a referência de potencial para que V = 0 na superfície r = R."
+    },
+    {
+      "pergunta": "Ao aplicar a condição de contorno para r tendendo ao infinito, qual valor do índice L sobrevive na série da solução geral?",
+      "opcoes": [
+        "L = 1",
+        "L = 2",
+        "L = 0",
+        "Todos os valores de L"
+      ],
+      "correta": 1,
+      "explicacao": "Como no infinito o potencial se comporta como proporcional a z = r*cos(θ), apenas o termo correspondente a P1(cos θ), que é L = 1, permanece."
+    },
+    {
+      "pergunta": "O potencial elétrico no espaço externo à esfera condutora corresponde à combinação de quais termos físicos?",
+      "opcoes": [
+        "Uma carga pontual central e um quadrupolo elétrico",
+        "Um campo elétrico uniforme e um dipolo elétrico",
+        "Um potencial constante e um multipolo de ordem superior",
+        "Um monopolo magnético e um campo elétrico uniforme"
+      ],
+      "correta": 2,
+      "explicacao": "A solução final é composta por um termo referente ao campo elétrico uniforme externo e outro termo correspondente ao potencial de um dipolo elétrico gerado pelas cargas induzidas na esfera."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-11",
+  "iaModelo": "gemini-3.6-flash"
 }

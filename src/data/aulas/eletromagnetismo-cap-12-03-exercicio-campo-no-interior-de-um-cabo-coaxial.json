@@ -3,15 +3,94 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "oIxyYXynXiQ",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 831,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula dedicada ao cálculo do campo elétrico e da densidade superficial de carga em um cabo coaxial longo por meio da Lei de Gauss e de condições de contorno.",
+  "resumo": [
+    {
+      "rotulo": "Modelo do cabo coaxial",
+      "texto": "O problema analisa um cabo coaxial longo composto por um cilindro interno maciço de raio a com densidade volumétrica uniforme de carga ρ e uma casca cilíndrica externa de raio b com carga superficial."
+    },
+    {
+      "rotulo": "Natureza do cilindro interno",
+      "texto": "Explica-se que o cilindro interno deve ser um isolante, pois possui uma distribuição volumétrica uniforme de carga e campo elétrico interno não nulo, ao contrário de um condutor."
+    },
+    {
+      "rotulo": "Campo interno (0 < r < a)",
+      "texto": "Aplicando a Lei de Gauss com uma superfície gaussiana cilíndrica de raio r < a, determina-se que o campo elétrico cresce linearmente com a distância radial r."
+    },
+    {
+      "rotulo": "Campo intermediário (a < r < b)",
+      "texto": "Na região entre o cilindro interno e a casca externa, a carga envolvida é constante, fazendo com que o campo elétrico decaia proporcionalmente a 1/r."
+    },
+    {
+      "rotulo": "Campo externo (r > b)",
+      "texto": "Devido à neutralidade elétrica global do cabo coaxial, a carga total contida em uma superfície gaussiana externa é nula, resultando em um campo elétrico igual a zero."
+    },
+    {
+      "rotulo": "Gráfico de E(r)",
+      "texto": "Constrói-se o gráfico da intensidade do campo elétrico em função do raio r, destacando o crescimento linear de 0 a a, o decaimento por 1/r de a a b, e a descontinuidade em r = b."
+    },
+    {
+      "rotulo": "Cálculo da carga superficial σ",
+      "texto": "Utiliza-se a condição de contorno para o salto da componente normal do campo elétrico em r = b para calcular a densidade superficial de carga σ na casca externa."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Por que o cilindro interno do cabo coaxial deve ser de material isolante e não condutor?",
+      "opcoes": [
+        "Porque em condutores em equilíbrio a carga fica na superfície e o campo interno é nulo.",
+        "Porque materiais condutores impedem o uso da Lei de Gauss.",
+        "Porque distribuições volumétricas de carga só existem em cascas metálicas.",
+        "Porque um cilindro condutor geraria um campo externo infinitamente grande."
+      ],
+      "correta": 1,
+      "explicacao": "Em um condutor metálico em equilíbrio eletrostático, as cargas se movem para a superfície externa e o campo no seu interior é zero, impedindo uma densidade volumétrica uniforme no interior."
+    },
+    {
+      "pergunta": "Como varia a intensidade do campo elétrico no interior do cilindro maciço (0 < r < a)?",
+      "opcoes": [
+        "Decai proporcionalmente ao quadrado da distância.",
+        "É igual a zero em todo o volume interno.",
+        "Cresce linearmente com a distância radial r.",
+        "É constante em todos os pontos do interior do cilindro."
+      ],
+      "correta": 3,
+      "explicacao": "A aplicação da Lei de Gauss para uma superfície gaussiana cilíndrica de raio r < a mostra que a carga interna envolvida varia com r², dividida pela área lateral que varia com r, resultando em E proporcional a r."
+    },
+    {
+      "pergunta": "Qual é o valor do campo elétrico na região externa ao cabo coaxial (r > b)?",
+      "opcoes": [
+        "É constante e depende exclusivamente da densidade volumétrica de carga ρ.",
+        "Decai exponencialmente com a distância radial.",
+        "É nulo porque a carga total contida dentro da superfície gaussiana externa é zero.",
+        "Varia proporcionalmente a 1/r."
+      ],
+      "correta": 3,
+      "explicacao": "Como o cabo coaxial como um todo é eletricamente neutro, a carga líquida envolvida por uma superfície gaussiana externa ao raio b é nula, tornando o campo elétrico nulo nessa região."
+    },
+    {
+      "pergunta": "A descontinuidade (salto) no gráfico do campo elétrico em r = b ocorre devido a qual fator?",
+      "opcoes": [
+        "À presença de um campo magnético induzido pela casca.",
+        "À transição entre o regime estático e o regime dinâmico.",
+        "À mudança da permissividade elétrica do vácuo.",
+        "À presença de uma densidade superficial de carga σ na casca externa."
+      ],
+      "correta": 4,
+      "explicacao": "Pelas condições de contorno da eletrostática, a componente normal do campo elétrico sofre uma descontinuidade ao atravessar uma superfície carregada, igual à densidade superficial de carga σ dividida por ε₀."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-11",
+  "iaModelo": "gemini-3.6-flash"
 }

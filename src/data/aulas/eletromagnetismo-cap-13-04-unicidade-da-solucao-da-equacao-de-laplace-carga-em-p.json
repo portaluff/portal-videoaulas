@@ -3,15 +3,79 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "0SN-p-QjuHE",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 621,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Nesta aula, o professor demonstra o Teorema da Unicidade para a equação de Laplace e introduz o problema de uma carga pontual próxima a um plano condutor aterrado.",
+  "resumo": [
+    {
+      "rotulo": "Teorema da Unicidade",
+      "texto": "Apresentação da importância de garantir que a solução encontrada para a equação de Laplace sob determinadas condições de contorno seja única."
+    },
+    {
+      "rotulo": "Construção da prova",
+      "texto": "Supõe-se a existência de duas soluções distintas, V1 e V2, para o mesmo problema de contorno, definindo-se a função diferença V3 = V2 - V1."
+    },
+    {
+      "rotulo": "Análise das condições de contorno",
+      "texto": "Demonstra-se que o laplaciano de V3 é zero no volume e que V3 é nulo em toda a borda, pois V1 e V2 coincidem na superfície."
+    },
+    {
+      "rotulo": "Conclusão da unicidade",
+      "texto": "Conclui-se que V3 deve ser zero em todos os pontos internos, provando que V1 é igual a V2 em todo o volume."
+    },
+    {
+      "rotulo": "Carga e plano condutor",
+      "texto": "Introdução do problema de uma carga pontual mantida a uma distância d de um plano condutor infinito aterrado."
+    },
+    {
+      "rotulo": "Indução eletrostática e linhas de campo",
+      "texto": "Discussão sobre como a presença da carga induz cargas no plano aterrado, tornando a superfície do plano uma equipotencial com V = 0 e perpendicular às linhas de campo."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "O que estabelece o Teorema da Unicidade para a equação de Laplace?",
+      "opcoes": [
+        "O potencial elétrico no interior de qualquer região delimitada é sempre constante e igual a zero.",
+        "A equação de Laplace admite infinitas soluções distintas para a mesma condição de contorno.",
+        "A solução só é única se a distribuição de cargas dentro do volume for estritamente nula.",
+        "A solução para o potencial elétrico em uma região com condições de contorno especificadas é única."
+      ],
+      "correta": 4,
+      "explicacao": "O teorema garante que, fixado o potencial no contorno de uma região, a solução da equação de Laplace para o potencial no interior dessa região é única."
+    },
+    {
+      "pergunta": "Durante a prova do Teorema da Unicidade, qual é a condição de V3 (definida como V2 - V1) na borda do volume?",
+      "opcoes": [
+        "V3 = 0, pois V1 e V2 assumem o mesmo valor especificado no contorno.",
+        "V3 é indeterminado no contorno.",
+        "V3 assume um valor máximo positivo no contorno.",
+        "V3 depende da distância ao centro do volume."
+      ],
+      "correta": 1,
+      "explicacao": "Por hipótese, V1 e V2 satisfazem a mesma condição de contorno na borda, logo a diferença V3 = V2 - V1 deve ser igual a zero em todos os pontos da borda."
+    },
+    {
+      "pergunta": "No problema da carga puntiforme em presença de um plano condutor aterrado, qual é o valor do potencial no plano?",
+      "opcoes": [
+        "V varia proporcionalmente à carga q em cada ponto do plano.",
+        "V é diferente de zero apenas na região exatamente abaixo da carga.",
+        "V é infinito em toda a extensão do plano condutor.",
+        "V = 0, pois o plano está aterrado e serve como superfície de referência."
+      ],
+      "correta": 4,
+      "explicacao": "Como o plano condutor está aterrado, ele forma uma superfície equipotencial mantida no potencial de referência V = 0."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-11",
+  "iaModelo": "gemini-3.6-flash"
 }

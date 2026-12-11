@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "zccZ30-B4uo",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 1292,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula aborda a aplicação do método de separação de variáveis para resolver a Equação de Laplace em coordenadas cartesianas, utilizando conceitos de conjuntos completos e ortogonalidade de funções.",
+  "resumo": [
+    {
+      "rotulo": "Conjunto completo e ortogonalidade",
+      "texto": "A resolução faz uso da propriedade de conjunto completo de funções e da ortogonalidade para expandir soluções gerais em séries."
+    },
+    {
+      "rotulo": "Exemplo do tubo retangular",
+      "texto": "Apresenta-se um problema bidimensional em coordenadas cartesianas que descreve o potencial elétrico em uma cavidade retangular com simetria ao longo do eixo z."
+    },
+    {
+      "rotulo": "Condições de contorno e simetria",
+      "texto": "As condições de contorno fixam o potencial nas superfícies e a simetria do problema em x simplifica a combinação das exponenciais em um cosseno hiperbólico."
+    },
+    {
+      "rotulo": "Expansão e cálculo dos coeficientes",
+      "texto": "A aplicação da ortogonalidade das funções seno permite isolar e determinar os coeficientes da série de Fourier, que se anulam para n par."
+    },
+    {
+      "rotulo": "Solução exata e aproximação",
+      "texto": "A solução da equação de Laplace é exata na forma de série infinita, mas a soma dos primeiros termos já fornece uma boa representação prática do potencial."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual propriedade das funções de base é fundamental para determinar os coeficientes na expansão em série da solução?",
+      "opcoes": [
+        "Linearidade",
+        "Periodicidade espacial",
+        "Derivabilidade contínua",
+        "Ortogonalidade"
+      ],
+      "correta": 4,
+      "explicacao": "A propriedade de ortogonalidade das funções permite isolar e calcular cada coeficiente Cn da série por meio da integração do produto das funções no intervalo."
+    },
+    {
+      "pergunta": "O que a simetria do problema em relação a x implica para a combinação das exponenciais exp(kx) e exp(-kx)?",
+      "opcoes": [
+        "O coeficiente de exp(kx) deve ser zero para evitar divergência.",
+        "Os coeficientes A e B tornam-se iguais, resultando em uma função cosseno hiperbólico.",
+        "Ambos os coeficientes devem se anular.",
+        "A solução passa a depender apenas do eixo y."
+      ],
+      "correta": 2,
+      "explicacao": "Como a troca de x por -x não altera a solução pela simetria do problema, os coeficientes A e B das exponenciais são iguais, formando o cosseno hiperbólico."
+    },
+    {
+      "pergunta": "Na determinação dos coeficientes da série para o tubo retangular, por que os termos com n par se anulam?",
+      "opcoes": [
+        "Porque a integração do termo seno resulta em (1 - cos(n*pi)), que é zero para n par.",
+        "Porque a simetria do potencial em relação a y é ímpar.",
+        "Devido às condições de contorno no infinito.",
+        "Porque os termos pares violam a equação de Laplace."
+      ],
+      "correta": 1,
+      "explicacao": "A integração da função seno no intervalo resulta no fator (1 - cos(n*pi)), o qual se anula para qualquer valor par de n, restando apenas os termos ímpares."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-11",
+  "iaModelo": "gemini-3.6-flash"
 }
