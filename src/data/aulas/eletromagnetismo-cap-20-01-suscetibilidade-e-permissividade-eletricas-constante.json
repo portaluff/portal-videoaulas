@@ -3,15 +3,90 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "Y9oXL5fNw80",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 500,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula aborda a introdução ao vetor deslocamento elétrico e o estudo das propriedades de dielétricos lineares, definindo susceptibilidade e permissividade elétricas.",
+  "resumo": [
+    {
+      "rotulo": "Cargas livres e ligadas",
+      "texto": "A densidade de carga total em um meio polarizado é a soma da densidade de cargas livres com a densidade de cargas ligadas originadas pela polarização."
+    },
+    {
+      "rotulo": "Vetor deslocamento elétrico",
+      "texto": "Ao rearranjar a Lei de Gauss no meio dielétrico, define-se o vetor deslocamento elétrico D = epsilon_0 E + P, cuja divergência se relaciona exclusivamente à densidade de cargas livres."
+    },
+    {
+      "rotulo": "Dielétricos lineares",
+      "texto": "Em meios dielétricos lineares e isotrópicos, o vetor polarização P é diretamente proporcional ao campo elétrico aplicado E na mesma direção."
+    },
+    {
+      "rotulo": "Suscetibilidade elétrica",
+      "texto": "A susceptibilidade elétrica chi_e é uma constante adimensional que caracteriza a capacidade do material de se polarizar na presença de um campo elétrico."
+    },
+    {
+      "rotulo": "Permissividade elétrica",
+      "texto": "Para materiais lineares, substitui-se P na relação do vetor D para obter D = epsilon E, onde epsilon = epsilon_0 (1 + chi_e) é a permissividade elétrica do meio."
+    },
+    {
+      "rotulo": "Constante dielétrica",
+      "texto": "A razão entre a permissividade do meio e a do vácuo define a permissividade relativa ou constante dielétrica do material."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Como se define o vetor deslocamento elétrico D em termos do campo elétrico E e do vetor polarização P?",
+      "opcoes": [
+        "D = E + P / epsilon_0",
+        "D = epsilon_0 P + E",
+        "D = epsilon_0 E + P",
+        "D = E / epsilon_0 + P"
+      ],
+      "correta": 3,
+      "explicacao": "Pela manipulação da Lei de Gauss em meios dielétricos, o vetor deslocamento elétrico é definido como D = epsilon_0 E + P."
+    },
+    {
+      "pergunta": "Qual é a relação entre a divergência do vetor deslocamento elétrico D e as densidades de carga no material?",
+      "opcoes": [
+        "A divergência de D depende apenas da densidade de cargas ligadas.",
+        "A divergência de D é sempre nula em dielétricos.",
+        "A divergência de D é igual à densidade de cargas livres.",
+        "A divergência de D depende da soma das cargas livres com as ligadas."
+      ],
+      "correta": 3,
+      "explicacao": "A equação diferencial para D resulta em div(D) = rho_F, ou seja, sua divergência relaciona-se apenas à densidade de cargas livres."
+    },
+    {
+      "pergunta": "Em um dielétrico linear e isotrópico, qual é o comportamento da polarização P em relação ao campo elétrico E?",
+      "opcoes": [
+        "P é independente da intensidade de E.",
+        "P é perpendicular a E.",
+        "P é diretamente proporcional a E na mesma direção do campo.",
+        "P é inversamente proporcional a E."
+      ],
+      "correta": 3,
+      "explicacao": "Em materiais lineares e isotrópicos, a polarização ocorre na mesma direção de E e é proporcional a ele pela relação P = epsilon_0 * chi_e * E."
+    },
+    {
+      "pergunta": "Como é definida a permissividade relativa (ou constante dielétrica) de um material linear?",
+      "opcoes": [
+        "Pelo produto da polarização pelo vetor deslocamento elétrico.",
+        "Pela razão entre a permissividade elétrica do meio e a permissividade do vácuo.",
+        "Pela soma da permissividade do vácuo com a susceptibilidade elétrica.",
+        "Pela diferença entre as densidades de carga livre e ligada."
+      ],
+      "correta": 2,
+      "explicacao": "A permissividade relativa (ou constante dielétrica) é dada pela razão epsilon / epsilon_0 = 1 + chi_e."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-13",
+  "iaModelo": "gemini-3.6-flash"
 }

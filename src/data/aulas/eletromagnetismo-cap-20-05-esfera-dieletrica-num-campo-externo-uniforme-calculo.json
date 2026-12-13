@@ -3,15 +3,79 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "odvEpU6yTik",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 975,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "O professor Kaled Dechoum aplica as condições de contorno e a propriedade de ortogonalidade dos polinômios de Legendre para determinar os coeficientes das equações de potencial elétrico de uma esfera dielétrica imersa em um campo uniforme.",
+  "resumo": [
+    {
+      "rotulo": "Primeira condição de contorno",
+      "texto": "Aplica-se a continuidade do potencial elétrico na superfície da esfera dielétrica para relacionar os coeficientes da expansão em série."
+    },
+    {
+      "rotulo": "Ortogonalidade de Legendre",
+      "texto": "O professor utiliza a propriedade de ortogonalidade dos polinômios de Legendre para simplificar a somatória e separar o problema nos casos l = 1 e l ≠ 1."
+    },
+    {
+      "rotulo": "Segunda condição de contorno",
+      "texto": "Aplica-se a continuidade do componente normal do deslocamento elétrico na superfície da esfera, derivando as expressões do potencial com relação ao raio."
+    },
+    {
+      "rotulo": "Anulação para l ≠ 1",
+      "texto": "Demonstra-se que as duas condições de contorno só podem ser satisfeitas simultaneamente para l ≠ 1 se todos os coeficientes correspondentes forem nulos."
+    },
+    {
+      "rotulo": "Cálculo dos coeficientes A1 e B1",
+      "texto": "Com a solução restrita a l = 1, resolve-se o sistema de equações obtendo as expressões explícitas dos coeficientes em função do campo elétrico e da permissividade."
+    },
+    {
+      "rotulo": "Interpretação física dos campos",
+      "texto": "Conclui-se que o campo elétrico interno é uniforme e atenuado em relação ao externo, enquanto o potencial externo equivale à superposição do campo uniforme com o de um dipolo induzido."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual propriedade matemática é utilizada pelo professor para simplificar as somatórias nas equações de contorno?",
+      "opcoes": [
+        "Expansão em série de Fourier.",
+        "Teorema da divergência de Gauss.",
+        "Ortogonalidade das funções de Bessel.",
+        "Ortogonalidade dos polinômios de Legendre."
+      ],
+      "correta": 4,
+      "explicacao": "O professor utiliza a ortogonalidade dos polinômios de Legendre para isolar os termos da somatória ao multiplicar pela função apropriada e integrar no intervalo angular."
+    },
+    {
+      "pergunta": "Qual é o resultado obtido para os coeficientes Al e Bl quando l ≠ 1?",
+      "opcoes": [
+        "Os coeficientes são inversamente proporcionais ao raio da esfera.",
+        "Os coeficientes crescem exponencialmente com l.",
+        "Apenas os coeficientes com l par permanecem não nulos.",
+        "Todos os coeficientes Al e Bl com l ≠ 1 são nulos."
+      ],
+      "correta": 4,
+      "explicacao": "A comparação das relações derivadas das duas condições de contorno para l ≠ 1 demonstra que não há solução consistente com valores não nulos, implicando que Al = Bl = 0 para l ≠ 1."
+    },
+    {
+      "pergunta": "Como se comporta o campo elétrico no interior da esfera dielétrica?",
+      "opcoes": [
+        "É nulo no interior de toda a esfera.",
+        "É uniforme e possui intensidade menor do que o campo elétrico externo.",
+        "É estritamente radial e varia com a distância ao centro.",
+        "É uniforme e possui intensidade maior do que o campo elétrico externo."
+      ],
+      "correta": 2,
+      "explicacao": "O potencial elétrico no interior da esfera resulta em um campo elétrico uniforme cuja intensidade é reduzida em relação ao campo externo devido à oposição criada pelas cargas de polarização na superfície."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-13",
+  "iaModelo": "gemini-3.6-flash"
 }

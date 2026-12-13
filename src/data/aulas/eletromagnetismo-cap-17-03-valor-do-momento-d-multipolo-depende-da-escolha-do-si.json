@@ -3,15 +3,79 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "BLnutyBOiP0",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 617,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula analisa como a escolha da origem do sistema de coordenadas influencia os termos da expansão multipolar do potencial eletrostático e a invariância do momento de dipolo.",
+  "resumo": [
+    {
+      "rotulo": "Escolha da Origem",
+      "texto": "O professor discute se a escolha da origem do sistema de coordenadas afeta a expansão multipolar do potencial eletrostático."
+    },
+    {
+      "rotulo": "Carga na Origem",
+      "texto": "Quando a carga pontual está na origem, o potencial eletrostático contém apenas o termo de monopolo."
+    },
+    {
+      "rotulo": "Carga Deslocada",
+      "texto": "Ao deslocar a carga em relação à origem, surgem termos de multipolos de ordens superiores na expansão para descrever o mesmo campo elétrico real."
+    },
+    {
+      "rotulo": "Mudança de Referencial",
+      "texto": "Considerando dois sistemas de coordenadas deslocados por um vetor constante a, a posição r'_bar relaciona-se com r' por a + r'."
+    },
+    {
+      "rotulo": "Transformação do Dipolo",
+      "texto": "Ao calcular o momento de dipolo no novo referencial, obtém-se a relação p_bar = p + Q*a, onde Q é a carga total da distribuição."
+    },
+    {
+      "rotulo": "Invariância do Dipolo",
+      "texto": "Quando a carga total Q da distribuição é nula, o momento de dipolo independe da escolha da origem do sistema de coordenadas."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "O que acontece com a expansão multipolar de uma única carga pontual quando ela está posicionada exatamente na origem do sistema de coordenadas?",
+      "opcoes": [
+        "O potencial é descrito inteiramente por um único termo de monopolo.",
+        "A expansão apresenta infinitos termos de multipolos.",
+        "O momento de dipolo torna-se infinito.",
+        "O termo de monopolo se anula e resta apenas o termo dipolar."
+      ],
+      "correta": 1,
+      "explicacao": "Se a carga estiver exatamente na origem, o potencial é completamente fornecido pelo termo monopolar V(r) = q/(4*pi*eps_0*r)."
+    },
+    {
+      "pergunta": "Como o momento de dipolo p_bar em um sistema de coordenadas K_bar se relaciona com o momento de dipolo p no sistema K, se a origem de K_bar está deslocada por um vetor a?",
+      "opcoes": [
+        "p_bar = p + Q * a",
+        "p_bar = p * a",
+        "p_bar = p - a",
+        "p_bar = p / Q"
+      ],
+      "correta": 1,
+      "explicacao": "A integração da nova coordenada (a + r') com a densidade de carga resulta em p_bar = integral (a + r') rho dv' = p + Q*a."
+    },
+    {
+      "pergunta": "Em qual condição o momento de dipolo de uma distribuição de carga é invariante em relação à escolha da origem?",
+      "opcoes": [
+        "Quando o termo de dipolo for nulo.",
+        "Quando o vetor de deslocamento a for nulo ou unitário.",
+        "Quando a carga total Q da distribuição for nula.",
+        "Quando a distribuição de carga possuir simetria cilíndrica."
+      ],
+      "correta": 3,
+      "explicacao": "Devido à relação p_bar = p + Q*a, se Q = 0 o termo adicional se anula, tornando p_bar = p independente de a."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-13",
+  "iaModelo": "gemini-3.6-flash"
 }

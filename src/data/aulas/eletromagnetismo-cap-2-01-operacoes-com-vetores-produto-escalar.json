@@ -3,15 +3,90 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "DZyhpXzSpnk",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 523,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula de revisão sobre análise vetorial abrangendo a multiplicação de vetor por escalar, soma e subtração de vetores, e o produto escalar com sua propriedade distributiva.",
+  "resumo": [
+    {
+      "rotulo": "Introdução e contexto",
+      "texto": "O professor introduz a revisão de análise vetorial baseada no capítulo 1 do livro do Griffiths como ferramenta matemática necessária para a teoria eletromagnética."
+    },
+    {
+      "rotulo": "Multiplicação por escalar",
+      "texto": "Apresenta o produto de um vetor por um escalar positivo ou negativo, alterando a intensidade e, no caso negativo, invertendo o sentido do vetor."
+    },
+    {
+      "rotulo": "Soma de vetores",
+      "texto": "Explica a construção geométrica da soma vetorial transportando a origem de um vetor para a extremidade do anterior."
+    },
+    {
+      "rotulo": "Subtração de vetores",
+      "texto": "Define a diferença entre dois vetores A e B como a soma de A com o vetor B multiplicado pelo escalar -1."
+    },
+    {
+      "rotulo": "Produto escalar",
+      "texto": "Define o produto escalar entre dois vetores como o produto de seus módulos pelo cosseno do ângulo formado entre eles."
+    },
+    {
+      "rotulo": "Propriedade distributiva",
+      "texto": "Demonstra geometricamente que o produto escalar é distributivo em relação à soma de vetores."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "O que ocorre com um vetor A ao ser multiplicado pelo escalar -0,5?",
+      "opcoes": [
+        "Seu módulo e sentido permanecem inalterados.",
+        "Seu módulo dobra e o sentido é mantido.",
+        "Sua direção é alterada em 90 graus e seu módulo é mantido.",
+        "Seu módulo diminui pela metade e o sentido é invertido."
+      ],
+      "correta": 4,
+      "explicacao": "Multiplicar por -0,5 reduz a intensidade do vetor à metade, preserva sua direção e inverte seu sentido."
+    },
+    {
+      "pergunta": "Como é definida a subtração vetorial A - B na aula?",
+      "opcoes": [
+        "Como o produto escalar dos módulos de A e B.",
+        "Como a divisão do módulo de A pelo módulo de B.",
+        "Como a projeção ortogonal de A sobre a direção de B.",
+        "Como a soma de A com o vetor B multiplicado pelo escalar -1."
+      ],
+      "correta": 4,
+      "explicacao": "A operação A - B é interpretada como a soma do vetor A com o produto do escalar -1 pelo vetor B."
+    },
+    {
+      "pergunta": "Qual é a definição apresentada para o produto escalar entre dois vetores A e B?",
+      "opcoes": [
+        "O produto dos módulos de A e B pelo seno do ângulo entre eles.",
+        "Um vetor resultante perpendicular a A e B.",
+        "A soma das intensidades dos vetores dividida pelo ângulo relativo.",
+        "Um número equivalente ao produto dos módulos de A e B pelo cosseno do ângulo entre eles."
+      ],
+      "correta": 4,
+      "explicacao": "O produto escalar A · B é um número escalar dado por |A||B|cos(θ)."
+    },
+    {
+      "pergunta": "Na demonstração da propriedade distributiva do produto escalar, a expressão |B + C| cos(θ3) representa:",
+      "opcoes": [
+        "Um vetor perpendicular ao plano formado por B e C.",
+        "A diferença entre os módulos de B e C.",
+        "O módulo do produto vetorial entre B e C.",
+        "A projeção do vetor resultante (B + C) na direção do vetor A (horizontal)."
+      ],
+      "correta": 4,
+      "explicacao": "O produto do módulo do vetor soma (B + C) pelo cosseno de seu ângulo representa a projeção desse vetor na direção horizontal."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-13",
+  "iaModelo": "gemini-3.6-flash"
 }

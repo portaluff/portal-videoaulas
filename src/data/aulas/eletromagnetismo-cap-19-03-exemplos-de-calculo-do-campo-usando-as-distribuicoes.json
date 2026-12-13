@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "mpP8MfKJiQ4",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 738,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Nesta aula, o professor analisa o campo elétrico e o potencial gerados por uma esfera uniformemente polarizada a partir de três perspectivas diferentes.",
+  "resumo": [
+    {
+      "rotulo": "Densidades de Carga de Polarização",
+      "texto": "Para uma esfera uniformemente polarizada, a densidade volumétrica de carga ligada é nula devido à divergência de um vetor constante ser zero, restando apenas a densidade superficial de carga proporcional ao cosseno do ângulo."
+    },
+    {
+      "rotulo": "Potencial Elétrico da Esfera",
+      "texto": "O potencial elétrico resultante possui formas distintas para os pontos internos e externos à esfera, correspondendo a um campo elétrico interno uniforme e a um campo de dipolo na região externa."
+    },
+    {
+      "rotulo": "Caráter Conservativo do Campo",
+      "texto": "O sentido das linhas de campo garante que o rotacional do campo elétrico seja nulo na eletrostática, resultando em uma circulação nula ao longo de qualquer caminho fechado."
+    },
+    {
+      "rotulo": "Superposição de Esferas Carregadas",
+      "texto": "Uma abordagem alternativa consiste em analisar o sistema como a superposição de duas esferas uniformemente carregadas com cargas opostas cujos centros estão ligeiramente deslocados."
+    },
+    {
+      "rotulo": "Síntese das Abordagens",
+      "texto": "O problema é resumido sob três perspectivas: a solução direta da Equação de Laplace, a integração das distribuições de cargas ligadas e o modelo de superposição de duas esferas deslocadas."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Por que a densidade volumétrica de carga ligada (ρ_b) é igual a zero no interior de uma esfera uniformemente polarizada?",
+      "opcoes": [
+        "Porque a carga total na superfície da esfera cancela o volume.",
+        "Porque a divergência de um vetor de polarização constante é nula.",
+        "Porque o raio da esfera é constante.",
+        "Porque o potencial elétrico externo anula a polarização interna."
+      ],
+      "correta": 2,
+      "explicacao": "A densidade volumétrica de carga ligada é dada por ρ_b = -∇·P. Como a polarização P é uniforme (constante), sua divergência e suas derivadas espaciais são nulas."
+    },
+    {
+      "pergunta": "Como se comporta o campo elétrico no interior de uma esfera uniformemente polarizada?",
+      "opcoes": [
+        "Varia proporcionalmente ao seno do ângulo azimutal.",
+        "Decai inversamente com o quadrado da distância ao centro.",
+        "É nulo em todos os pontos internos.",
+        "É uniforme e aponta no sentido oposto ao vetor de polarização."
+      ],
+      "correta": 4,
+      "explicacao": "No interior da esfera uniformemente polarizada, a distribuição de cargas superficiais cria um campo elétrico perfeitamente uniforme."
+    },
+    {
+      "pergunta": "Qual argumento eletrostático é utilizado para justificar o sentido oposto das linhas de campo internas e externas?",
+      "opcoes": [
+        "A conservação da carga elétrica total no sistema.",
+        "A continuidade da densidade superficial de corrente.",
+        "A condição de que a circulação do campo elétrico em um circuito fechado deve ser nula (∇ × E = 0).",
+        "A lei de Gauss para superfícies esféricas simétricas."
+      ],
+      "correta": 3,
+      "explicacao": "Na eletrostática, ∇ × E = 0 implica que a integral de linha em um caminho fechado deve ser zero, o que exige que as linhas de campo internas e externas tenham sentidos opostos para cancelar a integração ao longo do percurso."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-13",
+  "iaModelo": "gemini-3.6-flash"
 }

@@ -3,15 +3,90 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "fWPCTcmsS0I",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 929,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula apresenta a aplicação do produto escalar na demonstração da lei dos cossenos, a decomposição cartesiana de vetores e a definição formal e propriedades do produto vetorial.",
+  "resumo": [
+    {
+      "rotulo": "Lei dos cossenos",
+      "texto": "O professor demonstra a lei dos cossenos utilizando as propriedades distributiva e comutativa do produto escalar entre vetores."
+    },
+    {
+      "rotulo": "Sistema de coordenadas cartesianas",
+      "texto": "Mostra-se como decompor um vetor qualquer nas direções ortogonais x, y e z utilizando os versores unitários i, j e k."
+    },
+    {
+      "rotulo": "Produto escalar em coordenadas",
+      "texto": "A partir das propriedades dos versores ortogonais, o produto escalar de dois vetores é expresso pela soma do produto de suas respectivas componentes cartesianas."
+    },
+    {
+      "rotulo": "Definição do produto vetorial",
+      "texto": "O produto vetorial resulta em um vetor perpendicular ao plano formado pelos vetores originais, com módulo igual à área do paralelogramo correspondente e sentido dado pela regra da mão direita."
+    },
+    {
+      "rotulo": "Propriedade anticomutativa",
+      "texto": "Explica-se que o produto vetorial não é comutativo, sendo anticomutativo, pois a inversão da ordem dos vetores resulta no vetor oposto."
+    },
+    {
+      "rotulo": "Cálculo por determinante",
+      "texto": "O produto vetorial entre dois vetores em coordenadas cartesianas pode ser convenientemente calculado por meio do determinante de uma matriz de ordem 3x3 contendo os versores e as componentes."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Como a lei dos cossenos é demonstrada utilizando conceitos de análise vetorial?",
+      "opcoes": [
+        "Aplicando o produto escalar do vetor diferença A = B - C por ele mesmo e desenvolvendo os termos distributivamente.",
+        "Igualando os módulos dos vetores e utilizando a propriedade comutativa do produto vetorial.",
+        "Projetando os vetores diretamente sobre um sistema cartesiano bidimensional e somando suas componentes.",
+        "Calculando o produto vetorial entre dois vetores e determinando a área do triângulo resultante."
+      ],
+      "correta": 1,
+      "explicacao": "A lei dos cossenos é obtida efetuando o produto escalar do vetor A = B - C por si mesmo e utilizando a propriedade distributiva do produto escalar."
+    },
+    {
+      "pergunta": "Qual é o resultado do produto escalar entre dois versores ortogonais distintos (como i e j) no sistema cartesiano?",
+      "opcoes": [
+        "1",
+        "0",
+        "-1",
+        "Versor k"
+      ],
+      "correta": 2,
+      "explicacao": "Como os versores das direções cartesianas são mutuamente perpendiculares, o produto escalar entre versores distintos é zero."
+    },
+    {
+      "pergunta": "Qual das alternativas descreve corretamente uma propriedade fundamental do produto vetorial C = A x B?",
+      "opcoes": [
+        "O módulo de C é dado pelo produto dos módulos de A e B multiplicado pelo cosseno do ângulo entre eles.",
+        "O resultado C é um escalar proporcional ao ângulo entre A e B.",
+        "O vetor C é perpendicular tanto a A quanto a B, e seu módulo corresponde à área do paralelogramo por eles formado.",
+        "O produto vetorial é comutativo, ou seja, A x B = B x A."
+      ],
+      "correta": 3,
+      "explicacao": "O produto vetorial resulta em um vetor perpendicular ao plano contendo A e B, cujo módulo equivale à área do paralelogramo formado por esses dois vetores."
+    },
+    {
+      "pergunta": "Como pode ser representado o produto vetorial de dois vetores A e B expressos em coordenadas cartesianas?",
+      "opcoes": [
+        "Pelo determinante de uma matriz 3x3 cujas linhas contêm os versores (i, j, k) e as componentes de A e B.",
+        "Pela soma das multiplicações das componentes correspondentes AxBx + AyBy + AzBz.",
+        "Pela média aritmética dos módulos dos vetores A e B na direção k.",
+        "Pela divisão do módulo de A pelo módulo de B aplicada na regra da mão esquerda."
+      ],
+      "correta": 1,
+      "explicacao": "O produto vetorial em componentes cartesianas é obtido calculando o determinante da matriz contendo na primeira linha os versores i, j, k e nas linhas seguintes as componentes dos vetores A e B."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-13",
+  "iaModelo": "gemini-3.6-flash"
 }

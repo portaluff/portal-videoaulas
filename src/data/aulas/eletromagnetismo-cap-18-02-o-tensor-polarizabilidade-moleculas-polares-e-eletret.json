@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "ECbkrrQN-sM",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 1021,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre o comportamento de meios dielétricos, abordando o tensor polarizabilidade em meios anisotrópicos, óptica não-linear, momentos de dipolo permanentes e o torque sobre dipolos.",
+  "resumo": [
+    {
+      "rotulo": "Tensor Polarizabilidade",
+      "texto": "Em meios anisotrópicos, a polarização induzida pode ocorrer em direção diferente da do campo elétrico aplicado, tornando a polarizabilidade um tensor em vez de um escalar."
+    },
+    {
+      "rotulo": "Birrefringência",
+      "texto": "Cristais como a calcita exibem refração dupla devido a propriedades anisotrópicas, apresentando diferentes índices de refração conforme a orientação do campo elétrico da luz."
+    },
+    {
+      "rotulo": "Polarização Não-Linear",
+      "texto": "Em campos elétricos intensos ou dependentes do tempo, a polarização inclui termos de ordens superiores, permitindo a mistura de frequências e fenômenos da óptica não-linear."
+    },
+    {
+      "rotulo": "Dipolos Permanentes",
+      "texto": "Algumas substâncias, como a água, possuem momentos de dipolo permanentes. Quando congeladas sob a ação de um campo externo, formam eletretos com dipolos alinhados."
+    },
+    {
+      "rotulo": "Torque em Dipolo Elétrico",
+      "texto": "Em um campo elétrico uniforme, a força resultante sobre um dipolo elétrico é nula, mas atua sobre ele um torque dado pelo produto vetorial do momento de dipolo pelo campo."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "O que caracteriza a polarizabilidade de uma molécula em um meio cristalino anisotrópico?",
+      "opcoes": [
+        "A polarizabilidade é uma constante escalar estritamente positiva em todas as direções.",
+        "A polarização gerada tem sempre a mesma direção do campo elétrico aplicado.",
+        "A polarizabilidade deve ser tratada como um tensor, pois a polarização pode ocorrer fora da direção do campo.",
+        "A polarização zera completamente ao se aplicar um campo horizontal."
+      ],
+      "correta": 3,
+      "explicacao": "Em estruturas anisotrópicas, as constantes elásticas em direções distintas fazem com que a polarização induzida não seja paralela ao campo elétrico, exigindo uma descrição tensorial."
+    },
+    {
+      "pergunta": "Como se define o comportamento não-linear da polarização em um cristal?",
+      "opcoes": [
+        "A polarização ocorre exclusivamente na presença de campos magnéticos estáticos.",
+        "A polarização inclui termos proporcionais a potências superiores do campo elétrico, podendo gerar novas frequências de luz.",
+        "A polarização depende apenas linearmente da primeira potência do campo elétrico.",
+        "O meio deixa de responder ao campo elétrico e comporta-se como um condutor perfeito."
+      ],
+      "correta": 2,
+      "explicacao": "Em meios não-lineares, a polarização contém termos quadráticos ou de ordens superiores em relação ao campo elétrico, originando fenômenos como a conversão de frequências ópticas."
+    },
+    {
+      "pergunta": "Qual é a força e o torque resultantes sobre um dipolo elétrico em um campo elétrico uniforme?",
+      "opcoes": [
+        "Tanto a força quanto o torque resultantes são iguais a zero.",
+        "A força resultante é F = qE, e o torque resultante é nulo.",
+        "A força resultante é infinita e o torque é dado por N = p · E.",
+        "A força resultante é nula, e o torque resultante é dado por N = p x E."
+      ],
+      "correta": 4,
+      "explicacao": "Como as forças nas cargas positiva e negativa têm módulos iguais e sentidos opostos em um campo uniforme, a força líquida é zero, restando apenas o torque N = p x E que tende a alinhar o dipolo com o campo."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-13",
+  "iaModelo": "gemini-3.6-flash"
 }

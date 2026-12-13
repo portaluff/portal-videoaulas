@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "NYku3GHoXrA",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 987,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre o cálculo da força resultante e do torque sobre um dipolo elétrico em um campo elétrico não uniforme.",
+  "resumo": [
+    {
+      "rotulo": "Força em campo não uniforme",
+      "texto": "Demonstra-se como calcular a força líquida sobre um dipolo elétrico quando o campo elétrico varia no espaço."
+    },
+    {
+      "rotulo": "Uso da derivada direcional",
+      "texto": "A diferença de campo entre as duas cargas do dipolo é formulada através da derivada direcional na direção da separação entre elas."
+    },
+    {
+      "rotulo": "Expressão geral da força",
+      "texto": "Obtém-se a expressão vetorial geral para a força sobre o dipolo como o produto escalar do momento de dipolo pelo operador gradiente atuando no campo."
+    },
+    {
+      "rotulo": "Consequências para campos uniformes",
+      "texto": "Mostra-se que, em um campo uniforme, todas as derivadas espaciais se anulam, resultando em força nula sobre o dipolo."
+    },
+    {
+      "rotulo": "Exemplo prático de torque",
+      "texto": "Aplica-se o formalismo para calcular o torque gerado por um dipolo elétrico sobre um segundo dipolo posicionado a uma distância R."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a força resultante exercida sobre um dipolo elétrico imerso em um campo elétrico uniforme?",
+      "opcoes": [
+        "F = (p · ∇)E",
+        "Proporcional a 1/r³",
+        "F = p × E",
+        "Nula"
+      ],
+      "correta": 4,
+      "explicacao": "Em um campo uniforme, o campo elétrico é constante no espaço, de modo que suas derivadas se anulam e a força líquida sobre o dipolo é zero."
+    },
+    {
+      "pergunta": "Qual é a expressão geral para a força vetorial exercida sobre um dipolo elétrico em um campo elétrico não uniforme?",
+      "opcoes": [
+        "F = (p · ∇)E",
+        "F = p × E",
+        "F = q E / r²",
+        "F = ∇(p · E)"
+      ],
+      "correta": 1,
+      "explicacao": "A força sobre um dipolo em campo não uniforme é dada pelo operador (p · ∇) atuando sobre o vetor campo elétrico E."
+    },
+    {
+      "pergunta": "O que pode ocorrer com um dipolo elétrico submetido a um campo elétrico não uniforme?",
+      "opcoes": [
+        "Sua carga total deixa de ser neutra",
+        "A força sobre ele torna-se independente da orientação do dipolo",
+        "Ele sofre apenas rotação sem translação",
+        "Ele sofre uma força resultante não nula e pode ser acelerado"
+      ],
+      "correta": 4,
+      "explicacao": "Diferente do caso uniforme, em um campo não uniforme a força resultante no dipolo não é zero, podendo causar a aceleração do dipolo."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-13",
+  "iaModelo": "gemini-3.6-flash"
 }

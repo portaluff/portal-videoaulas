@@ -3,15 +3,82 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "dtiKmSRf2ok",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 745,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre a resposta de condutores e dielétricos a um campo elétrico externo e o cálculo da polarizabilidade atômica.",
+  "resumo": [
+    {
+      "rotulo": "Condutores sob campo elétrico",
+      "texto": "Em um condutor, os elétrons livres se rearranjam na superfície de modo que o campo elétrico em seu interior seja nulo."
+    },
+    {
+      "rotulo": "Dielétricos sob campo elétrico",
+      "texto": "Nos isolantes ou dielétricos, o campo externo induz dipolos elétricos polarizando a matéria, e o campo elétrico penetra o meio."
+    },
+    {
+      "rotulo": "Dipolo em campo uniforme",
+      "texto": "Um dipolo elétrico imerso em um campo elétrico uniforme sofre forças iguais e opostas em suas cargas, resultando em uma força líquida nula."
+    },
+    {
+      "rotulo": "Polarizabilidade atômica",
+      "texto": "A polarizabilidade relaciona o momento de dipolo induzido ao campo aplicado e é proporcional ao volume (cubo do raio) do átomo ou molécula."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "O que ocorre com o campo elétrico no interior de um condutor em equilíbrio eletrostático sob a ação de um campo externo?",
+      "opcoes": [
+        "Ele aumenta proporcionalmente ao quadrado da distância.",
+        "Ele é reduzido pela metade em relação ao campo externo.",
+        "Ele é nulo devido ao rearranjo das cargas na superfície.",
+        "Ele varia linearmente da borda até o centro do material."
+      ],
+      "correta": 3,
+      "explicacao": "Os elétrons livres no condutor migram para a superfície até cancelar completamente o campo elétrico no interior do material."
+    },
+    {
+      "pergunta": "Como a matéria isolante (dielétrico) reage quando submetida a um campo elétrico externo?",
+      "opcoes": [
+        "Ocorre a formação de dipolos elétricos induzidos e a polarização da matéria.",
+        "A estrutura atômica perde a estabilidade e se desintegra.",
+        "O campo elétrico é completamente expelido do interior do material.",
+        "Os elétrons são liberados da matéria gerando corrente elétrica intensa."
+      ],
+      "correta": 1,
+      "explicacao": "Diferente dos condutores, no dielétrico não há elétrons livres para migrar longas distâncias, ocorrendo o deslocamento das nuvens eletrônicas e a indução de dipolos."
+    },
+    {
+      "pergunta": "Qual é a força resultante exercida por um campo elétrico uniforme sobre um dipolo elétrico?",
+      "opcoes": [
+        "É igual à carga positiva multiplicada pelo campo elétrico.",
+        "É sempre igual a zero.",
+        "É inversamente proporcional à distância entre as cargas.",
+        "É diretamente proporcional à massa do dipolo."
+      ],
+      "correta": 2,
+      "explicacao": "Como o campo é uniforme, as forças exercidas nas cargas positiva e negativa do dipolo têm o mesmo módulo e sentidos opostos, anulando-se mutuamente."
+    },
+    {
+      "pergunta": "No modelo de átomo esférico apresentado na aula, a polarizabilidade (α) depende fundamentalmente de qual grandeza?",
+      "opcoes": [
+        "Do volume ou cubo do raio da estrutura atômica.",
+        "Do quadrado da carga elétrica do núcleo.",
+        "Da temperatura absoluta do meio dielétrico.",
+        "Da velocidade orbital dos elétrons."
+      ],
+      "correta": 1,
+      "explicacao": "A igualdade entre a força do campo externo e a força de atração interna resulta na relação α = 4π ε0 R³, mostrando que a polarizabilidade depende do raio ao cubo (volume)."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-13",
+  "iaModelo": "gemini-3.6-flash"
 }

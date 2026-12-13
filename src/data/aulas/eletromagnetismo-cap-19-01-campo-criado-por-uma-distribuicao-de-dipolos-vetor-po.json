@@ -3,15 +3,79 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "qG7O9A0e-ow",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 1531,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre a determinação do potencial elétrico e do campo eletrostático gerados por um objeto material polarizado a partir do vetor de polarização e de cargas ligadas.",
+  "resumo": [
+    {
+      "rotulo": "Potencial por cargas contínuas",
+      "texto": "O professor revisa a expressão clássica do potencial eletrostático gerado por uma distribuição contínua de cargas com densidade volumétrica rho."
+    },
+    {
+      "rotulo": "Vetor de polarização",
+      "texto": "Define-se o vetor de polarização P como o momento de dipolo elétrico por unidade de volume do meio polarizado."
+    },
+    {
+      "rotulo": "Potencial do objeto polarizado",
+      "texto": "O potencial total gerado pelo objeto é obtido integrando-se as contribuições dos momentos de dipolo infinitesimais dp = P dv em todo o volume."
+    },
+    {
+      "rotulo": "Identidade vetorial do gradiente",
+      "texto": "Aplica-se uma identidade vetorial que reescreve o termo de distância em função do gradiente com respeito às coordenadas da fonte."
+    },
+    {
+      "rotulo": "Aplicação do Teorema da Divergência",
+      "texto": "Ao integrar por partes, o Teorema da Divergência é utilizado para reescrever uma das integrais volumétricas como uma integral de superfície fechada."
+    },
+    {
+      "rotulo": "Densidades de carga ligadas",
+      "texto": "O potencial resultante é expresso em função de uma densidade superficial de carga ligada (sigma_b) e uma densidade volumétrica de carga ligada (rho_b)."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "O que representa o vetor de polarização P em um objeto dielétrico?",
+      "opcoes": [
+        "A força eletrostática por unidade de superfície.",
+        "A densidade de momento de dipolo elétrico por unidade de volume.",
+        "A densidade de carga livre presente no condutor.",
+        "O campo elétrico total existente no interior da matéria."
+      ],
+      "correta": 2,
+      "explicacao": "Na aula, o vetor de polarização P é definido como análogo à densidade de carga, representando o momento de dipolo elétrico por unidade de volume."
+    },
+    {
+      "pergunta": "Como é definida a densidade volumétrica de cargas ligadas (rho_b) no material polarizado?",
+      "opcoes": [
+        "rho_b = P . n",
+        "rho_b = grad(P)",
+        "rho_b = div(P)",
+        "rho_b = - div(P)"
+      ],
+      "correta": 4,
+      "explicacao": "Através da reescrita da integral do potencial, a densidade volumétrica de carga ligada surge definida como o negativo da divergência do vetor P."
+    },
+    {
+      "pergunta": "Qual teorema é empregado para converter uma das integrais de volume em integral de superfície fechada?",
+      "opcoes": [
+        "Teorema da Divergência",
+        "Teorema de Stokes",
+        "Teorema Fundamental do Cálculo",
+        "Lei de Gauss para o magnetismo"
+      ],
+      "correta": 1,
+      "explicacao": "O professor utiliza o Teorema da Divergência para transformar a integral de volume da divergência em uma integral sobre a superfície do corpo."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-13",
+  "iaModelo": "gemini-3.6-flash"
 }

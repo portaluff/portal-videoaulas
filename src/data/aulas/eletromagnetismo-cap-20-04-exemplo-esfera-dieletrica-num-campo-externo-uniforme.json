@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "D1az_GVX5I0",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 547,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre o estabelecimento de condições de contorno e a formulação de potenciais para a resolução do problema de uma esfera dielétrica imersa em um campo elétrico uniforme.",
+  "resumo": [
+    {
+      "rotulo": "Apresentação do problema",
+      "texto": "Demonstra-se a formulação do problema físico de uma esfera dielétrica de raio R e permissividade epsilon inserida em um meio sob ação de um campo elétrico uniforme."
+    },
+    {
+      "rotulo": "Condição a grandes distâncias",
+      "texto": "Para distâncias muito maiores que o raio da esfera (r >> R), exige-se que o potencial elétrico coincida com o potencial associado ao campo elétrico uniforme sem perturbação."
+    },
+    {
+      "rotulo": "Continuidade de D normal",
+      "texto": "Como não há densidade de cargas livres na interface da esfera dielétrica, a componente normal do vetor deslocamento elétrico D deve ser contínua ao atravessar a superfície."
+    },
+    {
+      "rotulo": "Continuidade do potencial",
+      "texto": "Garante-se a continuidade do potencial elétrico na superfície r = R, igualando-se o potencial da região interna ao potencial da região externa."
+    },
+    {
+      "rotulo": "Formulação geral das soluções",
+      "texto": "Escrevem-se as expansões gerais do potencial interno e externo em coordenadas esféricas utilizando polinômios de Legendre, cujos coeficientes serão determinados pelas condições de contorno."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é o comportamento do potencial elétrico V(r) a grandes distâncias (r >> R) da esfera dielétrica?",
+      "opcoes": [
+        "O potencial aproxima-se da expressão do potencial do campo elétrico uniforme original.",
+        "O potencial aproxima-se de zero em todos os pontos.",
+        "O potencial diverge para o infinito de forma isotrópica.",
+        "O potencial torna-se igual ao potencial no centro da esfera."
+      ],
+      "correta": 1,
+      "explicacao": "A grandes distâncias da esfera dielétrica, a perturbação introduzida por ela torna-se desprezível, fazendo com que o potencial tenda ao potencial do campo elétrico uniforme original."
+    },
+    {
+      "pergunta": "Por que a componente normal do vetor deslocamento elétrico D é contínua na superfície da esfera?",
+      "opcoes": [
+        "Porque não existem cargas elétricas livres na superfície da esfera.",
+        "Porque o campo elétrico dentro da esfera é estritamente zero.",
+        "Porque a esfera comporta-se como um condutor ideal.",
+        "Porque o material dielétrico possui permissividade nula."
+      ],
+      "correta": 1,
+      "explicacao": "A descontinuidade da componente normal do vetor deslocamento elétrico D é dada pela densidade superficial de cargas livres; como essa densidade é zero, a componente normal de D é contínua."
+    },
+    {
+      "pergunta": "Qual relação expressa a continuidade do potencial elétrico na borda da esfera de raio R?",
+      "opcoes": [
+        "V_out(R, theta) = 0",
+        "dV_in/dtheta = dV_out/dr",
+        "V_in(R, theta) = 0",
+        "V_in(R, theta) = V_out(R, theta)"
+      ],
+      "correta": 4,
+      "explicacao": "O potencial elétrico é uma função contínua no espaço, de forma que o valor do potencial calculado pela solução interna no raio R deve ser igual ao valor calculado pela solução externa no mesmo raio R."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-13",
+  "iaModelo": "gemini-3.6-flash"
 }

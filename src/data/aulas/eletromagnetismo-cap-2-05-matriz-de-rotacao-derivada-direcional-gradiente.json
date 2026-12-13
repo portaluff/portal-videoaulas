@@ -3,15 +3,86 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "aZYXjeP9qgY",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 1110,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula aborda a representação matricial de rotações de vetores, a notação de somatório de Einstein, a obtenção de vetor unitário normal a um plano e a introdução da derivada direcional e sua relação com o vetor gradiente.",
+  "resumo": [
+    {
+      "rotulo": "Matriz de rotação",
+      "texto": "A rotação de um vetor em 2D é expressa através de uma matriz de rotação cujos elementos envolvem senos e cossenos do ângulo. O determinante dessa matriz é igual a 1, o que garante que a norma do vetor é preservada durante a transformação."
+    },
+    {
+      "rotulo": "Notação de Einstein",
+      "texto": "A convenção de somatório de Einstein simplifica equações ao omitir o símbolo de somatório quando um índice aparece repetido em um termo."
+    },
+    {
+      "rotulo": "Vetor normal a um plano",
+      "texto": "A partir de dois vetores contidos em um plano, calcula-se o produto vetorial entre eles para obter um vetor perpendicular, que divididos por sua norma resulta no vetor unitário normal."
+    },
+    {
+      "rotulo": "Derivada direcional",
+      "texto": "A derivada direcional mede a taxa de variação de uma função escalar ao longo de uma direção vetorial específica, definida a partir de um limite de incremento."
+    },
+    {
+      "rotulo": "Relação com o gradiente",
+      "texto": "Ao expandir a função em série de Taylor de primeira ordem, demonstra-se que a derivada direcional equivale ao produto escalar entre o vetor direção e o vetor gradiente da função."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a propriedade da matriz de rotação em relação à norma (módulo) do vetor transformado?",
+      "opcoes": [
+        "Altera o módulo do vetor dependendo das suas componentes cartesianas.",
+        "Preserva a norma do vetor por possuir determinante igual a 1.",
+        "Anula a norma do vetor caso a rotação seja de 90 graus.",
+        "Aumenta a norma do vetor proporcionalmente ao ângulo de rotação."
+      ],
+      "correta": 2,
+      "explicacao": "Como o determinante da matriz de rotação é 1, a transformação rotacional mantém o módulo do vetor inalterado."
+    },
+    {
+      "pergunta": "Como a notação de somatório de Einstein simplifica expressões algébricas vetoriais?",
+      "opcoes": [
+        "Substitui operadores diferenciais por constantes.",
+        "Omite o símbolo de somatório quando há índices repetidos na expressão.",
+        "Elimina os componentes de vetores de dimensão maior que 2.",
+        "Multiplica todos os vetores pelo seu produto vetorial."
+      ],
+      "correta": 2,
+      "explicacao": "Na convenção de Einstein, a presença de índices repetidos subentende a soma sobre eles, dispensando o símbolo explícito de somatório."
+    },
+    {
+      "pergunta": "Como se obtém um vetor unitário perpendicular a um plano determinado por dois vetores contidos nele?",
+      "opcoes": [
+        "Calculando o produto escalar dos vetores e dividindo pela soma das componentes.",
+        "Somando as componentes dos dois vetores e extraindo a raiz quadrada.",
+        "Derivando as equações paramétricas dos vetores em relação ao tempo.",
+        "Efetuando o produto vetorial dos dois vetores e dividindo o vetor resultante pela sua norma."
+      ],
+      "correta": 4,
+      "explicacao": "O produto vetorial gera um vetor perpendicular aos vetores de origem; dividindo esse resultado pelo seu módulo obtém-se o vetor unitário perpendicular."
+    },
+    {
+      "pergunta": "Em qual direção a variação de uma função escalar f(x, y) é máxima?",
+      "opcoes": [
+        "Na direção paralela a uma curva de nível.",
+        "Na direção perpendicular ao vetor gradiente de f.",
+        "Na mesma direção do vetor gradiente de f.",
+        "Na direção oposta ao eixo cartesiano x."
+      ],
+      "correta": 3,
+      "explicacao": "A derivada direcional é expressa pelo produto escalar do vetor direção com o gradiente de f, alcançando seu valor máximo quando a direção escolhida coincide com a do vetor gradiente."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-13",
+  "iaModelo": "gemini-3.6-flash"
 }

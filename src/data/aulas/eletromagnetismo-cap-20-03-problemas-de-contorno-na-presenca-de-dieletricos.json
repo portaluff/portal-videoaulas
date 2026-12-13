@@ -3,15 +3,90 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "5q1u5aHvH-8",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 859,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula apresenta a dedução e a análise das condições de contorno para a componente normal do vetor deslocamento elétrico e para a componente tangencial do campo elétrico em interfaces entre meios dielétricos.",
+  "resumo": [
+    {
+      "rotulo": "Equações fundamentais",
+      "texto": "A análise inicia-se pelas equações de Maxwell na presença de dielétricos, relacionando a divergência do vetor deslocamento elétrico às cargas livres e o rotacional do campo elétrico a zero."
+    },
+    {
+      "rotulo": "Componente normal de D",
+      "texto": "Aplicando a lei de Gauss para o vetor deslocamento a uma superfície cilíndrica na interface, determina-se que o salto na componente normal de D é igual à densidade superficial de cargas livres."
+    },
+    {
+      "rotulo": "Caso sem cargas livres",
+      "texto": "Quando a interface possui apenas cargas de polarização (sem cargas livres), a componente normal do vetor deslocamento elétrico é contínua através da fronteira entre os meios."
+    },
+    {
+      "rotulo": "Componente tangencial de E",
+      "texto": "A partir da circuitação nula do campo elétrico ao longo de um caminho fechado retangular, conclui-se que a componente tangencial do campo elétrico é sempre contínua na interface."
+    },
+    {
+      "rotulo": "Componentes tangenciais de D e P",
+      "texto": "Reescrevendo a relação entre D, E e P, mostra-se que a diferença entre as componentes tangenciais de D nos dois meios é igual à diferença das componentes tangenciais da polarização P."
+    },
+    {
+      "rotulo": "Rotacional de P e D",
+      "texto": "Ao contrário do campo elétrico, os rotacionais de D e P não são obrigatoriamente nulos, o que explica a existência de campo fora de um dielétrico polarizado mesmo sem cargas livres."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a condição de contorno para a componente normal do vetor deslocamento elétrico D na interface entre dois meios?",
+      "opcoes": [
+        "A diferença entre as componentes normais de D é igual à densidade superficial de cargas livres.",
+        "A componente normal de D é sempre nula em ambos os meios.",
+        "A componente normal de D é descontinua e igual à densidade de cargas de polarização.",
+        "A soma das componentes normais de D nos dois meios deve ser zero."
+      ],
+      "correta": 1,
+      "explicacao": "Pela lei de Gauss para cargas livres aplicada a uma pastilha na interface, a diferença entre a componente normal de D no meio 2 e no meio 1 é dada pela densidade superficial de cargas livres (sigma_F)."
+    },
+    {
+      "pergunta": "O que ocorre com a componente tangencial do campo elétrico E na interface entre dois materiais dielétricos?",
+      "opcoes": [
+        "É invertida devido às cargas de polarização superficiais.",
+        "É contínua ao longo da interface entre os dois meios.",
+        "Anula-se no meio de menor permissividade elétrica.",
+        "Apresenta um salto proporcional à densidade de carga livre."
+      ],
+      "correta": 2,
+      "explicacao": "Como o rotacional do campo elétrico é nulo (rot E = 0), a circuitação em um caminho fechado tangencial à interface exige que a componente tangencial de E no meio 2 seja igual à do meio 1."
+    },
+    {
+      "pergunta": "Se uma interface não possui cargas livres (sigma_F = 0), qual é o comportamento da componente normal do vetor D?",
+      "opcoes": [
+        "O vetor D anula-se em ambos os meios.",
+        "O vetor D torna-se estritamente paralelo à superfície.",
+        "A componente normal do vetor D é contínua através da interface.",
+        "A componente normal sofre um salto igual à permissividade do vácuo."
+      ],
+      "correta": 3,
+      "explicacao": "Com sigma_F = 0, a igualdade D2_n - D1_n = sigma_F resulta em D2_n = D1_n, indicando que a componente normal de D é contínua."
+    },
+    {
+      "pergunta": "Por que o vetor deslocamento elétrico D pode ser não nulo fora de um objeto dielétrico polarizado que não contém cargas livres?",
+      "opcoes": [
+        "Porque cargas livres são geradas espontaneamente no vácuo.",
+        "Porque a divergência de D fora do meio é infinita.",
+        "Porque o rotacional de D (ou da polarização P) não é nulo nas bordas do dielétrico.",
+        "Porque a permissividade do vácuo anula as linhas de campo."
+      ],
+      "correta": 3,
+      "explicacao": "Embora a divergência de D seja nula pela ausência de cargas livres, D não se anula em todo o espaço pois seu rotacional não é zero nas superfícies/bordas onde a polarização P varia bruscamente."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-13",
+  "iaModelo": "gemini-3.6-flash"
 }

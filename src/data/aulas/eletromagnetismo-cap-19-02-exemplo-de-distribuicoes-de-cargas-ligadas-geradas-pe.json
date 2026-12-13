@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "GylS6t168zk",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 742,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula apresenta exemplos práticos de cálculo das densidades de carga ligadas, superficiais e volumétricas, em objetos com polarização uniforme e não uniforme.",
+  "resumo": [
+    {
+      "rotulo": "Potencial e cargas ligadas",
+      "texto": "O potencial gerado por um meio polarizado é determinado pelas contribuições da densidade superficial de carga ligada (sigma_b) e da densidade volumétrica de carga ligada (rho_b)."
+    },
+    {
+      "rotulo": "Polarização uniforme",
+      "texto": "Em um bloco de material com polarização constante, a densidade volumétrica de carga ligada é nula devido ao divergente do vetor polarização ser zero."
+    },
+    {
+      "rotulo": "Cargas superficiais no bloco",
+      "texto": "As cargas ligadas acentuam-se nas superfícies do bloco cujos vetores normais formam um produto escalar não nulo com o vetor polarização."
+    },
+    {
+      "rotulo": "Polarização não homogênea",
+      "texto": "Uma casca esférica sujeita a uma carga pontual central desenvolve um vetor de polarização radial que varia com a distância ao centro."
+    },
+    {
+      "rotulo": "Densidades na casca esférica",
+      "texto": "A casca esférica apresenta densidades superficiais ligadas distintas nas faces interna e externa, além de uma densidade volumétrica de carga ligada não nula no interior."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "O que ocorre com a densidade volumétrica de carga ligada (rho_b) em um material cuja polarização é constante e uniforme?",
+      "opcoes": [
+        "Varia inversamente com a temperatura do sistema.",
+        "É constante e estritamente positiva em todo o volume.",
+        "É igual à densidade superficial de carga ligada.",
+        "É nula em todo o volume do material."
+      ],
+      "correta": 4,
+      "explicacao": "Como a densidade volumétrica de carga ligada é dada por rho_b = -div(P), o divergente de um vetor de polarização constante é zero, resultando em rho_b = 0."
+    },
+    {
+      "pergunta": "Na casca esférica polarizada radialmente (P = k/r^2 e_r), por que a densidade superficial ligada na face interna (r = a) tem sinal negativo?",
+      "opcoes": [
+        "Porque o vetor normal unitário que aponta para fora do meio dielétrico está no sentido oposto ao vetor polarização.",
+        "Porque a constante k assume um valor negativo na superfície interna.",
+        "Porque a densidade volumétrica anula a contribuição positiva da superfície.",
+        "Porque cargas livres se acumulam exclusivamente na face interna."
+      ],
+      "correta": 1,
+      "explicacao": "A densidade superficial ligada é sigma_b = P . n. Na superfície interna da casca, o vetor normal externo ao meio aponta para o centro (-e_r), resultando em um produto escalar negativo (-k/a^2)."
+    },
+    {
+      "pergunta": "Qual é a carga total ligada (superficial mais volumétrica) acumulada em um meio dielétrico neutro polarizado?",
+      "opcoes": [
+        "É igual ao produto da densidade volumétrica pelo volume total.",
+        "É proporcional ao módulo da polarização média do meio.",
+        "Depende exclusivamente do formato da superfície externa.",
+        "É sempre igual a zero."
+      ],
+      "correta": 4,
+      "explicacao": "Como o material dielétrico é neutro por hipótese, o processo de polarização apenas redistribui cargas ligadas, mantendo a soma total de cargas igual a zero."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-13",
+  "iaModelo": "gemini-3.6-flash"
 }

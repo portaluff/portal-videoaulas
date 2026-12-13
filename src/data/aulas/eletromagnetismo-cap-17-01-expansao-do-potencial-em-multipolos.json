@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "DjJFznIfYek",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 1026,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre a aproximação e expansão multipolar do potencial elétrico para distribuições contínuas de carga.",
+  "resumo": [
+    {
+      "rotulo": "Solução Geral do Potencial",
+      "texto": "O potencial elétrico de uma distribuição contínua de cargas é dado por uma integração de volume, sendo a solução exata da equação de Poisson."
+    },
+    {
+      "rotulo": "Método de Aproximação",
+      "texto": "Em geometrias de difícil integração, utiliza-se a técnica de aproximação por expansão multipolar para determinar o potencial elétrico."
+    },
+    {
+      "rotulo": "Expansão em Série",
+      "texto": "O termo inverso da distância entre as cargas e o ponto de observação é expandido em série utilizando o desenvolvimento binomial."
+    },
+    {
+      "rotulo": "Termos da Expansão",
+      "texto": "Ao reordenar os termos expandidos, obtém-se as contribuições de monopolo, dipolo e quadrupolo elétricos."
+    },
+    {
+      "rotulo": "Tensor de Quadrupolo",
+      "texto": "O termo de quadrupolo elétrico envolve uma integração que define um tensor de segunda ordem com nove componentes."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual a principal motivação para utilizar a expansão multipolar no cálculo do potencial elétrico?",
+      "opcoes": [
+        "Substituir a equação de Poisson por uma equação diferencial linear homogênea.",
+        "Obter uma aproximação quando a integração exata é difícil devido a geometrias complexas.",
+        "Calcular a solução exata para distribuições de carga finitas no espaço.",
+        "Eliminar a necessidade de integrar a densidade volumétrica de carga."
+      ],
+      "correta": 2,
+      "explicacao": "A expansão multipolar é uma técnica de aproximação utilizada quando a integração exata do potencial elétrico é computacionalmente ou matematicamente difícil devido a geometrias não triviais."
+    },
+    {
+      "pergunta": "O que representa a integral da densidade de carga no termo de monopolo da expansão?",
+      "opcoes": [
+        "O momento dipolar elétrico da distribuição.",
+        "O campo elétrico médio na região.",
+        "O momento quadrupolar elétrico da distribuição.",
+        "A carga elétrica total contida na distribuição."
+      ],
+      "correta": 4,
+      "explicacao": "A integral da densidade volumétrica de carga rho no volume da distribuição resulta na carga elétrica total, que é a grandeza associada ao termo de monopolo."
+    },
+    {
+      "pergunta": "No desenvolvimento da expansão multipolar, o termo de quadrupolo elétrico está associado a qual estrutura matemática na integral de carga?",
+      "opcoes": [
+        "Um vetor tridimensional.",
+        "Um tensor de segunda ordem.",
+        "Um escalar simples.",
+        "Um tensor de terceira ordem."
+      ],
+      "correta": 2,
+      "explicacao": "Conforme apresentado pelo professor, o termo de quadrupolo elétrico gera uma integração que define um tensor de segunda ordem (Qij) com nove componentes."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-13",
+  "iaModelo": "gemini-3.6-flash"
 }

@@ -3,15 +3,79 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "T3j89CWJqAo",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 928,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Resolução de um exemplo sobre o cálculo do potencial elétrico e das densidades de carga induzida em uma esfera condutora cercada por uma camada dielétrica.",
+  "resumo": [
+    {
+      "rotulo": "Enunciado do problema",
+      "texto": "O professor apresenta a resolução do Exemplo 4.5, constituído por uma esfera condutora de raio a carregada com carga Q, cercada por uma casca dielétrica de raio b e permissividade epsilon."
+    },
+    {
+      "rotulo": "Vetor deslocamento elétrico",
+      "texto": "Aplica-se a Lei de Gauss para o vetor deslocamento D, determinado unicamente a partir da carga livre Q da esfera metálica."
+    },
+    {
+      "rotulo": "Campo elétrico nas regiões",
+      "texto": "Utilizando a relação entre o vetor deslocamento e o campo elétrico, determinam-se as expressões do campo no vácuo externo, no interior do dielétrico e no condutor."
+    },
+    {
+      "rotulo": "Cálculo do potencial no centro",
+      "texto": "O potencial elétrico no centro é calculado realizando a integração de linha do campo elétrico desde o infinito até a origem, dividindo o caminho em três trechos."
+    },
+    {
+      "rotulo": "Densidades de carga induzida",
+      "texto": "A partir do vetor polarização P no dielétrico, determinam-se as densidades superficiais de carga de polarização nas superfícies interna e externa."
+    },
+    {
+      "rotulo": "Carga total de polarização",
+      "texto": "Multiplicando as densidades pelas respetivas áreas superficiais, obtêm-se cargas totais induzidas de mesmo módulo e sinais opostos nas fronteiras do dielétrico."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Como é determinado o vetor deslocamento elétrico D na região dielétrica do exemplo apresentado?",
+      "opcoes": [
+        "Utilizando a Lei de Gauss diretamente com a carga livre envolvida.",
+        "Considerando apenas as cargas de polarização geradas na superfície.",
+        "Integrando a densidade volumétrica de cargas induzidas no dielétrico.",
+        "Multiplicando a permissividade do vácuo pelo potencial elétrico no centro."
+      ],
+      "correta": 1,
+      "explicacao": "A Lei de Gauss para o vetor deslocamento D depende exclusivamente das cargas livres do sistema, permitindo determinar D diretamente a partir da carga Q da esfera condutora."
+    },
+    {
+      "pergunta": "Qual é o valor do campo elétrico no interior do condutor de raio a (r < a)?",
+      "opcoes": [
+        "Zero.",
+        "É proporcional a 1/r^2.",
+        "É idêntico ao campo elétrico no vácuo externo.",
+        "Depende da permissividade epsilon do meio dielétrico."
+      ],
+      "correta": 1,
+      "explicacao": "Como a esfera interna é um condutor em equilíbrio eletrostático, o campo elétrico em seu interior (r < a) é nulo."
+    },
+    {
+      "pergunta": "Qual é a relação entre as cargas totais induzidas nas superfícies interna (r = a) e externa (r = b) do dielétrico?",
+      "opcoes": [
+        "Possuem módulos iguais e sinais opostos, mantendo o dielétrico globalmente neutro.",
+        "A carga na superfície externa é maior devido à sua maior área superficial.",
+        "A carga na superfície interna é zero por estar em contato direto com o metal.",
+        "Ambas as cargas superficiais são positivas devido à carga livre Q do condutor."
+      ],
+      "correta": 1,
+      "explicacao": "A integração da densidade superficial de carga resulta em cargas totais de mesmo módulo e sinais opostos em r = a e r = b, respeitando a neutralidade elétrica do material dielétrico."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-13",
+  "iaModelo": "gemini-3.6-flash"
 }

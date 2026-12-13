@@ -3,15 +3,79 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "GtCeYNo61HY",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 633,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "O professor resolve um exercício de expansão multipolar para calcular o potencial eletrostático assintótico gerado por uma distribuição discreta de cargas.",
+  "resumo": [
+    {
+      "rotulo": "Configuração das cargas",
+      "texto": "Define-se um sistema formado por quatro cargas pontuais localizadas nos eixos y e z em torno da origem."
+    },
+    {
+      "rotulo": "Expansão multipolar",
+      "texto": "Apresenta-se a fórmula da expansão multipolar para o potencial eletrostático em pontos distantes."
+    },
+    {
+      "rotulo": "Densidade com função delta",
+      "texto": "Modelam-se as cargas pontuais discretas utilizando a função delta de Dirac na densidade volumétrica de carga."
+    },
+    {
+      "rotulo": "Termo monopolar",
+      "texto": "Calcula-se a soma total das cargas e constata-se que a carga líquida é nula, cancelando o termo monopolar."
+    },
+    {
+      "rotulo": "Momento de dipolo",
+      "texto": "Soma-se a contribuição vetorial de cada carga para determinar o momento de dipolo elétrico resultante na direção z."
+    },
+    {
+      "rotulo": "Potencial assintótico",
+      "texto": "Escreve-se o potencial aproximado de dipolo e discute-se a ordem de grandeza dos termos superiores de quadrupolo."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é o valor da carga total da distribuição analisada na aula?",
+      "opcoes": [
+        "+4q",
+        "-2q",
+        "0",
+        "+2q"
+      ],
+      "correta": 3,
+      "explicacao": "A soma das quatro cargas (-2q, -2q, 3q e q) é igual a zero, o que anula o termo monopolar do potencial."
+    },
+    {
+      "pergunta": "Qual é o momento de dipolo elétrico resultante calculado para a distribuição de cargas?",
+      "opcoes": [
+        "3qa na direção do eixo z",
+        "Zero",
+        "4qa na direção do eixo y",
+        "2qa na direção do eixo z"
+      ],
+      "correta": 4,
+      "explicacao": "Ao somar os vetores posição ponderados pelas cargas, as componentes no eixo y se anulam e sobra 2qa na direção z."
+    },
+    {
+      "pergunta": "Como o potencial dominante dessa distribuição varia com a distância r a pontos distantes?",
+      "opcoes": [
+        "Proporcional a 1/r",
+        "Independente de r",
+        "Proporcional a 1/r²",
+        "Proporcional a 1/r³"
+      ],
+      "correta": 3,
+      "explicacao": "Como o termo monopolar é nulo, o termo dominante é o dipolar, que varia com 1/r²."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-13",
+  "iaModelo": "gemini-3.6-flash"
 }

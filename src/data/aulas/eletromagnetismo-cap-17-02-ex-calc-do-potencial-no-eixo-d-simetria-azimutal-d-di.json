@@ -3,15 +3,79 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "6EIBeANLKM4",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 1111,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre a expansão multipolar do potencial elétrico, com a resolução detalhada de um exercício de cálculo de potencial no eixo de simetria z para uma distribuição esférica de cargas.",
+  "resumo": [
+    {
+      "rotulo": "Expansão multipolar",
+      "texto": "O professor relembra os termos de monopolo, dipolo e quadrupolo da expansão multipolar do potencial elétrico e compara a representação por coordenadas cartesianas e angulares."
+    },
+    {
+      "rotulo": "Enunciado do problema",
+      "texto": "Apresenta-se o problema 3.26 de uma esfera de raio R com densidade de carga variante r e theta para determinar o potencial elétrico ao longo do eixo z."
+    },
+    {
+      "rotulo": "Cálculo do monopolo",
+      "texto": "Realiza-se a integração da densidade de carga no volume total da esfera, demonstrando que a carga total Q é nula e, portanto, não há termo de monopolo."
+    },
+    {
+      "rotulo": "Cálculo do dipolo",
+      "texto": "Calculam-se as três componentes do vetor momento de dipolo, mostrando que todas são nulas devido às integrações nas variáveis angulares phi e theta."
+    },
+    {
+      "rotulo": "Interpretação física",
+      "texto": "Anisa-se a variação de sinal da densidade de carga dentro da esfera, identificando uma configuração equivalente a dois dipolos opostos (quadrupolo)."
+    },
+    {
+      "rotulo": "Potencial no eixo z",
+      "texto": "Ressolve-se a integração da contribuição quadrupolar, obtendo a expressão final do potencial elétrico no eixo z que varia com 1/z^3."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é o valor do momento de monopolo (carga total Q) da distribuição de carga esférica analisada no exercício?",
+      "opcoes": [
+        "K * R^3 / 2",
+        "Zero",
+        "Infinito",
+        "K * pi^2 * R^5 / 48"
+      ],
+      "correta": 2,
+      "explicacao": "A integração radial de 0 a R da densidade de carga resulta em zero, mostrando que a carga total da esfera é nula."
+    },
+    {
+      "pergunta": "Por que as componentes Px e Py do momento de dipolo se anulam?",
+      "opcoes": [
+        "Porque o potencial no eixo z é nulo.",
+        "Porque a densidade de carga não depende de r.",
+        "Porque o raio da esfera é constante.",
+        "Porque as integrações angulares em phi de cos(phi) e sin(phi) de 0 a 2pi resultam em zero."
+      ],
+      "correta": 4,
+      "explicacao": "As integrações na variável azimutal phi para as componentes x e y contêm as funções cos(phi) e sin(phi) no intervalo [0, 2pi], que fornecem resultado igual a zero."
+    },
+    {
+      "pergunta": "Qual é a dependência com a distância z obtida para o potencial elétrico V(z) no eixo z?",
+      "opcoes": [
+        "Proporcional a 1/z^2",
+        "Proporcional a 1/z^3",
+        "Proporcional a 1/z",
+        "Constante e independente de z"
+      ],
+      "correta": 2,
+      "explicacao": "Como os termos de monopolo (1/z) e dipolo (1/z^2) são nulos, o primeiro termo não nulo é o quadrupolar, cuja dependência espacial no eixo z é proporcional a 1/z^3."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-13",
+  "iaModelo": "gemini-3.6-flash"
 }

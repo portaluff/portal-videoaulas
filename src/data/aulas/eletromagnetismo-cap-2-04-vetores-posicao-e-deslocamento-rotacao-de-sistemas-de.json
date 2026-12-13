@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "ErOLfr3o5Wg",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 773,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre vetores posição, deslocamento, separação e a transformação de componentes sob rotação de sistemas de coordenadas.",
+  "resumo": [
+    {
+      "rotulo": "Vetores Posição e Separação",
+      "texto": "O professor define a notação vetorial em que o vetor r' representa a fonte do campo e r o ponto de observação, resultando no vetor separação r - r'."
+    },
+    {
+      "rotulo": "Vetor Deslocamento",
+      "texto": "Apresenta-se a expressão vetorial do deslocamento infinitesimal dr em termos de suas componentes cartesianas dx, dy e dz."
+    },
+    {
+      "rotulo": "Versor de Separação",
+      "texto": "Determina-se o versor e_r dividindo o vetor separação r - r' pela sua norma Euclidiana no sistema cartesiano."
+    },
+    {
+      "rotulo": "Rotação de Coordenadas",
+      "texto": "Analisa-se o efeito da rotação por um ângulo φ de um sistema de coordenadas ortogonal sobre as componentes de um vetor A."
+    },
+    {
+      "rotulo": "Transformação de Componentes",
+      "texto": "Demonstra-se como deduzir as novas componentes A_y' e A_z' no sistema rotacionado em função das componentes originais A_y e A_z."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Na notação adotada durante a aula, o que representa o vetor r' com linha?",
+      "opcoes": [
+        "O deslocamento infinitesimal do ponto de observação.",
+        "A posição da fonte geradora do campo elétrico ou magnético.",
+        "O ponto de observação onde o campo é calculado.",
+        "A rotação do sistema de coordenadas."
+      ],
+      "correta": 2,
+      "explicacao": "Vetores anotados com linha (r') indicam a posição do elemento gerador ou fonte de propriedades físicas."
+    },
+    {
+      "pergunta": "Como é calculado o vetor separação entre a fonte e o ponto de observação?",
+      "opcoes": [
+        "Pela soma vetorial r + r'.",
+        "Pelo produto vetorial r × r'.",
+        "Pelo produto escalar r · r'.",
+        "Pela diferença vetorial r - r'."
+      ],
+      "correta": 4,
+      "explicacao": "O vetor separação direciona-se da fonte ao ponto de observação e é expresso pela diferença r - r'."
+    },
+    {
+      "pergunta": "Ao rotacionar o sistema de eixos por um ângulo φ, qual é a expressão da nova componente A_y' em termos das componentes originais?",
+      "opcoes": [
+        "A_z cos(φ) - A_y sen(φ)",
+        "A_y cos(φ) + A_z sen(φ)",
+        "A_y sen(φ) - A_z cos(φ)",
+        "A_y cos(φ) - A_z sen(φ)"
+      ],
+      "correta": 2,
+      "explicacao": "Expandindo cos(θ - φ) com as fórmulas de diferença de arcos, a componente A_y' resulta em A_y cos(φ) + A_z sen(φ)."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-13",
+  "iaModelo": "gemini-3.6-flash"
 }

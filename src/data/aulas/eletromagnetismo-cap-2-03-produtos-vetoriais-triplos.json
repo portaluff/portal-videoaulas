@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "ULsHXTBT-gc",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 542,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre determinação de ângulos entre vetores no cubo unitário, produto triplo escalar e produto triplo vetorial.",
+  "resumo": [
+    {
+      "rotulo": "Cálculo do Ângulo",
+      "texto": "Resolução do exemplo 1.2 calculando o ângulo entre dois vetores situados nas faces de um cubo de lado unitário."
+    },
+    {
+      "rotulo": "Produto Escalar",
+      "texto": "Aplicação do produto escalar e das componentes cartesianas dos vetores para determinar que o cosseno do ângulo é 1/2."
+    },
+    {
+      "rotulo": "Produto Triplo Escalar",
+      "texto": "Definição da operação A · (B x C) e sua interpretação geométrica como o volume de um paralelepípedo."
+    },
+    {
+      "rotulo": "Forma em Determinante",
+      "texto": "Demonstração de que o produto triplo escalar é equivalente ao determinante da matriz formada pelas componentes dos três vetores."
+    },
+    {
+      "rotulo": "Produto Triplo Vetorial",
+      "texto": "Apresentação da identidade do produto triplo vetorial dada por A x (B x C) = (A · C) B - (A · B) C."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "No exemplo do cubo unitário apresentado no vídeo, qual foi o ângulo encontrado entre os dois vetores?",
+      "opcoes": [
+        "60°",
+        "45°",
+        "90°",
+        "30°"
+      ],
+      "correta": 1,
+      "explicacao": "O produto escalar dos dois vetores resultou em cos(θ) = 1/2, correspondendo ao ângulo de 60°."
+    },
+    {
+      "pergunta": "Qual é a interpretação geométrica do produto triplo escalar A · (B x C)?",
+      "opcoes": [
+        "A área de um triângulo tridimensional.",
+        "O perímetro de uma superfície plana.",
+        "A área de um paralelogramo.",
+        "O volume de um paralelepípedo."
+      ],
+      "correta": 4,
+      "explicacao": "O produto vetorial B x C fornece a área da base e a projeção escalar com A fornece a altura, resultando no volume do paralelepípedo."
+    },
+    {
+      "pergunta": "Como o produto triplo escalar A · (B x C) pode ser calculado de forma condensada usando matrizes?",
+      "opcoes": [
+        "Através da transposta da matriz composta pelos vetores unitários.",
+        "Pela soma dos determinantes de três matrizes 2x2.",
+        "Através do produto dos traços das matrizes dos vetores.",
+        "Pelo determinante da matriz cujas linhas são as componentes cartesianas de A, B e C."
+      ],
+      "correta": 4,
+      "explicacao": "Desenvolvendo a álgebra vetorial, demonstra-se que A · (B x C) equivale ao determinante da matriz 3x3 formada pelas componentes cartesianas dos três vetores."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-13",
+  "iaModelo": "gemini-3.6-flash"
 }
