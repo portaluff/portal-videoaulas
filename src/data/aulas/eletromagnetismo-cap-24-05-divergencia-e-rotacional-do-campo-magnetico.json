@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "_rC9EShtkTc",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 1113,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Esta aula apresenta a dedução e a análise da divergência e do rotacional do campo magnético na magnetostática a partir da lei de Biot-Savart.",
+  "resumo": [
+    {
+      "rotulo": "Divergência de B",
+      "texto": "A partir da expressão vetorial da lei de Biot-Savart, demonstra-se matematicamente que a divergência do campo magnético é igual a zero."
+    },
+    {
+      "rotulo": "Inexistência de monopolos",
+      "texto": "O resultado da divergência nula expressa a inexistência de monopolos magnéticos na natureza."
+    },
+    {
+      "rotulo": "Circulação do campo magnético",
+      "texto": "Calcula-se a integral de linha fechada do campo magnético em torno de um fio condutor, mostrando que ela resulta no produto da permeabilidade pela corrente."
+    },
+    {
+      "rotulo": "Teorema de Stokes",
+      "texto": "Com o uso do teorema de Stokes, transforma-se a relação integral da circulação na forma diferencial da Lei de Ampère."
+    },
+    {
+      "rotulo": "Síntese da magnetostática",
+      "texto": "As equações diferenciais fundamentais da magnetostática estabelecem que a divergência de B é nula e seu rotacional é proporcional à densidade de corrente."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é o valor da divergência do campo magnético B na magnetostática?",
+      "opcoes": [
+        "Igual a zero",
+        "Proporcional à densidade de carga elétrica",
+        "Dependente da distância r ao quadrado",
+        "Igual à permeabilidade do meio"
+      ],
+      "correta": 1,
+      "explicacao": "A demonstração a partir da lei de Biot-Savart confirma que a divergência do campo magnético é zero."
+    },
+    {
+      "pergunta": "Qual é a relação obtida para o rotacional do campo magnético na forma diferencial?",
+      "opcoes": [
+        "Rotacional de B = mu0 / r^2",
+        "Rotacional de B = J / mu0",
+        "Rotacional de B = 0",
+        "Rotacional de B = mu0 * J"
+      ],
+      "correta": 4,
+      "explicacao": "Aplicando o teorema de Stokes à Lei de Ampère, obtém-se que o rotacional de B é igual à permeabilidade do vácuo multiplicada pela densidade de corrente J."
+    },
+    {
+      "pergunta": "Qual teorema de cálculo vetorial foi aplicado para obter a forma diferencial do rotacional de B a partir da sua forma integral?",
+      "opcoes": [
+        "Teorema de Stokes",
+        "Teorema do Valor Médio",
+        "Teorema de Green",
+        "Teorema de Gauss"
+      ],
+      "correta": 1,
+      "explicacao": "O professor utiliza o Teorema de Stokes para relacionar a integral de linha do campo ao longo de um caminho fechado com a integral de superfície do seu rotacional."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-14",
+  "iaModelo": "gemini-3.6-flash"
 }

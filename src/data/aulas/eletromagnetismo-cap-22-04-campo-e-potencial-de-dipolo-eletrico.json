@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "J-WrzBV4EV4",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 1054,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre o cálculo do potencial elétrico e do campo elétrico gerados por um dipolo elétrico a longas distâncias.",
+  "resumo": [
+    {
+      "rotulo": "Introdução ao Dipolo",
+      "texto": "Apresenta-se a configuração de um dipolo elétrico formado por duas cargas de mesmo módulo e sinais opostos separadas por uma distância pequena d."
+    },
+    {
+      "rotulo": "Cálculo do Potencial",
+      "texto": "Aplica-se o princípio da superposição e a lei dos cossenos para expressar as distâncias das cargas ao ponto de observação em termos de r e do ângulo teta."
+    },
+    {
+      "rotulo": "Aproximação de Taylor",
+      "texto": "Utiliza-se a expansão em série de Taylor considerando que a distância d é muito menor do que a distância r ao ponto de observação."
+    },
+    {
+      "rotulo": "Momento de Dipolo",
+      "texto": "Define-se o vetor momento de dipolo elétrico p = qd, permitindo reescrever o potencial como o produto escalar entre o momento de dipolo e o vetor unitário radial dividido por 4 pi epsilon_0 r²."
+    },
+    {
+      "rotulo": "Campo Elétrico",
+      "texto": "Obtém-se o campo elétrico calculando o gradiente negativo do potencial em coordenadas esféricas, mostrando que o campo varia proporcionalmente a 1/r³."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Como o potencial elétrico gerado por um dipolo elétrico varia com a distância r a longas distâncias?",
+      "opcoes": [
+        "Inversamente com r (1/r)",
+        "Inversamente com o quadrado de r (1/r²)",
+        "Independe da distância r",
+        "Inversamente com o cubo de r (1/r³)"
+      ],
+      "correta": 2,
+      "explicacao": "A longas distâncias, a aproximação para o potencial de um dipolo elétrico resulta em uma dependência proporcional a 1/r²."
+    },
+    {
+      "pergunta": "Como é definido o vetor momento de dipolo elétrico (p) segundo a aula?",
+      "opcoes": [
+        "Como o produto do campo elétrico pela distância r",
+        "Como o produto da carga pelo vetor separação entre as cargas (q * d)",
+        "Como o produto escalar da carga pela permissividade elétrica",
+        "Como a razão entre a carga e a distância de separação (q / d)"
+      ],
+      "correta": 2,
+      "explicacao": "O vetor momento de dipolo elétrico p é definido como a carga q multiplicada pelo vetor separação d."
+    },
+    {
+      "pergunta": "De acordo com a aula, qual é a dependência com a distância r das componentes do campo elétrico gerado por um dipolo?",
+      "opcoes": [
+        "Proporcional a 1/r²",
+        "Proporcional a 1/r⁴",
+        "Proporcional a 1/r",
+        "Proporcional a 1/r³"
+      ],
+      "correta": 4,
+      "explicacao": "Ao tomar o gradiente negativo do potencial (que depende de 1/r²), as componentes do campo elétrico obtidas são proporcionais a 1/r³."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-14",
+  "iaModelo": "gemini-3.6-flash"
 }

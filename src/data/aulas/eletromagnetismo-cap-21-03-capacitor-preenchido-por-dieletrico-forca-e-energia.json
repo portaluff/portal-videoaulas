@@ -3,15 +3,86 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "rq2BvXKkRDk",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 790,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Nesta aula, o professor analisa a força atrativa e a variação de energia eletrostática associadas à inserção parcial de um dielétrico em um capacitor de placas paralelas.",
+  "resumo": [
+    {
+      "rotulo": "Força atrativa no dielétrico",
+      "texto": "Ao posicionar parcialmente um dielétrico entre as placas de um capacitor carregado, cargas induzidas e os efeitos de borda criam uma força atrativa que puxa a placa dielétrica para dentro do capacitor."
+    },
+    {
+      "rotulo": "Minimização da energia",
+      "texto": "Como a carga total permanece constante e a capacitância aumenta com a entrada do dielétrico, a energia eletrostática do sistema diminui, favorecendo a estabilidade segundo os princípios termodinâmicos."
+    },
+    {
+      "rotulo": "Modelo em paralelo",
+      "texto": "O capacitor parcialmente preenchido é modelado como dois capacitores em paralelo: um contendo vácuo de comprimento (l - x) e outro contendo dielétrico de comprimento x."
+    },
+    {
+      "rotulo": "Cálculo da força eletrostática",
+      "texto": "A força é calculada a partir do gradiente negativo da energia eletrostática em relação à posição x, resultando em uma expressão que depende das permissividades e da capacitância equivalente."
+    },
+    {
+      "rotulo": "Análise do movimento",
+      "texto": "Se o dielétrico for solto sem atrito, ele apresentará um movimento oscilatório não harmônico simples, pois a força varia com a posição através de uma dependência não linear."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "O que acontece quando uma placa dielétrica é parcialmente inserida entre as placas de um capacitor carregado e depois solta?",
+      "opcoes": [
+        "A placa permanece imóvel por falta de campo elétrico.",
+        "A placa é repelida imediatamente para fora do capacitor.",
+        "A placa é puxada para dentro do capacitor por uma força atrativa eletrostática.",
+        "A placa perde sua indução de cargas e cai por efeito gravitacional."
+      ],
+      "correta": 3,
+      "explicacao": "As cargas induzidas nas superfícies do dielétrico e o efeito de borda das linhas de campo exercem uma força neta que atrai a placa para o interior do capacitor."
+    },
+    {
+      "pergunta": "Por que a energia eletrostática diminui à medida que o dielétrico entra no capacitor com carga constante?",
+      "opcoes": [
+        "Porque a capacitância do sistema aumenta mantendo a carga Q inalterada.",
+        "Porque a carga do capacitor é transferida para o dielétrico.",
+        "Porque o campo elétrico no interior do capacitor é anulado totalmente.",
+        "Porque a diferença de potencial entre as placas aumenta significativamente."
+      ],
+      "correta": 1,
+      "explicacao": "Com a carga Q constante, a energia W = Q² / (2C) diminui conforme a capacitância equivalente C aumenta com a presença do dielétrico."
+    },
+    {
+      "pergunta": "Como é modelada a capacitância equivalente do capacitor parcialmente preenchido?",
+      "opcoes": [
+        "Como um único capacitor com permissividade média ponderada.",
+        "Como dois capacitores associados em paralelo.",
+        "Como um circuito com resistor e capacitor em série.",
+        "Como dois capacitores associados em série."
+      ],
+      "correta": 2,
+      "explicacao": "A diferença de potencial é a mesma em toda a extensão das placas, permitindo tratar a região com vácuo e a região com dielétrico como dois capacitores ligados em paralelo."
+    },
+    {
+      "pergunta": "Qual é a natureza do movimento do dielétrico se solto sem atrito no interior do capacitor?",
+      "opcoes": [
+        "Movimento retilíneo uniforme.",
+        "Movimento harmônico simples (MHS).",
+        "Repouso absoluto na posição inicial.",
+        "Movimento oscilatório não harmônico simples."
+      ],
+      "correta": 4,
+      "explicacao": "A força não tem a forma elástica linear F = -kx (já que depende de 1/C²), o que gera um movimento oscilatório, mas não harmônico simples."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-14",
+  "iaModelo": "gemini-3.6-flash"
 }

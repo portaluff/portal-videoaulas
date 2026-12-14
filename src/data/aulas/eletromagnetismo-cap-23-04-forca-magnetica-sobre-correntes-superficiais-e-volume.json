@@ -3,15 +3,86 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "d5PyBCT8VqY",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 806,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre densidades de corrente superficial e volumétrica, força magnética correspondente e a dedução da equação da continuidade.",
+  "resumo": [
+    {
+      "rotulo": "Densidade de corrente superficial",
+      "texto": "Define-se a densidade de corrente superficial K como o produto da densidade superficial de carga sigma pela velocidade das cargas."
+    },
+    {
+      "rotulo": "Força em correntes superficiais",
+      "texto": "A força magnética total sobre uma corrente superficial é calculada integrando-se o produto vetorial entre a densidade de corrente K e o campo magnético sobre a área."
+    },
+    {
+      "rotulo": "Densidade volumétrica de corrente",
+      "texto": "Em um condutor tridimensional, a densidade volumétrica de corrente J é dada pela corrente por unidade de área transversal perpendicular ao fluxo."
+    },
+    {
+      "rotulo": "Cargas pontuais e função Delta",
+      "texto": "Para descrever a densidade de carga e de corrente de uma carga pontual em movimento, emprega-se a função delta de Dirac."
+    },
+    {
+      "rotulo": "Equação da continuidade",
+      "texto": "Utilizando a conservação da carga elétrica e o teorema da divergência, deduz-se que a divergência da densidade de corrente J é igual a menos a variação temporal da densidade de carga rho."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Como é definida a densidade superficial de corrente K em função da densidade de carga superficial σ e da velocidade v?",
+      "opcoes": [
+        "K = σ + v",
+        "K = σ / v",
+        "K = σ * v",
+        "K = v / σ"
+      ],
+      "correta": 3,
+      "explicacao": "A densidade superficial de corrente K é definida como o produto da densidade superficial de carga σ pela velocidade v das cargas."
+    },
+    {
+      "pergunta": "Qual ferramenta matemática é utilizada para expressar a densidade volumétrica de carga de uma partícula pontual?",
+      "opcoes": [
+        "Função delta de Dirac",
+        "Polinômio de Legendre",
+        "Transformada de Laplace",
+        "Série de Fourier"
+      ],
+      "correta": 1,
+      "explicacao": "Para cargas pontuais discretas, a densidade volumétrica de carga é representada com o auxílio da função delta de Dirac concentrada na posição da partícula."
+    },
+    {
+      "pergunta": "Qual teorema é aplicado para converter a integral de superfície da densidade de corrente na integral de volume de sua divergência?",
+      "opcoes": [
+        "Teorema de Stokes",
+        "Teorema Fundamental do Cálculo",
+        "Teorema da Divergência (Gauss)",
+        "Teorema de Green"
+      ],
+      "correta": 3,
+      "explicacao": "O Teorema da Divergência permite transformar a integral de superfície fechada de J · ds na integral de volume da divergência de J."
+    },
+    {
+      "pergunta": "Qual é a forma diferencial da Equação da Continuidade apresentada na aula?",
+      "opcoes": [
+        "∇ · J = ∂ρ/∂t",
+        "∇ × J = - ∂ρ/∂t",
+        "∇ · J = 0",
+        "∇ · J = - ∂ρ/∂t"
+      ],
+      "correta": 4,
+      "explicacao": "A lei de conservação de carga em forma diferencial estabelece que a divergência de J é igual a menos a taxa de variação temporal da densidade de carga (∇ · J = - ∂ρ/∂t)."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-14",
+  "iaModelo": "gemini-3.6-flash"
 }

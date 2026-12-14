@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "HBxOl80XOuk",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 669,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre a Lei de Ampère, sua relação com a Lei de Biot-Savart e sua aplicação no cálculo do campo magnético gerado por um fio reto e infinito.",
+  "resumo": [
+    {
+      "rotulo": "Lei de Biot-Savart",
+      "texto": "Revisa como a Lei de Biot-Savart e o princípio da superposição permitem calcular o campo magnético a partir de distribuições de corrente."
+    },
+    {
+      "rotulo": "Divergência e Rotacional",
+      "texto": "Apresenta a divergência nula do campo magnético e seu rotacional proporcional à densidade de corrente para regimes estacionários."
+    },
+    {
+      "rotulo": "Lei de Ampère Integral",
+      "texto": "Define a integral de linha fechada do campo magnético como sendo igual a mu0 vezes a corrente total que atravessa o contorno."
+    },
+    {
+      "rotulo": "Campo de Fio Infinito",
+      "texto": "Demonstra como a simetria circular ao redor de um fio reto e infinito facilita o cálculo do campo magnético via Lei de Ampère."
+    },
+    {
+      "rotulo": "Superposição de Correntes",
+      "texto": "Discute a dificuldade de usar a Lei de Ampère diretamente para múltiplos fios e destaca o uso do princípio da superposição nesses casos."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "O que estabelece a forma integral da Lei de Ampère para correntes estacionárias?",
+      "opcoes": [
+        "A divergência do campo magnético em qualquer ponto do espaço é igual a zero.",
+        "O campo magnético total de um circuito é sempre inversamente proporcional ao volume.",
+        "A circulação do campo elétrico ao longo de um contorno fechado é igual a mu0 vezes a corrente.",
+        "A integral de linha fechada do campo magnético é igual a mu0 vezes a corrente envolvida."
+      ],
+      "correta": 4,
+      "explicacao": "A forma integral da Lei de Ampère indica que a circulação do campo magnético ao longo de um caminho fechado equivale a mu0 multiplicado pela corrente que atravessa a área delimitada."
+    },
+    {
+      "pergunta": "Qual é a divergência do campo magnético (div B) conforme revisado no início da aula?",
+      "opcoes": [
+        "mu0 vezes J.",
+        "Constante e dependente do raio.",
+        "Zero.",
+        "Igual à densidade de cargas."
+      ],
+      "correta": 3,
+      "explicacao": "Extraída da Lei de Biot-Savart, a divergência do campo magnético B é identicamente nula."
+    },
+    {
+      "pergunta": "Por que a Lei de Ampère simplifica o cálculo do campo magnético de um fio reto infinito?",
+      "opcoes": [
+        "Devido à simetria azimutal, permitindo escolher uma circunferência onde B é paralelo a dl e possui módulo constante.",
+        "Porque a corrente elétrica ao longo de um fio infinito diminui exponencialmente com a distância.",
+        "Porque o vetor densidade de corrente J passa a ser nulo em todas as direções fora do fio.",
+        "Porque ela elimina a necessidade de integrar qualquer função escalar ao longo da linha de corrente."
+      ],
+      "correta": 1,
+      "explicacao": "A simetria em torno do fio infinito permite escolher uma trajetória circular concêntrica na qual o campo magnético tem magnitude constante e direção paralela ao elemento de linha de integração."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-14",
+  "iaModelo": "gemini-3.6-flash"
 }

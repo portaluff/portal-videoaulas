@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "vgVFDUzCCNE",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 1141,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "O professor Kaled Dechoum analisa a variação da capacitância, carga, campo elétrico e energia armazenada em capacitores com dielétricos sob condições de carga constante e DDP constante.",
+  "resumo": [
+    {
+      "rotulo": "Capacitor isolado com dielétrico",
+      "texto": "Ao inserir um dielétrico em um capacitor isolado com carga fixa, surgem cargas de polarização que geram um campo elétrico oposto, reduzindo a DDP entre as placas."
+    },
+    {
+      "rotulo": "Aumento da capacitância",
+      "texto": "Como a DDP diminui mantendo a mesma carga livre, a capacitância do capacitor aumenta proporcionalmente à permissividade relativa do dielétrico."
+    },
+    {
+      "rotulo": "Capacitor conectado à bateria",
+      "texto": "Com a voltagem mantida constante por uma bateria, a inserção do dielétrico faz com que a bateria forneça carga extra para manter o campo elétrico inalterado."
+    },
+    {
+      "rotulo": "Vetor deslocamento elétrico",
+      "texto": "O vetor deslocamento elétrico D associa-se exclusivamente às cargas livres, permanecendo inalterado no caso de carga fixa e aumentando no caso de voltagem constante."
+    },
+    {
+      "rotulo": "Energia armazenada no campo",
+      "texto": "A energia total armazenada na presença do dielétrico pode ser expressa pela integração no volume do produto escalar entre os vetores deslocamento elétrico D e campo elétrico E."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "O que acontece com a diferença de potencial (DDP) de um capacitor isolado (carga fixa) ao inserir um dielétrico entre suas placas?",
+      "opcoes": [
+        "A DDP permanece rigorosamente inalterada.",
+        "A DDP diminui devido ao campo elétrico oposto criado pelas cargas de polarização.",
+        "A DDP se anula devido ao isolamento do dielétrico.",
+        "A DDP aumenta proporcionalmente à constante dielétrica."
+      ],
+      "correta": 2,
+      "explicacao": "As cargas de polarização induzidas na superfície do dielétrico criam um campo elétrico em sentido oposto ao campo das placas, reduzindo a DDP resultante."
+    },
+    {
+      "pergunta": "Em um capacitor conectado a uma bateria de voltagem constante, qual grandeza é alterada após a inserção do dielétrico?",
+      "opcoes": [
+        "A capacitância do sistema diminui.",
+        "A diferença de potencial entre as placas diminui.",
+        "O campo elétrico entre as placas diminui.",
+        "A carga livre nas placas aumenta pois a bateria fornece carga adicional."
+      ],
+      "correta": 4,
+      "explicacao": "Como a bateria fixa a DDP e o campo elétrico, a capacitância aumentada exige uma carga maior nas placas, fornecida diretamente pela bateria."
+    },
+    {
+      "pergunta": "Qual é a fórmula da energia armazenada no campo eletrostático em termos dos vetores D e E em um meio dielétrico?",
+      "opcoes": [
+        "W = integral( D . D dV )",
+        "W = 1/2 * integral( P . E dV )",
+        "W = 1/2 * integral( D . E dV )",
+        "W = 1/2 * integral( E . E dV )"
+      ],
+      "correta": 3,
+      "explicacao": "Conforme deduzido na aula, a densidade de energia na presença do dielétrico é dada por 1/2 * (D . E), resultando na energia total por integração volumétrica."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-14",
+  "iaModelo": "gemini-3.6-flash"
 }

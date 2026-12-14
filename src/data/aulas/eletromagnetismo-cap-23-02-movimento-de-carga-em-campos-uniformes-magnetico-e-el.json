@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "9dHpEvDK-EY",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 1472,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre a trajetória e as equações de movimento de cargas elétricas sob a ação de campos magnéticos e elétricos uniformes.",
+  "resumo": [
+    {
+      "rotulo": "Movimento em Campo Magnético",
+      "texto": "Análise do movimento de uma carga em um campo magnético uniforme considerando a decomposição da velocidade em componentes paralela e perpendicular ao campo."
+    },
+    {
+      "rotulo": "Trajetória Helicoidal",
+      "texto": "Demonstração de que a força magnética atua como força centrípeta na componente perpendicular, resultando em uma trajetória helicoidal de raio R = m*V_perpendicular / (q*B)."
+    },
+    {
+      "rotulo": "Campos Cruzados",
+      "texto": "Configuração de um problema com campo elétrico e campo magnético uniformes e ortogonais entre si agindo sobre uma partícula carregada."
+    },
+    {
+      "rotulo": "Equações de Movimento Acopladas",
+      "texto": "Formulação das equações diferenciais do movimento a partir da Segunda Lei de Newton com a força de Lorentz completa."
+    },
+    {
+      "rotulo": "Trajetória Cicloidal",
+      "texto": "Resolução do sistema diferencial acoplado e integração para mostrar que a trajetória da partícula a partir do repouso descreve uma cicloide."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é o formato da trajetória de uma carga em um campo magnético uniforme quando sua velocidade possui componentes paralela e perpendicular ao campo?",
+      "opcoes": [
+        "Hélice (helicoidal)",
+        "Linha reta",
+        "Parábola",
+        "Cicloide"
+      ],
+      "correta": 1,
+      "explicacao": "A componente perpendicular da velocidade gera rotação circular centrípeta, enquanto a componente paralela mantém movimento inercial ao longo das linhas de campo, resultando em uma hélice."
+    },
+    {
+      "pergunta": "Como se expressa o raio da trajetória circular gerada pela componente perpendicular da velocidade de uma carga em um campo magnético uniforme?",
+      "opcoes": [
+        "R = m * q * B / V_perpendicular",
+        "R = V_perpendicular * B / (m * q)",
+        "R = m * V_perpendicular / (q * B)",
+        "R = q * B / (m * V_perpendicular)"
+      ],
+      "correta": 3,
+      "explicacao": "Igualando a força magnética à força centrípeta (q * V_perpendicular * B = m * V_perpendicular^2 / R), isola-se o raio obtendo R = m * V_perpendicular / (q * B)."
+    },
+    {
+      "pergunta": "Qual é a trajetória descrita por uma carga liberada do repouso na presença de campos elétrico e magnético uniformes e ortogonais entre si?",
+      "opcoes": [
+        "Elipse",
+        "Hipérbole",
+        "Cicloide",
+        "Espiral helicoidal"
+      ],
+      "correta": 3,
+      "explicacao": "A partícula é acelerada pelo campo elétrico e em seguida defletida pela força magnética, gerando equações de movimento cujas soluções paramétricas definem uma cicloide."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-14",
+  "iaModelo": "gemini-3.6-flash"
 }

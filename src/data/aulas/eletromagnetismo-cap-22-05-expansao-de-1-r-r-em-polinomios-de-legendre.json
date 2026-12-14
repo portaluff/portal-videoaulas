@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "BwYy_8-S5mc",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 1275,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre a expansão do termo 1/|r-r'| em série de Taylor e polinômios de Legendre para o cálculo do potencial eletrostático de uma distribuição de cargas.",
+  "resumo": [
+    {
+      "rotulo": "Hierarquia Multipolar",
+      "texto": "A aula inicia revisando a hierarquia das distribuições de carga (monopolo, dipolo, quadrupolo e octupolo), mostrando como o potencial decai mais rapidamente com a distância à medida que a ordem multipolar aumenta."
+    },
+    {
+      "rotulo": "Potencial Eletrostático Geral",
+      "texto": "Apresenta-se a solução exata do potencial elétrico gerado por uma distribuição contínua de cargas por meio de uma integral de volume sobre a densidade de carga."
+    },
+    {
+      "rotulo": "Aplicação da Lei dos Cossenos",
+      "texto": "O módulo do vetor diferença |r-r'| no denominador da integral é reescrito utilizando a lei dos cossenos em função dos módulos de r, r' e do ângulo teta entre eles."
+    },
+    {
+      "rotulo": "Expansão em Série de Taylor",
+      "texto": "Considerando o ponto de observação muito distante da distribuição de cargas (r muito maior que r'), o termo binomial (1 + epsilon)^(-1/2) é expandido em série de Taylor."
+    },
+    {
+      "rotulo": "Polinômios de Legendre",
+      "texto": "Ao reagrupar os termos em potências crescentes da razão (r'/r), identificam-se os polinômios de Legendre P_n(cos teta) como os coeficientes angulares da expansão multipolar."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Como o potencial eletrostático V varia com a distância r para um quadrupolo elétrico de carga e dipolo nulos?",
+      "opcoes": [
+        "V é proporcional a 1/r^4",
+        "V é proporcional a 1/r^3",
+        "V é proporcional a 1/r",
+        "V é proporcional a 1/r^2"
+      ],
+      "correta": 2,
+      "explicacao": "Conforme apresentado no quadro, o potencial do monopolo cai com 1/r, o do dipolo com 1/r^2, o do quadrupolo com 1/r^3 e o do octupolo com 1/r^4."
+    },
+    {
+      "pergunta": "Qual hipótese física justifica a expansão do denominador |r - r'| em série de Taylor?",
+      "opcoes": [
+        "O ângulo teta entre os vetores de posição é sempre reto.",
+        "O ponto de observação está muito distante da distribuição de carga, de modo que r >> r'.",
+        "A densidade de carga é constante em todo o espaço.",
+        "A carga total da distribuição é exatamente zero."
+      ],
+      "correta": 2,
+      "explicacao": "A aproximação em série é válida ao considerar o potencial muito longe da fonte de carga, o que torna a razão r'/r muito menor que 1."
+    },
+    {
+      "pergunta": "Qual é a expressão final obtida para a expansão de 1/|r - r'| em termos dos polinômios de Legendre?",
+      "opcoes": [
+        "Uma soma finita contendo apenas os dois primeiros termos angulares",
+        "(1/r^2) vezes o somatório em n de (r/r')^n P_n(cos teta)",
+        "(1/r) vezes o somatório em n de (r'/r)^n P_n(cos teta)",
+        "O produto direto entre o potencial do monopolo e o potencial do dipolo"
+      ],
+      "correta": 3,
+      "explicacao": "Ao organizar a expansão pelas potências de (r'/r), cada termo angular é identificado exatamente como um polinômio de Legendre P_n(cos teta), multiplicado por (1/r)*(r'/r)^n."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-14",
+  "iaModelo": "gemini-3.6-flash"
 }

@@ -3,15 +3,71 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "H10NaCGD-Lc",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 1145,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula introduz a geometria dos multipolos eletrostáticos e demonstra matemática da expansão da distância inversa em séries de polinômios de Legendre.",
+  "resumo": [
+    {
+      "rotulo": "Geometria dos Multipolos",
+      "texto": "Apresentação das configurações de carga para monopolo, dipolo, quadrupolo e octupolo, destacando como o potencial de cada um varia inversamente com potências crescentes da distância."
+    },
+    {
+      "rotulo": "Potencial e Equação de Poisson",
+      "texto": "Revisão da solução geral para o potencial gerado por uma distribuição contínua de carga e sua relação com a equação de Poisson."
+    },
+    {
+      "rotulo": "Expansão em Série de Taylor",
+      "texto": "Desenvolvimento do termo 1/|r - r'| utilizando a lei dos cossenos e aproximações em série de Taylor para pontos distantes da distribuição de carga."
+    },
+    {
+      "rotulo": "Polinômios de Legendre",
+      "texto": "Reagrupamento dos termos da expansão em potências de (r'/r), identificando a emergência dos polinômios de Legendre como base para a expansão multipolar."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Como o potencial elétrico V varia com a distância r para uma configuração de quadrupolo elétrico?",
+      "opcoes": [
+        "Proporcional a 1/r⁴",
+        "Proporcional a 1/r",
+        "Proporcional a 1/r²",
+        "Proporcional a 1/r³"
+      ],
+      "correta": 4,
+      "explicacao": "Na aula, o professor mostra que o potencial do monopolo varia com 1/r, do dipolo com 1/r² e do quadrupolo com 1/r³."
+    },
+    {
+      "pergunta": "Qual configuração geométrica é mostrada pelo professor para exemplificar um octupolo elétrico?",
+      "opcoes": [
+        "Cargas com sinais alternados dispostas nos vértices de um cubo",
+        "Cargas positivas e negativas dispostas em um retângulo plano",
+        "Duas cargas opostas alinhadas horizontalmente",
+        "Uma única carga pontual no centro do sistema"
+      ],
+      "correta": 1,
+      "explicacao": "O professor desenha um cubo com cargas com sinais alternados em seus vértices para ilustrar um octupolo elétrico."
+    },
+    {
+      "pergunta": "Qual base de funções surge naturalmente no desenvolvimento do termo 1/|r - r'| para pontos distantes?",
+      "opcoes": [
+        "Polinômios de Legendre",
+        "Funções de Bessel",
+        "Polinômios de Hermite",
+        "Séries de Fourier"
+      ],
+      "correta": 1,
+      "explicacao": "Ao reagrupar as potências de (r'/r) na expansão em série, os coeficientes angulares obtidos correspondem aos polinômios de Legendre P_n(cos θ)."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-14",
+  "iaModelo": "gemini-3.6-flash"
 }

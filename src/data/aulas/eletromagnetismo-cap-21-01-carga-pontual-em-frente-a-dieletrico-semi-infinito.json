@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "PSc6aT3DDiU",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 1154,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula aborda a aplicação do método das imagens para determinar as densidades de carga induzidas, a carga imagem e a força eletrostática em um sistema composto por uma carga pontual próxima a um meio dielétrico semi-infinito.",
+  "resumo": [
+    {
+      "rotulo": "Densidade volumétrica de carga",
+      "texto": "O professor demonstra que a densidade volumétrica de carga ligada dentro de um dielétrico linear e homogêneo é proporcional à densidade volumétrica de carga livre."
+    },
+    {
+      "rotulo": "Ausência de carga ligada interna",
+      "texto": "Na ausência de cargas livres no interior do dielétrico, a densidade volumétrica de carga ligada é nula no meio."
+    },
+    {
+      "rotulo": "Densidade superficial de carga",
+      "texto": "Calcula-se a densidade superficial de carga ligada na interface do dielétrico considerando as contribuições da carga pontual e da própria superfície carregada."
+    },
+    {
+      "rotulo": "Carga imagem equivalente",
+      "texto": "A integração da densidade superficial de carga ao longo da interface resulta na carga total induzida, que atua como a carga imagem do problema."
+    },
+    {
+      "rotulo": "Limite para condutores",
+      "texto": "A análise do limite em que a suscetibilidade elétrica tende ao infinito mostra que o comportamento do dielétrico se reduz ao de um condutor perfeito."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é o valor da densidade volumétrica de carga ligada no interior de um dielétrico linear e homogêneo sem cargas livres acumuladas?",
+      "opcoes": [
+        "Nula",
+        "Igual à permissividade do meio",
+        "Dependente da distância até a carga externa",
+        "Infinita"
+      ],
+      "correta": 1,
+      "explicacao": "Como a densidade volumétrica de carga ligada é proporcional à densidade de carga livre no interior do dielétrico, ela resulta em zero quando não há cargas livres no meio."
+    },
+    {
+      "pergunta": "O que acontece com a carga induzida no dielétrico quando sua suscetibilidade elétrica tende ao infinito?",
+      "opcoes": [
+        "A carga induzida anula-se completamente",
+        "O resultado se reduz ao caso de um plano condutor perfeito",
+        "O campo elétrico externo torna-se nulo",
+        "A carga imagem desloca-se para o infinito"
+      ],
+      "correta": 2,
+      "explicacao": "No limite de suscetibilidade elétrica infinita, a razão entre a suscetibilidade e ela somada a 2 tende a 1, recuperando exatamente a carga imagem do caso condutor."
+    },
+    {
+      "pergunta": "Qual é o valor da carga imagem equivalente obtida para calcular o potencial na região externa ao dielétrico?",
+      "opcoes": [
+        "q_B = -q * (chi_e / (chi_e + 2))",
+        "q_B = 0",
+        "q_B = +q * (chi_e / (chi_e + 2))",
+        "q_B = -q"
+      ],
+      "correta": 1,
+      "explicacao": "A integração da densidade superficial de carga ligada sobre o plano infinito gera uma carga total induzida q_B = -q * (chi_e / (chi_e + 2)), que atua como carga imagem."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-14",
+  "iaModelo": "gemini-3.6-flash"
 }

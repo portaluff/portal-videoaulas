@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "EB3it-S2-Ak",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 867,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre o cálculo da força magnética exercida sobre correntes elétricas e a análise do trabalho no movimento de condutores.",
+  "resumo": [
+    {
+      "rotulo": "Força em elemento de corrente",
+      "texto": "A partir da força de Lorentz em cargas pontuais, deduz-se que a força magnética infinitesimal em um elemento de fio percorrido por corrente é dada por dF = I dl x B."
+    },
+    {
+      "rotulo": "Força total sobre o condutor",
+      "texto": "A força magnética resultante sobre um fio condutor imerso num campo magnético é obtida integrando o elemento infinitesimal de força ao longo do comprimento do fio."
+    },
+    {
+      "rotulo": "Balança magnética",
+      "texto": "Ilustra-se o uso da força magnética para equilibrar a força peso de um corpo suspenso em uma espira retangular imersa em um campo magnético externo."
+    },
+    {
+      "rotulo": "Discussão sobre trabalho",
+      "texto": "Analisa-se a contradição aparente da força magnética realizar trabalho ao deslocar o condutor verticalmente."
+    },
+    {
+      "rotulo": "Origem do trabalho",
+      "texto": "Demonstra-se que a força magnética não realiza trabalho sobre as cargas, pois o trabalho efetivo é realizado pela bateria ao manter a corrente elétrica contra as forças de colisão."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a expressão para a força magnética infinitesimal dF que atua em um elemento de fio de comprimento dl percorrido por corrente I em um campo B?",
+      "opcoes": [
+        "dF = lambda (v . B) dl",
+        "dF = I (dl . B)",
+        "dF = q (B x v)",
+        "dF = I (dl x B)"
+      ],
+      "correta": 4,
+      "explicacao": "Como mostrado na aula, a força magnética infinitesimal em um segmento de fio é expressa pelo produto vetorial dF = I (dl x B)."
+    },
+    {
+      "pergunta": "Em um sistema de balança magnética em equilíbrio, a força peso de um corpo pendurado é igualada a qual grandeza?",
+      "opcoes": [
+        "Ao campo elétrico induzido na espira",
+        "À força de atrito entre os elétrons e a rede",
+        "À força magnética atuante no trecho horizontal do condutor",
+        "Ao vetor velocidade de deriva dos elétrons"
+      ],
+      "correta": 3,
+      "explicacao": "No exemplo da balança magnética, a força magnética vertical para cima atua no trecho horizontal do fio e equilibra a força peso do corpo suspenso."
+    },
+    {
+      "pergunta": "Por que a força magnética não realiza trabalho sobre cargas elétricas individuais?",
+      "opcoes": [
+        "Porque a bateria consome toda a energia antes da carga se mover.",
+        "Porque a força magnética é sempre perpendicular à velocidade vetorial total das cargas.",
+        "Porque os elétrons não possuem massa relevante no cálculo do trabalho.",
+        "Porque o campo magnético possui intensidade constante ao longo de todo o fio."
+      ],
+      "correta": 2,
+      "explicacao": "A força de Lorentz magnética é sempre perpendicular à velocidade total da carga, o que implica que o produto escalar entre força e deslocamento instantâneo é zero."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-14",
+  "iaModelo": "gemini-3.6-flash"
 }

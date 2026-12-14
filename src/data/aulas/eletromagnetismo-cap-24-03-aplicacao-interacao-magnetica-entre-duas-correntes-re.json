@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "zdxoZpiKGV4",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 403,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Esta aula analisa a interação magnética entre dois fios condutores retilíneos e paralelos percorridos por correntes elétricas no mesmo sentido.",
+  "resumo": [
+    {
+      "rotulo": "Correntes retilíneas paralelas",
+      "texto": "Apresenta-se a situação de dois fios condutores muito longos, paralelos e separados por uma distância r, percorrida por correntes elétricas."
+    },
+    {
+      "rotulo": "Campo magnético gerado",
+      "texto": "O campo magnético gerado pela corrente do primeiro fio atua na posição do segundo fio, direcionando-se para dentro do plano do quadro."
+    },
+    {
+      "rotulo": "Força magnética de atração",
+      "texto": "Através do produto vetorial entre o vetor comprimento e o campo magnético, determina-se que dois fios com correntes no mesmo sentido se atraem."
+    },
+    {
+      "rotulo": "Terceira lei de Newton",
+      "texto": "Discute-se a força exercida entre os fios e a conservação do momento no campo magnético."
+    },
+    {
+      "rotulo": "Força por unidade de comprimento",
+      "texto": "Calcula-se a expressão da força magnética por unidade de comprimento entre os fios, mostrando que ela varia inversamente com a distância r."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é o efeito magnético observado entre dois fios condutores retilíneos paralelos percorrido por correntes no mesmo sentido?",
+      "opcoes": [
+        "Os fios exercem forças magnéticas de repulsão mútua.",
+        "Os fios exercem forças magnéticas de atração mútua.",
+        "Os fios giram em torno do próprio eixo sem se aproximar.",
+        "A força magnética resultante em ambos os fios é nula."
+      ],
+      "correta": 2,
+      "explicacao": "Utilizando a regra do produto vetorial dL x B para a força magnética, verifica-se que correntes no mesmo sentido resultam em atração mútua entre os fios."
+    },
+    {
+      "pergunta": "Como é expresso o módulo do campo magnético gerado por um fio longo com corrente i1 a uma distância r?",
+      "opcoes": [
+        "B1 = 2 * pi * mu_0 * i1 * r",
+        "B1 = (mu_0 * i1) / (4 * pi * r^2)",
+        "B1 = (mu_0 * i1 * r) / (2 * pi)",
+        "B1 = (mu_0 * i1) / (2 * pi * r)"
+      ],
+      "correta": 4,
+      "explicacao": "O campo magnético a uma distância r de um fio condutor retilíneo extenso é dado por B1 = (mu_0 * i1) / (2 * pi * r)."
+    },
+    {
+      "pergunta": "Como a força por unidade de comprimento entre dois fios paralelos varia com a distância r que os separa?",
+      "opcoes": [
+        "É inversamente proporcional a r^2.",
+        "É inversamente proporcional a r.",
+        "É diretamente proporcional a r.",
+        "Independe da distância r."
+      ],
+      "correta": 2,
+      "explicacao": "A fórmula F/L = (mu_0 * i1 * i2) / (2 * pi * r) demonstra que a força por unidade de comprimento cai com 1/r."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-14",
+  "iaModelo": "gemini-3.6-flash"
 }

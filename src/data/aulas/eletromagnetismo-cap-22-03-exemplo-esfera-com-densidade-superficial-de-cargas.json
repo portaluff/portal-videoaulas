@@ -3,15 +3,79 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "v3EZXQV0Y6s",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 1717,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre a determinação do potencial eletrostático e do campo elétrico para uma esfera com densidade superficial de carga utilizando expansão multipolar e polinômios de Legendre.",
+  "resumo": [
+    {
+      "rotulo": "Introdução ao Problema",
+      "texto": "Apresenta-se a resolução do Exemplo 3.9 do livro, no qual uma esfera de raio R possui uma distribuição de carga superficial conhecida sigma(theta), buscando-se o potencial em todo o espaço."
+    },
+    {
+      "rotulo": "Soluções Geral e Regiões",
+      "texto": "A soluçao para o potencial interno (r < R) e externo (r > R) é expressa em termos de somatórios com polinômios de Legendre e coeficientes A_l e B_l."
+    },
+    {
+      "rotulo": "Condições de Contorno",
+      "texto": "Definem-se as duas condições de contorno em r = R: a continuidade do potencial e a descontinuidade de sua derivada parcial em relação a r devido à carga superficial."
+    },
+    {
+      "rotulo": "Relação entre Coeficientes",
+      "texto": "A continuidade do potencial em r = R permite encontrar uma relação direta expressando B_l em função de A_l e do raio R."
+    },
+    {
+      "rotulo": "Ortogonalidade dos Polinômios",
+      "texto": "Aplica-se a propriedade de ortogonalidade dos polinômios de Legendre para isolar o coeficiente A_l por meio de uma integração em theta."
+    },
+    {
+      "rotulo": "Caso com Dipolo Elétrico",
+      "texto": "Aplica-se o resultado para uma densidade proporcional a cos(theta), mostrando que o potencial externo equivale ao de um dipolo e o campo elétrico interno é uniforme."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é o comportamento do potencial elétrico ao atravessar a superfície eletrizada de uma esfera de raio R?",
+      "opcoes": [
+        "Diverge para o infinito na fronteira",
+        "Anula-se identicamente em toda a superfície",
+        "É contínuo, ou seja, V_in(R, theta) = V_out(R, theta)",
+        "Apresenta um salto proporcional à densidade de carga"
+      ],
+      "correta": 3,
+      "explicacao": "A integral de linha do campo elétrico entre dois pontos infinitamente próximos em lados opostos da fronteira tende a zero, garantindo a continuidade do potencial elétrico."
+    },
+    {
+      "pergunta": "Qual propriedade dos polinômios de Legendre é utilizada para isolar os coeficientes da expansão na solução?",
+      "opcoes": [
+        "Simetria de paridade constante",
+        "Ortogonalidade",
+        "Invariância de escala",
+        "Periodicidade azimutal"
+      ],
+      "correta": 2,
+      "explicacao": "Ao multiplicar a equação por um polinômio P_l'(cos theta) e integrar de 0 a pi, a propriedade de ortogonalidade faz com que todos os termos da soma se anulem, exceto quando l = l'."
+    },
+    {
+      "pergunta": "Quando a densidade superficial de carga é dada por sigma(theta) = K cos(theta), qual é a característica do campo elétrico no interior da esfera?",
+      "opcoes": [
+        "Variável proporcionalmente ao inverso do quadrado da distância",
+        "Radialmente dependente da distância à origem",
+        "Uniforme e paralelo ao eixo Z",
+        "Nulo em todos os pontos internos"
+      ],
+      "correta": 3,
+      "explicacao": "Como apenas o termo l = 1 sobrevive, o potencial interno fica proporcional a r cos(theta), que corresponde à coordenada cartesiana z; portanto, o gradiente resulta em um campo elétrico constante e uniforme."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-14",
+  "iaModelo": "gemini-3.6-flash"
 }

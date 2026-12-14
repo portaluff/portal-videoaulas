@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "gOyVAKvIJgQ",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 761,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula introduz os conceitos de magnetostática, abordando a interação entre correntes elétricas, a experiência de Oersted, a força de Lorentz e a interpretação relativística da força magnética.",
+  "resumo": [
+    {
+      "rotulo": "Transição para a Magnetostática",
+      "texto": "O professor apresenta a transição da eletrostática para a magnetostática ao analisar sistemas nos quais as cargas elétricas se encontram em movimento."
+    },
+    {
+      "rotulo": "Interação entre Correntes",
+      "texto": "Demonstra-se empiricamente que fios percorridos por correntes no mesmo sentido sofrem atração mútua, enquanto correntes em sentidos opostos se repelem."
+    },
+    {
+      "rotulo": "Experiência de Oersted",
+      "texto": "Aborda-se a observação de que uma agulha magnética é defletida na presença de uma corrente elétrica, orientando-se segundo linhas de campo magnético circulares em torno do condutor."
+    },
+    {
+      "rotulo": "Força de Lorentz",
+      "texto": "Define-se a força magnética sobre uma carga em movimento pela expressão F = q(v x B), assim como a força eletromagnética total quando há campo elétrico presente."
+    },
+    {
+      "rotulo": "Interpretação Relativística",
+      "texto": "Explica-se a força magnética como decorrência da força eletrostática sob o efeito da contração espacial da relatividade restrita na densidade de cargas do condutor."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "O que se observa quanto à força entre dois fios condutores paralelos quando ambos são percorridos por correntes elétricas no mesmo sentido?",
+      "opcoes": [
+        "Os fios repelem-se mutuamente.",
+        "Os fios sofrem deflexão em direções opostas de rotação.",
+        "Os fios atraem-se mutuamente.",
+        "Nenhuma força é exercida entre os fios."
+      ],
+      "correta": 3,
+      "explicacao": "Conforme apresentado na aula, correntes elétricas paralelas que fluem na mesma direção e sentido geram uma força magnética de atração entre os condutores."
+    },
+    {
+      "pergunta": "Qual é a expressão matemática da Força de Lorentz completa para uma carga q sob ação simultânea de campos elétrico (E) e magnético (B)?",
+      "opcoes": [
+        "F = q (E . v + B)",
+        "F = q (E x B)",
+        "F = q (v . B) E",
+        "F = q (E + v x B)"
+      ],
+      "correta": 4,
+      "explicacao": "A força eletromagnética total sobre uma carga q com velocidade v na presença dos campos E e B é dada vetorialmente por F = q (E + v x B)."
+    },
+    {
+      "pergunta": "Como a relatividade restrita permite explicar o surgimento da força magnética sobre uma carga em movimento próxima a um fio neutro?",
+      "opcoes": [
+        "Pela dilatação temporal das cargas positivas em repouso no condutor.",
+        "Pela alteração na magnitude escalar da carga elétrica devido ao movimento.",
+        "Pelo efeito gravitacional produzido pelo movimento dos elétrons.",
+        "Pela contração espacial das distâncias entre cargas no referencial móvel, gerando uma densidade líquida de carga e uma força elétrica equivalente."
+      ],
+      "correta": 4,
+      "explicacao": "No referencial da carga em movimento, a contração do espaço da relatividade restrita altera a densidade relativa das cargas no condutor, resultando em um campo elétrico efetivo que atrai a carga."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-14",
+  "iaModelo": "gemini-3.6-flash"
 }

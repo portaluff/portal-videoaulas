@@ -3,15 +3,71 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "1a2TrGNQp3c",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 682,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula apresenta a expansão multipolar do potencial elétrico e deduz os termos de monopolo e dipolo com um exemplo de cargas discretas.",
+  "resumo": [
+    {
+      "rotulo": "Expansão do potencial elétrico",
+      "texto": "Substitui-se a série dos polinômios de Legendre na expressão integral geral do potencial elétrico."
+    },
+    {
+      "rotulo": "Hierarquia dos multipolos",
+      "texto": "O potencial é decomposto nos termos de monopolo (1/r), dipolo (1/r²) e quadrupolo (1/r³)."
+    },
+    {
+      "rotulo": "Momento de dipolo elétrico",
+      "texto": "O termo de ordem n=1 define a expressão geral do vetor momento de dipolo elétrico p para uma distribuição contínua de cargas."
+    },
+    {
+      "rotulo": "Exemplo de cargas discretas",
+      "texto": "Aplica-se a função delta de Dirac para calcular o momento de dipolo de duas cargas opostas dispostas no eixo z, obtendo o resultado esperado p = q*d."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Como varia com a distância r a contribuição do termo de dipolo no potencial elétrico?",
+      "opcoes": [
+        "Inversamente proporcional ao cubo de r",
+        "Inversamente proporcional a r",
+        "Inversamente proporcional ao quadrado de r",
+        "Proporcional à distância r"
+      ],
+      "correta": 3,
+      "explicacao": "Na expansão multipolar do potencial elétrico, o termo de dipolo (n=1) decai proporcionalmente a 1/r²."
+    },
+    {
+      "pergunta": "O que representa a integral da densidade volumétrica de carga rho(r') sobre todo o volume no termo de monopolo (n=0)?",
+      "opcoes": [
+        "A energia potencial eletrostática",
+        "A carga elétrica total do sistema Q",
+        "O momento de quadrupolo",
+        "O momento de dipolo elétrico p"
+      ],
+      "correta": 2,
+      "explicacao": "A integração da densidade de carga rho no volume resulta na carga líquida total Q do sistema."
+    },
+    {
+      "pergunta": "Para duas cargas opostas +q em z = d/2 e -q em z = -d/2, qual é o momento de dipolo elétrico p obtido na aula?",
+      "opcoes": [
+        "p = q * d / 2 na direção x",
+        "p = 2 * q * d na direção z",
+        "p = 0",
+        "p = q * d na direção z"
+      ],
+      "correta": 4,
+      "explicacao": "Através da integração com deltas de Dirac, o momento de dipolo resulta em p = q*d apontando no sentido positivo do eixo z."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-14",
+  "iaModelo": "gemini-3.6-flash"
 }

@@ -3,15 +3,79 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "l8Zrbl5XKYw",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 668,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula aborda a aplicação da Lei de Biot-Savart para calcular o campo magnético gerado por uma carga em movimento e analisa a relação entre os campos elétrico e magnético sob a perspectiva de diferentes referenciais.",
+  "resumo": [
+    {
+      "rotulo": "Referencial em repouso relativo",
+      "texto": "No referencial 1, que se move junto com a carga elétrica, a partícula encontra-se em repouso e produz apenas um campo elétrico radial."
+    },
+    {
+      "rotulo": "Referencial em movimento relativo",
+      "texto": "No referencial 2, em relação ao qual a carga se move com velocidade v, observa-se tanto o campo elétrico quanto um campo magnético."
+    },
+    {
+      "rotulo": "Adaptação da Lei de Biot-Savart",
+      "texto": "Para calcular o campo magnético de uma carga pontual em movimento, substitui-se o elemento de corrente i dl por um termo equivalente contendo a carga, a velocidade e a função delta de Dirac."
+    },
+    {
+      "rotulo": "Relação entre campos",
+      "texto": "Ao reescrever o campo magnético obtido, utiliza-se a relação com a permissividade e a permeabilidade do vácuo para mostrar que B = (1/c²) v x E."
+    },
+    {
+      "rotulo": "Efeito relativístico",
+      "texto": "Demonstra-se que o campo magnético pode ser interpretado como um efeito cinemático ou relativístico do campo elétrico devido ao estado de movimento da carga."
+    },
+    {
+      "rotulo": "Geometria do campo magnético",
+      "texto": "As linhas de campo magnético circundam a trajetória da carga, sendo mais intensas nas proximidades da partícula e diminuindo com o quadrado da distância."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual campo é observado no referencial 1, no qual o observador se desloca junto com a carga elétrica?",
+      "opcoes": [
+        "Apenas um campo magnético circular.",
+        "Tanto um campo elétrico quanto um campo magnético.",
+        "Nenhum campo eletromagnético.",
+        "Apenas um campo elétrico radial."
+      ],
+      "correta": 4,
+      "explicacao": "Para um observador que acompanha a carga, ela está em repouso, gerando exclusivamente um campo elétrico estático e radial."
+    },
+    {
+      "pergunta": "Como a Lei de Biot-Savart é adaptada para determinar o campo magnético de uma carga pontual em movimento?",
+      "opcoes": [
+        "Multiplicando o campo elétrico pelo potencial eletrostático.",
+        "Substituindo o vetor posição pelo vetor aceleração da carga.",
+        "Eliminando o produto vetorial da fórmula original.",
+        "Substituindo o elemento de corrente pelo produto da carga pela velocidade."
+      ],
+      "correta": 4,
+      "explicacao": "O termo de elemento de corrente i dl é substituído pelo produto da carga pela sua velocidade (q v) ponderado por uma função delta de localização."
+    },
+    {
+      "pergunta": "Qual é a expressão que relaciona o campo magnético B e o campo elétrico E gerados pela carga em movimento no referencial 2?",
+      "opcoes": [
+        "B = (1/c) (E x v)",
+        "B = (1/c²) (v x E)",
+        "B = c² (v x E)",
+        "B = c (v · E)"
+      ],
+      "correta": 2,
+      "explicacao": "A combinação das constantes mu0 e epsilon0 resulta em 1/c², permitindo escrever o campo magnético como B = (1/c²) (v x E)."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-14",
+  "iaModelo": "gemini-3.6-flash"
 }

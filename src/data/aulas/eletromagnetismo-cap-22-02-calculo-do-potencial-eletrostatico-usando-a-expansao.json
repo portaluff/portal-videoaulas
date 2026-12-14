@@ -3,15 +3,90 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "di0UOOzKNFE",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 665,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Esta aula apresenta o desenvolvimento da expansão multipolar para o potencial eletrostático, definindo os termos monopolar, dipolar e quadrupolar, com exemplo de cálculo do momento de dipolo elétrico.",
+  "resumo": [
+    {
+      "rotulo": "Expansão do Potencial",
+      "texto": "O potencial eletrostático é expandido substituindo a expressão da expansão de 1/|r - r'| na integral geral do potencial."
+    },
+    {
+      "rotulo": "Termo Monopolar",
+      "texto": "O primeiro termo (n = 0) representa o contribuição da carga total do sistema e varia com 1/r."
+    },
+    {
+      "rotulo": "Termo Dipolar",
+      "texto": "O segundo termo (n = 1) varia com 1/r^2 e introduz a definição do vetor momento de dipolo elétrico."
+    },
+    {
+      "rotulo": "Termos de Ordem Superior",
+      "texto": "O termo quadrupolar envolve o polinômio de Legendre P_2 e varia com 1/r^3, seguido por contribuições de ordens superiores."
+    },
+    {
+      "rotulo": "Exemplo com Cargas Pontuais",
+      "texto": "A densidade de carga para um par de cargas opostas é formulada usando funções delta de Dirac."
+    },
+    {
+      "rotulo": "Cálculo do Momento Dipolar",
+      "texto": "A integração da distribuição discreta resulta na expressão p = q*d na direção do eixo z."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "A que corresponde o primeiro termo (n = 0) na expansão multipolar do potencial eletrostático?",
+      "opcoes": [
+        "Ao momento de dipolo elétrico do sistema.",
+        "Ao termo quadrupolar proporcional a 1/r^3.",
+        "Ao produto vetorial entre a posição e a densidade de carga.",
+        "À carga total do sistema dividida por 4*pi*eps_0*r."
+      ],
+      "correta": 4,
+      "explicacao": "Para n = 0, a integral da densidade de carga resulta na carga total Q, fornecendo o potencial monopolar proporcional a 1/r."
+    },
+    {
+      "pergunta": "Como decai com a distância r o termo dipolar do potencial eletrostático na expansão multipolar?",
+      "opcoes": [
+        "Proporcional a 1/r.",
+        "Proporcional a 1/r^3.",
+        "Proporcional a 1/r^2.",
+        "Proporcional a 1/r^4."
+      ],
+      "correta": 3,
+      "explicacao": "O termo dipolar do potencial eletrostático varia inversamente com o quadrado da distância r (1/r^2)."
+    },
+    {
+      "pergunta": "Como o momento de dipolo elétrico p é definido para uma distribuição contínua de carga rho(r')?",
+      "opcoes": [
+        "Como a integral da densidade de carga rho(r') sobre o volume.",
+        "Como o produto da carga total pela distância ao quadrado.",
+        "Como a derivada da densidade de carga em relação à posição.",
+        "Como a integral do vetor posição r' multiplicado pela densidade de carga rho(r') sobre o volume."
+      ],
+      "correta": 4,
+      "explicacao": "O vetor momento de dipolo elétrico p é a integral sobre todo o volume do produto r' * rho(r') dv'."
+    },
+    {
+      "pergunta": "No exemplo de duas cargas pontuais +q em z = d/2 e -q em z = -d/2, qual é o valor e a direção do momento dipolar p?",
+      "opcoes": [
+        "p = 0 devido à simetria das cargas.",
+        "p = q*d na direção z.",
+        "p = q*d/2 na direção z.",
+        "p = 2*q*d na direção x."
+      ],
+      "correta": 2,
+      "explicacao": "A integração das cargas +q e -q posicionadas em +d/2 e -d/2 no eixo z resulta no momento dipolar p = q*d e_z."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-14",
+  "iaModelo": "gemini-3.6-flash"
 }

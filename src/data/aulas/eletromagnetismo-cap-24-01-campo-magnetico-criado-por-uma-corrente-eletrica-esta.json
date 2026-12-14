@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "wVlnFM4iEaE",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 481,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "AULA sobre a Lei de Biot-Savart e o cálculo do campo magnético gerado por correntes elétricas estacionárias e cargas em movimento.",
+  "resumo": [
+    {
+      "rotulo": "Força de Lorentz e geradores",
+      "texto": "A aula revisa a força de Lorentz e introduz o problema de calcular o campo magnético gerado por cargas em movimento e correntes elétricas."
+    },
+    {
+      "rotulo": "Correntes estacionárias",
+      "texto": "Define-se corrente estacionária pela divergência nula do vetor densidade de corrente, o que implica a ausência de acúmulo ou variação temporal de carga."
+    },
+    {
+      "rotulo": "A Lei de Biot-Savart",
+      "texto": "Apresenta-se a equação diferencial da Lei de Biot-Savart, que é o análogo magnético da Lei de Coulomb para o cálculo do elemento de campo magnético."
+    },
+    {
+      "rotulo": "Campo magnético total",
+      "texto": "O campo magnético total em um ponto do espaço é obtido integrando-se as contribuições dos elementos de corrente ao longo de todo o circuito elétrico."
+    },
+    {
+      "rotulo": "Representações do elemento de corrente",
+      "texto": "Discutem-se as diferentes formas matemáticas de expressar elementos de corrente em fios, volumes, superfícies e para cargas pontuais em movimento."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a condição matemática apresentada na aula para caracterizar uma corrente estacionária?",
+      "opcoes": [
+        "A força de Lorentz resultante sobre a corrente é nula.",
+        "A divergência da densidade de corrente é igual a zero.",
+        "O rotacional do campo elétrico é nulo.",
+        "A densidade de carga aumenta linearmente com o tempo."
+      ],
+      "correta": 2,
+      "explicacao": "Segundo a equação da continuidade apresentada pelo professor, correntes estacionárias são definidas pela condição de divergência nula da densidade de corrente."
+    },
+    {
+      "pergunta": "A Lei de Biot-Savart é comparada a qual lei do eletromagnetismo em termos de função e caráter empírico?",
+      "opcoes": [
+        "Lei de Gauss do magnetismo.",
+        "Lei de Coulomb.",
+        "Lei de Ampère.",
+        "Lei de Faraday."
+      ],
+      "correta": 2,
+      "explicacao": "O professor explica que a Lei de Biot-Savart é o análogo para o campo magnético do que a Lei de Coulomb representa para o campo elétrico."
+    },
+    {
+      "pergunta": "Quais são as quatro formas equivalentes de elemento de corrente apresentadas no quadro pelo professor?",
+      "opcoes": [
+        "E, B, J e F",
+        "idl, J dv, K da e dq v",
+        "qE, qv x B, mu_0 e 4pi",
+        "dl, dr, dv e da"
+      ],
+      "correta": 2,
+      "explicacao": "O professor escreve no quadro as quatro formas de elementos de corrente correspondentes a fios (idl), volumes (J dv), superfícies (K da) e cargas pontuais (dq v)."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-14",
+  "iaModelo": "gemini-3.6-flash"
 }

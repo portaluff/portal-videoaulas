@@ -3,15 +3,86 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "VXB7USOlAAs",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 803,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Nesta aula, o professor demonstra a aplicação da Lei de Biot-Savart para calcular o campo magnético gerado por um fio retilíneo finito e estende o resultado para o caso de um fio infinito.",
+  "resumo": [
+    {
+      "rotulo": "Configuração do problema",
+      "texto": "Apresenta-se a aplicação da Lei de Biot-Savart para calcular o campo magnético em um ponto P situado a uma distância r de um segmento reto de fio percorrido por corrente."
+    },
+    {
+      "rotulo": "Direção e sentido do campo",
+      "texto": "Pelo produto vetorial do elemento de comprimento com o vetor posição relativa, determina-se que as contribuições de todos os elementos de corrente possuem a mesma direção e sentido."
+    },
+    {
+      "rotulo": "Mudança de variável angular",
+      "texto": "Reescreve-se o elemento de comprimento e o vetor distância em função do ângulo teta e de suas funções trigonométricas, simplificando a integral da Lei de Biot-Savart."
+    },
+    {
+      "rotulo": "Resultado para o fio finito",
+      "texto": "A integração resulta na expressão do campo magnético em função dos senos dos ângulos formados pelas extremidades do fio em relação ao ponto de medição."
+    },
+    {
+      "rotulo": "Limite para o fio infinito",
+      "texto": "Ao fazer os ângulos de integração tenderem a pi/2 e -pi/2, obtém-se a expressão clássica para o campo magnético de um fio reto infinito."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Ao aplicar a Lei de Biot-Savart para um fio retilíneo, por que o problema vetorial pode ser tratado de forma simplificada como um problema escalar?",
+      "opcoes": [
+        "Porque o campo magnético é nulo em todos os pontos do espaço.",
+        "Porque a corrente elétrica varia com o tempo, anulando os vetores perpendiculares.",
+        "Porque a densidade de corrente no fio é um escalar.",
+        "Porque todos os elementos de corrente geram contribuições de campo magnético com a mesma direção e o mesmo sentido no ponto considerado."
+      ],
+      "correta": 4,
+      "explicacao": "Como o produto vetorial entre o elemento de comprimento e o vetor posição relativa aponta sempre na mesma direção e sentido para qualquer elemento do fio retilíneo, a soma vetorial se reduz a uma integração escalar na direção perpendicular."
+    },
+    {
+      "pergunta": "Qual substituição trigonométrica é utilizada para transformar o elemento de comprimento dl em função do ângulo teta?",
+      "opcoes": [
+        "l = r * sen(teta)",
+        "l = r * cos(teta)",
+        "l = r * tg(teta)",
+        "l = r * cotg(teta)"
+      ],
+      "correta": 3,
+      "explicacao": "A relação geométrica no triângulo retângulo formado mostra que a tangente de teta é igual a l/r, logo l = r * tg(teta), o que resulta em dl = r * (1/cos^2(teta)) d(teta)."
+    },
+    {
+      "pergunta": "Quais são os limites de integração angular para estender o cálculo do campo magnético de um segmento retilíneo para um fio infinito?",
+      "opcoes": [
+        "De 0 a pi",
+        "De -pi/2 a pi/2",
+        "De -pi a pi",
+        "De 0 a 2*pi"
+      ],
+      "correta": 2,
+      "explicacao": "Quando as extremidades do fio se estendem ao infinito em ambas as direções, o ângulo teta1 tende a -pi/2 e o ângulo teta2 tende a pi/2."
+    },
+    {
+      "pergunta": "Qual é a magnitude do campo magnético B a uma distância r de um fio retilíneo infinito percorrido por uma corrente i?",
+      "opcoes": [
+        "B = (mu_0 * i) / (4 * pi * r)",
+        "B = (mu_0 * i * r) / (2 * pi)",
+        "B = (mu_0 * i) / (2 * r)",
+        "B = (mu_0 * i) / (2 * pi * r)"
+      ],
+      "correta": 4,
+      "explicacao": "Ao avaliar a integral no limite de -pi/2 a pi/2, a diferença entre os senos resulta em 1 - (-1) = 2, simplificando o fator 4*pi*r no denominador para 2*pi*r."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-14",
+  "iaModelo": "gemini-3.6-flash"
 }
