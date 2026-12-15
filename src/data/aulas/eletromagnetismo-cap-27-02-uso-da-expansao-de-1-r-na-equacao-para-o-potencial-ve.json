@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "9D-9QEBkk1M",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 1245,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre o desenvolvimento da expansão de multipolos para o potencial vetor magnético e a definição do momento de dipolo magnético.",
+  "resumo": [
+    {
+      "rotulo": "Potencial vetor e calibre",
+      "texto": "O potencial vetor A satisfaz a equação do tipo Poisson vetorial assumindo a escolha do calibre em que o divergente de A é zero."
+    },
+    {
+      "rotulo": "Expansão de 1/|r-r'|",
+      "texto": "Para observações a grandes distâncias da distribuição de corrente, o termo 1/|r-r'| é expandido utilizando polinômios de Legendre."
+    },
+    {
+      "rotulo": "Termo de monopolo magnético",
+      "texto": "O termo de ordem mais baixa (monopolo) na expansão de multipolos do potencial vetor é igual a zero para circuitos fechados."
+    },
+    {
+      "rotulo": "Termo de dipolo magnético",
+      "texto": "O termo de dipolo representa a contribuição predominante a longas distâncias e relaciona-se à geometria do circuito e à corrente."
+    },
+    {
+      "rotulo": "Momento de dipolo magnético",
+      "texto": "O momento de dipolo magnético m é definido como o produto da corrente pela área vetorial delimitada pela espira."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual condição de calibre (gauge) é assumida para que a equação diferencial do potencial vetor A se reduza ao laplaciano de A igual a -μ₀J?",
+      "opcoes": [
+        "Rotacional de A igual a zero.",
+        "Divergente do campo B igual a zero.",
+        "Divergente de A igual a zero.",
+        "Laplaciano de A igual a zero."
+      ],
+      "correta": 3,
+      "explicacao": "A simplificação da equação vetorial para o laplaciano pressupõe a escolha do calibre de Coulomb, no qual o divergente do potencial vetor A é nulo."
+    },
+    {
+      "pergunta": "Por que o termo de monopolo magnético é igual a zero na expansão do potencial vetor de um circuito fechado?",
+      "opcoes": [
+        "Porque a corrente elétrica varia com o tempo na espira.",
+        "Porque a integral do elemento de comprimento dl ao longo de um caminho fechado é nula.",
+        "Porque o potencial vetor diverge na origem do sistema de coordenadas.",
+        "Porque não existem cargas elétricas estáticas no circuito."
+      ],
+      "correta": 2,
+      "explicacao": "O termo de monopolo envolve a integral de linha fechada do vetor dl, a qual é identicamente nula para qualquer circuito fechado."
+    },
+    {
+      "pergunta": "Como se define o momento de dipolo magnético m para um circuito fechado percorrido por uma corrente estacionária i?",
+      "opcoes": [
+        "Como o produto escalar da corrente pelo vetor posição da origem.",
+        "Como o rotacional da densidade de corrente de volume J.",
+        "Como a razão entre a corrente i e o raio do circuito.",
+        "Como o produto da corrente i pela área vetorial delimitada pelo circuito."
+      ],
+      "correta": 4,
+      "explicacao": "O momento de dipolo magnético m é dado pela corrente i multiplicada pelo vetor área A correspondente à superfície limitada pela espira."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-15",
+  "iaModelo": "gemini-3.6-flash"
 }

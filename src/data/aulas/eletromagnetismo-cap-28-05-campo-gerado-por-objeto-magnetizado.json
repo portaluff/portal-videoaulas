@@ -3,15 +3,71 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "MDo1k8xdEcY",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 1332,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Esta aula aborda a dedução do potencial vetor magnético gerado por um objeto magnetizado e a introdução dos conceitos de correntes de magnetização volumétrica e superficial.",
+  "resumo": [
+    {
+      "rotulo": "Potencial vetor dipolar",
+      "texto": "Revisa-se a fórmula do potencial vetor gerado por um único dipolo magnético em função da distância ao ponto de observação."
+    },
+    {
+      "rotulo": "Vetor de magnetização",
+      "texto": "Define-se a magnetização M como a densidade de momento dipolar magnético por unidade de volume presente no material."
+    },
+    {
+      "rotulo": "Correntes de magnetização",
+      "texto": "O potencial vetor total do objeto é reescrito com o auxílio de identidades vetoriais e do teorema da divergência, resultando em uma densidade de corrente volumétrica (rotacional de M) e uma densidade de corrente superficial (M vetorial n)."
+    },
+    {
+      "rotulo": "Exemplo do cilindro",
+      "texto": "Aplica-se o formalismo a um cilindro com magnetização uniforme ao longo do seu eixo, mostrando que o campo resultante é equivalente ao de um solenoide finito."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Como é definida a densidade volumétrica de corrente de magnetização (J_B)?",
+      "opcoes": [
+        "J_B = div(M)",
+        "J_B = rot(M)",
+        "J_B = M x n",
+        "J_B = grad(M)"
+      ],
+      "correta": 2,
+      "explicacao": "Conforme deduzido na aula, a densidade volumétrica de corrente de magnetização J_B é dada pelo rotacional do vetor de magnetização M."
+    },
+    {
+      "pergunta": "Qual é a expressão para a densidade superficial de corrente de magnetização (K_B)?",
+      "opcoes": [
+        "K_B = rot(M)",
+        "K_B = M . n",
+        "K_B = M x n",
+        "K_B = div(M) n"
+      ],
+      "correta": 3,
+      "explicacao": "A densidade superficial de corrente de magnetização K_B é dada pelo produto vetorial do vetor magnetização M pela vetorial normal unitária externa à superfície n."
+    },
+    {
+      "pergunta": "No exemplo de um cilindro com magnetização uniforme paralela ao seu eixo z, qual é o comportamento das correntes de magnetização?",
+      "opcoes": [
+        "A corrente volumétrica J_B é nula e a corrente superficial K_B circunda a superfície lateral do cilindro.",
+        "As correntes J_B e K_B existem apenas nas tampas superior e inferior do cilindro.",
+        "A corrente volumétrica J_B é uniforme e a corrente superficial K_B é nula.",
+        "Tanto a corrente volumétrica J_B quanto a corrente superficial K_B são nulas."
+      ],
+      "correta": 1,
+      "explicacao": "Como a magnetização é uniforme, o rotacional de M é zero (J_B = 0). Nas tampas, M e n são paralelos (M x n = 0), restando apenas corrente superficial K_B na superfície lateral, circundando o cilindro."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-15",
+  "iaModelo": "gemini-3.6-flash"
 }

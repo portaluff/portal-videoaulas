@@ -3,15 +3,94 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "An0yHX7mfMk",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 785,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula apresenta uma análise clássica do efeito de um campo magnético externo sobre órbitas atômicas, explicando a origem física do diamagnetismo.",
+  "resumo": [
+    {
+      "rotulo": "Modelo atômico clássico",
+      "texto": "Considera-se um elétron de carga negativa em movimento circular de raio R em torno do núcleo, definindo a corrente orbital associada ao movimento."
+    },
+    {
+      "rotulo": "Equilíbrio de forças",
+      "texto": "Antes da aplicação do campo magnético externo, a força eletrostática entre o núcleo e o elétron atua inteiramente como força centrípeta."
+    },
+    {
+      "rotulo": "Inclusão da força magnética",
+      "texto": "Ao aplicar um campo magnético externo B, a força magnética resultante altera a velocidade orbital do elétron, mantendo o raio praticamente constante."
+    },
+    {
+      "rotulo": "Variação da velocidade orbital",
+      "texto": "A alteração na velocidade orbital gera um incremento Delta v, obtido por meio da aproximação da diferença dos quadrados das velocidades."
+    },
+    {
+      "rotulo": "Momento magnético induzido",
+      "texto": "A variação da velocidade orbital produz uma alteração Delta m no momento magnético do elétron, orientada em sentido oposto ao campo aplicado."
+    },
+    {
+      "rotulo": "Origem do diamagnetismo",
+      "texto": "Como a variação do momento magnético induzido é oposta ao campo externo, o material diamagnético sofre uma força de repulsão na presença de um ímã."
+    },
+    {
+      "rotulo": "Diamagnetismo perfeito",
+      "texto": "Os supercondutores comportam-se como diamagnetos perfeitos, gerando correntes que anulam completamente o campo magnético em seu interior."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "No modelo clássico apresentado na aula, qual força atua como força centrípeta na ausência de campo magnético externo?",
+      "opcoes": [
+        "A força gravitacional do núcleo.",
+        "A força elétrica de atração entre o núcleo e o elétron.",
+        "A força de spin eletrônico.",
+        "A força magnética orbital."
+      ],
+      "correta": 2,
+      "explicacao": "Na ausência de campo magnético externo, a força eletrostática de atração entre o núcleo positivo e o elétron negativo fornece a aceleração centrípeta para o movimento orbital."
+    },
+    {
+      "pergunta": "O que acontece com o momento magnético induzido no elétron quando um campo magnético externo é aplicado?",
+      "opcoes": [
+        "Permanecesse inalterado e nulo.",
+        "Alinha-se aleatoriamente em função da temperatura.",
+        "Sofre uma variação orientada em sentido oposto ao campo aplicado.",
+        "Sofre uma variação orientada no mesmo sentido do campo aplicado."
+      ],
+      "correta": 3,
+      "explicacao": "A variação do momento magnético orbital calculada na aula é proporcional a -B, o que significa que o vetor variação de momento magnético aponta no sentido contrário ao campo magnético aplicado."
+    },
+    {
+      "pergunta": "Por que os materiais diamagnéticos são repelidos por campos magnéticos externos?",
+      "opcoes": [
+        "Porque possuem dipolos magnéticos permanentes alinhados ao campo externo.",
+        "Porque os momentos magnéticos induzidos pelos átomos apontam no sentido oposto ao do campo aplicado.",
+        "Porque os elétrons são expelidos de suas órbitas atômicas pelo campo.",
+        "Porque a força elétrica atrativa do núcleo é cancelada."
+      ],
+      "correta": 2,
+      "explicacao": "Como a variação do momento magnético em cada átomo ocorre em sentido oposto ao campo magnético aplicado, o material desenvolve uma resposta magnética contrária, gerando repulsão."
+    },
+    {
+      "pergunta": "Qual é a característica distintiva de um supercondutor em relação a um campo magnético externo?",
+      "opcoes": [
+        "Ele intensifica o campo magnético em seu interior.",
+        "Ele absorve e armazena permanentemente o fluxo magnético.",
+        "Ele atua como um diamagneto perfeito, expelindo o campo magnético de seu interior.",
+        "Ele se comporta como um material paramagnético ideal."
+      ],
+      "correta": 3,
+      "explicacao": "Um supercondutor induz correntes em sua superfície que anulam o campo magnético em seu interior (B = 0), comportando-se como um diamagneto perfeito."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-15",
+  "iaModelo": "gemini-3.6-flash"
 }

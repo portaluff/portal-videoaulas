@@ -3,15 +3,86 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "Kx2iTA1At6I",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 810,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula apresenta uma síntese das equações fundamentais da magnetostática no vácuo e a dedução das condições de contorno para as componentes do campo magnético em superfícies de separação.",
+  "resumo": [
+    {
+      "rotulo": "Sumário da magnetostática",
+      "texto": "O professor conecta a densidade de corrente J, o campo magnético B e o potencial vetor A por meio de um triângulo de relações físicas e matemáticas."
+    },
+    {
+      "rotulo": "Equação para o potencial vetor",
+      "texto": "Demonstra-se que, ao adotar o calibre em que a divergência de A é nula, o potencial vetor A satisfaz a equação de Poisson vetorial."
+    },
+    {
+      "rotulo": "Componente normal de B",
+      "texto": "A partir da inexistência de monopólios magnéticos (div B = 0), conclui-se que a componente normal do campo magnético é contínua na interface entre dois meios."
+    },
+    {
+      "rotulo": "Componente tangencial de B",
+      "texto": "Utilizando a lei de Ampère em um circuito retangular na fronteira, verifica-se que a componente tangencial sofre uma descontinuidade devida à presença de corrente superficial K."
+    },
+    {
+      "rotulo": "Condições de contorno unificadas",
+      "texto": "As condições de contorno para as componentes normal e tangencial do campo magnético são consolidadas em uma única expressão vetorial: B1 - B2 = mu0 (K x n)."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual condição de calibre é necessária para obter a equação de Poisson vetorial para o potencial vetor A?",
+      "opcoes": [
+        "O rotacional de A deve ser nulo.",
+        "O campo magnético B deve ser nulo.",
+        "A densidade de corrente superficial K deve ser constante.",
+        "O divergente de A deve ser igual a zero."
+      ],
+      "correta": 4,
+      "explicacao": "A equação de Poisson vetorial del^2 A = -mu0 J é derivada assumindo a condição de calibre em que div(A) = 0."
+    },
+    {
+      "pergunta": "O que a lei da divergência nula do campo magnético (div B = 0) estabelece sobre a fronteira entre dois meios?",
+      "opcoes": [
+        "A componente normal de B sofre descontinuidade proporcional a K.",
+        "O campo magnético sofre um salto proporcional à densidade de carga superficial.",
+        "A componente tangencial do campo magnético é sempre nula.",
+        "A componente normal do campo magnético é contínua na interface."
+      ],
+      "correta": 4,
+      "explicacao": "Ao aplicar a forma integral da lei div B = 0 em uma pastilha cilíndrica infinitesimal na interface, demonstra-se que a componente perpendicular de B1 é igual à de B2."
+    },
+    {
+      "pergunta": "Como se comporta a componente tangencial do campo magnético B ao atravessar uma superfície que transporta uma corrente superficial K?",
+      "opcoes": [
+        "Torna-se inteiramente nula em ambos os lados da interface.",
+        "É contínua na direção perpendicular a K e descontínua na direção paralela a K.",
+        "É contínua na direção paralela a K e apresenta descontinuidade na direção perpendicular a K contida na superfície.",
+        "Permanente contínua em todas as direções tangenciais independentemente de K."
+      ],
+      "correta": 3,
+      "explicacao": "A componente tangencial de B é contínua ao longo da direção da corrente superficial K e sofre uma descontinuidade de magnitude mu0 * K na direção tangencial perpendicular a K."
+    },
+    {
+      "pergunta": "Qual equação vetorial sintetiza completamente as condições de contorno para o campo magnético B na interface entre dois meios?",
+      "opcoes": [
+        "B1 - B2 = mu0 (K x n)",
+        "B1 - B2 = 0",
+        "B1 + B2 = mu0 (K x n)",
+        "B1 - B2 = mu0 (K . n)"
+      ],
+      "correta": 1,
+      "explicacao": "A expressão vetorial B1 - B2 = mu0 (K x n) condensa tanto a continuidade da componente normal quanto o salto da componente tangencial do campo magnético."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-15",
+  "iaModelo": "gemini-3.6-flash"
 }

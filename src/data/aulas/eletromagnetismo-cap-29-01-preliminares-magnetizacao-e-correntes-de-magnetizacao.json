@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "m6bckn8FsuY",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 854,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Esta aula apresenta a dedução do potencial vetor e a análise de correntes ligadas volumétricas e superficiais em materiais magnetizados, aplicando o conceito no exemplo de uma esfera com magnetização uniforme.",
+  "resumo": [
+    {
+      "rotulo": "Potencial Vetor Dipolar",
+      "texto": "O professor revisa a expressão do potencial vetor gerado por um dipolo magnético e sua generalização ao deslocar a origem do sistema de coordenadas."
+    },
+    {
+      "rotulo": "Vetor Magnetização",
+      "texto": "Define-se o vetor magnetização M como uma densidade volumétrica de dipolos magnéticos distribuídos no meio material."
+    },
+    {
+      "rotulo": "Correntes Ligadas",
+      "texto": "Demonstra-se que o potencial vetor total é expresso pela soma de contribuições de uma corrente volumétrica ligada e de uma corrente superficial ligada."
+    },
+    {
+      "rotulo": "Exemplo da Esfera Magnetizada",
+      "texto": "Analisa-se uma esfera com magnetização uniforme, na qual a corrente volumétrica ligada é nula e a corrente superficial depende do seno do ângulo polar."
+    },
+    {
+      "rotulo": "Campo Magnético e Lei de Ampère",
+      "texto": "Conclui-se que o campo magnético no interior da esfera é uniforme, enquanto no exterior comporta-se como o campo de um dipolo magnético."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Como são definidas as densidades de corrente volumétrica (J_B) e superficial (K_B) ligadas em termos da magnetização (M)?",
+      "opcoes": [
+        "J_B = divergente de M e K_B = M escalar n",
+        "J_B = M vetorial n e K_B = rotacional de M",
+        "J_B = rotacional de M e K_B = M vetorial n",
+        "J_B = gradiente de M e K_B = M mais n"
+      ],
+      "correta": 3,
+      "explicacao": "Na aula, a densidade volumétrica de corrente de magnetização é definida por J_B = rot(M) e a densidade superficial por K_B = M x n_chapéu."
+    },
+    {
+      "pergunta": "Por que a densidade volumétrica de corrente ligada J_B é igual a zero no interior de uma esfera uniformemente magnetizada?",
+      "opcoes": [
+        "Porque a esfera não possui carga elétrica.",
+        "Porque o potencial vetor se anula no centro.",
+        "Porque a magnetização varia com o raio R.",
+        "Porque o rotacional de um vetor constante é nulo."
+      ],
+      "correta": 4,
+      "explicacao": "Como a magnetização M é uniforme em todo o volume da esfera, as suas derivadas espaciais e o seu rotacional resultam em zero."
+    },
+    {
+      "pergunta": "Qual é a distribuição do campo magnético B gerado por uma esfera com magnetização uniforme?",
+      "opcoes": [
+        "O campo B é puramente radial em todas as regiões.",
+        "O campo B é uniforme no interior e equivalente ao de um dipolo no exterior.",
+        "O campo B é nulo no interior e constante no exterior.",
+        "O campo B é nulo tanto no interior quanto no exterior."
+      ],
+      "correta": 2,
+      "explicacao": "A integração do potencial vetor para a esfera com magnetização constante resulta em um campo magnético perfeitamente uniforme internamente e um campo dipolar no meio exterior."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-15",
+  "iaModelo": "gemini-3.6-flash"
 }

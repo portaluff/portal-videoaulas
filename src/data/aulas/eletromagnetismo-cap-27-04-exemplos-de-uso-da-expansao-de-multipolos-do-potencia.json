@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "9izWfE5Onas",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 638,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre a aplicação da expansão de multipolos para determinar o momento dipolar magnético de um circuito dobrado e de um disco carregado em rotação.",
+  "resumo": [
+    {
+      "rotulo": "Momento magnético de circuito dobrado",
+      "texto": "O professor decompõe um circuito quadrado dobrado em duas espiras planas ortogonais para determinar o momento dipolar magnético por superposição."
+    },
+    {
+      "rotulo": "Vetor momento dipolar resultante",
+      "texto": "Soma-se vetorialmente as contribuições das duas espiras planas, obtendo-se o momento dipolar total na direção da bissetriz."
+    },
+    {
+      "rotulo": "Disco carregado em rotação",
+      "texto": "Apresenta-se o cálculo do campo magnético de um disco de raio R com densidade de carga superficial sigma girando com velocidade angular omega."
+    },
+    {
+      "rotulo": "Cálculo do momento dipolar do disco",
+      "texto": "O disco é dividido em anéis concentricos de raio r e largura dr, cuja integração de 0 a R fornece o momento dipolar magnético m = (1/4) pi sigma omega R^4 k."
+    },
+    {
+      "rotulo": "Aproximação dipolar no eixo Z",
+      "texto": "Analisa-se como o campo dipolar obtido pode ser comparado ao resultado exato via lei de Biot-Savart fazendo theta igual a zero."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Como é determinado o momento dipolar magnético do circuito de fio dobrado em ângulo reto?",
+      "opcoes": [
+        "Integrando a lei de Biot-Savart diretamente ao longo de todo o percurso do fio.",
+        "Usando a lei de Ampère em coordenadas cilíndricas ao redor dos eixos Y e Z.",
+        "Decompondo a estrutura na superposição de duas espiras planas ortogonais e somando seus momentos dipolares.",
+        "Aplicando a expansão em série de Taylor para o campo elétrico induzido."
+      ],
+      "correta": 3,
+      "explicacao": "O circuito dobrado é decomposto em duas espiras virtuais planas, permitindo somar os momentos dipolares magnéticos individuais de cada uma."
+    },
+    {
+      "pergunta": "Para um disco de raio R com densidade superficial de carga sigma girando com velocidade angular omega, qual a densidade de corrente superficial K a uma distância r do centro?",
+      "opcoes": [
+        "K = sigma * omega^2 * r^2 na direção azimutal",
+        "K = sigma * omega * r na direção azimutal",
+        "K = sigma * omega / r na direção vertical",
+        "K = sigma * omega * R na direção radial"
+      ],
+      "correta": 2,
+      "explicacao": "A velocidade escalar de um ponto a distância r do centro é v = omega * r, portanto a densidade de corrente superficial é K = sigma * v = sigma * omega * r na direção azimutal."
+    },
+    {
+      "pergunta": "Qual é a expressão obtida para o momento dipolar magnético m do disco giratório de raio R?",
+      "opcoes": [
+        "m = (1/3) * pi * sigma * omega * R^3 * k",
+        "m = (1/4) * pi * sigma * omega * R^4 * k",
+        "m = (1/2) * pi * sigma * omega * R^3 * k",
+        "m = pi * sigma * omega * R^2 * k"
+      ],
+      "correta": 2,
+      "explicacao": "A integração do elemento dm = sigma * omega * pi * r^3 dr de r=0 até r=R resulta em m = (1/4) * pi * sigma * omega * R^4 na direção k."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-15",
+  "iaModelo": "gemini-3.6-flash"
 }

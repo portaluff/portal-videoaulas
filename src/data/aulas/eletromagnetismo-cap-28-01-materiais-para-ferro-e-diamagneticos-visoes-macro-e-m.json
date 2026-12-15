@@ -3,15 +3,79 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "zkhKiI9jjlg",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 532,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Visão geral sobre a origem microscópica do magnetismo na matéria e a classificação dos materiais em paramagnéticos, ferromagnéticos e diamagnéticos.",
+  "resumo": [
+    {
+      "rotulo": "Fontes de campo magnético",
+      "texto": "As cargas em movimento na matéria, como o movimento orbital e o spin dos elétrons, funcionam como dipolos magnéticos microscópicos."
+    },
+    {
+      "rotulo": "Estado não magnetizado",
+      "texto": "Em um material comum, a orientação dos dipolos magnéticos microscópicos é aleatória, resultando em um momento magnético médio nulo."
+    },
+    {
+      "rotulo": "Materiais paramagnéticos",
+      "texto": "Apresentam dipolos magnéticos devidos a spins desalinhados que tendem a se alinhar fracamente com um campo externo, efeito que cessa quando o campo é removido."
+    },
+    {
+      "rotulo": "Materiais ferromagnéticos",
+      "texto": "Possuem forte interação entre dipolos que conspiram para se alinhar, fazendo com que a magnetização persista mesmo sem o campo magnético externo."
+    },
+    {
+      "rotulo": "Materiais diamagnéticos",
+      "texto": "Possuem alinhamento de dipolos oriundos do movimento orbital que se contrapõem ao campo externo de forma muito fraca e não persistente."
+    },
+    {
+      "rotulo": "Torque em spins e órbitas",
+      "texto": "O campo magnético externo gera torque mais facilmente sobre o spin do elétron do que sobre o seu movimento orbital."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Quais são as duas fontes microscópicas de momentos magnéticos na matéria apresentadas na aula?",
+      "opcoes": [
+        "As cargas elétricas estáticas e a gravidade",
+        "Apenas o movimento de rotação do núcleo atômico",
+        "O movimento orbital e o spin dos elétrons",
+        "O movimento de translação térmica dos átomos"
+      ],
+      "correta": 3,
+      "explicacao": "Na aula, o professor explica que as fontes de momentos magnéticos microscópicos são o movimento orbital dos elétrons e o spin eletrônico."
+    },
+    {
+      "pergunta": "Qual característica diferencia os materiais ferromagnéticos dos paramagnéticos e diamagnéticos?",
+      "opcoes": [
+        "Eles não possuem momentos magnéticos microscópicos",
+        "Sua resposta magnética desaparece imediatamente ao desligar o campo externo",
+        "Sua magnetização é forte e persiste mesmo sem a presença de um campo magnético externo",
+        "Sua magnetização alinha-se em sentido contrário ao campo aplicado"
+      ],
+      "correta": 3,
+      "explicacao": "Materiais ferromagnéticos apresentam forte interação entre dipolos e mantêm a magnetização residual mesmo após a remoção do campo externo."
+    },
+    {
+      "pergunta": "Como se originam e se comportam os dipolos nos materiais diamagnéticos quando expostos a um campo externo?",
+      "opcoes": [
+        "Originam-se do movimento orbital e alinham-se em sentido contrário ao campo externo de forma fraca",
+        "Originam-se da vibração atômica e permanecem magnetizados permanentemente",
+        "Originam-se do spin desemparelhado e se alinham fortemente ao campo externo",
+        "Originam-se do núcleo e alinham-se perpendicularmente ao campo externo"
+      ],
+      "correta": 1,
+      "explicacao": "O diamagnetismo advém do movimento orbital dos elétrons, que induz dipolos opostos ao campo externo, resultando em uma interação fraca e não persistente."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-15",
+  "iaModelo": "gemini-3.6-flash"
 }

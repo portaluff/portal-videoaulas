@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "I9cCJArxKmM",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 982,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre o cálculo do potencial vetor magnético gerado por uma casca esférica carregada em rotação constante.",
+  "resumo": [
+    {
+      "rotulo": "Apresentação do Exemplo",
+      "texto": "O professor apresenta o problema de uma esfera de raio R com densidade superficial de carga sigma girando com velocidade angular constante omega."
+    },
+    {
+      "rotulo": "Formulação do Potencial Vetor",
+      "texto": "Define-se a expressão integral para o potencial vetor magnético A(r) em termos da densidade de corrente superficial K(r')."
+    },
+    {
+      "rotulo": "Transformação Geométrica",
+      "texto": "A fim de simplificar a integração, o sistema é rotacionado de modo que o ponto de observação P fique alinhado ao eixo z."
+    },
+    {
+      "rotulo": "Cálculo da Densidade de Corrente",
+      "texto": "Calcula-se o produto vetorial entre a velocidade angular omega e o vetor posição r' para obter as componentes de K."
+    },
+    {
+      "rotulo": "Simplificação por Simetria Angular",
+      "texto": "Demonstra-se que as integrais em phi dos termos com sen(phi) e cos(phi) se anulam no intervalo de 0 a 2pi, reduzindo a expressão final a uma integral em theta."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é o objetivo principal do problema abordado na aula?",
+      "opcoes": [
+        "Obter a indução eletromagnética em uma espira circular sob campo variável.",
+        "Determinar o trabalho necessário para carregar uma esfera dielétrica estática.",
+        "Calcular o potencial vetor magnético gerado por uma esfera carregada em rotação.",
+        "Calcular a densidade volumétrica de carga no interior de uma esfera condutora."
+      ],
+      "correta": 3,
+      "explicacao": "A aula desenvolve o cálculo do potencial vetor magnético para uma casca esférica com densidade superficial de carga sigma em rotação angular omega."
+    },
+    {
+      "pergunta": "Qual mudança de referencial foi feita para simplificar o cálculo da integral?",
+      "opcoes": [
+        "Posicionar o ponto de observação P sobre o eixo z e o vetor velocidade angular no plano xz.",
+        "Definir a densidade de carga como função temporal variável.",
+        "Converter as coordenadas esféricas diretamente para coordenadas cilíndricas.",
+        "Fixar o vetor velocidade angular no eixo x mantendo o ponto P na origem."
+      ],
+      "correta": 1,
+      "explicacao": "O professor rotaciona a geometria para alinhar o vetor posição do ponto P ao eixo z, simplificando a distância entre o elemento de corrente e o ponto."
+    },
+    {
+      "pergunta": "Por que diversos termos do produto vetorial se anulam durante a integração?",
+      "opcoes": [
+        "Porque as integrais de sen(phi) e cos(phi) de 0 a 2pi resultam em zero.",
+        "Porque a densidade de corrente superficial K é nula na superfície.",
+        "Porque o raio da esfera R varia com o ângulo phi.",
+        "Porque a velocidade angular omega é perpendicular ao raio em todos os pontos."
+      ],
+      "correta": 1,
+      "explicacao": "As integrais trigonométricas de sen(phi) dphi e cos(phi) dphi integradas de 0 a 2pi são iguais a zero, eliminando várias componentes do vetor K."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-15",
+  "iaModelo": "gemini-3.6-flash"
 }

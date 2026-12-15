@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "cNK7XOb0bTg",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 817,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula aborda a dedução matemática do torque e da força exercidos sobre dipolos magnéticos em campos magnéticos uniformes e não uniformes.",
+  "resumo": [
+    {
+      "rotulo": "Torque na espira retangular",
+      "texto": "Demonstra-se como calcular o torque sobre uma espira retangular imersa em um campo magnético uniforme a partir das forças de Lorentz em cada trecho de fio."
+    },
+    {
+      "rotulo": "Expressão vetorial do torque",
+      "texto": "A partir do momento magnético da espira, obtém-se a relação vetorial N = m x B, análoga ao torque sobre um dipolo elétrico."
+    },
+    {
+      "rotulo": "Generalização do formato",
+      "texto": "Explica-se que um circuito fechado de formato qualquer pode ser decomposto em pequenas espiras retangulares cujas correntes internas se cancelam."
+    },
+    {
+      "rotulo": "Força em campo uniforme",
+      "texto": "Cálcula-se a força resultante em um dipolo fechado dentro de um campo magnético uniforme, mostrando que ela é estritamente nula."
+    },
+    {
+      "rotulo": "Força em campo não uniforme",
+      "texto": "Mostra-se que, quando o campo magnético é não uniforme, as forças nos trechos do circuito não se cancelam, gerando uma força resultante não nula."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a expressão vetorial do torque N exercido sobre um dipolo de momento magnético m sob a ação de um campo B?",
+      "opcoes": [
+        "N = B x m",
+        "N = m · B",
+        "N = m x B",
+        "N = m / B"
+      ],
+      "correta": 3,
+      "explicacao": "Segundo a dedução apresentada na aula, o torque sobre o dipolo magnético é dado pelo produto vetorial N = m x B."
+    },
+    {
+      "pergunta": "Qual é o valor da força resultante exercida sobre um circuito fechado percorrido por corrente em um campo magnético uniforme?",
+      "opcoes": [
+        "Igual a I x B",
+        "Zero",
+        "Infinita",
+        "Igual a m x B"
+      ],
+      "correta": 2,
+      "explicacao": "A integração do elemento I dL x B ao longo de uma curva fechada em campo constante resulta em zero, significando força líquida nula."
+    },
+    {
+      "pergunta": "O que ocorre com um dipolo magnético quando ele é submetido a um campo magnético não uniforme?",
+      "opcoes": [
+        "Surge uma força resultante não nula sobre o dipolo.",
+        "A força resultante sobre ele continua sendo nula.",
+        "A corrente elétrica no dipolo é instantaneamente anulada.",
+        "O momento magnético do dipolo passa a ser escalar."
+      ],
+      "correta": 1,
+      "explicacao": "Em campos magnéticos não uniformes, a variação espacial do campo faz com que a força líquida sobre a espira seja diferente de zero."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-15",
+  "iaModelo": "gemini-3.6-flash"
 }

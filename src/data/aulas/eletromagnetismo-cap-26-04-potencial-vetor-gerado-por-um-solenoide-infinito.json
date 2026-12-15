@@ -3,15 +3,86 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "NMAl1JE0nK0",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 1096,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula aborda o cálculo do potencial vetor magnético de um solenóide infinito utilizando o teorema de Stokes e discute a aplicação física no efeito Aharonov-Bohm.",
+  "resumo": [
+    {
+      "rotulo": "Divergência da integral",
+      "texto": "O professor explica que o cálculo do potencial vetor por integração direta da fonte de corrente resulta em divergência no caso de um solenóide infinito."
+    },
+    {
+      "rotulo": "Método do fluxo magnético",
+      "texto": "Aplica-se o teorema de Stokes para relacionar a circulação de linha do potencial vetor com o fluxo do campo magnético que atravessa a superfície."
+    },
+    {
+      "rotulo": "Cálculo no interior",
+      "texto": "Para pontos internos ao solenóide, calcula-se o fluxo magnético proporcional a r² e obtém-se um potencial vetor proporcional à distância r do eixo."
+    },
+    {
+      "rotulo": "Cálculo no exterior",
+      "texto": "Para pontos externos ao solenóide, o fluxo magnético total é constante e confinado ao raio R, resultando em um potencial vetor não nulo proporcional a 1/r."
+    },
+    {
+      "rotulo": "Efeito Aharonov-Bohm",
+      "texto": "Apresenta-se a consequência quântica onde elétrons sofrem alteração de fase em regiões de campo magnético nulo devido à presença do potencial vetor."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Por que não se calcula o potencial vetor do solenóide infinito diretamente pela integral da equação de Poisson?",
+      "opcoes": [
+        "Porque a integração sobre uma distribuição infinita de corrente gera divergência logarítmica.",
+        "Porque o teorema de Stokes invalida o uso de integrais de volume.",
+        "Porque o potencial vetor é zero em todos os pontos do espaço.",
+        "Porque o campo magnético no interior do solenóide é variável."
+      ],
+      "correta": 1,
+      "explicacao": "Integrar distribuições infinitas de corrente utilizando a fórmula integral tradicional gera divergências no limite infinito de integração."
+    },
+    {
+      "pergunta": "Qual relação teórica é empregada para determinar o potencial vetor A sem usar a integral direta?",
+      "opcoes": [
+        "A conservação da energia mecânica quântica da partícula livre.",
+        "A divergência do potencial vetor igualada à densidade de carga.",
+        "A igualdade entre a circulação de A em uma curva fechada e o fluxo do campo magnético B delimitado por ela.",
+        "A lei de Coulomb para potenciais escalares estáticos."
+      ],
+      "correta": 3,
+      "explicacao": "Utilizando o teorema de Stokes sobre a relação B = rot(A), a integral de linha do potencial vetor A equivale ao fluxo magnético de B."
+    },
+    {
+      "pergunta": "Como se comporta o potencial vetor magnético no exterior do solenóide infinito (r > R)?",
+      "opcoes": [
+        "Cresce linearmente com a distância r em relação ao centro.",
+        "Permanece constante e independente do raio r.",
+        "É estritamente nulo, visto que o campo magnético externo é zero.",
+        "É não nulo e diminui proporcionalmente a 1/r."
+      ],
+      "correta": 4,
+      "explicacao": "Como todo o fluxo magnético está confinado dentro do raio R do solenóide, a igualdade da circulação resulta em um potencial A proporcional a 1/r."
+    },
+    {
+      "pergunta": "O que o efeito Aharonov-Bohm demonstra sobre o potencial vetor na mecânica quântica?",
+      "opcoes": [
+        "Demonstra que os elétrons não sofrem interferência ao passarem perto de um solenóide.",
+        "Demonstra que o campo magnético atua a distância mesmo sem um potencial vetor presente.",
+        "Demonstra que partículas carregadas sofrem alteração de fase quântica em regiões de campo magnético nulo devido ao potencial vetor não nulo.",
+        "Demonstra que o potencial vetor é apenas uma convenção matemática sem efeitos físicos observáveis."
+      ],
+      "correta": 3,
+      "explicacao": "O efeito Aharonov-Bohm comprova que a função de onda de elétrons adquire uma fase observável (shift na interferência) devida ao potencial vetor A, mesmo onde o campo B é zero."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-15",
+  "iaModelo": "gemini-3.6-flash"
 }

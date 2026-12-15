@@ -3,15 +3,79 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "VtqvRO53kS4",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 1211,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula apresenta a fundamentação do potencial vetor na magnetostática, introduzindo a liberdade de calibre e a derivação da equação de Poisson para o potencial vetor.",
+  "resumo": [
+    {
+      "rotulo": "Revisão da eletrostática",
+      "texto": "Na eletrostática, a condição de rotacional nulo do campo elétrico permite expressá-lo como o gradiente negativo de um potencial escalar."
+    },
+    {
+      "rotulo": "Dinâmica do potencial escalar",
+      "texto": "A substituição do potencial escalar na equação de Gauss resulta na equação de Poisson, permitindo determinar o potencial escalar a partir da distribuição de cargas."
+    },
+    {
+      "rotulo": "Potencial vetor magnetostático",
+      "texto": "Devido à divergência nula do campo magnético, é possível definir o campo magnético como o rotacional de um potencial vetor."
+    },
+    {
+      "rotulo": "Liberdade de calibre",
+      "texto": "Adicionar o gradiente de uma função escalar ao potencial vetor não altera o campo magnético, o que possibilita selecionar um calibre no qual a divergência do potencial vetor é nula."
+    },
+    {
+      "rotulo": "Equação do potencial vetor",
+      "texto": "Com a escolha de calibre apropriada, obtém-se uma equação de Poisson vetorial que relaciona o laplaciano do potencial vetor à densidade de corrente."
+    },
+    {
+      "rotulo": "Vantagem do potencial vetor",
+      "texto": "A determinação do campo magnético via integração do potencial vetor e posterior cálculo do rotacional costuma ser matematicamente mais simples do que a aplicação direta da Lei de Biot-Savart."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Por que o campo magnético pode ser escrito como o rotacional de um potencial vetor A na magnetostática?",
+      "opcoes": [
+        "Porque o rotacional do campo magnético é zero na ausência de fontes.",
+        "Porque a divergência do campo magnético é identicamente nula.",
+        "Porque o campo elétrico é sempre independente do tempo.",
+        "Porque a densidade de carga no meio é uniforme."
+      ],
+      "correta": 2,
+      "explicacao": "Uma propriedade vetorial estabelece que todo campo vetorial com divergência nula pode ser expresso como o rotacional de outro campo vetorial."
+    },
+    {
+      "pergunta": "Em que consiste a liberdade de calibre no contexto do potencial vetor?",
+      "opcoes": [
+        "Na escolha livre das constantes de permissividade e permeabilidade do meio.",
+        "Na alteração arbitrária da densidade de corrente mantendo o campo magnético inalterado.",
+        "Na variação da divergência do campo magnético conforme a geometria do sistema.",
+        "Na possibilidade de somar o gradiente de uma função escalar ao potencial vetor sem alterar o campo magnético."
+      ],
+      "correta": 4,
+      "explicacao": "Como o rotacional de um gradiente é sempre nulo, a adição do gradiente de qualquer função escalar ao potencial vetor não afeta seu rotacional, mantendo o campo magnético B inalterado."
+    },
+    {
+      "pergunta": "Ao adotar um calibre no qual a divergência do potencial vetor A é nula, qual equação diferencial rege cada componente de A?",
+      "opcoes": [
+        "A lei de Ampère na forma integral.",
+        "A equação de Laplace homogênea para o vetor densidade de corrente.",
+        "A equação de Poisson escalar para cada componente do vetor.",
+        "A equação de onda escalar homogênea no vácuo."
+      ],
+      "correta": 3,
+      "explicacao": "Ao anular a divergência do potencial vetor A, o termo contendo o gradiente da divergência desaparece, resultando em equações de Poisson separadas para cada componente cartesiana de A."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-15",
+  "iaModelo": "gemini-3.6-flash"
 }

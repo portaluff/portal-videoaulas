@@ -3,15 +3,82 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "SqSc1ds8xBc",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 300,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "O professor demonstra o cálculo do campo magnético a partir da aproximação de dipolo do potencial vetor e discute a influência dos termos de ordem superior na expansão em multipolos.",
+  "resumo": [
+    {
+      "rotulo": "Potencial vetor de dipolo",
+      "texto": "O termo de menor ordem não nulo na expansão em multipolos do potencial vetor de um circuito fechado é o termo de dipolo magnético."
+    },
+    {
+      "rotulo": "Diferenciação por multipolos",
+      "texto": "Circuitos com geometrias distintas podem apresentar o mesmo momento de dipolo magnético, mas suas diferenças estruturais se manifestam nos termos de ordem superior, como o quadrupolo, ao se observar a distâncias menores."
+    },
+    {
+      "rotulo": "Formulação em coordenadas esféricas",
+      "texto": "Ao alinhar o momento magnético com o eixo z, a expressão do potencial vetor de dipolo possui componente única na direção azimutal."
+    },
+    {
+      "rotulo": "Cálculo do campo magnético",
+      "texto": "Calculando o rotacional do potencial vetor de dipolo, obtém-se o campo magnético de dipolo, cujas linhas de campo apresentam a mesma configuração geométrica observada num dipolo elétrico."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a contribuição de menor ordem não nula na expansão em multipolos do potencial vetor para uma espira fechada de corrente?",
+      "opcoes": [
+        "Termo de octopolo",
+        "Termo de monopolo",
+        "Termo de quadrupolo",
+        "Termo de dipolo"
+      ],
+      "correta": 4,
+      "explicacao": "Na magnetostática de circuitos fechados, o termo de monopolo magnético é nulo, de modo que o termo de dipolo é o termo dominante de menor ordem."
+    },
+    {
+      "pergunta": "Como se diferenciam os campos magnéticos produzidos por duas espiras de formatos diferentes que possuem o mesmo momento de dipolo magnético?",
+      "opcoes": [
+        "Pelo termo de monopolo a longas distâncias",
+        "Elas não podem ser diferenciadas em nenhuma região do espaço",
+        "Pelos termos de ordem superior, observados a distâncias mais próximas",
+        "Pelo potencial escalar elétrico gerado por elas"
+      ],
+      "correta": 3,
+      "explicacao": "A longas distâncias o termo de dipolo predomina e os campos parecem idênticos, mas distorções geométricas tornam-se perceptíveis em distâncias menores através dos termos de ordem superior."
+    },
+    {
+      "pergunta": "Ao alinhar o momento de dipolo magnético ao longo do eixo z, qual é a direção do potencial vetor de dipolo em coordenadas esféricas?",
+      "opcoes": [
+        "Direção azimutal",
+        "Direção cartesiana x",
+        "Direção radial",
+        "Direção polar"
+      ],
+      "correta": 1,
+      "explicacao": "O produto vetorial entre o momento magnético no eixo z e o vetor unitário radial resulta em uma componente orientada exclusivamente na direção azimutal."
+    },
+    {
+      "pergunta": "Como o módulo do campo magnético de dipolo varia em função da distância r ao longo do espaço?",
+      "opcoes": [
+        "Proporcional a 1/r²",
+        "Proporcional a 1/r³",
+        "Proporcional a 1/r⁴",
+        "Proporcional a 1/r"
+      ],
+      "correta": 2,
+      "explicacao": "O cálculo do rotacional do potencial vetor de dipolo resulta em um campo magnético cuja intensidade diminui com o cubo da distância (1/r³)."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-15",
+  "iaModelo": "gemini-3.6-flash"
 }

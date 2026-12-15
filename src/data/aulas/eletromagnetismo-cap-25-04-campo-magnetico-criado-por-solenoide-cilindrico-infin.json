@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "skmnd9pV7P0",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 478,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre a aplicação da Lei de Ampère para a determinação do campo magnético produzido por um solenóide infinito.",
+  "resumo": [
+    {
+      "rotulo": "Solenóide Infinito",
+      "texto": "O solenóide infinito é modelado como um cilindro muito longo com enrolamento de n voltas por unidade de comprimento percorridas por corrente elétrica."
+    },
+    {
+      "rotulo": "Simetria do Campo Magnético",
+      "texto": "Com o aumento do comprimento do solenóide, as linhas de campo magnético no interior tornam-se paralelas ao eixo axial, sem componentes radiais ou azimutais."
+    },
+    {
+      "rotulo": "Campo Magnético Externo",
+      "texto": "Ao aplicar a Lei de Ampère em um caminho Amperiano retangular localizado totalmente no exterior do solenóide, demonstra-se que o campo magnético fora dele é nulo."
+    },
+    {
+      "rotulo": "Campo Magnético Interno",
+      "texto": "Através de um circuito Amperiano com um segmento interno e outro externo, obtém-se que o campo magnético uniforme interior é dado por B = mu_0 * n * i."
+    },
+    {
+      "rotulo": "Vantagem da Lei de Ampère",
+      "texto": "Em configurações de alta simetria, a Lei de Ampère permite calcular o campo magnético de forma simplificada sem recorrer diretamente à Lei de Biot-Savart."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é o valor do campo magnético fora de um solenóide ideal cilíndrico e infinito?",
+      "opcoes": [
+        "Infinito",
+        "Zero",
+        "mu_0 * n * i",
+        "mu_0 * i / (2 * pi * r)"
+      ],
+      "correta": 2,
+      "explicacao": "Pela Lei de Ampère, a corrente total que atravessa uma Amperiana externa é nula e, devido à condição de contorno no infinito, o campo magnético fora do solenóide é zero."
+    },
+    {
+      "pergunta": "Como se calcula a magnitude do campo magnético no interior de um solenóide infinito?",
+      "opcoes": [
+        "B = 0",
+        "B = mu_0 * N * i / L^2",
+        "B = mu_0 * i / (2 * pi * r)",
+        "B = mu_0 * n * i"
+      ],
+      "correta": 4,
+      "explicacao": "Utilizando um caminho Amperiano retangular que intercepta o solenóide, a integral de linha resulta em B * L = mu_0 * (n * L * i), de onde se obtém B = mu_0 * n * i."
+    },
+    {
+      "pergunta": "Qual a orientação das linhas de campo magnético no interior de um solenóide infinito?",
+      "opcoes": [
+        "Radiais em direção às paredes",
+        "Paralelas ao eixo do solenóide",
+        "Perpendiculares ao eixo axial",
+        "Circulares na direção azimutal"
+      ],
+      "correta": 2,
+      "explicacao": "Por simetria e pelo fato de o solenóide ser infinitamente longo, as linhas de campo no interior são retilíneas e paralelas ao eixo central do solenóide."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-15",
+  "iaModelo": "gemini-3.6-flash"
 }

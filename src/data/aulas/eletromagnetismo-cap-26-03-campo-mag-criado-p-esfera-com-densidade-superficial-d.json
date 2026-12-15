@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "jhlpMsbbqyQ",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 1256,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre o cálculo do potencial vetor e do campo magnético gerados por uma esfera com densidade superficial de carga em rotação.",
+  "resumo": [
+    {
+      "rotulo": "Integral do potencial vetor",
+      "texto": "O professor formula a expressão da integral para o potencial vetor A(r) gerado pela esfera em rotação."
+    },
+    {
+      "rotulo": "Resolução da integral angular",
+      "texto": "Utiliza-se uma mudança de variável para resolver a integral de 0 a pi, avaliando separadamente as regiões interna e externa à esfera."
+    },
+    {
+      "rotulo": "Potencial vetor geral",
+      "texto": "O resultado do potencial vetor é reescrito de forma vetorial independente de coordenadas, utilizando o produto vetorial entre a velocidade angular e o vetor posição."
+    },
+    {
+      "rotulo": "Campo magnético interno",
+      "texto": "Calcula-se o rotacional do potencial vetor no interior da esfera, demonstrando que o campo magnético interno é constante e uniforme ao longo do eixo z."
+    },
+    {
+      "rotulo": "Campo magnético externo e dipolo",
+      "texto": "No exterior da esfera, a distribuição de campo magnético corresponde à de um dipolo magnético, comparando o resultado com a eletrostática."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a principal característica do campo magnético no interior de uma esfera com carga superficial girando a uma velocidade angular constante?",
+      "opcoes": [
+        "É um campo instável que varia com o tempo.",
+        "É um campo radial que varia inversamente com o quadrado da distância.",
+        "É um campo uniforme e paralelo ao eixo de rotação.",
+        "É um campo nulo em todas as posições internas."
+      ],
+      "correta": 3,
+      "explicacao": "Ao calcular o rotacional do potencial vetor no interior da esfera, obtém-se um valor constante na direção do eixo z, o que caracteriza um campo magnético uniforme."
+    },
+    {
+      "pergunta": "A qual conceito físico se assemelha o potencial vetor obtido na região externa à esfera em rotação?",
+      "opcoes": [
+        "Ao potencial escalar de um dipolo elétrico.",
+        "Ao campo elétrico de uma carga pontual.",
+        "Ao campo gravítico de uma carcaça esférica.",
+        "Ao potencial escalar de um monopolo magnético."
+      ],
+      "correta": 1,
+      "explicacao": "Na região externa (r > R), a dependência proporcional a sen(theta)/r² assemelha-se à forma matemática do potencial escalar de um dipolo elétrico."
+    },
+    {
+      "pergunta": "Qual operação vetorial é aplicada sobre o potencial vetor A para determinar o campo magnético B?",
+      "opcoes": [
+        "Laplaciano",
+        "Gradiente",
+        "Rotacional",
+        "Divergente"
+      ],
+      "correta": 3,
+      "explicacao": "O campo magnético B é obtido a partir da relação fundamental B = rot A (rotacional do potencial vetor)."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-15",
+  "iaModelo": "gemini-3.6-flash"
 }

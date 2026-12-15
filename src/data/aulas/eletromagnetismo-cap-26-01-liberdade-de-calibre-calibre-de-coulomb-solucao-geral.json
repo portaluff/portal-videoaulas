@@ -3,15 +3,90 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "D8gOTy8p6Mc",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 848,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre as equações fundamentais da magnetostática, a introdução do potencial vetor e o conceito de liberdade de calibre.",
+  "resumo": [
+    {
+      "rotulo": "Equações da Magnetostática",
+      "texto": "A magnetostática se baseia em duas equações fundamentais: a divergência nula do campo magnético B e o rotacional de B proporcional à densidade de corrente J."
+    },
+    {
+      "rotulo": "Definição do Potencial Vetor",
+      "texto": "Pelo fato de a divergência de B ser zero, o campo magnético B pode ser escrito como o rotacional de um campo vetorial A, denominado potencial vetor."
+    },
+    {
+      "rotulo": "Liberdade de Calibre",
+      "texto": "A adição do gradiente de uma função escalar f ao potencial vetor A resulta em um novo vetor A' que gera exatamente o mesmo campo magnético B."
+    },
+    {
+      "rotulo": "Ajuste do Calibre",
+      "texto": "Ao escolher a função f tal que seu laplaciano seja igual a menos a divergência de A, é possível zerar a divergência do novo potencial vetor A'."
+    },
+    {
+      "rotulo": "Equação de Poisson para A",
+      "texto": "Com a divergência de A nula, a equação dinâmica para o potencial vetor se simplifica para a equação de Poisson em três componentes escalares."
+    },
+    {
+      "rotulo": "Solução Geral para A",
+      "texto": "A solução geral para o potencial vetor A(r) é obtida integrando a densidade de corrente J sobre todo o volume da distribuição."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual propriedade do campo magnético B permite expressá-lo em termos do potencial vetor A como B = rot(A)?",
+      "opcoes": [
+        "A inexistência de correntes elétricas no meio.",
+        "Seu rotacional ser identicamente nulo.",
+        "Sua divergência ser nula em todo o espaço.",
+        "Sua intensidade ser constante no tempo."
+      ],
+      "correta": 3,
+      "explicacao": "Como a divergência de B é sempre zero (inexistência de monopolos magnéticos), a identidade vetorial garante que B pode ser escrito como o rotacional de um vetor A."
+    },
+    {
+      "pergunta": "O que afirma o princípio da liberdade de calibre no contexto do potencial vetor A?",
+      "opcoes": [
+        "Somar o gradiente de qualquer função escalar f a A não altera o campo magnético B.",
+        "A densidade de corrente J é invariante sob rotações do sistema de coordenadas.",
+        "O produto escalar entre A e B deve ser sempre nulo.",
+        "O potencial vetor A deve ser zero em regiões onde não há densidade de corrente J."
+      ],
+      "correta": 1,
+      "explicacao": "Como o rotacional de um gradiente é identicamente zero, substituir A por A' = A + grad(f) resulta em rot(A') = rot(A) = B, mantendo o campo magnético inalterado."
+    },
+    {
+      "pergunta": "Para zerar a divergência do novo potencial vetor A', qual equação a função de calibre f deve obedecer?",
+      "opcoes": [
+        "Laplaciano de f igual ao rotacional de A.",
+        "Divergência de f igual a zero.",
+        "Rotacional de f igual à densidade de corrente J.",
+        "Laplaciano de f igual a menos a divergência de A."
+      ],
+      "correta": 4,
+      "explicacao": "Ao tomar a divergência da transformação A' = A + grad(f) e impor div(A') = 0, obtém-se div(A) + laplaciano(f) = 0, ou seja, laplaciano(f) = -div(A)."
+    },
+    {
+      "pergunta": "Qual é a forma da equação diferencial reduzida para o potencial vetor A no calibre em que sua divergência é nula?",
+      "opcoes": [
+        "Laplaciano de A igual a zero.",
+        "Laplaciano de A igual a menos mu_0 vezes J.",
+        "Divergência de A igual a mu_0 vezes J.",
+        "Rotacional de A igual a zero."
+      ],
+      "correta": 2,
+      "explicacao": "Utilizando a identidade do duplo rotacional e eliminando o termo div(A) = 0, a relação se reduz à equação de Poisson vetorial: laplaciano(A) = -mu_0 * J."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-15",
+  "iaModelo": "gemini-3.6-flash"
 }

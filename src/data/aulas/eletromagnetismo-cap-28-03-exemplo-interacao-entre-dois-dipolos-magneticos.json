@@ -3,15 +3,71 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "ATXVC2E4B6w",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 834,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula aborda o experimento de Stern-Gerlach e a determinação do torque e campo magnético na interação entre dipolos magnéticos.",
+  "resumo": [
+    {
+      "rotulo": "Experimento de Stern-Gerlach",
+      "texto": "O professor descreve o experimento de Stern-Gerlach utilizando átomos de prata neutros em um campo magnético não uniforme. O resultado demonstra a quantização do momento angular de spin."
+    },
+    {
+      "rotulo": "Campo de um dipolo magnético",
+      "texto": "É deduzida uma representação vetorial do campo magnético gerado por um dipolo que independe do sistema de coordenadas escolhido."
+    },
+    {
+      "rotulo": "Campo na posição do segundo dipolo",
+      "texto": "Calcula-se a intensidade e a direção do campo magnético produzido pelo primeiro dipolo na posição onde se encontra o segundo dipolo."
+    },
+    {
+      "rotulo": "Torque e dinâmica entre dipolos",
+      "texto": "Determina-se o torque gerado sobre o segundo dipolo através do produto vetorial e discute-se o comportamento dinâmico e de rotação dos dipolos magnéticos na ausência de atrito."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "No experimento de Stern-Gerlach exposto na aula, qual é o objetivo de utilizar partículas neutras como átomos de prata?",
+      "opcoes": [
+        "Anular o momento dipolar magnético do feixe de partículas.",
+        "Garantir que o campo magnético aplicado permaneça uniforme.",
+        "Evitar a atuação da força magnética sobre cargas elétricas livres.",
+        "Impedir a quantização do momento angular das partículas."
+      ],
+      "correta": 3,
+      "explicacao": "Partículas neutras são empregadas para evitar a força magnética de Lorentz sobre cargas livres, isolando o efeito do campo não uniforme sobre o dipolo magnético."
+    },
+    {
+      "pergunta": "Qual é a expressão vetorial do campo magnético B gerado por um dipolo m a uma distância r, escrita de forma independente do sistema de coordenadas?",
+      "opcoes": [
+        "B = (mu_0 / 4pi r^3) [2(m . e_r)e_r + m]",
+        "B = (mu_0 / 4pi r^2) [3m - (m . e_r)e_r]",
+        "B = (mu_0 / 4pi r^3) [3(m . e_r)e_r - m]",
+        "B = (mu_0 / 4pi r^2) [m x e_r]"
+      ],
+      "correta": 3,
+      "explicacao": "Conforme deduzido pelo professor no quadro, a expressão genérica do campo de dipolo é B = (mu_0 / 4pi r^3) [3(m . e_r)e_r - m]."
+    },
+    {
+      "pergunta": "Se dois dipolos magnéticos forem mantidos fixos apenas pelo centro de massa em um sistema sem atrito, qual será o comportamento do sistema?",
+      "opcoes": [
+        "A força resultante fará com que se repilam linearmente.",
+        "Eles pararão imediatamente na posição de equilíbrio mais próxima.",
+        "Os dipolos permanecerão em movimento perpétuo de rotação.",
+        "O momento dipolar magnético total do sistema será anulado."
+      ],
+      "correta": 3,
+      "explicacao": "Na ausência de atrito, ao passar pela posição de estabilidade, a inércia faz com que os dipolos ultrapassem o ponto de equilíbrio, resultando em rotação perpétua."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-15",
+  "iaModelo": "gemini-3.6-flash"
 }

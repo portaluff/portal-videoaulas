@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "--4mi5nLL2Q",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 949,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula explica a origem física das correntes de magnetização microscópicas e apresenta a definição e o significado prático do campo auxiliar H.",
+  "resumo": [
+    {
+      "rotulo": "Cancelamento de correntes",
+      "texto": "Em um meio com magnetização uniforme, os momentos magnéticos microscópicos adjacentes geram correntes equivalentes de mesma magnitude que se cancelam no interior do material."
+    },
+    {
+      "rotulo": "Correntes na borda",
+      "texto": "Como o cancelamento só ocorre entre dipolos vizinhos no interior, restam correntes efetivas nas bordas do material, gerando a corrente de superfície."
+    },
+    {
+      "rotulo": "Origem da corrente volumétrica",
+      "texto": "Quando a magnetização varia espacialmente e deixa de ser uniforme, o cancelamento interno não é perfeito, dando origem a uma densidade volumétrica de corrente de magnetização."
+    },
+    {
+      "rotulo": "Definição do campo H",
+      "texto": "Separando as correntes livres das correntes ligadas na Lei de Ampère, define-se o campo magnético auxiliar H como a diferença entre B/mu0 e a magnetização M."
+    },
+    {
+      "rotulo": "Uso prático de H",
+      "texto": "O rotacional de H relaciona-se exclusivamente com as correntes livres, permitindo que H seja associado diretamente às correntes elétricas fornecidas por baterias e lidas por amperímetros."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Por que a densidade volumétrica de corrente de magnetização é nula em um material uniformemente magnetizado?",
+      "opcoes": [
+        "Porque a presença do campo magnético externo paralisa a rotação dos elétrons.",
+        "Porque as correntes microscópicas de dipolos adjacentes se cancelam no interior do volume.",
+        "Porque a densidade superficial de corrente anula os campos internos do material.",
+        "Porque a carga total dos elétrons livres no material se reduz a zero."
+      ],
+      "correta": 2,
+      "explicacao": "Na magnetização uniforme, a magnitude das correntes microscópicas vizinhas é idêntica, fazendo com que a corrente que sobe em um dipolo seja exatamente cancelada pela corrente que desce no vizinho."
+    },
+    {
+      "pergunta": "Qual é a expressão matemática para a definição do campo auxiliar H dada na aula?",
+      "opcoes": [
+        "H = (M / mu0) - B",
+        "H = mu0 * (B + M)",
+        "H = (B / mu0) - M",
+        "H = B + mu0 * M"
+      ],
+      "correta": 3,
+      "explicacao": "Ao isolar a densidade de correntes livres na Lei de Ampère, reescreve-se o rotacional do termo (B / mu0 - M), definindo essa quantidade parentética como o vetor H."
+    },
+    {
+      "pergunta": "O rotacional do campo auxiliar H (rot H) depende diretamente de qual tipo de corrente?",
+      "opcoes": [
+        "Das correntes superficiais (K_B).",
+        "Da soma de todas as correntes ligadas e livres.",
+        "Apenas das correntes livres (J_F).",
+        "Apenas das correntes de magnetização ou ligadas (J_B)."
+      ],
+      "correta": 3,
+      "explicacao": "Pela equação desenvolvida na aula, rot H = J_F, o que demonstra que a fonte do campo H são unicamente as correntes livres."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-15",
+  "iaModelo": "gemini-3.6-flash"
 }

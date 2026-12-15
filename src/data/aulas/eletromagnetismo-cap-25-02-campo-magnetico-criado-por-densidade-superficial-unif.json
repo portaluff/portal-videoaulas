@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "ZFROtChF_Og",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 471,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre o cálculo do campo magnético gerado por uma densidade de corrente superficial uniforme numa superfície plana infinita usando a Lei de Ampère.",
+  "resumo": [
+    {
+      "rotulo": "Configuração do problema",
+      "texto": "O exemplo consiste em calcular o campo magnético gerado por uma superfície plana infinita no plano xy que transporta uma corrente com densidade superficial uniforme K na direção do eixo x."
+    },
+    {
+      "rotulo": "Análise de simetria do campo",
+      "texto": "Por argumento de simetria, determina-se que o campo magnético aponta no sentido de -j na região acima do plano (z > 0) e no sentido de +j na região abaixo do plano (z < 0)."
+    },
+    {
+      "rotulo": "Escolha do caminho amperiano",
+      "texto": "Adota-se uma alça amperiana de formato retangular com comprimento L que envolve o plano de corrente para calcular a circulação do campo magnético."
+    },
+    {
+      "rotulo": "Cálculo do campo magnético",
+      "texto": "Aplicando a Lei de Ampère na amperiana retangular, obtém-se que o módulo do campo magnético é constante e igual a 1/2 de mu_0 por K."
+    },
+    {
+      "rotulo": "Discussão entre referenciais",
+      "texto": "Analisa-se qualitativamente como diferentes referenciais em movimento relativo enxergam a presença combinada de campos elétricos e magnéticos em planos carregados."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual foi o formato do caminho fechado (curva amperiana) escolhido para aplicar a Lei de Ampère ao plano infinito de corrente?",
+      "opcoes": [
+        "Uma amperiana retangular de comprimento L atravessando o plano.",
+        "Uma amperiana circular centrada no eixo z.",
+        "Uma amperiana esférica de raio R.",
+        "Uma amperiana cilíndrica ao longo da direção do fluxo de corrente."
+      ],
+      "correta": 1,
+      "explicacao": "Devido à simetria do plano infinito de corrente, a curva amperiana mais adequada para integrar o campo magnético é um retângulo de comprimento L."
+    },
+    {
+      "pergunta": "Qual é a intensidade (módulo) do campo magnético criado por essa superfície plana com densidade superficial uniforme de corrente K?",
+      "opcoes": [
+        "B = mu_0 * K",
+        "B = 2 * mu_0 * K",
+        "B = mu_0 * K / (2 * pi)",
+        "B = (1/2) * mu_0 * K"
+      ],
+      "correta": 4,
+      "explicacao": "A integração ao longo da amperiana retangular resulta em B * 2L = mu_0 * K * L, o que simplifica para B = (1/2) * mu_0 * K."
+    },
+    {
+      "pergunta": "Como se comportam as direções do campo magnético B acima (z > 0) e abaixo (z < 0) do plano de corrente xy?",
+      "opcoes": [
+        "Aponta na direção +z acima e -z abaixo do plano.",
+        "Aponta na direção +x acima e -x abaixo do plano.",
+        "Aponta na direção -j acima e +j abaixo do plano.",
+        "Aponta radialmente para fora em todas as direções."
+      ],
+      "correta": 3,
+      "explicacao": "Pela regra da mão direita e simetria do plano de corrente, o campo aponta na direção de -j para z > 0 e na direção de +j para z < 0."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-15",
+  "iaModelo": "gemini-3.6-flash"
 }

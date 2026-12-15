@@ -3,15 +3,79 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "kbp8l0iVY_w",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 1121,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Nesta aula, o professor Kaled Dechoum demonstra formalmente a simetria do campo magnético em um toróide de revolução e aplica a Lei de Ampère para determinar o campo em seu interior e exterior.",
+  "resumo": [
+    {
+      "rotulo": "Geometria do toróide",
+      "texto": "O professor apresenta a estrutura de um toróide com enrolamentos de fio e questiona a forma das linhas de campo magnético geradas por essa distribuição de corrente."
+    },
+    {
+      "rotulo": "Simetria de revolução",
+      "texto": "Para provar rigorosamente a direção do campo, define-se um toróide de revolução de seção transversal genérica e estabelece-se um sistema de coordenadas para os elementos de corrente."
+    },
+    {
+      "rotulo": "Aplicação de Biot-Savart",
+      "texto": "Utiliza-se a Lei de Biot-Savart para calcular o produto vetorial que determina a direção do campo magnético elementar devido a um elemento de corrente."
+    },
+    {
+      "rotulo": "Cancelamento por simetria",
+      "texto": "Ao somar a contribuição de um elemento de corrente com a de seu simétrico em relação ao ângulo azimutal, os termos em seno se anulam, restando apenas a componente azimutal."
+    },
+    {
+      "rotulo": "Lei de Ampère no interior",
+      "texto": "Com a simetria azimutal provada, aplica-se a Lei de Ampère em uma curva amperiana circular interna para obter a intensidade do campo magnético dentro do toróide."
+    },
+    {
+      "rotulo": "Campo magnético externo",
+      "texto": "Ao escolher uma curva amperiana externa, a corrente total líquida encerada é zero, provando que o campo magnético fora do toróide é nulo."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a principal finalidade da demonstração vetorial realizada com a Lei de Biot-Savart nesta aula?",
+      "opcoes": [
+        "Provar que o campo magnético depende exclusivamente do comprimento do raio z.",
+        "Calcular a força eletromotriz induzida no centro da seção retangular do toróide.",
+        "Demonstrar que a corrente elétrica em um toróide é nula em qualquer ponto.",
+        "Provar que o campo magnético gerado por um toróide de revolução possui apenas direção azimutal."
+      ],
+      "correta": 4,
+      "explicacao": "O professor utiliza a Lei de Biot-Savart e a simetria do sistema para provar que o campo magnético aponta unicamente na direção azimutal (circunferencial), justificando a escolha da amperiana circular."
+    },
+    {
+      "pergunta": "O que ocorre com as componentes do campo magnético ao somar as contribuições de um elemento de corrente e de seu simétrico (-phi)?",
+      "opcoes": [
+        "Todas as componentes se dobram por soma construtiva.",
+        "A componente vertical na direção z torna-se a única não nula.",
+        "Os termos contendo sen(phi) se cancelam, restando apenas a componente azimutal.",
+        "Os termos contendo cos(phi) se anulam completamente."
+      ],
+      "correta": 3,
+      "explicacao": "Como sen(-phi) = -sen(phi), a soma de um elemento com seu simétrico cancela os termos que contêm seno, sobrevivendo apenas a componente azimutal."
+    },
+    {
+      "pergunta": "Qual é o valor do campo magnético no exterior de um toróide ideal de revolução segundo a Lei de Ampère?",
+      "opcoes": [
+        "Infinito, devido ao acúmulo de linhas de campo no exterior.",
+        "Zero, pois a corrente líquida total que atravessa a amperiana externa é nula.",
+        "Proporcional ao número total de espiras elevado ao quadrado.",
+        "Igual ao campo interno dividido pelo raio externo."
+      ],
+      "correta": 2,
+      "explicacao": "Para uma curva amperiana que envolve todo o toróide externamente, a corrente que entra e a que sai da superfície se anulam, resultando em corrente líquida nula e campo magnético externo zero."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-15",
+  "iaModelo": "gemini-3.6-flash"
 }
