@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "Sy2MO7BXdBc",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 875,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre o cálculo do campo auxiliar H em um cilindro condutor percorrido por corrente e a análise da magnetização em diferentes materiais.",
+  "resumo": [
+    {
+      "rotulo": "Diamagnetismo e Paramagnetismo",
+      "texto": "O professor destaca que o diamagnetismo está presente em qualquer material devido ao momento angular orbital atômico, enquanto o paramagnetismo requer elétrons desemparelhados."
+    },
+    {
+      "rotulo": "Cálculo de H no Cilindro",
+      "texto": "Utilizando a Lei de Ampère para o campo H, calcula-se a intensidade do campo no interior e no exterior de um cilindro longo com corrente uniforme."
+    },
+    {
+      "rotulo": "Respostas dos Materiais",
+      "texto": "Discute-se como diamagnéticos enfraquecem o campo, paramagnéticos e ferromagnéticos o reforçam, e supercondutores anulam o campo em seu interior."
+    },
+    {
+      "rotulo": "Magnetização no Cobre",
+      "texto": "Por ser ligeiramente diamagnético, a magnetização no cobre orienta os dipolos no sentido oposto ao campo H, gerando correntes de magnetização superficiais e volumétricas."
+    },
+    {
+      "rotulo": "Materiais Lineares",
+      "texto": "Apresenta-se o modelo de materiais lineares, nos quais a magnetização M é diretamente proporcional a H, contrastando com a não linearidade dos ferromagnéticos."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Por que o diamagnetismo está presente em todos os materiais?",
+      "opcoes": [
+        "Porque todos os materiais são condutores perfeitos de corrente.",
+        "Porque o momento angular orbital dos elétrons existe em todo átomo.",
+        "Porque a magnetização é sempre constante no interior da matéria.",
+        "Porque todos os materiais contêm elétrons desemparelhados."
+      ],
+      "correta": 2,
+      "explicacao": "O diamagnetismo deriva do momento angular orbital dos elétrons, que está presente em todos os átomos."
+    },
+    {
+      "pergunta": "Como se comporta o campo H no interior de um cilindro longo com corrente uniforme I?",
+      "opcoes": [
+        "É nulo devido à presença de correntes de superfície.",
+        "É uniforme e constante em toda a seção transversal.",
+        "É nulo no centro e cresce linearmente com a distância ao eixo.",
+        "Decai inversamente com o quadrado da distância ao eixo."
+      ],
+      "correta": 3,
+      "explicacao": "Pela Lei de Ampère, a corrente abraçada pela curva amperiana é proporcional a r², fazendo com que H cresça linearmente com r."
+    },
+    {
+      "pergunta": "Qual é a característica fundamental que define os materiais magnéticos lineares segundo a aula?",
+      "opcoes": [
+        "Apresentam o mesmo comportamento não linear típico dos materiais ferromagnéticos.",
+        "Anulam totalmente o campo magnético interno como em um supercondutor.",
+        "Possuem resposta de magnetização M diretamente proporcional ao campo H.",
+        "Apresentam magnetização nula independentemente do campo H externo."
+      ],
+      "correta": 3,
+      "explicacao": "Materiais lineares, como os paramagnéticos e diamagnéticos, têm uma relação de proporcionalidade direta entre a magnetização M e o campo H."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-16",
+  "iaModelo": "gemini-3.6-flash"
 }

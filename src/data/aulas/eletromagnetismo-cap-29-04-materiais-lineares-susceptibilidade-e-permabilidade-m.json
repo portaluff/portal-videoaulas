@@ -3,15 +3,71 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "SkyJCRaN6hA",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 494,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Nesta aula, o professor aborda a definição de materiais magnéticos lineares, conceitos de susceptibilidade e permeabilidade magnética e exemplifica o cálculo de campo num solenoide.",
+  "resumo": [
+    {
+      "rotulo": "Materiais Lineares",
+      "texto": "Definição de materiais em que o vetor magnetização responde de maneira proporcional e linear ao campo externo aplicado H."
+    },
+    {
+      "rotulo": "Susceptibilidade Magnética",
+      "texto": "Constante de proporcionalidade que relaciona M e H, sendo positiva para materiais paramagnéticos e negativa para diamagnéticos."
+    },
+    {
+      "rotulo": "Permeabilidade Magnética",
+      "texto": "Propriedade que relaciona diretamente a densidade de fluxo magnético B ao campo H no interior do material linear."
+    },
+    {
+      "rotulo": "Exemplo no Solenoide",
+      "texto": "Cálculo do campo magnético B no interior de um solenoide preenchido por um material linear com susceptibilidade magnética conhecida."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Como se comporta a susceptibilidade magnética nos materiais paramagnéticos e diamagnéticos?",
+      "opcoes": [
+        "A susceptibilidade é positiva para paramagnéticos e negativa para diamagnéticos.",
+        "A susceptibilidade é infinitamente grande para materiais diamagnéticos.",
+        "A susceptibilidade é sempre zero em ambos os materiais.",
+        "A susceptibilidade é negativa para paramagnéticos e positiva para diamagnéticos."
+      ],
+      "correta": 1,
+      "explicacao": "Segundo a aula, a susceptibilidade magnética χB é maior que zero para materiais paramagnéticos e menor que zero para materiais diamagnéticos."
+    },
+    {
+      "pergunta": "Qual é a relação constitutiva para a densidade de fluxo magnético B em um material linear?",
+      "opcoes": [
+        "B = μ H",
+        "B = M x H",
+        "B = μ0 / H",
+        "B = χB / μ"
+      ],
+      "correta": 1,
+      "explicacao": "Em materiais lineares, a relação é expressa por B = μ H, onde μ é a permeabilidade magnética do material."
+    },
+    {
+      "pergunta": "Como se expressa o campo H no interior de um solenoide infinito enrolado com n voltas por unidade de comprimento e conduzindo corrente I?",
+      "opcoes": [
+        "H = μ0 n I",
+        "H = n I",
+        "H = μ n I",
+        "H = n I / χB"
+      ],
+      "correta": 2,
+      "explicacao": "Na definição do campo H no solenoide, o valor depende apenas do número de voltas por unidade de comprimento e da corrente, ou seja, H = n I (sem a constante μ0)."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-16",
+  "iaModelo": "gemini-3.6-flash"
 }
