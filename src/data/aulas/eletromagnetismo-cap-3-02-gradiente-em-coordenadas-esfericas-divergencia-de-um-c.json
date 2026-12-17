@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "7_rmzf29DH0",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 1146,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula aborda a dedução do gradiente de um campo escalar em coordenadas esféricas e a definição e cálculo da divergência de um campo vetorial em coordenadas cartesianas.",
+  "resumo": [
+    {
+      "rotulo": "Gradiente esférico",
+      "texto": "O professor estabelece a expressão do gradiente de um campo escalar em coordenadas esféricas comparando o diferencial total do campo com o produto escalar do gradiente pelo deslocamento infinitesimal."
+    },
+    {
+      "rotulo": "Conceito de divergência",
+      "texto": "A divergência de um campo vetorial em um ponto é apresentada como a razão entre o fluxo líquido que atravessa uma superfície fechada e o volume delimitado, no limite em que o volume tende a zero."
+    },
+    {
+      "rotulo": "Fluxo infinitesimal",
+      "texto": "Para um elemento de volume cúbico em coordenadas cartesianas, calcula-se o fluxo do campo vetorial considerando as variações das componentes em pares de faces opostas por expansão de Taylor."
+    },
+    {
+      "rotulo": "Divergência cartesiana",
+      "texto": "Dividindo o fluxo total pelo volume do cubo, obtém-se a divergência cartesiana como a soma das derivadas parciais de cada componente do campo em relação à sua respectiva coordenada."
+    },
+    {
+      "rotulo": "Operador Nabla",
+      "texto": "Demonstra-se que a divergência em coordenadas cartesianas pode ser representada formalmente como o produto escalar do operador diferencial Nabla pelo vetor do campo."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a expressão para a componente do gradiente na direção azimutal (e_φ) em coordenadas esféricas?",
+      "opcoes": [
+        "(1 / r) * (∂Φ / ∂φ)",
+        "(1 / (r sen θ)) * (∂Φ / ∂φ)",
+        "r sen θ * (∂Φ / ∂φ)",
+        "∂Φ / ∂φ"
+      ],
+      "correta": 2,
+      "explicacao": "Devido ao fator de escala do deslocamento na direção azimutal dl_φ = r sen θ dφ, a componente do gradiente nessa direção é dada por (1 / (r sen θ)) (∂Φ / ∂φ)."
+    },
+    {
+      "pergunta": "Como é definida conceitualmente a divergência de um campo vetorial F em um ponto?",
+      "opcoes": [
+        "Como a taxa de variação da norma do campo ao longo de uma linha de campo.",
+        "Como a integral de linha do vetor F dividida pela área delimitada por uma curva fechada.",
+        "Como a soma das componentes perpendiculares do campo vetorial ao longo de uma superfície plana.",
+        "Como o limite do fluxo de F por unidade de volume através de uma superfície fechada quando o volume tende a zero."
+      ],
+      "correta": 4,
+      "explicacao": "A divergência em um ponto é o limite do fluxo de F através de uma superfície fechada delimitando um volume V, dividido por V, quando esse volume se contrai ao ponto (V -> 0)."
+    },
+    {
+      "pergunta": "Em coordenadas cartesianas, qual é a fórmula da divergência de um campo vetorial F = (Fx, Fy, Fz)?",
+      "opcoes": [
+        "(∂Fx / ∂x) + (∂Fy / ∂y) + (∂Fz / ∂z)",
+        "(∂Fx / ∂x) î + (∂Fy / ∂y) ĵ + (∂Fz / ∂z) k̂",
+        "Fx Δx + Fy Δy + Fz Δz",
+        "(∂Fz / ∂y - ∂Fy / ∂z) + (∂Fx / ∂z - ∂Fz / ∂x) + (∂Fy / ∂x - ∂Fx / ∂y)"
+      ],
+      "correta": 1,
+      "explicacao": "A divergência de um campo vetorial é uma quantidade escalar igual à soma das derivadas parciais das componentes Fx, Fy e Fz em relação às coordenadas x, y e z, respectivamente."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-17",
+  "iaModelo": "gemini-3.6-flash"
 }

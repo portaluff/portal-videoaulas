@@ -3,15 +3,82 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "kg86J0RqeeY",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 756,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Esta aula aborda a composição de derivadas de segunda ordem, apresentando o operador Laplaciano e a interpretação geométrica da divergência e do rotacional em campos vetoriais.",
+  "resumo": [
+    {
+      "rotulo": "Derivadas de segunda ordem",
+      "texto": "Apresentam-se as composições entre operadores diferenciais de primeira ordem, como o gradiente da divergência de um vetor e a divergência do gradiente de um escalar."
+    },
+    {
+      "rotulo": "O operador Laplaciano",
+      "texto": "Demonstra-se que a divergência do gradiente de um campo escalar gera a soma das segundas derivadas parciais, definindo o operador escalar diferencial Laplaciano."
+    },
+    {
+      "rotulo": "Visualização da divergência",
+      "texto": "Analisa-se o fluxo em superfícies fechadas para determinar visualmente se a divergência é nula ou não em campos de cargas pontuais e em campos uniformes."
+    },
+    {
+      "rotulo": "Visualização do rotacional",
+      "texto": "Explica-se como a integral de linha fechada e a tendência de rotação de uma espira carregada permitem identificar a presença de rotacional em um campo vetorial."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "O que resulta da aplicação da divergência ao gradiente de um campo escalar f (div grad f)?",
+      "opcoes": [
+        "Um vetor com componentes dadas pelas derivadas de primeira ordem.",
+        "O operador Laplaciano aplicado a f, resultando em uma quantidade escalar.",
+        "Um campo vetorial nulo em todas as direções.",
+        "O rotacional do campo escalar f."
+      ],
+      "correta": 2,
+      "explicacao": "A divergência do gradiente de um campo escalar resulta no operador Laplaciano (∇²f), que é a soma das derivadas parciais de segunda ordem em relação às coordenadas espaciais."
+    },
+    {
+      "pergunta": "No caso das linhas de campo geradas por uma partícula pontual carregada na origem, em quais pontos a divergência é diferente de zero?",
+      "opcoes": [
+        "Apenas no ponto da origem onde está a carga.",
+        "Em todos os pontos pertencentes à superfície esférica externa.",
+        "Em todos os pontos do espaço tridimensional.",
+        "Em nenhum ponto do espaço."
+      ],
+      "correta": 1,
+      "explicacao": "Para qualquer ponto fora da origem, o fluxo que entra na superfície que envolve o volume é igual ao fluxo que sai, cancelando a divergência. Apenas na origem o fluxo é positivo não nulo."
+    },
+    {
+      "pergunta": "Por que a divergência de um campo vetorial uniforme é igual a zero em todos os pontos?",
+      "opcoes": [
+        "Porque a intensidade do campo é nula em todos os pontos.",
+        "Porque o fluxo total que entra em qualquer superfície fechada é exatamente igual ao fluxo que sai.",
+        "Porque não é possível construir uma superfície fechada em um campo uniforme.",
+        "Porque as linhas de campo são circulares e fechadas."
+      ],
+      "correta": 2,
+      "explicacao": "Em um campo uniforme, a quantidade de linhas de campo que entra em uma superfície fechada (como um cubo) é idêntica à quantidade que sai, tornando o fluxo líquido nulo e a divergência nula."
+    },
+    {
+      "pergunta": "Qual critério visual ou físico indica a presença de rotacional não nulo em uma determinada região de um campo elétrico?",
+      "opcoes": [
+        "A integral de linha fechada do campo ser nula ao longo do contorno.",
+        "O aumento do módulo do campo escalar no centro de um volume esférico.",
+        "O surgimento de fluxo escalar através de uma superfície aberta.",
+        "A tendência de rotação de uma espira carregada submetida ao torque provocado pelas forças do campo."
+      ],
+      "correta": 4,
+      "explicacao": "Se colocarmos uma espira carregada na região e as forças do campo aplicarem torques que resultem em rotação, a integral de linha fechada do campo será diferente de zero, indicando a existência de rotacional."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-17",
+  "iaModelo": "gemini-3.6-flash"
 }

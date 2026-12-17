@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "1A2rq1aPys8",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 860,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Nesta aula, o professor deduz a derivada direcional de um campo escalar e obtém a expressão do gradiente em coordenadas cilíndricas.",
+  "resumo": [
+    {
+      "rotulo": "Derivada direcional",
+      "texto": "A derivada direcional de um campo escalar descreve a taxa de variação desse campo ao longo de uma direção especificada por um vetor."
+    },
+    {
+      "rotulo": "Expansão em série de Taylor",
+      "texto": "Ao expandir a definição de limite da derivada direcional em série de Taylor de primeira ordem, obtém-se o produto escalar entre o gradiente do campo e o vetor direção."
+    },
+    {
+      "rotulo": "Diferencial do campo",
+      "texto": "O diferencial infinitesimal de um campo escalar representa a variação do potencial e é dado pelo produto escalar do gradiente do campo pelo deslocamento infinitesimal."
+    },
+    {
+      "rotulo": "Interpretação geométrica do gradiente",
+      "texto": "A variação do campo é máxima na direção paralela ao gradiente e é nula ao longo das superfícies equipotenciais, que são perpendiculares ao gradiente."
+    },
+    {
+      "rotulo": "Gradiente em coordenadas cilíndricas",
+      "texto": "Ao comparar o diferencial do campo escalar com o produto escalar do gradiente pelo elemento de deslocamento em coordenadas cilíndricas, determinam-se as componentes do gradiente nas direções radial, azimutal e axial."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Como se relaciona matematicamente a derivada direcional de um campo escalar com o seu gradiente?",
+      "opcoes": [
+        "É a soma das derivadas parciais do campo com o vetor direção.",
+        "É o produto escalar entre o gradiente do campo e o vetor direção.",
+        "É a divisão do gradiente do campo pelo módulo do vetor direção.",
+        "É o produto vetorial entre o gradiente do campo e o vetor direção."
+      ],
+      "correta": 2,
+      "explicacao": "A derivada direcional de um campo escalar em relação a um vetor direção é dada pelo produto escalar do gradiente desse campo com o referido vetor."
+    },
+    {
+      "pergunta": "Em qual direção a variação de um campo escalar a partir de um ponto é máxima?",
+      "opcoes": [
+        "Na direção perpendicular ao vetor gradiente.",
+        "Na direção oposta ao vetor deslocamento infinitesimal.",
+        "Na direção paralela ao vetor gradiente.",
+        "Na direção tangente à superfície equipotencial."
+      ],
+      "correta": 3,
+      "explicacao": "A variação de um campo escalar é máxima quando o deslocamento ocorre na mesma direção e sentido do vetor gradiente."
+    },
+    {
+      "pergunta": "Qual é a componente azimutal (na direção e_theta) do gradiente de um campo escalar em coordenadas cilíndricas?",
+      "opcoes": [
+        "Derivada parcial do campo em relação a r dividida por theta.",
+        "r multiplicado pela derivada parcial do campo em relação a theta.",
+        "1/r multiplicado pela derivada parcial do campo em relação a theta.",
+        "Derivada parcial do campo em relação a theta."
+      ],
+      "correta": 3,
+      "explicacao": "Devido ao fator de escala do deslocamento infinitesimal r*d(theta) na direção azimutal, a componente correspondente do gradiente é (1/r)*(d_phi/d_theta)."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-17",
+  "iaModelo": "gemini-3.6-flash"
 }

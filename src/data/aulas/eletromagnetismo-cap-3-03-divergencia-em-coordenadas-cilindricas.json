@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "AN1aSYQABuQ",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 953,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Dedução detalhada da expressão do operador divergência para um campo vetorial em coordenadas cilíndricas.",
+  "resumo": [
+    {
+      "rotulo": "Elementos de Área e Campo",
+      "texto": "Definição das componentes do campo vetorial e identificação das superfícies infinitesimais de área em coordenadas cilíndricas."
+    },
+    {
+      "rotulo": "Fluxo na Direção Radial",
+      "texto": "Cálculo das contribuições de fluxo nas superfícies ortogonais ao raio r, utilizando expansão em série de Taylor para a componente radial."
+    },
+    {
+      "rotulo": "Descarte de Ordem Superior",
+      "texto": "Simplificação do cálculo com o descarte de termos infinitesimais de ordem quadrática para isolar a contribuição volumétrica."
+    },
+    {
+      "rotulo": "Fluxo Azimutal e Axial",
+      "texto": "Determinação análoga das contribuições de fluxo para a divergência nas direções azimutal (theta) e axial (z)."
+    },
+    {
+      "rotulo": "Fórmula da Divergência",
+      "texto": "Aplicação da definição de limite do fluxo por unidade de volume para a obtenção da expressão escalar final do divergente em coordenadas cilíndricas."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a expressão para o elemento infinitesimal de área orientado na direção radial e_r em coordenadas cilíndricas?",
+      "opcoes": [
+        "dr dz",
+        "r dtheta dz",
+        "dr dtheta",
+        "r dr dtheta"
+      ],
+      "correta": 2,
+      "explicacao": "O elemento infinitesimal de área perpendicular à direção radial r é dado por r dtheta dz."
+    },
+    {
+      "pergunta": "Por que os termos proporcionais a (delta r)^2 são descartados durante a dedução da divergência?",
+      "opcoes": [
+        "Por representarem termos de ordem quadrática infinitesimal que tendem a zero mais rapidamente no limite",
+        "Por serem termos vetoriais em uma expressão escalar",
+        "Por anularem a componente axial da divergência",
+        "Por apresentarem valor nulo em coordenadas polares"
+      ],
+      "correta": 1,
+      "explicacao": "No limite de volume infinitesimal (V tendendo a zero), os termos de ordem quadrática nos diferenciais tornam-se desprezíveis perante os termos lineares."
+    },
+    {
+      "pergunta": "Como a componente radial do campo (F_r) contribui para a expressão da divergência em coordenadas cilíndricas?",
+      "opcoes": [
+        "(1/r) * d(r * F_r)/dr",
+        "(1/r) * d(F_r)/dr",
+        "r * d(F_r)/dr",
+        "d(F_r)/dr"
+      ],
+      "correta": 1,
+      "explicacao": "Devido à variação da área da superfície externa e interna com o raio r, o termo radial resultante na divergência é (1/r) * d(r * F_r)/dr."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-17",
+  "iaModelo": "gemini-3.6-flash"
 }

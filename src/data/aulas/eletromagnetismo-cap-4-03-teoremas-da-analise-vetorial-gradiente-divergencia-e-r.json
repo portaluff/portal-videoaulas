@@ -3,15 +3,71 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "lE5dQBvhHjc",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 1057,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula apresenta os teoremas fundamentais da análise vetorial aplicados ao eletromagnetismo, incluindo o teorema fundamental do cálculo, do gradiente, da divergência e do rotacional.",
+  "resumo": [
+    {
+      "rotulo": "Teorema Fundamental do Cálculo",
+      "texto": "Demonstra que a integral da derivada de uma função em um intervalo é igual à variação da função entre os pontos extremos desse intervalo."
+    },
+    {
+      "rotulo": "Teorema do Gradiente",
+      "texto": "Estabelece que a integral de linha do gradiente de um campo escalar independe do caminho e depende apenas dos pontos inicial e final, caracterizando um campo conservativo. Como consequência, a integral de linha do gradiente em qualquer caminho fechado é nula."
+    },
+    {
+      "rotulo": "Teorema da Divergência",
+      "texto": "Relaciona o fluxo de um campo vetorial através de uma superfície fechada à integral de volume da divergência desse campo no interior do volume delimitado. O teorema é demonstrado dividindo o volume em elementos infinitesimais cujos fluxos nas faces internas se cancelam mutuamente."
+    },
+    {
+      "rotulo": "Teorema do Rotacional",
+      "texto": "Equipara a integral de linha de um campo vetorial ao longo de uma curva fechada ao fluxo do rotacional desse campo através de uma superfície aberta delimitada por essa curva. A demonstração baseia-se na divisão da superfície em pequenos caminhos adjacentes cujas integrais de linha nas arestas internas se anulam."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a consequência direta do Teorema Fundamental do Gradiente para uma integração ao longo de uma curva fechada?",
+      "opcoes": [
+        "A integral de linha do gradiente ao longo da curva fechada é sempre zero.",
+        "A integral de linha depende diretamente do comprimento total da curva.",
+        "A divergência do campo escalar assume valor infinito no centro da curva.",
+        "O resultado depende do caminho escolhido no interior da curva."
+      ],
+      "correta": 1,
+      "explicacao": "Como a integral do gradiente depende apenas dos pontos inicial e final, em um caminho fechado esses pontos coincidem, resultando em uma diferença nula."
+    },
+    {
+      "pergunta": "No Teorema da Divergência, por que os fluxos através das faces dos subvolúmenes internos não afetam o resultado final?",
+      "opcoes": [
+        "Porque a divergência do campo é nula em todos os subvolúmenes.",
+        "Porque as superfícies internas são perpendiculares ao vetor normal externo.",
+        "Porque o fluxo que sai de um subvolúmulo é igual e oposto ao fluxo que entra no subvolúmulo adjacente.",
+        "Porque o campo vetorial é sempre nulo no interior de superfícies fechadas."
+      ],
+      "correta": 3,
+      "explicacao": "Faces adjacentes compartilham a mesma componente normal do campo vetorial, mas com orientações opostas para cada subvolúmulo, fazendo com que suas contribuições de fluxo se cancelem."
+    },
+    {
+      "pergunta": "O Teorema Fundamental do Rotacional (Teorema de Stokes) estabelece a igualdade entre quais integrais?",
+      "opcoes": [
+        "Integral de linha em um caminho fechado e integral de superfície do rotacional através de uma superfície aberta.",
+        "Integral de volume da divergência e integral de linha do gradiente.",
+        "Integral de superfície fechada do fluxo e integral de linha ao longo do contorno.",
+        "Integral tripla de volume e integral dupla de superfície fechada."
+      ],
+      "correta": 1,
+      "explicacao": "O teorema mostra que a circulação de um campo vetorial ao longo do contorno de uma superfície aberta é equivalente ao fluxo da componente do seu rotacional perpendicular a essa superfície."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-17",
+  "iaModelo": "gemini-3.6-flash"
 }

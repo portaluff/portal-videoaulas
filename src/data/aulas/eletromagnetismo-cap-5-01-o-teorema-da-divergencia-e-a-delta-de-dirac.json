@@ -3,15 +3,79 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "vr9QJznzddw",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 1137,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula apresenta uma inconsistência ao aplicar o teorema da divergência a um campo radial do tipo inverso do quadrado da distância e introduz a função delta de Dirac para resolvê-la.",
+  "resumo": [
+    {
+      "rotulo": "Teorema da divergência",
+      "texto": "O professor revisa a relação entre o fluxo de um campo vetorial através de uma superfície fechada e a integral de volume de sua divergência."
+    },
+    {
+      "rotulo": "Cálculo do fluxo",
+      "texto": "Para o campo radial proporcional ao inverso do quadrado da distância, o fluxo através de uma superfície esférica resulta em quatro pi."
+    },
+    {
+      "rotulo": "Inconsistência na divergência",
+      "texto": "A divergência desse campo é nula para qualquer ponto fora da origem e infinita na origem, gerando um descompasso com o valor do fluxo."
+    },
+    {
+      "rotulo": "Representações da delta",
+      "texto": "A função delta de Dirac é introduzida como o limite de distribuições, como pulso retangular ou gaussiana, cuja área da integral permanece igual a um."
+    },
+    {
+      "rotulo": "Propriedade de filtragem",
+      "texto": "A integral do produto de uma função qualquer pela delta de Dirac resulta no valor dessa função avaliada no ponto onde a delta é centrada."
+    },
+    {
+      "rotulo": "Delta em 3D",
+      "texto": "A função delta de Dirac é estendida para três dimensões como o produto de três funções delta unidimensionais em coordenadas cartesianas."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Ao calcular o fluxo do campo V = e_r / r^2 através de uma superfície esférica centrada na origem, qual valor é obtido?",
+      "opcoes": [
+        "2 * pi",
+        "4 * pi",
+        "Infinito",
+        "0"
+      ],
+      "correta": 2,
+      "explicacao": "A integração de superfície do campo radial inversamente proporcional ao quadrado da distância resulta no valor constante de 4 * pi."
+    },
+    {
+      "pergunta": "Qual é o problema encontrado ao calcular a divergência do campo V = e_r / r^2 diretamente pelas coordenadas esféricas?",
+      "opcoes": [
+        "A divergência resulta em zero para r diferente de zero e indeterminação/infinito na origem, não dando 4 * pi diretamente.",
+        "O campo possui componentes angulares que inviabilizam o cálculo.",
+        "A divergência resulta em um valor constante igual a 4 * pi para todo o espaço.",
+        "A integral de superfície não coincide com o teorema da divergência por se tratar de uma esfera."
+      ],
+      "correta": 1,
+      "explicacao": "A derivada parcial resulta em zero em todos os pontos onde r é diferente de zero, e em uma singularidade na origem, exigindo o conceito de distribuição delta de Dirac."
+    },
+    {
+      "pergunta": "O que ocorre ao integrar a expressão f(x) * delta(x - a) de menos infinito a mais infinito?",
+      "opcoes": [
+        "O resultado é igual a f(0).",
+        "O resultado é sempre zero.",
+        "O resultado é igual a um.",
+        "O resultado é igual a f(a)."
+      ],
+      "correta": 4,
+      "explicacao": "Pela propriedade de filtragem da delta de Dirac, a integral seleciona o valor da função f(x) no ponto x = a onde a função delta se anula em seu argumento."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-17",
+  "iaModelo": "gemini-3.6-flash"
 }

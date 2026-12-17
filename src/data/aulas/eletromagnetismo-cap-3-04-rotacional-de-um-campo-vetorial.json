@@ -3,15 +3,71 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "w88z_Rw0gM8",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 1085,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Nesta aula, é apresentada a definição do rotacional de um campo vetorial independente de coordenadas e realizada a dedução de suas componentes em coordenadas cartesianas.",
+  "resumo": [
+    {
+      "rotulo": "Definição do rotacional",
+      "texto": "O rotacional de um campo vetorial é definido de forma independente do sistema de coordenadas através do limite da circulação por unidade de área de uma superfície infinitesimal."
+    },
+    {
+      "rotulo": "Dedução em cartesianas",
+      "texto": "A componente z do rotacional em coordenadas cartesianas é calculada considerando uma trajetória retangular infinitesimal no plano xy e aplicando a expansão em série de Taylor até primeira ordem."
+    },
+    {
+      "rotulo": "Componentes do rotacional",
+      "texto": "A generalização do cálculo resulta nas três componentes cartesianas do rotacional, relacionando derivadas parciais cruzadas das componentes do campo vetorial."
+    },
+    {
+      "rotulo": "Síntese dos operadores",
+      "texto": "A aula conclui com um resumo comparativo das definições de gradiente de um campo escalar, divergência de um campo vetorial e rotacional de um campo vetorial."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Como é definida a projeção do rotacional de um campo vetorial F na direção de um vetor unitário n?",
+      "opcoes": [
+        "Como o limite de 1/S vezes a integral de linha fechada de F ao longo do contorno de S, quando a área S tende a zero.",
+        "Como a variação infinitesimal do campo escalar em uma direção percorrida.",
+        "Como o limite da razão entre o fluxo de F e o volume quando este tende a zero.",
+        "Como a soma das derivadas parciais de cada componente do campo F com respeito à sua respectiva coordenada."
+      ],
+      "correta": 1,
+      "explicacao": "A componente do rotacional na direção n é definida operacionalmente pelo limite da circulação por unidade de área de uma superfície infinitesimal S cuja normal é n."
+    },
+    {
+      "pergunta": "Qual ferramenta matemática é utilizada para aproximação no cálculo do contorno fechado ao redor do retângulo infinitesimal?",
+      "opcoes": [
+        "Teorema da divergência de Gauss.",
+        "Expansão em série de Taylor até a primeira ordem.",
+        "Integração por partes ao longo de cada trecho.",
+        "Transformação de coordenadas para coordenadas cilíndricas."
+      ],
+      "correta": 2,
+      "explicacao": "O professor aplica a expansão em série de Taylor até primeira ordem em torno do ponto (x,y,z) para expressar o valor das componentes do campo nos lados do retângulo infinitesimal."
+    },
+    {
+      "pergunta": "Qual é a expressão para a componente z do rotacional de F em coordenadas cartesianas?",
+      "opcoes": [
+        "dFx/dz - dFz/dx",
+        "dFy/dx - dFx/dy",
+        "dFx/dx + dFy/dy + dFz/dz",
+        "dFz/dy - dFy/dz"
+      ],
+      "correta": 2,
+      "explicacao": "Após cancelar os termos de ordem zero e simplificar a área delta_x * delta_y, a componente z do rotacional é dada por (dFy/dx - dFx/dy)."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-17",
+  "iaModelo": "gemini-3.6-flash"
 }

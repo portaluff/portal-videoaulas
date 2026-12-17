@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "hCy0jNrkAs0",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 557,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre os conceitos de ferromagnetismo, o modelo de Ising e o fenômeno da curva de histerese em materiais magnéticos.",
+  "resumo": [
+    {
+      "rotulo": "Ferromagnetismo",
+      "texto": "Diferente do paramagnetismo, no ferromagnetismo os spins interagem entre si (vizinhos próximos), buscando configurações de menor energia."
+    },
+    {
+      "rotulo": "Modelo de Ising",
+      "texto": "Trata-se de um modelo amplamente utilizado que descreve a interação de spins em uma rede e é aplicado em diversas áreas da física e sistemas complexos."
+    },
+    {
+      "rotulo": "Curva de Histerese",
+      "texto": "Descreve a resposta não linear da magnetização de um material em relação ao campo magnético aplicado, apresentando saturação e magnetização residual."
+    },
+    {
+      "rotulo": "Memória Magnética",
+      "texto": "A histerese demonstra que a magnetização do material ferromagnético depende do histórico do campo magnético aplicado anteriormente."
+    },
+    {
+      "rotulo": "Visão Clássica e Quântica",
+      "texto": "Embora o magnetismo seja um fenômeno fundamentalmente quântico, pode ser abordado macroscopicamente por modelos contínuos clássicos."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a principal diferença entre um material paramagnético e um ferromagnético explicada na aula?",
+      "opcoes": [
+        "No paramagnético a magnetização residual é permanente.",
+        "No paramagnético os spins não interagem entre si, enquanto no ferromagnético há interação entre vizinhos.",
+        "No ferromagnético não existem spins nem momentos magnéticos.",
+        "No ferromagnético o campo magnético interno é sempre zero."
+      ],
+      "correta": 2,
+      "explicacao": "O professor explica que nos paramagnéticos os spins se comportam de forma livre (sem interação), enquanto no ferromagnetismo existe acoplamento e interação entre os spins vizinhos."
+    },
+    {
+      "pergunta": "O que significa dizer que a magnetização de um ferromagneto saturou?",
+      "opcoes": [
+        "Que quase todos os spins estão alinhados na direção do campo magnético externo.",
+        "Que a temperatura do material caiu a zero absoluto.",
+        "Que o material perdeu todas as suas propriedades magnéticas.",
+        "Que o campo magnético aplicado foi completamente anulado."
+      ],
+      "correta": 1,
+      "explicacao": "A saturação ocorre quando, mesmo aumentando o campo magnético externo, a magnetização não cresce mais pois os spins já estão orientados na mesma direção."
+    },
+    {
+      "pergunta": "O que o fenômeno da histerese revela sobre o material ferromagnético?",
+      "opcoes": [
+        "Que a magnetização desaparece instantaneamente ao inverter a corrente.",
+        "Que o estado de magnetização do material guarda memória do caminho percorrido.",
+        "Que a magnetização é uma função estritamente linear do campo externo.",
+        "Que o material não pode ser magnetizado por correntes elétricas."
+      ],
+      "correta": 2,
+      "explicacao": "A histerese mostra que ao remover o campo aplicado, o material retém uma magnetização residual, dependendo do histórico das variações do campo."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-17",
+  "iaModelo": "gemini-3.6-flash"
 }

@@ -3,15 +3,71 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "xh1w8e8NzfE",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 743,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula aborda as aplicações da função Delta de Dirac no eletromagnetismo, explicando como representar densidades de carga e aplicar o teorema da divergência.",
+  "resumo": [
+    {
+      "rotulo": "Densidade de carga pontual",
+      "texto": "A densidade de uma carga pontual situada na origem é representada como o produto da carga por uma função Delta de Dirac tridimensional."
+    },
+    {
+      "rotulo": "Carga em movimento",
+      "texto": "Demonstra-se a representação matemática da densidade de carga para uma partícula pontual se movendo com velocidade constante ao longo de um eixo."
+    },
+    {
+      "rotulo": "Teorema da divergência",
+      "texto": "A Delta de Dirac é aplicada ao cálculo da divergência de um campo radial, resolvendo a singularidade na origem e garantindo a validade do teorema da divergência."
+    },
+    {
+      "rotulo": "Delta em três dimensões",
+      "texto": "Explica-se a extensão da Delta de Dirac para três dimensões como o produto de funções Delta cartesianas unidimensionais cuja integração no volume é igual a um."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Como é expressa a densidade de carga ρ(r) de uma carga pontual q situada na origem?",
+      "opcoes": [
+        "ρ(r) = q δ³(r)",
+        "ρ(r) = q ∇·r",
+        "ρ(r) = q / (4π r²)",
+        "ρ(r) = q ∫ δ(r) dv"
+      ],
+      "correta": 1,
+      "explicacao": "A densidade de uma carga pontual na origem é descrita pelo produto do valor da carga q pela Delta de Dirac tridimensional δ³(r)."
+    },
+    {
+      "pergunta": "Qual é o resultado da divergência de (e_r / r²) levando em conta a singularidade na origem?",
+      "opcoes": [
+        "4π δ³(r)",
+        "4π r²",
+        "1 / r³",
+        "0 em todos os pontos"
+      ],
+      "correta": 1,
+      "explicacao": "Para que o teorema da divergência seja satisfeito, a divergência do vetor radial e_r / r² é expressa como 4π δ³(r)."
+    },
+    {
+      "pergunta": "Qual é o valor da integral de linha/volume da função Delta de Dirac δ(x) sobre todo o seu domínio (-∞ a +∞)?",
+      "opcoes": [
+        "1",
+        "0",
+        "Infinito",
+        "4π"
+      ],
+      "correta": 1,
+      "explicacao": "Por definição, a integração da função Delta de Dirac em todo o seu domínio é igual a 1."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-17",
+  "iaModelo": "gemini-3.6-flash"
 }

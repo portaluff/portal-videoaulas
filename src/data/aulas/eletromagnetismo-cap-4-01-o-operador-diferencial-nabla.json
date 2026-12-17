@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "FOoJmDk0IFs",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 724,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Esta aula apresenta a definição do operador diferencial nabla e demonstra identidades vetoriais fundamentais envolvendo gradiente, divergente e rotacional.",
+  "resumo": [
+    {
+      "rotulo": "Operador Nabla",
+      "texto": "Apresenta-se o operador diferencial nabla em coordenadas cartesianas como uma ferramenta unificadora para os operadores diferenciais da análise vetorial."
+    },
+    {
+      "rotulo": "Gradiente, Divergente e Rotacional",
+      "texto": "Define-se a representação matemática do gradiente de um campo escalar, do divergente de um campo vetorial e do rotacional em termos do operador nabla."
+    },
+    {
+      "rotulo": "Divergente do produto escalar-vetor",
+      "texto": "Demonstra-se a identidade vetorial para o divergente do produto de um campo escalar por um campo vetorial."
+    },
+    {
+      "rotulo": "Divergente do rotacional",
+      "texto": "Mostra-se por meio do cálculo das derivadas parciais cruzadas que o divergente do rotacional de qualquer campo vetorial é sempre nulo."
+    },
+    {
+      "rotulo": "Rotacional do gradiente",
+      "texto": "Discute-se a identidade vetorial clássica na qual o rotacional do gradiente de qualquer campo escalar é sempre igual a zero."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Como o operador diferencial nabla é expresso em coordenadas cartesianas?",
+      "opcoes": [
+        "Como a soma das derivadas parciais nas direções i, j e k",
+        "Como a integral de superfície das componentes do vetor",
+        "Como o produto escalar das componentes de posição x, y e z",
+        "Como a derivada de segunda ordem com respeito a x, y e z"
+      ],
+      "correta": 1,
+      "explicacao": "Em coordenadas cartesianas, o operador nabla é definido pela soma das derivadas parciais com respeito a x, y e z nas direções dos vetores unitários i, j e k."
+    },
+    {
+      "pergunta": "Qual é o resultado da operação de divergente aplicada ao rotacional de um campo vetorial F?",
+      "opcoes": [
+        "É igual ao laplaciano do campo",
+        "É igual ao gradiente da divergência",
+        "É sempre igual a zero",
+        "Depende do sistema de coordenadas escolhido"
+      ],
+      "correta": 3,
+      "explicacao": "O divergente do rotacional de qualquer campo vetorial resulta em termos com derivadas segundas cruzadas que se cancelam aos pares, tornando a expressão identicamente nula."
+    },
+    {
+      "pergunta": "Qual é o resultado do rotacional do gradiente de um campo escalar f?",
+      "opcoes": [
+        "É a divergência do campo escalar",
+        "É igual ao vetor laplaciano",
+        "É um escalar positivo",
+        "É sempre nulo"
+      ],
+      "correta": 4,
+      "explicacao": "O rotacional do gradiente de qualquer campo escalar é sempre nulo, uma identidade vetorial clássica demonstrada pelo professor."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-17",
+  "iaModelo": "gemini-3.6-flash"
 }

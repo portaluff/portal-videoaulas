@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "dcDJlwgeZXI",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 1079,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula aborda o enunciação e significado do Teorema de Helmholtz, destacando o papel das condições de contorno, além da resolução de exercícios práticos com cálculo de divergência, rotacional e verificação do teorema da divergência em coordenadas cilíndricas.",
+  "resumo": [
+    {
+      "rotulo": "Teorema de Helmholtz",
+      "texto": "O teorema estabelece que um campo vetorial fica univocamente determinado se forem conhecidos sua divergência, seu rotacional e as condições de contorno às quais está submetido."
+    },
+    {
+      "rotulo": "Condições de Contorno",
+      "texto": "Destaca-se a importância de conhecer o comportamento do campo nos limites do espaço, como tender a zero no infinito, para evitar a existência de infinitos campos com a mesma divergência e rotacional."
+    },
+    {
+      "rotulo": "Cálculo da Divergência",
+      "texto": "Resolve-se um exercício em coordenadas cilíndricas no qual a divergência de um campo vetorial dado é calculada, resultando no valor constante 8."
+    },
+    {
+      "rotulo": "Teorema da Divergência",
+      "texto": "Verifica-se o teorema calculando a integral de volume da divergência (resultando em 40π) e somando os fluxos nas cinco faces que delimitam um quarto de cilindro."
+    },
+    {
+      "rotulo": "Cálculo do Rotacional",
+      "texto": "Calcula-se o rotacional do campo vetorial utilizando a expressão em coordenadas cilíndricas, demonstrando que o resultado é nulo."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Segundo o Teorema de Helmholtz apresentado na aula, o que é necessário para definir univocamente um campo vetorial?",
+      "opcoes": [
+        "Apenas as condições de contorno do campo nas bordas da região.",
+        "A divergência, o rotacional e as condições de contorno satisfeitas pelo campo.",
+        "Apenas o conhecimento da divergência e do rotacional do campo.",
+        "Apenas a integral de linha do campo ao longo de um caminho fechado."
+      ],
+      "correta": 2,
+      "explicacao": "O professor explica que divergência e rotacional sozinhos deixam margem para infinitos campos; é preciso incluir as condições de contorno para determinar o campo de forma única."
+    },
+    {
+      "pergunta": "No exercício resolvido, qual foi o resultado obtido para a integral de volume da divergência sobre o volume do quarto de cilindro?",
+      "opcoes": [
+        "40π",
+        "15π",
+        "80π",
+        "25π"
+      ],
+      "correta": 1,
+      "explicacao": "Como a divergência vale 8 e o volume do quarto de cilindro é 5π, a integral de volume resultou em 8 multiplicados por 5π, totalizando 40π."
+    },
+    {
+      "pergunta": "Por que a integral de superfície (fluxo) na tampa inferior do cilindro (z = 0) resultou em zero?",
+      "opcoes": [
+        "Porque o vetor normal à tampa aponta na direção radial.",
+        "Porque a área da tampa inferior é nula.",
+        "Porque a componente do campo na direção z é proporcional a z, valendo zero quando z = 0.",
+        "Porque o rotacional do campo é nulo nessa superfície."
+      ],
+      "correta": 3,
+      "explicacao": "A componente vetorial na direção z é dada por 3z. Ao avaliar em z = 0, a integranda se anula, tornando o fluxo nulo."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-17",
+  "iaModelo": "gemini-3.6-flash"
 }
