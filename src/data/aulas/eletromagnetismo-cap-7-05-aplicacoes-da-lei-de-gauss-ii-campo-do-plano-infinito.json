@@ -3,15 +3,79 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "iSVeqQvT53Q",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 540,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Nesta aula, o professor calcula o campo elétrico de um plano infinito carregado usando a Lei de Gauss e analisa o sistema de dois planos infinitos paralelos.",
+  "resumo": [
+    {
+      "rotulo": "Plano infinito carregado",
+      "texto": "O estudo analisa o campo elétrico gerado por um plano infinito com densidade superficial uniforme de carga sigma."
+    },
+    {
+      "rotulo": "Superfície gaussiana",
+      "texto": "Para aplicar a Lei de Gauss, utiliza-se uma superfície gaussiana cilíndrica atravessando o plano, com tampas paralelas de área A."
+    },
+    {
+      "rotulo": "Cálculo do campo",
+      "texto": "O fluxo elétrico ocorre apenas nas duas tampas da superfície, resultando em E igual a sigma dividido por dois epsilon zero."
+    },
+    {
+      "rotulo": "Independência da distância",
+      "texto": "Uma propriedade fundamental do campo de um plano infinito é que seu módulo é uniforme e não varia com a distância ao plano."
+    },
+    {
+      "rotulo": "Superposição de dois planos",
+      "texto": "Ao combinar dois planos infinitos paralelos com cargas +sigma e -sigma, o campo resultante é nulo no exterior e uniforme entre eles."
+    },
+    {
+      "rotulo": "Análogo de força restauradora",
+      "texto": "Ao discutir uma esfera homogênea carregada ou a Gravitação no interior terrestre, ressalta-se que a força é proporcional à distância ao centro, resultando em MHS."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a expressão para o módulo do campo elétrico gerado por um único plano infinito com densidade superficial de carga σ?",
+      "opcoes": [
+        "E = σ / ε₀",
+        "E = 2 σ / ε₀",
+        "E = σ / (4 ε₀)",
+        "E = σ / (2 ε₀)"
+      ],
+      "correta": 4,
+      "explicacao": "Pela Lei de Gauss, o fluxo através das duas tampas da superfície gaussiana é 2EA e a carga interna é σA, o que produz E = σ / (2 ε₀)."
+    },
+    {
+      "pergunta": "O que ocorre com o campo elétrico na região entre dois planos infinitos paralelos carregados com densidades superficiais +σ e -σ?",
+      "opcoes": [
+        "O campo elétrico vale σ / ε₀ e aponta do plano positivo para o negativo",
+        "O campo elétrico vale σ / (2 ε₀)",
+        "O campo elétrico é nulo",
+        "O campo elétrico varia inversamente com a distância entre os planos"
+      ],
+      "correta": 1,
+      "explicacao": "Pelo princípio da superposição, os campos dos dois planos apontam no mesmo sentido entre os planos, somando σ/(2ε₀) + σ/(2ε₀) = σ/ε₀."
+    },
+    {
+      "pergunta": "Qual é a principal peculiaridade do campo elétrico gerado por um plano infinito carregado?",
+      "opcoes": [
+        "Ele diminui com o quadrado da distância",
+        "Seu vetor é sempre paralelo à superfície do plano",
+        "Seu módulo diminui linearmente com a distância ao plano",
+        "Seu módulo é constante e independe da distância ao plano"
+      ],
+      "correta": 4,
+      "explicacao": "Conforme deduzido na aula, a expressão do campo elétrico do plano infinito não contém a variável de distância, sendo portanto constante e uniforme."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-18",
+  "iaModelo": "gemini-3.6-flash"
 }

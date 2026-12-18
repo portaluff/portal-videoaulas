@@ -3,15 +3,79 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "XzPFO84LKSU",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 880,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Nesta aula, é calculado o potencial elétrico gerado por uma esfera com densidade de carga superficial uniforme, analisando o comportamento nas regiões externa e interna.",
+  "resumo": [
+    {
+      "rotulo": "Formulação da integral",
+      "texto": "O problema consiste em calcular o potencial elétrico V(z) ao longo do eixo z para uma esfera de raio R com densidade superficial de carga uniforme sigma."
+    },
+    {
+      "rotulo": "Integração em phi e theta",
+      "texto": "A integração no ângulo azimutal phi resulta em 2pi, e a substituição u = cos(theta) transforma a integral angular theta nos limites de -1 a 1."
+    },
+    {
+      "rotulo": "Resolução por substituição",
+      "texto": "Através de uma mudança de variável para a expressão no radical, a integral é calculada resultando em termos contendo os módulos |R - z| e (R + z)."
+    },
+    {
+      "rotulo": "Potencial na região externa",
+      "texto": "Para pontos fora da esfera (z > R), o potencial elétrico obtido é idêntico ao de uma carga pontual Q concentrada na origem."
+    },
+    {
+      "rotulo": "Potencial na região interna",
+      "texto": "Para pontos no interior da esfera (z < R), o potencial elétrico é constante em todos os pontos e igual ao valor na superfície."
+    },
+    {
+      "rotulo": "Relação com o campo elétrico",
+      "texto": "Como o campo elétrico é o gradiente negativo do potencial, a derivada do potencial constante no interior confirma que o campo elétrico interno é nulo."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é o valor do potencial elétrico no interior de uma esfera de raio R com carga superficial uniforme?",
+      "opcoes": [
+        "Constante e igual ao potencial na superfície da esfera",
+        "Proporcional à distância z até o centro da esfera",
+        "Inversamente proporcional ao quadrado da distância ao centro",
+        "Nulo em todos os pontos internos"
+      ],
+      "correta": 1,
+      "explicacao": "Na região interna (z < R), o cálculo da integral resulta em um potencial constante, cujo valor equivale ao da superfície da esfera."
+    },
+    {
+      "pergunta": "Como se comporta o potencial elétrico na região externa à esfera (z > R)?",
+      "opcoes": [
+        "Cai com o inverso do quadrado da distância (1/z²)",
+        "Aumenta linearmente com a distância z",
+        "Cai com o inverso da distância (1/z), como uma carga pontual na origem",
+        "Permanece constante independentemente da distância"
+      ],
+      "correta": 3,
+      "explicacao": "Na região externa, a carga total Q da esfera faz com que o potencial decresça proporcionalmente a 1/z, comportamento equivalente ao de uma carga pontual."
+    },
+    {
+      "pergunta": "Qual relação matemática explica o fato de o campo elétrico ser nulo dentro da esfera carregada?",
+      "opcoes": [
+        "A permissividade do meio anula a força elétrica no interior da esfera",
+        "O campo elétrico é inversamente proporcional à densidade de carga superficial sigma",
+        "O campo elétrico é a integral do potencial em relação ao volume",
+        "O campo elétrico é o gradiente negativo do potencial, e a derivada de um potencial constante é zero"
+      ],
+      "correta": 4,
+      "explicacao": "Sendo E = -grad(V) e estando o potencial constante no interior da esfera, sua derivada espacial é nula, resultando em campo elétrico zero."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-18",
+  "iaModelo": "gemini-3.6-flash"
 }

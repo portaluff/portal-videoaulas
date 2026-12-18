@@ -3,15 +3,90 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "Ln7xEJHWwv4",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 966,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula apresenta a dedução do campo elétrico gerado por um disco uniformemente carregado ao longo de seu eixo de simetria e analisa os limites assintóticos do resultado.",
+  "resumo": [
+    {
+      "rotulo": "Formulação do Problema",
+      "texto": "O professor estabelece o cálculo do campo elétrico ao longo do eixo z para um disco de raio R uniformemente carregado com densidade superficial de carga sigma."
+    },
+    {
+      "rotulo": "Elemento de Carga",
+      "texto": "Utilizando coordenadas polares, define-se o elemento de área r dtheta dr e a respectiva carga elementar dq = sigma r dtheta dr."
+    },
+    {
+      "rotulo": "Componente por Simetria",
+      "texto": "Demonstra-se que as componentes perpendiculares ao eixo z se anulam por simetria, necessitando integrar apenas a componente Ez."
+    },
+    {
+      "rotulo": "Resolução da Integral",
+      "texto": "A integração dupla em theta e r é calculada por substituição simples, resultando na expressão analítica do campo elétrico sobre o eixo."
+    },
+    {
+      "rotulo": "Limite de Campo Próximo",
+      "texto": "No limite z tendendo a zero, a expressão reduz-se ao campo de um plano infinito, dado por sigma / (2 epsilon_0)."
+    },
+    {
+      "rotulo": "Limite de Campo Distante",
+      "texto": "Para z tendendo ao infinito, o uso da expansão em série de Taylor demonstra que o disco se comporta como uma carga pontual Q."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a expressão para o elemento de carga dq de um disco em coordenadas polares com densidade superficial sigma?",
+      "opcoes": [
+        "dq = lambda dl",
+        "dq = sigma pi R^2",
+        "dq = sigma dr",
+        "dq = sigma r dtheta dr"
+      ],
+      "correta": 4,
+      "explicacao": "Em coordenadas polares, o elemento diferencial de área é dS = r dtheta dr, logo a carga contida nesse elemento é dq = sigma r dtheta dr."
+    },
+    {
+      "pergunta": "Por razões de simetria, qual componente do campo elétrico é não nula no eixo de um disco circular uniformemente carregado?",
+      "opcoes": [
+        "Apenas a componente azimutal theta",
+        "Apenas a componente radial r",
+        "Todas as componentes x, y e z",
+        "Apenas a componente ao longo do eixo z"
+      ],
+      "correta": 4,
+      "explicacao": "A simetria de rotação do disco cancela as componentes perpendiculares ao eixo, permanecendo apenas a componente alinhada ao eixo z."
+    },
+    {
+      "pergunta": "Qual é o valor do campo elétrico próximo à superfície do disco (limite z tendendo a zero)?",
+      "opcoes": [
+        "Infinito",
+        "sigma / (2 epsilon_0)",
+        "Zero",
+        "Q / (4 pi epsilon_0 R^2)"
+      ],
+      "correta": 2,
+      "explicacao": "Quando o ponto de observação está muito próximo da superfície (z -> 0), o disco equivale a um plano infinito de carga, gerando um campo constante igual a sigma / (2 epsilon_0)."
+    },
+    {
+      "pergunta": "Como o campo elétrico do disco se comporta para distâncias muito grandes em relação ao seu raio (z tendendo ao infinito)?",
+      "opcoes": [
+        "Anula-se instantaneamente para qualquer valor de carga",
+        "Comporta-se como o campo de uma carga pontual Q, caindo com 1/z^2",
+        "Cai com o inverso da distância simples (1/z)",
+        "Permanece constante e independente de z"
+      ],
+      "correta": 2,
+      "explicacao": "Ao expandir a expressão em série de Taylor para z muito grande, o campo reduz-se à forma de uma carga pontual total Q contida no disco, variando com 1/z^2."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-18",
+  "iaModelo": "gemini-3.6-flash"
 }

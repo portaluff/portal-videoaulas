@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "MdyukKEzwc0",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 911,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre o caráter conservativo do campo eletrostático gerado por cargas e a consequência da integral de linha do campo ser nula em caminhos fechados.",
+  "resumo": [
+    {
+      "rotulo": "Divergência e rotacional",
+      "texto": "As equações diferenciais para a divergência e o rotacional do campo eletrostático são deduzidas a partir da Lei de Coulomb e do princípio da superposição."
+    },
+    {
+      "rotulo": "Condição de unicidade",
+      "texto": "Na eletrostática, a condição de o campo elétrico tender a zero à medida que a distância tende ao infinito garante a unicidade da solução."
+    },
+    {
+      "rotulo": "Aplicação do Teorema de Stokes",
+      "texto": "Ao integrar a equação de rotacional nulo sobre uma superfície e aplicar o Teorema de Stokes, demonstra-se que a integral de linha do campo em um caminho fechado é zero."
+    },
+    {
+      "rotulo": "Campo eletrostático conservativo",
+      "texto": "O fato de a integral de linha em caminho fechado ser nula implica que a força elétrica é conservativa e o trabalho realizado independe do trajeto."
+    },
+    {
+      "rotulo": "Análise para carga pontual e sistemas",
+      "texto": "Utilizando coordenadas esféricas para uma carga pontual e generalizando para várias cargas por superposição, confirma-se que apenas deslocamentos radiais realizam trabalho."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual teorema é utilizado na aula para transformar a integral de superfície do rotacional do campo elétrico em uma integral de linha?",
+      "opcoes": [
+        "Teorema da Divergência de Gauss",
+        "Teorema de Stokes",
+        "Teorema de Ampère",
+        "Teorema do Valor Médio"
+      ],
+      "correta": 2,
+      "explicacao": "O professor aplica o Teorema de Stokes para converter a integral de superfície do rotacional do campo elétrico na integral de linha fechada do próprio campo elétrico."
+    },
+    {
+      "pergunta": "O que a igualdade ∮ E · dl = 0 indica sobre a força elétrica no regime eletrostático?",
+      "opcoes": [
+        "Indica que não existem cargas no interior do caminho.",
+        "Indica que a força elétrica é sempre de atrito.",
+        "Indica que o campo eletrostático é um campo conservativo.",
+        "Indica que o trabalho realizado depende estritamente do caminho percorrido."
+      ],
+      "correta": 3,
+      "explicacao": "Uma integral de linha nula em circuito fechado demonstra que o trabalho é nulo no ciclo, caracterizando o campo eletrostático como conservativo."
+    },
+    {
+      "pergunta": "No cálculo do trabalho para uma carga pontual em coordenadas esféricas, por que as componentes angulares de dl não contribuem para o resultado?",
+      "opcoes": [
+        "Porque as componentes angulares do vetor deslocamento são sempre nulas.",
+        "Porque o campo elétrico de uma carga pontual é estritamente radial, sendo perpendicular aos deslocamentos angulares.",
+        "Porque o potencial elétrico é nulo na direção angular.",
+        "Porque a constante permissiva do vácuo anula esses termos."
+      ],
+      "correta": 2,
+      "explicacao": "O campo elétrico da carga pontual aponta na direção radial; logo, o produto escalar com trechos perpendiculares (angulares) resulta em zero."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-18",
+  "iaModelo": "gemini-3.6-flash"
 }

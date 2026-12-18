@@ -3,15 +3,71 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "270d_hBmZq4",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 339,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre o cálculo do campo elétrico gerado por um anel circular carregado em um ponto situado ao longo do seu eixo central.",
+  "resumo": [
+    {
+      "rotulo": "Definição do problema",
+      "texto": "Define-se um anel circular de raio R com densidade linear uniforme de carga lambda, buscando-se determinar o campo elétrico a uma distância z sobre o eixo do anel."
+    },
+    {
+      "rotulo": "Cancelamento por simetria",
+      "texto": "Ao analisar elementos de carga diametralmente opostos no anel, constata-se que suas componentes radiais se cancelam, restando apenas a componente axial z do campo elétrico."
+    },
+    {
+      "rotulo": "Cálculo por integração",
+      "texto": "Integrando a componente z ao longo de todo o perímetro do anel (2*pi*R), obtém-se a expressão analítica do campo elétrico total em função da distância z."
+    },
+    {
+      "rotulo": "Verificação limite",
+      "texto": "No limite em que a distância z é muito maior que o raio R, o anel comporta-se como uma carga pontual situada na origem, validando o resultado obtido."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Por que as componentes transversais do campo elétrico se anulam no ponto sobre o eixo do anel?",
+      "opcoes": [
+        "Porque a densidade de carga do anel é variável.",
+        "Porque o campo elétrico não possui módulo constante.",
+        "Porque a constante dielétrica do meio anula a força lateral.",
+        "Devido à simetria circular, pois elementos diametralmente opostos geram componentes transversais opostas."
+      ],
+      "correta": 4,
+      "explicacao": "A simetria do anel garante que para cada elemento de carga haja outro diametralmente oposto cujas projeções perpendiculares ao eixo se cancelam mutuamente."
+    },
+    {
+      "pergunta": "Como a carga total do anel é expressa em termos de sua densidade linear de carga lambda e raio R?",
+      "opcoes": [
+        "Q = lambda * R",
+        "Q = 2 * pi * R * lambda",
+        "Q = lambda * pi * R^2",
+        "Q = lambda / (2 * pi * R)"
+      ],
+      "correta": 2,
+      "explicacao": "A carga total é a densidade linear de carga multiplicada pelo comprimento total da circunferência do anel, que é 2*pi*R."
+    },
+    {
+      "pergunta": "Qual é o comportamento limite do campo elétrico no eixo quando a distância z tende ao infinito (z >> R)?",
+      "opcoes": [
+        "O campo elétrico cresce proporcionalmente a z.",
+        "O campo elétrico torna-se independente da carga total.",
+        "O campo elétrico assume valor constante e diferente de zero.",
+        "O campo elétrico aproxima-se do campo de uma carga pontual Q à distância z."
+      ],
+      "correta": 4,
+      "explicacao": "Para distâncias muito grandes comparadas ao raio do anel, o raio R torna-se desprezível no denominador, fazendo a expressão reduzir-se ao campo de uma carga pontual."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-18",
+  "iaModelo": "gemini-3.6-flash"
 }

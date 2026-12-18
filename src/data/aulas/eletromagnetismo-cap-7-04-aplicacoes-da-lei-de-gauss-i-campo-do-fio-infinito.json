@@ -3,15 +3,79 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "QhfPThkS570",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 571,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula apresenta a aplicação da Lei de Gauss no cálculo do campo elétrico de um fio reto infinito, comparando o procedimento com a integração direta.",
+  "resumo": [
+    {
+      "rotulo": "Integração direta",
+      "texto": "Revisão do cálculo do campo elétrico de um fio infinito por integração direta a partir da Lei de Coulomb e superposição."
+    },
+    {
+      "rotulo": "Simetria do campo",
+      "texto": "Análise das simetrias radial e azimutal do campo elétrico produzido por um fio retilíneo infinito com densidade linear de carga uniforme."
+    },
+    {
+      "rotulo": "Superfície gaussiana",
+      "texto": "Escolha de um cilindro coaxial ao fio como superfície gaussiana fechada para simplificar o cálculo do fluxo elétrico."
+    },
+    {
+      "rotulo": "Cálculo do fluxo",
+      "texto": "Demonstração de que o fluxo elétrico nas tampas do cilindro é nulo e o fluxo pela superfície lateral é o produto da intensidade do campo pela área lateral."
+    },
+    {
+      "rotulo": "Aplicação da Lei de Gauss",
+      "texto": "Igualação do fluxo elétrico total à carga envolvida dividida pela permissividade, obtendo o campo elétrico do fio."
+    },
+    {
+      "rotulo": "Alcance do campo",
+      "texto": "Comparação entre a queda proporcional a 1/r do campo do fio infinito e a queda proporcional a 1/r² de uma carga pontual."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a dependência da distância r no módulo do campo elétrico gerado por um fio reto infinito carregado?",
+      "opcoes": [
+        "Proporcional a 1/r²",
+        "Constante em relação à distância",
+        "Proporcional a 1/r",
+        "Proporcional a r"
+      ],
+      "correta": 3,
+      "explicacao": "Pela aplicação da Lei de Gauss, o módulo do campo elétrico de um fio infinito é inversamente proporcional à distância r (ou z) ao fio."
+    },
+    {
+      "pergunta": "Por que o fluxo elétrico através das tampas da superfície gaussiana cilíndrica é nulo?",
+      "opcoes": [
+        "Porque a densidade de carga nas tampas é zero.",
+        "Porque não há linhas de campo elétrico na região das tampas.",
+        "Porque o raio das tampas é considerado infinitesimal.",
+        "Porque o campo elétrico é paralelo às tampas e não as atravessa."
+      ],
+      "correta": 4,
+      "explicacao": "O campo elétrico possui direção radial em relação ao fio, sendo paralelo às superfícies planas das tampas, resultando em produto escalar nulo com o vetor área."
+    },
+    {
+      "pergunta": "Qual é a quantidade de carga elétrica contida dentro de um cilindro gaussian de comprimento L em torno de um fio com densidade linear lambda?",
+      "opcoes": [
+        "Q = lambda / L",
+        "Q = lambda * L",
+        "Q = lambda * L²",
+        "Q = 2 * pi * L * lambda"
+      ],
+      "correta": 2,
+      "explicacao": "A carga envolvida por um trecho de comprimento L de um fio com densidade linear de carga lambda constante é dada pelo produto Q = lambda * L."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-18",
+  "iaModelo": "gemini-3.6-flash"
 }

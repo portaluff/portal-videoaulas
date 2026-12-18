@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "498SJVyUKhw",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 870,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre a formulação matemática para o cálculo do campo elétrico produzido por distribuições contínuas (volumétricas, superficiais e lineares) e discretas de cargas.",
+  "resumo": [
+    {
+      "rotulo": "Distribuição discreta",
+      "texto": "O campo elétrico total de um conjunto de cargas pontuais discretas é expresso como a soma vetorial dos campos individuais gerados por cada carga."
+    },
+    {
+      "rotulo": "Distribuição volumétrica",
+      "texto": "Para corpos tridimensionais, o elemento de carga é definido em função da densidade volumétrica rho(r'), resultando em uma integração sobre todo o volume."
+    },
+    {
+      "rotulo": "Distribuição superficial",
+      "texto": "Quando as cargas estão distribuídas sobre uma superfície, utiliza-se a densidade superficial sigma(r') para integrar o campo elétrico na área correspondente."
+    },
+    {
+      "rotulo": "Distribuição linear",
+      "texto": "Em estruturas unidimensionais como fios ou anéis, o cálculo emprega a densidade linear de carga lambda(r') integrada ao longo do comprimento."
+    },
+    {
+      "rotulo": "Uso da Delta de Dirac",
+      "texto": "Demonstra-se como a função delta de Dirac permite expressar distribuições discretas na forma de densidades volumétricas, recuperando a soma discreta via filtragem da integração."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Como é calculado o campo elétrico de uma distribuição contínua volumétrica de cargas?",
+      "opcoes": [
+        "Derivando a densidade linear de carga em relação ao tempo.",
+        "Pela integração da densidade volumétrica de carga sobre o volume da fonte.",
+        "Por meio do somatório direto de cargas pontuais discretas.",
+        "Pelo produto simples da carga total pela distância ao quadrado."
+      ],
+      "correta": 2,
+      "explicacao": "Na distribuição volumétrica contínua, o somatório discreto converte-se em uma integral contendo a densidade volumétrica rho(r') multiplicada pelo elemento de volume dv'."
+    },
+    {
+      "pergunta": "Qual grandeza define o elemento de carga dq em uma distribuição superficial de cargas?",
+      "opcoes": [
+        "A constante de permissividade elétrica multiplicada pela área.",
+        "O produto da densidade superficial sigma(r') pelo elemento de área ds'.",
+        "O produto da densidade linear pelo elemento de comprimento.",
+        "O produto da densidade volumétrica pelo elemento de volume."
+      ],
+      "correta": 2,
+      "explicacao": "Em uma superfície, a quantidade infinitesimal de carga dq é dada por sigma(r') ds', onde sigma representa a densidade superficial de carga."
+    },
+    {
+      "pergunta": "Por que a formulação integral para o cálculo do campo elétrico é considerada geral?",
+      "opcoes": [
+        "Porque só pode ser aplicada se o potencial elétrico do sistema for zero.",
+        "Porque só é aplicável quando a distribuição possui simetria esférica perfeita.",
+        "Porque funciona sempre para qualquer distribuição de carga, mesmo que exija integração numérica por computador.",
+        "Porque elimina a necessidade de trabalhar com vetores e direções do campo."
+      ],
+      "correta": 3,
+      "explicacao": "O método de cálculo por integração direta a partir da Lei de Coulomb e do princípio da superposição é geral e sempre funciona, podendo ser resolvido analiticamente ou computacionalmente."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-18",
+  "iaModelo": "gemini-3.6-flash"
 }

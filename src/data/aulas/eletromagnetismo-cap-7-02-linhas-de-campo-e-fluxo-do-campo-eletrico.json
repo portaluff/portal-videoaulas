@@ -3,15 +3,90 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "Nao3zVMzTnw",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 1141,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula aborda a representação visual dos campos por linhas de campo elétrico, a definição de fluxo vetorial e o cálculo do fluxo elétrico através de superfícies fechadas.",
+  "resumo": [
+    {
+      "rotulo": "Linhas de Campo Elétrico",
+      "texto": "As linhas de campo representam a influência das cargas, sendo tangentes ao vetor campo elétrico em cada ponto e orientadas no sentido do campo."
+    },
+    {
+      "rotulo": "Densidade de Linhas",
+      "texto": "A intensidade do campo elétrico é proporcional à densidade de linhas por unidade de área na região considerada."
+    },
+    {
+      "rotulo": "Configurações de Cargas",
+      "texto": "Sistemas de cargas de sinais iguais se repelem visualmente pelas linhas de campo, enquanto cargas opostas possuem linhas contínuas saindo da carga positiva e entrando na negativa."
+    },
+    {
+      "rotulo": "Definição de Fluxo Elétrico",
+      "texto": "O fluxo de um campo elétrico através de uma superfície é definido pela integral de superfície do produto escalar entre o vetor campo e o elemento de área."
+    },
+    {
+      "rotulo": "Fluxo em Superfície Fechada",
+      "texto": "O fluxo total através de uma superfície fechada que envolve uma carga pontual é dado por Q dividido por epsilon zero, sendo independente do raio da superfície."
+    },
+    {
+      "rotulo": "Carga Externa à Superfície",
+      "texto": "Se uma superfície fechada não envolve nenhuma carga líquida em seu interior, o fluxo total do campo elétrico através dela é igual a zero."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a relação geométrica entre o vetor campo elétrico e as linhas de campo em um determinado ponto?",
+      "opcoes": [
+        "O vetor campo elétrico é constante independentemente da linha.",
+        "O vetor campo elétrico é tangente às linhas de campo.",
+        "O vetor campo elétrico é radial em relação à curvatura da linha.",
+        "O vetor campo elétrico é perpendicular às linhas de campo."
+      ],
+      "correta": 2,
+      "explicacao": "Segundo a aula, para determinar a direção e o sentido do campo elétrico em um ponto, deve-se traçar uma reta tangente às linhas de campo naquele local."
+    },
+    {
+      "pergunta": "O que indica a densidade espacial de linhas de campo em uma determinada região?",
+      "opcoes": [
+        "O sinal da carga elétrica mais próxima.",
+        "A intensidade do campo elétrico naquela região.",
+        "O valor do potencial elétrico no vácuo.",
+        "A velocidade de propagação da onda eletromagnética."
+      ],
+      "correta": 2,
+      "explicacao": "Uma maior densidade de linhas de campo por unidade de área indica uma maior intensidade do campo elétrico naquela região."
+    },
+    {
+      "pergunta": "Por que o fluxo do campo elétrico de uma carga pontual através de uma esfera concêntrica não depende do raio da esfera?",
+      "opcoes": [
+        "Porque o campo elétrico é uniforme em todo o espaço.",
+        "Porque o produto escalar entre o campo e o vetor área cancela a permissividade elétrica.",
+        "Porque a área da esfera cresce com R² e o campo elétrico diminui com 1/R², cancelando a dependência do raio.",
+        "Porque o elemento de área diminui com o quadrado do raio."
+      ],
+      "correta": 3,
+      "explicacao": "Na integração, o termo R² advindo da área esférica cancela com o termo 1/R² da lei de Coulomb, resultando em um fluxo constante Q/epsilon_0."
+    },
+    {
+      "pergunta": "Qual é o fluxo elétrico total através de uma superfície fechada que não contém cargas elétricas em seu interior?",
+      "opcoes": [
+        "Q / (4 * pi * epsilon_0).",
+        "Zero.",
+        "Infinito.",
+        "Depende da geometria da superfície."
+      ],
+      "correta": 2,
+      "explicacao": "Todas as linhas de campo que entram na superfície também saem dela, resultando em um fluxo líquido igual a zero quando não há carga contida."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-18",
+  "iaModelo": "gemini-3.6-flash"
 }

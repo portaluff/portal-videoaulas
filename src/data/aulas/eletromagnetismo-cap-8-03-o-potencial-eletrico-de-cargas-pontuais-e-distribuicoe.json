@@ -3,15 +3,94 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "T7jrdS1AP2E",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 871,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula apresenta a formulação matemática do potencial elétrico, a convenção de sinais, a escolha do ponto de referência e o cálculo para cargas pontuais e distribuições contínuas.",
+  "resumo": [
+    {
+      "rotulo": "Relação Campo-Potencial",
+      "texto": "Como o rotacional do campo elétrico estático é zero, o campo pode ser expresso como o negativo do gradiente de um potencial escalar V."
+    },
+    {
+      "rotulo": "Sinal Negativo e Convenção",
+      "texto": "O sinal negativo na relação entre campo e potencial é adotado por convenção para que o movimento espontâneo de cargas ocorra do potencial mais alto para o mais baixo."
+    },
+    {
+      "rotulo": "Ponto de Referência",
+      "texto": "A escolha da referência para o potencial é arbitrária, pois a quantidade fisicamente relevante é a diferença de potencial entre dois pontos."
+    },
+    {
+      "rotulo": "Potencial de Carga Pontual",
+      "texto": "Adotando o infinito como referência nula, o potencial elétrico gerado por uma carga pontual é proporcional à carga e inversamente proporcional à distância."
+    },
+    {
+      "rotulo": "Princípio da Superposição",
+      "texto": "O potencial elétrico obedece ao princípio da superposição, permitindo somar os potenciais escalares gerados por múltiplas cargas discretas."
+    },
+    {
+      "rotulo": "Distribuição Contínua de Cargas",
+      "texto": "Para distribuições contínuas, o potencial é obtido integrando as contribuições escalares dos elementos de carga sobre todo o volume da distribuição."
+    },
+    {
+      "rotulo": "Vantagem do Cálculo Escalar",
+      "texto": "Integrar grandezas escalares para calcular o potencial e depois obter o campo via gradiente costuma ser matematicamente mais simples do que a integração vetorial direta."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Por que o campo elétrico estático pode ser escrito como o gradiente de um potencial escalar V?",
+      "opcoes": [
+        "Porque a energia potencial eletrostática é uma grandeza vetorial.",
+        "Porque o rotacional do campo elétrico estático é sempre zero.",
+        "Porque o divergente do campo elétrico é constante em qualquer meio.",
+        "Porque a integral de linha do campo elétrico depende do caminho percorrido."
+      ],
+      "correta": 2,
+      "explicacao": "O rotacional do gradiente de qualquer função escalar é identicamente nulo. Como o rotacional do campo elétrico estático é zero, o campo pode ser escrito como o gradiente de um potencial."
+    },
+    {
+      "pergunta": "Qual é a justificativa apresentada para a presença do sinal negativo na definição E = -grad V?",
+      "opcoes": [
+        "Assegurar que a integral de linha do campo elétrico resulte em valor positivo.",
+        "Evitar a dependência da escolha do ponto de referência.",
+        "Compensar a carga negativa dos elétrons.",
+        "Fazer com que os movimentos espontâneos ocorram de potenciais maiores para menores."
+      ],
+      "correta": 4,
+      "explicacao": "O sinal negativo é uma convenção para garantir que, assim como na gravidade, o movimento espontâneo ocorra de regiões de maior potencial para regiões de menor potencial."
+    },
+    {
+      "pergunta": "Para determinar o potencial elétrico de uma carga pontual isolada, qual ponto de referência costuma ser escolhido para definir o potencial nulo?",
+      "opcoes": [
+        "Uma distância unitária r = 1.",
+        "O infinito.",
+        "A origem do sistema de coordenadas.",
+        "A própria posição da carga."
+      ],
+      "correta": 2,
+      "explicacao": "É conveniente escolher o ponto de referência no infinito, fazendo com que o potencial elétrico tenda a zero à medida que a distância tende ao infinito."
+    },
+    {
+      "pergunta": "Qual é a principal vantagem prática de calcular o potencial elétrico V antes de determinar o campo elétrico E?",
+      "opcoes": [
+        "O potencial elétrico elimina a necessidade de aplicar o princípio da superposição.",
+        "O potencial elétrico é uma grandeza física mensurável diretamente sem referência.",
+        "Somar e integrar escalares é matematicamente mais simples do que integrar vetores.",
+        "O cálculo do gradiente não exige derivadas parciais."
+      ],
+      "correta": 3,
+      "explicacao": "Por ser o potencial uma grandeza escalar, é mais fácil realizar somas e integrais escalares e depois aplicar o operador gradiente para obter o campo elétrico vetorial."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-18",
+  "iaModelo": "gemini-3.6-flash"
 }

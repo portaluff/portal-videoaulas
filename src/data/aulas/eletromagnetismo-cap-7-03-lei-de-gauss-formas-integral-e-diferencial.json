@@ -3,15 +3,86 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "UWQx759PQzE",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 953,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula apresenta as formas integral e diferencial da Lei de Gauss, demonstrando sua equivalência teórica com a Lei de Coulomb e o princípio da superposição.",
+  "resumo": [
+    {
+      "rotulo": "Superposição de Fluxos",
+      "texto": "O fluxo elétrico total gerado por N cargas envolvidas por uma superfície fechada é a soma dos fluxos individuais de cada carga."
+    },
+    {
+      "rotulo": "Forma Integral da Lei de Gauss",
+      "texto": "Demonstra-se que o fluxo do campo elétrico sobre qualquer superfície fechada é igual à carga interna envolvida dividida por epsilon zero."
+    },
+    {
+      "rotulo": "Aplicações e Limitações",
+      "texto": "A Lei de Gauss permite calcular o campo elétrico diretamente em situações de alta simetria e também determinar o valor de integrais de superfície complexas."
+    },
+    {
+      "rotulo": "Forma Diferencial da Lei de Gauss",
+      "texto": "Ao aplicar o teorema da divergência à forma integral e expressar a carga como integral da densidade volumétrica, obtém-se que a divergência do campo elétrico é igual à densidade de carga dividida por epsilon zero."
+    },
+    {
+      "rotulo": "Dedução via Lei de Coulomb",
+      "texto": "A forma diferencial da Lei de Gauss é obtida diretamente a partir da expressão do campo elétrico da Lei de Coulomb utilizando a propriedade da função delta de Dirac."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual relação estabelece a forma integral da Lei de Gauss para uma superfície fechada?",
+      "opcoes": [
+        "O campo elétrico é constante ao longo de qualquer superfície fechada.",
+        "A divergência do campo elétrico é nula em qualquer superfície fechada.",
+        "O fluxo do campo elétrico é igual à densidade de carga multiplicada pela área da superfície.",
+        "O fluxo do campo elétrico é igual à carga total interna envolvida dividida por epsilon zero."
+      ],
+      "correta": 4,
+      "explicacao": "Segundo a forma integral da Lei de Gauss, o fluxo do campo elétrico sobre uma superfície fechada depende apenas da carga total interna envolvida dividida por epsilon zero."
+    },
+    {
+      "pergunta": "Qual teorema do cálculo vetorial é utilizado para transformar a forma integral da Lei de Gauss em sua forma diferencial?",
+      "opcoes": [
+        "Teorema Fundamental do Cálculo.",
+        "Teorema de Stokes.",
+        "Teorema da Divergência (ou Teorema de Gauss).",
+        "Teorema de Green."
+      ],
+      "correta": 3,
+      "explicacao": "O teorema da divergência permite converter a integral de superfície fechada do campo elétrico em uma integral de volume da divergência desse mesmo campo."
+    },
+    {
+      "pergunta": "Qual é a expressão matemática para a forma diferencial da Lei de Gauss?",
+      "opcoes": [
+        "div(E) = rho / epsilon_0",
+        "grad(E) = rho / epsilon_0",
+        "rot(E) = rho * epsilon_0",
+        "div(E) = 0"
+      ],
+      "correta": 1,
+      "explicacao": "A forma diferencial da Lei de Gauss estabelece que a divergência do vetor campo elétrico é igual à densidade volumétrica de carga dividida pela permissividade elétrica do vácuo (rho / epsilon_0)."
+    },
+    {
+      "pergunta": "Ao deduzir a forma diferencial da Lei de Gauss a partir da Lei de Coulomb, qual identidade vetorial envolvendo a função delta de Dirac é empregada?",
+      "opcoes": [
+        "O gradiente de (1 / r) é igual a zero em todo o espaço.",
+        "O rotacional de (r_chapeu / r^2) é igual a 4 * pi * delta(r).",
+        "A divergência de r_chapeu é constante e igual a 4 * pi.",
+        "A divergência de (r_chapeu / r^2) é igual a 4 * pi * delta(r)."
+      ],
+      "correta": 4,
+      "explicacao": "A divergência do campo proporcional a r_chapeu / r^2 resulta em 4 * pi * delta(r), o que permite filtrar a densidade de carga na integral de volume e obter a Lei de Gauss."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-18",
+  "iaModelo": "gemini-3.6-flash"
 }

@@ -3,15 +3,79 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "tYn2X1cLiWA",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 1431,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Esta aula apresenta o cálculo do campo elétrico gerado por uma esfera com densidade de carga superficial uniforme, utilizando o método direto de integração para pontos internos e externos.",
+  "resumo": [
+    {
+      "rotulo": "Cálculo direto do campo",
+      "texto": "O professor revisa a expressão geral para a determinação do campo elétrico por integração direta a partir de uma distribuição contínua de cargas."
+    },
+    {
+      "rotulo": "Geometria do problema",
+      "texto": "Posiciona-se a esfera de raio R no centro do sistema de coordenadas e escolhe-se o ponto de observação ao longo do eixo z para aproveitar a simetria."
+    },
+    {
+      "rotulo": "Montagem da integral",
+      "texto": "Define-se o elemento de carga superficial em coordenadas esféricas e a distância do elemento de carga ao ponto P usando a lei dos cossenos."
+    },
+    {
+      "rotulo": "Projeção vetorial",
+      "texto": "Identifica-se a componente z do campo elétrico através do cosseno do ângulo formado com o eixo axial, cancelando as componentes perpendiculares por simetria."
+    },
+    {
+      "rotulo": "Campo elétrico externo",
+      "texto": "Para pontos fora da esfera (z > R), a integração resulta em um campo idêntico ao de uma carga pontual concentrada no centro."
+    },
+    {
+      "rotulo": "Campo elétrico interno",
+      "texto": "Para pontos dentro da esfera (z < R), o cancelamento exato entre as contribuições dos elementos de carga resulta em um campo elétrico nulo."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é o valor do campo elétrico no interior de uma esfera uniformemente carregada na superfície (z < R)?",
+      "opcoes": [
+        "Inversamente proporcional ao quadrado da distância z",
+        "Proporcional ao raio R da esfera",
+        "Igual a zero",
+        "Diferente de zero e constante em todo o interior"
+      ],
+      "correta": 3,
+      "explicacao": "Para pontos internos (z < R), a avaliação dos limites de integração cancela os termos (-1 + 1 = 0), tornando o campo elétrico nulo em todo o interior da esfera."
+    },
+    {
+      "pergunta": "Para um ponto externo a uma esfera com carga superficial uniforme (z > R), como o campo elétrico se comporta?",
+      "opcoes": [
+        "Como um campo uniforme independente da distância",
+        "Como o campo de uma carga pontual concentrada no centro da esfera",
+        "Como um campo que cresce linearmente com a distância z",
+        "Como um campo nulo devido ao cancelamento de simetria"
+      ],
+      "correta": 2,
+      "explicacao": "A integração para z > R resulta na expressão E = (1 / 4ⲡ𝜀₀) (Q / z²), idêntica ao campo produzido por uma carga pontual de valor Q localizada na origem."
+    },
+    {
+      "pergunta": "Qual relação geométrica foi utilizada para expressar o quadrado da distância r entre um elemento de carga na superfície e o ponto P?",
+      "opcoes": [
+        "Lei dos cossenos aplicada ao triângulo formado por R, z e r",
+        "Definição de produto cartesiano entre vetores",
+        "Identidade trigonométrica fundamental",
+        "Teorema de Pitágoras clássico em duas dimensões"
+      ],
+      "correta": 1,
+      "explicacao": "No triângulo formado pelo raio da esfera R, a distância z ao longo do eixo axial e a distância r até o ponto P, o professor aplica a lei dos cossenos: r² = R² + z² - 2Rz cos(𝜃)."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-18",
+  "iaModelo": "gemini-3.6-flash"
 }

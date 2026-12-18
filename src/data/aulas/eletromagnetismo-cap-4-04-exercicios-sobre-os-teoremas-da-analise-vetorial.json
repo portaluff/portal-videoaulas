@@ -3,15 +3,86 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "3A7HO8xvP9o",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 1247,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Nesta aula, o professor resolve exercícios práticos aplicando integrais de volume de campos escalares, o teorema fundamental do gradiente e o teorema da divergência.",
+  "resumo": [
+    {
+      "rotulo": "Integral de volume de campo escalar",
+      "texto": "Demonstração do cálculo da integral de volume para o campo escalar T = x y z² delimitado por uma região prismática."
+    },
+    {
+      "rotulo": "Teorema fundamental do gradiente",
+      "texto": "Resolução do Exemplo 1.9 para verificar a igualdade da integral de linha do gradiente entre dois pontos através de diferentes caminhos."
+    },
+    {
+      "rotulo": "Independência do caminho",
+      "texto": "Verificação de que a integral de linha de um campo gradiente independe da trajetória percorrida entre a origem e o ponto final."
+    },
+    {
+      "rotulo": "Teorema da divergência",
+      "texto": "Apresentação do Exemplo 1.10 para checar o teorema da divergência calculando a integral de volume da divergência de um campo vetorial em um cubo unitário."
+    },
+    {
+      "rotulo": "Cálculo do fluxo nas faces do cubo",
+      "texto": "Soma dos fluxos do campo vetorial através das seis faces do cubo unitário, confirmando que o resultado é igual à integral de volume."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "No Exemplo 1.8, qual foi o resultado numérico da integral de volume do campo escalar T = x y z² no prisma considerado?",
+      "opcoes": [
+        "1/2",
+        "5/8",
+        "3/4",
+        "3/8"
+      ],
+      "correta": 4,
+      "explicacao": "Ao efetuar a tripla integração nos limites do prisma dado, o resultado obtido pelo professor no quadro é 3/8."
+    },
+    {
+      "pergunta": "Como o Teorema Fundamental do Gradiente é verificado no Exemplo 1.9?",
+      "opcoes": [
+        "Calculando o rotacional do campo escalar T e demonstrando que ele é identicamente nulo.",
+        "Calculando a integral de linha de grad(T) por dois caminhos diferentes entre a origem e o ponto (2,1,0) e mostrando que ambas resultam em 2.",
+        "Derivando o campo vetorial em relação ao tempo para comprovar a conservação do fluxo.",
+        "Integrando a divergência do campo T ao longo de uma superfície fechada circular."
+      ],
+      "correta": 2,
+      "explicacao": "O professor calcula a integral pelo caminho composto (i)+(ii) e pelo caminho direto (iii), obtendo o valor 2 em ambos os trajetos."
+    },
+    {
+      "pergunta": "No Exemplo 1.10, qual é o valor da divergência do campo vetorial V = y² i + (2xy + z²) j + 2yz k?",
+      "opcoes": [
+        "x + y + z",
+        "2(x + y)",
+        "2(y + z)",
+        "2(x + z)"
+      ],
+      "correta": 2,
+      "explicacao": "Somando as derivadas parciais (dVx/dx + dVy/dy + dVz/dz = 0 + 2x + 2y), obtém-se 2(x + y)."
+    },
+    {
+      "pergunta": "No Exemplo 1.10, quais foram os valores obtidos para a integral de volume da divergência e para o fluxo total pelas seis faces do cubo unitário?",
+      "opcoes": [
+        "A integral de volume resultou em 1 e o fluxo total resultou em 2.",
+        "Ambos resultaram em 2.",
+        "A integral de volume resultou em 2 e o fluxo total resultou em 0.",
+        "Ambos resultaram em 1."
+      ],
+      "correta": 2,
+      "explicacao": "Tanto a integral de volume da divergência quanto a soma dos fluxos pelas seis faces do cubo resultaram no valor 2, confirmando o Teorema da Divergência."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-18",
+  "iaModelo": "gemini-3.6-flash"
 }

@@ -3,15 +3,86 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "QWJc2J116zk",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 875,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula apresenta o cálculo do campo elétrico gerado por um segmento reto de fio de carga linear em um ponto no seu eixo de simetria, seguido do teste de limites assintóticos.",
+  "resumo": [
+    {
+      "rotulo": "Configuração da geometria",
+      "texto": "Define-se um fio retilíneo de comprimento 2L estendendo-se de -L a L ao longo do eixo x, com densidade linear de carga lambda, para calcular o campo em um ponto P a uma altura z no eixo perpendicular."
+    },
+    {
+      "rotulo": "Elemento de campo elétrico",
+      "texto": "Calcula-se o elemento de campo elétrico dE produzido por um elemento infinitesimal de carga dq = lambda dx situado na posição x."
+    },
+    {
+      "rotulo": "Cancelamento por simetria",
+      "texto": "Pela simetria do problema, elementos de carga em x e -x geram componentes horizontais que se anulam, restando apenas a soma das componentes na direção vertical z."
+    },
+    {
+      "rotulo": "Integração por substituição",
+      "texto": "A integração da componente dEz ao longo do fio de -L a L é efetuada mediante a substituição trigonométrica x/z = tan(theta), resultando na expressão final do campo."
+    },
+    {
+      "rotulo": "Análise dos limites",
+      "texto": "Verifica-se que para distâncias muito grandes o resultado reduz-se ao campo de uma carga pontual, enquanto para distâncias muito pequenas recupera-se o campo de um fio infinito."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Por que as componentes horizontais do campo elétrico se anulam no ponto P localizado no eixo de simetria do fio?",
+      "opcoes": [
+        "Porque o campo elétrico de um elemento de carga é nulo na direção horizontal",
+        "Porque a distância de qualquer ponto do fio até P é constante",
+        "Porque a densidade linear de carga varia com a posição ao longo do eixo x",
+        "Porque elementos de carga simétricos em x e -x produzem componentes horizontais iguais e opostas"
+      ],
+      "correta": 4,
+      "explicacao": "Para cada elemento de carga dq em x existe um elemento correspondente em -x cujas componentes horizontais têm o mesmo módulo, porém sentidos contrários, cancelando-se mutuamente."
+    },
+    {
+      "pergunta": "Qual substituição trigonométrica é empregada para resolver a integral do campo elétrico?",
+      "opcoes": [
+        "x/z = cos(theta)",
+        "x/z = tan(theta)",
+        "x/z = sec(theta)",
+        "x/z = sin(theta)"
+      ],
+      "correta": 2,
+      "explicacao": "Utiliza-se x/z = tan(theta) para simplificar a expressão (1 + (x/z)^2)^(3/2) no denominador, convertendo a integral para a variável angular theta."
+    },
+    {
+      "pergunta": "Qual é o comportamento do campo elétrico quando a distância z do ponto P ao fio tende ao infinito (z -> inf)?",
+      "opcoes": [
+        "O campo aproxima-se do campo de uma carga pontual Q = 2L*lambda",
+        "O campo diverge exponencialmente",
+        "O campo tende a um valor constante não nulo independente da distância",
+        "O campo aproxima-se do campo de um fio infinito"
+      ],
+      "correta": 1,
+      "explicacao": "No limite de grandes distâncias, a extensão finita do fio torna-se insignificante e o campo comporta-se como o de uma carga pontual com carga total Q = 2L*lambda."
+    },
+    {
+      "pergunta": "O que ocorre com a expressão do campo elétrico quando o ponto P fica muito próximo do fio (z -> 0)?",
+      "opcoes": [
+        "O campo torna-se independente da densidade linear de carga",
+        "O campo passa a depender da área de corte transversal do fio",
+        "O campo reduz-se à expressão do campo elétrico gerado por um fio infinito",
+        "O campo anula-se completamente"
+      ],
+      "correta": 3,
+      "explicacao": "Para posições muito próximas do centro do fio, este se comporta como se fosse infinitamente longo, recuperando o resultado Ez = lambda / (2*pi*eps0*z)."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-18",
+  "iaModelo": "gemini-3.6-flash"
 }

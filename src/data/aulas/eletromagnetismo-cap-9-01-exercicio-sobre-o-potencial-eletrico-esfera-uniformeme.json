@@ -3,15 +3,86 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "YI7sDU9pMks",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 784,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula de exercícios de eletromagnetismo sobre a determinação do campo e do potencial elétrico de uma esfera uniformemente carregada.",
+  "resumo": [
+    {
+      "rotulo": "Relação Campo e Potencial",
+      "texto": "O campo elétrico pode ser expresso como o gradiente negativo de uma função escalar de potencial porque seu rotacional é nulo."
+    },
+    {
+      "rotulo": "Cálculo do Campo Elétrico",
+      "texto": "Utilizando a Lei de Gauss, calcula-se o campo elétrico nas regiões externa (r > R) e interna (r < R) da esfera uniformemente carregada."
+    },
+    {
+      "rotulo": "Potencial na Região Externa",
+      "texto": "O potencial elétrico para pontos fora da esfera é obtido integrando o campo elétrico do infinito até a posição radial r."
+    },
+    {
+      "rotulo": "Potencial na Região Interna",
+      "texto": "Para pontos no interior da esfera, a integração de linha é dividida em dois trechos: do infinito até a superfície e da superfície até a posição interna."
+    },
+    {
+      "rotulo": "Potencial no Centro",
+      "texto": "A avaliação do potencial interno na origem (r = 0) mostra que o potencial no centro da esfera equivale a 3/2 do valor na superfície."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Por que o campo elétrico E pode ser escrito como o gradiente negativo do potencial elétrico V?",
+      "opcoes": [
+        "Porque a permissividade do meio varia inversamente com a distância.",
+        "Porque a carga total se conserva em superfícies gaussianas.",
+        "Porque a divergência do campo elétrico é nula no vácuo.",
+        "Porque o rotacional do campo elétrico eletrostático é nulo."
+      ],
+      "correta": 4,
+      "explicacao": "Na eletrostática, a condição de rotacional nulo (rot E = 0) permite expressar o campo elétrico como o gradiente negativo de um potencial escalar."
+    },
+    {
+      "pergunta": "Como varia o campo elétrico no interior de uma esfera maciça com carga volumétrica uniforme?",
+      "opcoes": [
+        "Varia inversamente com o quadrado da distância r ao centro.",
+        "Cresce linearmente com a distância r a partir do centro.",
+        "Permanece nulo em todos os pontos do interior.",
+        "Decresce de forma exponencial em direção à superfície."
+      ],
+      "correta": 2,
+      "explicacao": "Ao aplicar a Lei de Gauss para r < R, a carga interna é proporcional ao volume contido (r³), resultando em um campo elétrico proporcional a r."
+    },
+    {
+      "pergunta": "Ao calcular o potencial elétrico r < R integrando o campo a partir do infinito, como deve ser feita a integração?",
+      "opcoes": [
+        "Integra-se diretamente do centro até a posição r interna.",
+        "Integra-se do infinito até a superfície R e despreza-se a parte interna.",
+        "Calcula-se a média aritmética dos campos nas duas superfícies.",
+        "Dividem-se os limites de integração do infinito a R e depois de R a r."
+      ],
+      "correta": 4,
+      "explicacao": "Como a expressão funcional do campo elétrico muda na superfície (r = R), a integral de linha a partir do infinito precisa ser dividida nesses dois trechos."
+    },
+    {
+      "pergunta": "Qual é a relação entre o potencial elétrico no centro de uma esfera uniformemente carregada e o potencial em sua superfície?",
+      "opcoes": [
+        "O potencial no centro é igual a 3/2 do valor na superfície.",
+        "O potencial no centro é igual ao valor na superfície.",
+        "O potencial no centro é metade do valor na superfície.",
+        "O potencial no centro é igual a zero."
+      ],
+      "correta": 1,
+      "explicacao": "Substituindo r = 0 na fórmula do potencial interno desenvolvida no vídeo, encontra-se que o potencial na origem vale 3/2 do potencial na superfície r = R."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-18",
+  "iaModelo": "gemini-3.6-flash"
 }
