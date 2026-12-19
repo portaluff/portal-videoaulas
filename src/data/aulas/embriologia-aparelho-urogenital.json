@@ -3,15 +3,90 @@
   "disciplina": "embriologia",
   "tema": "",
   "youtube": "C020_uwGlh4",
-  "professor": "",
+  "professor": "Maria Clara A. de Carvalho",
   "data": "",
   "views": null,
   "duracao": 655,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula aborda o desenvolvimento embriológico do sistema urogenital, detalhando a formação dos rins, das vias urinárias e dos sistemas genitais masculino e feminino por meio de modelos tridimensionais.",
+  "resumo": [
+    {
+      "rotulo": "Diferenciação Renal",
+      "texto": "O mesoderma intermediário diferencia-se em pronéfro, mesonéfro e metanéfro. O metanéfro desenvolve-se no rim definitivo a partir da interação do broto uretérico com o blastema metanefrogênico."
+    },
+    {
+      "rotulo": "Origem das Estruturas",
+      "texto": "As estruturas do sistema coletor derivam do broto uretérico, enquanto o néfron deriva do blastema metanefrogênico."
+    },
+    {
+      "rotulo": "Diferenciação Genital Feminina",
+      "texto": "Na ausência de testosterona e do fator antimülleriano, os ductos paramesonéfricos formam as tubas uterinas, o útero e a porção superior da vagina, enquanto o ducto mesonéfrico regride."
+    },
+    {
+      "rotulo": "Diferenciação Genital Masculina",
+      "texto": "A testosterona produzida pelas células de Leydig promove a manutenção do ducto mesonéfrico, enquanto o fator antimülleriano das células de Sertoli leva à regressão do ducto paramesonéfrico."
+    },
+    {
+      "rotulo": "Descida dos Testículos",
+      "texto": "Os testículos descendem da cavidade abdominal para o saco escrotal através do canal inguinal, impulsionados pelo crescimento caudal do embrião e pelo encurtamento do gubernáculo."
+    },
+    {
+      "rotulo": "Ascensão dos Rins",
+      "texto": "Os rins mudam de posição da região pélvica para a lumbar e sofrem rotação medial, ajustando a orientação do hilo renal e dos ureteres."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual estrutura embriológica dá origem ao rim definitivo?",
+      "opcoes": [
+        "Mesonéfro",
+        "Pronéfro",
+        "Metanéfro",
+        "Seio urogenital"
+      ],
+      "correta": 3,
+      "explicacao": "O metanéfro forma o rim definitivo, enquanto o pronéfro e o mesonéfro constituem estruturas renais transitórias que degeneram."
+    },
+    {
+      "pergunta": "Quais estruturas derivam do broto uretérico segundo a aula?",
+      "opcoes": [
+        "Cápsula de Bowman e alça de Henle",
+        "Cordões seminíferos e túnica albugínea",
+        "Ductos coletores, cálices renais, pelve renal e ureter",
+        "Túbulo contorcido proximal e distal"
+      ],
+      "correta": 3,
+      "explicacao": "O broto uretérico origina todo o sistema coletor do rim, que vai desde os ductos coletores até o ureter."
+    },
+    {
+      "pergunta": "No desenvolvimento feminino, quais estruturas derivam dos ductos paramesonéfricos?",
+      "opcoes": [
+        "Bexiga e uretra feminina",
+        "Tubas uterinas, útero e porção superior da vagina",
+        "Epidídimo e ducto deferente",
+        "Ligamento ovariano e ligamento redondo"
+      ],
+      "correta": 2,
+      "explicacao": "Na ausência do fator antimülleriano, os ductos paramesonéfricos persistem e fundem-se parcialmente para formar as tubas uterinas, o útero e a parte superior da vagina."
+    },
+    {
+      "pergunta": "Qual é a função do fator antimülleriano secretado pelas células de Sertoli no feto masculino?",
+      "opcoes": [
+        "Formar o gubernáculo testicular",
+        "Estimular a diferenciação do ducto mesonéfrico em epidídimo",
+        "Induzir a degeneração do ducto paramesonéfrico",
+        "Promover a rotação medial do hilo renal"
+      ],
+      "correta": 3,
+      "explicacao": "O fator antimülleriano é responsável por causar a regressão e degeneração dos ductos paramesonéfricos no embrião masculino."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-19",
+  "iaModelo": "gemini-3.6-flash"
 }

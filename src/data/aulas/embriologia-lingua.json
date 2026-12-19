@@ -3,15 +3,71 @@
   "disciplina": "embriologia",
   "tema": "",
   "youtube": "UDL4Skec6t0",
-  "professor": "",
+  "professor": "Maria Clara A. de Carvalho",
   "data": "",
   "views": null,
   "duracao": 98,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula prática de Embriologia demonstrando os modelos tridimensionais do processo de formação e desenvolvimento da língua.",
+  "resumo": [
+    {
+      "rotulo": "Formação da parte oral",
+      "texto": "As saliências linguais laterais crescem sobre a saliência lingual mediana, derivando do primeiro arco faríngeo para constituir a maior parte da porção oral da língua."
+    },
+    {
+      "rotulo": "Forame cego e V lingual",
+      "texto": "O V lingual e o forame cego estabelecem o limite entre a parte oral e a parte faríngea da língua, sendo o forame cego a região de origem da glândula tireóide."
+    },
+    {
+      "rotulo": "Formação da parte faríngea",
+      "texto": "A porção faríngea da língua é formada a partir da fusão da eminência hipobranquial, que compreende os elementos dos terceiros e quartos arcos faríngeos."
+    },
+    {
+      "rotulo": "Origem da epiglote",
+      "texto": "A porção inferior da eminência hipobranquial origina a epiglote, que atua no fechamento do sulco laringotraqueal."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual estrutura embrionária origina a maior parte da porção oral da língua?",
+      "opcoes": [
+        "A eminência hipobranquial do terceiro arco faríngeo",
+        "As saliências linguais laterais do primeiro arco faríngeo",
+        "A cópula do segundo arco faríngeo",
+        "O sulco laringotraqueal"
+      ],
+      "correta": 2,
+      "explicacao": "As saliências linguais laterais crescem e fundem-se acima da saliência lingual mediana, sendo derivadas do primeiro arco faríngeo para formar a maior parte da porção oral."
+    },
+    {
+      "pergunta": "Quais elementos marcam a separação entre a parte oral e a parte faríngea da língua?",
+      "opcoes": [
+        "A cópula e o segundo arco faríngeo",
+        "O sulco laringotraqueal e a epiglote",
+        "As saliências linguais laterais",
+        "O V lingual e o forame cego"
+      ],
+      "correta": 4,
+      "explicacao": "Segundo a aula, o V lingual juntamente com o forame cego marcam a transição e a separação entre a porção oral e a porção faríngea da língua."
+    },
+    {
+      "pergunta": "Quais arcos faríngeos compõem a eminência hipobranquial responsável por formar a parte faríngea da língua?",
+      "opcoes": [
+        "Segundo e terceiro arcos faríngeos",
+        "Primeiro e segundo arcos faríngeos",
+        "Terceiro e quarto arcos faríngeos",
+        "Apenas o primeiro arco faríngeo"
+      ],
+      "correta": 3,
+      "explicacao": "A eminência hipobranquial compreende os terceiros e quartos arcos faríngeos, que juntos formam a parte faríngea da língua."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-19",
+  "iaModelo": "gemini-3.6-flash"
 }

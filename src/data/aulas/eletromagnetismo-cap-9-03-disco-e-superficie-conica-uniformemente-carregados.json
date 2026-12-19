@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "f_TEQyZRF8s",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 1085,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula de resolução de exercícios de eletromagnetismo sobre o cálculo do potencial elétrico e campo elétrico para um disco e uma superfície cônica uniformemente carregados.",
+  "resumo": [
+    {
+      "rotulo": "Potencial do Disco",
+      "texto": "O professor revisa o cálculo do potencial elétrico e da componente do campo elétrico ao longo do eixo de simetria de um disco com densidade superficial de carga uniforme."
+    },
+    {
+      "rotulo": "Problema da Superfície Cônica",
+      "texto": "Apresenta-se o problema de determinar a diferença de potencial elétrico entre o vértice e o centro da base de um cone carregado."
+    },
+    {
+      "rotulo": "Divisão em Anéis Infinitesimais",
+      "texto": "A superfície do cone é fatiada em anéis infinitesimais para calcular a contribuição de carga de cada elemento de área."
+    },
+    {
+      "rotulo": "Cálculo do Potencial no Vértice",
+      "texto": "Utiliza-se a distância constante de cada anel ao vértice e relações de semelhança de triângulos para integrar e obter o potencial no vértice."
+    },
+    {
+      "rotulo": "Cálculo no Centro da Base",
+      "texto": "Monta-se a integral para o potencial elétrico no centro da base, ressaltando as diferenças geométricas na distância de integração em relação ao vértice."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Como é calculada a contribuição de um anel infinitesimal de carga para o potencial elétrico no vértice A do cone?",
+      "opcoes": [
+        "Assumindo que a densidade superficial de carga varia com a altura do cone.",
+        "Considerando o cone equivalente a uma esfera condutora.",
+        "Considerando a carga do anel dividida pela distância comum de todos os seus pontos ao vértice A.",
+        "Integrando o campo elétrico diretamente em coordenadas cartesianas tridimensionais."
+      ],
+      "correta": 3,
+      "explicacao": "Como todos os pontos de um anel infinitesimal estão à mesma distância do vértice A, a contribuição ao potencial é simplesmente a constante eletrostática multiplicada pela carga do anel dividida por essa distância."
+    },
+    {
+      "pergunta": "Por que os potenciais elétricos no vértice A e no centro da base B da superfície cônica não são iguais?",
+      "opcoes": [
+        "Porque o campo elétrico no interior do cone é nulo.",
+        "Porque as distâncias e as distribuições de carga dos anéis infinitesimais em relação a A e B são geometricamente distintas.",
+        "Porque a densidade de carga varia ao longo da superfície do cone.",
+        "Porque o potencial depende do referencial azimutal escolhido."
+      ],
+      "correta": 2,
+      "explicacao": "A proximidade e a quantidade de carga contida nos anéis mais largos ou mais estreitos diferem em relação aos pontos A e B, resultando em valores de potencial distintos."
+    },
+    {
+      "pergunta": "Qual relação geométrica é empregada para expressar o raio r de um anel infinitesimal em função da altura z no cone?",
+      "opcoes": [
+        "Semelhança de triângulos retângulos entre o elemento infinitesimal e as dimensões totais do cone.",
+        "Lei de Gauss aplicada a uma superfície cilíndrica de raio variável.",
+        "Aplicação do teorema dos senos na base circular do cone.",
+        "Equação cartesiana de uma hipérbole de revolução."
+      ],
+      "correta": 1,
+      "explicacao": "O professor utiliza a proporção dos lados de triângulos retângulos semelhantes formados pela altura e pelo raio do cone para relacionar r e z."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-19",
+  "iaModelo": "gemini-3.6-flash"
 }

@@ -3,15 +3,86 @@
   "disciplina": "embriologia",
   "tema": "",
   "youtube": "ktziTPdqL3A",
-  "professor": "",
+  "professor": "Maria Clara A. de Carvalho",
   "data": "",
   "views": null,
   "duracao": 577,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula prática com modelos tridimensionais sobre o desenvolvimento embriológico da cavidade oral, palato, intestino faríngeo, língua e face.",
+  "resumo": [
+    {
+      "rotulo": "Formação do Palato",
+      "texto": "As pregas palatinas laterais derivam dos processos maxilares, crescem horizontalmente e se fundem na linha média com o septo nasal e o palato primário, formando o palato secundário."
+    },
+    {
+      "rotulo": "Intestino Faríngeo",
+      "texto": "Compreende a porção anterior do intestino primitivo entre o estomodeu e o sulco laringotraqueal, apresentando no seu assoalho e paredes as bolsas faríngeas e arcos faríngeos."
+    },
+    {
+      "rotulo": "Bolsas Faríngeas",
+      "texto": "As bolsas faríngeas originam a cavidade timpânica, o microambiente das tonsilas palatinas, as glândulas paratireoides, o timo e o corpo último-branquial."
+    },
+    {
+      "rotulo": "Desenvolvimento da Língua",
+      "texto": "A língua se forma no assoalho do intestino faríngeo a partir de saliências nos arcos faríngeos, dividindo-se em porção oral (anterior) e porção faríngea (posterior)."
+    },
+    {
+      "rotulo": "Formação da Face",
+      "texto": "A face deriva dos cinco primórdios faciais ao redor do estomodeu: a proeminência frontonasal, os dois processos maxilares e os dois processos mandibulares."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual estrutura é formada a partir do crescimento e fusão das pregas palatinas laterais na linha média?",
+      "opcoes": [
+        "Palato primário",
+        "Septo nasal primitivo",
+        "Palato secundário",
+        "Processo intermaxilar"
+      ],
+      "correta": 3,
+      "explicacao": "As pregas palatinas laterais derivam dos processos maxilares e se fundem na linha média para constituir o palato secundário."
+    },
+    {
+      "pergunta": "A primeira bolsa faríngea origina qual das seguintes estruturas embriológicas?",
+      "opcoes": [
+        "Glândula paratireoide inferior e timo",
+        "Caixa do tímpano e membrana timpânica",
+        "Células parafoliculares da tireoide",
+        "Tonsila palatina"
+      ],
+      "correta": 2,
+      "explicacao": "A primeira bolsa faríngea expande-se lateralmente para dar origem à caixa do tímpano e contribuir para a membrana timpânica."
+    },
+    {
+      "pergunta": "Quais estruturas formam a maior parte da porção oral (2/3 anteriores) da língua?",
+      "opcoes": [
+        "Eminência hipobranquial",
+        "Saliências linguais laterais",
+        "Cópula",
+        "Corpo último-branquial"
+      ],
+      "correta": 2,
+      "explicacao": "As saliências linguais laterais crescem no primeiro arco faríngeo e se fundem por cima da saliência lingual mediana para formar a porção oral da língua."
+    },
+    {
+      "pergunta": "Quais são os cinco primórdios que crescem ao redor do estomodeu para dar origem à face?",
+      "opcoes": [
+        "Proeminência frontonasal, 2 processos maxilares e 2 processos mandibulares",
+        "Processo intermaxilar, 2 cópulas e 2 bolsas faríngeas",
+        "Septo nasal, 2 processos palatinos e 2 arcos hioideos",
+        "Eminência hipobranquial, 2 placoides nasais e 2 processos maxilares"
+      ],
+      "correta": 1,
+      "explicacao": "A face é constituída a partir do crescimento e fusão de cinco primórdios: a proeminência frontonasal impar, os dois processos maxilares e os dois processos mandibulares."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-19",
+  "iaModelo": "gemini-3.6-flash"
 }

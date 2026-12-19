@@ -3,15 +3,82 @@
   "disciplina": "embriologia",
   "tema": "",
   "youtube": "WaNpNTKFDM8",
-  "professor": "",
+  "professor": "Maria Clara A. de Carvalho",
   "data": "",
   "views": null,
   "duracao": 175,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula prática demonstrativa em modelo anatômico sobre o desenvolvimento embriológico do fígado, vesícula biliar, vias biliares e pâncreas.",
+  "resumo": [
+    {
+      "rotulo": "Brotamento Hepatocístico",
+      "texto": "Em uma visão sagital do intestino primitivo, observa-se o surgimento do broto hepatocístico na parede anterior, na altura do mesoventral, logo abaixo do estômago."
+    },
+    {
+      "rotulo": "Crescimento dos Brotos Hepático e Cístico",
+      "texto": "O broto hepático cresce ventralmente em direção ao mesoventral, enquanto o broto cístico projeta-se inferiormente."
+    },
+    {
+      "rotulo": "Septo Transverso e Ligamentos",
+      "texto": "O fígado desenvolve-se no mesoventral e no septo transverso, o qual forma a área nua do fígado. O crescimento hepático divide o mesoventral nos ligamentos falciforme e omento menor (hepatogástrico e hepatoduodenal)."
+    },
+    {
+      "rotulo": "Formação dos Ductos Biliares e Pâncreas",
+      "texto": "A união do ducto cístico com o ducto hepático comum forma o ducto colédoco, enquanto os brotos pancreáticos rotacionam e fundem seus ductos para desembocar no duodeno."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Em qual região do intestino primitivo surge o broto hepatocístico?",
+      "opcoes": [
+        "Na parede posterior, no mesodorsal",
+        "No lúmen do intestino posterior",
+        "Na parede anterior, na região do mesoventral",
+        "Na curvatura maior do estômago"
+      ],
+      "correta": 3,
+      "explicacao": "Segundo a aula, o broto hepatocístico surge na parte anterior do intestino primitivo, na região do mesoventral, um pouco abaixo do estômago."
+    },
+    {
+      "pergunta": "Qual estrutura embrionária participa da formação do fígado e origina a sua área nua?",
+      "opcoes": [
+        "Mesodorsal",
+        "Septo transverso",
+        "Ducto vitelino",
+        "Omento maior"
+      ],
+      "correta": 2,
+      "explicacao": "O septo transverso participa da formação hepática e origina a área nua do fígado, assim chamada por não ser revestida por meso."
+    },
+    {
+      "pergunta": "Em quais estruturas o mesoventral é dividido devido ao crescimento do fígado?",
+      "opcoes": [
+        "Ligamento redondo e ligamento coronário",
+        "Omento maior e mesocolo transverso",
+        "Ligamento falciforme e omento menor",
+        "Ducto cístico e ducto colédoco"
+      ],
+      "correta": 3,
+      "explicacao": "Ao crescer dentro do mesoventral, o fígado o divide em ligamento falciforme (do fígado à parede corporal) e omento menor (compreendendo os ligamentos hepatogástrico e hepatoduodenal)."
+    },
+    {
+      "pergunta": "Como é formado o ducto colédoco durante o desenvolvimento embrionário?",
+      "opcoes": [
+        "Pela obliteração da parede ventral do duodeno",
+        "Pela regressão completa do ducto pancreático principal",
+        "Pela fusão dos brotos pancreáticos ventral e dorsal",
+        "Pela união do ducto cístico com o ducto hepático comum"
+      ],
+      "correta": 4,
+      "explicacao": "A reunião do ducto cístico com o ducto hepático comum dá origem ao ducto colédoco, que desemboca no duodeno."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-19",
+  "iaModelo": "gemini-3.6-flash"
 }

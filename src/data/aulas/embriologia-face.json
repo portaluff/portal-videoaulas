@@ -3,15 +3,79 @@
   "disciplina": "embriologia",
   "tema": "",
   "youtube": "c3BhTFb1Khc",
-  "professor": "",
+  "professor": "Maria Clara A. de Carvalho",
   "data": "",
   "views": null,
   "duracao": 323,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula apresenta o desenvolvimento embriológico da face e do palato por meio de modelos tridimensionais esquemáticos.",
+  "resumo": [
+    {
+      "rotulo": "Comunicação oronasal",
+      "texto": "As cavidades nasais e oral encontram-se inicialmente em ampla comunicação devido à ruptura da membrana oronasal."
+    },
+    {
+      "rotulo": "Processos palatinos",
+      "texto": "Os processos palatinos laterais originam-se dos processos maxilares, crescendo primeiro para baixo e depois horizontalmente em direção à linha média."
+    },
+    {
+      "rotulo": "Formação do palato",
+      "texto": "A fusão das pregas palatinas laterais entre si, com o septo nasal e com o palato primário estabelece a formação do palato secundário."
+    },
+    {
+      "rotulo": "Primórdios da face",
+      "texto": "O desenvolvimento facial ocorre a partir de cinco primórdios ao redor do estomodeu: a prominência frontonasal, dois processos maxilares e o processo mandibular."
+    },
+    {
+      "rotulo": "Processos nasais",
+      "texto": "Os placóides nasais induzem o espessamento mesodérmico que dá origem aos processos nasais mediais e laterais."
+    },
+    {
+      "rotulo": "Modelagem final da face",
+      "texto": "A fusão dos processos faciais e o crescimento diferencial alteram as posições relativas dos olhos e orelhas externas até a configuração facial definitiva."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "De onde derivam os processos palatinos laterais responsáveis por formar o palato secundário?",
+      "opcoes": [
+        "Da prominência frontonasal",
+        "Dos processos maxilares",
+        "Do palato primário",
+        "Dos processos mandibulares"
+      ],
+      "correta": 2,
+      "explicacao": "Conforme explicado na aula, as pregas palatinas laterais derivam dos processos maxilares de cada lado."
+    },
+    {
+      "pergunta": "Quais são os primórdios faciais que se desenvolvem ao redor do estomodeu?",
+      "opcoes": [
+        "Septo nasal, coanas e ducto nasolacrimal",
+        "Processos nasais mediais, processos nasais laterais e palato secundário",
+        "Placóides ópticos, placóides nasais e arcos hioídeos",
+        "Prominência frontonasal, dois processos maxilares e o processo mandibular"
+      ],
+      "correta": 4,
+      "explicacao": "A aula demonstra o modelo tridimensional com os cinco primórdios da face: a prominência frontonasal, os dois processos maxilares e o processo mandibular."
+    },
+    {
+      "pergunta": "Como se forma o palato secundário durante o desenvolvimento embriológico?",
+      "opcoes": [
+        "Pela fusão dos processos mandibulares na linha média",
+        "Pela simples regressão da membrana oronasal",
+        "Pela união das pregas palatinas entre si, com o septo nasal e com o palato primário",
+        "A partir do crescimento isolado da prominência frontonasal"
+      ],
+      "correta": 3,
+      "explicacao": "O palato secundário forma-se quando as duas pregas palatinas se unem na linha média e se fundem ao septo nasal e ao palato primário."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-19",
+  "iaModelo": "gemini-3.6-flash"
 }

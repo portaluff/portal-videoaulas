@@ -3,15 +3,75 @@
   "disciplina": "embriologia",
   "tema": "",
   "youtube": "D3GQwAx-oMI",
-  "professor": "",
+  "professor": "Maria Clara A. de Carvalho",
   "data": "",
   "views": null,
   "duracao": 257,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Uma aula prática com modelo tridimensional sobre a herniação fisiológica, rotação e retorno das alças intestinais durante o desenvolvimento embrionário.",
+  "resumo": [
+    {
+      "rotulo": "Herniação Fisiológica",
+      "texto": "As alças do intestino médio herniam temporariamente para o cordão umbilical devido ao rápido crescimento do fígado e do mesonefro em uma cavidade abdominal ainda pequena."
+    },
+    {
+      "rotulo": "Primeira Rotação",
+      "texto": "Ainda no cordão umbilical, a alça intestinal sofre uma rotação inicial de 90 graus no sentido anti-horário em torno do eixo da artéria mesentérica superior."
+    },
+    {
+      "rotulo": "Derivados das Alças",
+      "texto": "A porção cranial forma o jejuno e a maior parte do íleo, enquanto a porção caudal origina o terço distal do íleo, ceco, colo ascendente e dois terços proximais do colo transverso."
+    },
+    {
+      "rotulo": "Retorno e Rotação Final",
+      "texto": "Com a involução do mesonefro e a redução da taxa de crescimento do fígado, as alças retornam à cavidade abdominal e sofrem novas rotações até posicionar o ceco e os colos definitivos."
+    },
+    {
+      "rotulo": "Estruturas Retroperitoneais",
+      "texto": "Ao remover o meso dorsal no modelo tridimensional, observam-se os órgãos retroperitoneais: aorta abdominal, veia cava inferior e rins definitivos."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a causa principal da herniação umbilical fisiológica do intestino médio durante o desenvolvimento embrionário?",
+      "opcoes": [
+        "Crescimento acentuado do fígado e do mesonefro em uma cavidade abdominal pequena",
+        "Fusão precoce dos colos ascendente e descendente ao peritônio posterior",
+        "Desenvolvimento prematuro do ceco e do apêndice vermiforme",
+        "Falta de irrigação sanguínea na parede abdominal posterior"
+      ],
+      "correta": 1,
+      "explicacao": "A cavidade abdominal embrionária torna-se temporariamente pequena para abrigar o rápido aumento de volume do fígado e do mesonefro, forçando a saída das alças para o cordão umbilical."
+    },
+    {
+      "pergunta": "De quantos graus é a rotação inicial sofrida pelas alças intestinais dentro do cordão umbilical e em qual sentido?",
+      "opcoes": [
+        "270 graus no sentido horário",
+        "90 graus no sentido horário",
+        "180 graus no sentido anti-horário",
+        "90 graus no sentido anti-horário"
+      ],
+      "correta": 4,
+      "explicacao": "Dentro do cordão umbilical, a alça intestinal sofre uma rotação inicial de 90 graus no sentido anti-horário em torno da artéria mesentérica superior."
+    },
+    {
+      "pergunta": "Ao remover as alças intestinais e o meso dorsal no modelo, quais estruturas retroperitoneais ficam visíveis?",
+      "opcoes": [
+        "Baço, pâncreas e mesonefro",
+        "Ducto vitelino, ceco e apêndice",
+        "Estômago, fígado e vesícula biliar",
+        "Artéria aorta, veia cava inferior e rins definitivos"
+      ],
+      "correta": 4,
+      "explicacao": "Na parede abdominal posterior, ao retirar o meso dorsal no modelo, destacam-se a artéria aorta (em vermelho), a veia cava inferior (em azul) e os rins definitivos."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-19",
+  "iaModelo": "gemini-3.6-flash"
 }

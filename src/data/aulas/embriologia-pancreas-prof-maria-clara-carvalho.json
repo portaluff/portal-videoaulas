@@ -7,11 +7,81 @@
   "data": "",
   "views": null,
   "duracao": 120,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre o desenvolvimento embriológico do pâncreas, abordando a formação dos brotos pancreáticos, a rotação e fusão das estruturas e a origem dos ductos pancreáticos.",
+  "resumo": [
+    {
+      "rotulo": "Brotos pancreáticos",
+      "texto": "O pâncreas é originado a partir de dois brotos pancreáticos: o ventral, que cresce no meso ventral, e o dorsal, que cresce no meso dorsal."
+    },
+    {
+      "rotulo": "Rotação e fusão",
+      "texto": "Os brotos pancreáticos ventral e dorsal giram por trás e se fundem, formando uma única estrutura pancreática."
+    },
+    {
+      "rotulo": "Posição retroperitoneal",
+      "texto": "Com a reabsorção do seu meso dorsal, o pâncreas passa a ser classificado anatomicamente como um órgão retroperitoneal secundário."
+    },
+    {
+      "rotulo": "Ductos pancreáticos",
+      "texto": "O ducto pancreático principal tem sua porção proximal originada do ducto ventral e a porção distal do ducto dorsal, enquanto o ducto acessório deriva da porção proximal do ducto dorsal."
+    },
+    {
+      "rotulo": "Relação com o duodeno",
+      "texto": "O ducto pancreático principal desemboca no duodeno em conjunto com o ducto colédoco."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Quais estruturas embrionárias dão origem ao pâncreas?",
+      "opcoes": [
+        "Dois brotos pancreáticos, um ventral e um dorsal.",
+        "Um único broto pancreático localizado no meso dorsal.",
+        "Três brotos originados exclusivamente no meso ventral.",
+        "Dois brotos originados na parede posterior do estômago."
+      ],
+      "correta": 1,
+      "explicacao": "O pâncreas se desenvolve a partir do broto pancreático ventral, que cresce no meso ventral, e do broto pancreático dorsal, no meso dorsal."
+    },
+    {
+      "pergunta": "Qual processo faz com que o pâncreas se torne um órgão retroperitoneal secundário?",
+      "opcoes": [
+        "A obliteração do ducto pancreático acessório.",
+        "A reabsorção do seu meso dorsal após a junção dos brotos.",
+        "O crescimento direto fora da cavidade peritoneal desde o início.",
+        "A fusão do meso ventral com a parede abdominal anterior."
+      ],
+      "correta": 2,
+      "explicacao": "Após a rotação e fusão dos brotos pancreáticos, o meso dorsal é reabsorvido, tornando o pâncreas um órgão retroperitoneal secundário."
+    },
+    {
+      "pergunta": "Como é constituído embriologicamente o ducto pancreático principal?",
+      "opcoes": [
+        "Sua porção proximal vem do ducto dorsal e a distal do ducto ventral.",
+        "Ambas as porções derivam integralmente do ducto pancreático dorsal.",
+        "Sua porção proximal vem do ducto colédoco e a distal do ducto ventral.",
+        "Sua porção proximal deriva do ducto ventral e a distal do ducto dorsal."
+      ],
+      "correta": 4,
+      "explicacao": "A porção proximal do ducto pancreático principal origina-se do ducto pancreático ventral, enquanto a porção distal deriva do ducto pancreático dorsal."
+    },
+    {
+      "pergunta": "O ducto pancreático principal desemboca no duodeno acompanhado de qual estrutura?",
+      "opcoes": [
+        "Ducto colédoco.",
+        "Ducto cístico.",
+        "Veia porta.",
+        "Ducto hepático comum."
+      ],
+      "correta": 1,
+      "explicacao": "O ducto pancreático principal realiza sua desembocadura no duodeno juntamente com o ducto colédoco."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-19",
+  "iaModelo": "gemini-3.6-flash"
 }

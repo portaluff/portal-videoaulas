@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Eletromagnetismo",
   "youtube": "oL7CMtqmiI0",
-  "professor": "",
+  "professor": "Kaled Dechoum",
   "data": "",
   "views": null,
   "duracao": 693,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula prática sobre o cálculo do potencial elétrico e a obtenção do campo elétrico para um sistema de duas cargas pontuais e para um fio finito com densidade linear de carga uniforme.",
+  "resumo": [
+    {
+      "rotulo": "Potencial de duas cargas",
+      "texto": "Cálculo do potencial elétrico V(z) ao longo do eixo perpendicular que passa pelo ponto médio entre duas cargas pontuais idênticas."
+    },
+    {
+      "rotulo": "Campo elétrico via gradiente",
+      "texto": "Obtenção do campo elétrico E(z) a partir do gradiente negativo do potencial elétrico calculando a derivada em relação a z."
+    },
+    {
+      "rotulo": "Limitação do cálculo do campo",
+      "texto": "Explicação de que determinar o potencial apenas ao longo de um eixo permite calcular somente a componente do campo elétrico nessa direção."
+    },
+    {
+      "rotulo": "Potencial de um fio finito",
+      "texto": "Cálculo do potencial elétrico V(z) no eixo mediatriz de um segmento de fio de comprimento 2L e densidade de carga uniforme lambda."
+    },
+    {
+      "rotulo": "Requisito para o campo completo",
+      "texto": "Discussão sobre a necessidade de conhecer a expressão tridimensional completa do potencial V(x, y, z) para obter todas as componentes do campo elétrico."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Como o campo elétrico E pode ser determinado a partir do potencial elétrico V?",
+      "opcoes": [
+        "Multiplicando o potencial pela carga total da distribuição.",
+        "Pelo gradiente negativo do potencial elétrico (E = -grad V).",
+        "Pela integração do potencial elétrico ao longo do espaço.",
+        "Somando escalarmente os potenciais de cada carga pontual."
+      ],
+      "correta": 2,
+      "explicacao": "O campo elétrico é a taxa de variação espacial do potencial com sinal negativo, dada pela relação E = -grad V."
+    },
+    {
+      "pergunta": "Ao calcular o potencial V(z) apenas ao longo do eixo z para duas cargas pontuais no eixo x, qual componente do campo elétrico pode ser calculada?",
+      "opcoes": [
+        "Apenas a componente Ez ao longo do eixo z.",
+        "Apenas as componentes perpendiculares Ex e Ey.",
+        "Todas as componentes do campo elétrico (Ex, Ey e Ez).",
+        "Nenhuma componente do campo elétrico."
+      ],
+      "correta": 1,
+      "explicacao": "Derivando V(z) em relação a z obtém-se a componente Ez, mas a falta de informação sobre a variação de V em x e y impede determinar Ex e Ey."
+    },
+    {
+      "pergunta": "Qual é a abordagem para calcular o potencial elétrico de uma distribuição contínua de carga, como o fio finito?",
+      "opcoes": [
+        "Aplicação direta da Lei de Gauss para superfícies esféricas.",
+        "Cálculo do produto vetorial entre a densidade linear de carga e o vetor posição.",
+        "Integração das contribuições infinitesimais de potencial ao longo da distribuição pelo princípio da superposição.",
+        "Soma vetorial dos campos elétricos gerados pelas extremidades do fio."
+      ],
+      "correta": 3,
+      "explicacao": "Como o potencial é uma grandeza escalar, aplica-se o princípio da superposição somando (integrando) as contribuições infinitesimais dv = dq / (4 pi epsilon0 r) ao longo do fio."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-19",
+  "iaModelo": "gemini-3.6-flash"
 }
