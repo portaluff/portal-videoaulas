@@ -3,15 +3,75 @@
   "disciplina": "emergencia",
   "tema": "",
   "youtube": "T0Acx1P9JWw",
-  "professor": "",
+  "professor": "Pedro Gemal Lanzieri",
   "data": "",
   "views": null,
   "duracao": 394,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre definição, etiologias, condutas de emergência, manejo medicamentoso e abordagem do estado de mal epilético.",
+  "resumo": [
+    {
+      "rotulo": "Conceito e Classificação",
+      "texto": "O mal epilético é definido por crise convulsiva durando 30 minutos ou mais, ou crises recorrentes sem recuperação interictal, sendo considerado refratário quando não responde a duas drogas antiepilépticas."
+    },
+    {
+      "rotulo": "Etiologia",
+      "texto": "Entre as principais causas estão má adesão ao tratamento antiepiléptico, síndrome de abstinência, lesões estruturais agudas ou crônicas e medicamentos que reduzem o limiar convulsivo."
+    },
+    {
+      "rotulo": "Condutas na Emergência",
+      "texto": "Devem-se adotar medidas imediatas como afastar objetos perigosos, garantir a permeabilidade das vias aéreas e administrar medicações intravenosas, evitando conter o paciente ou introduzir objetos em sua boca."
+    },
+    {
+      "rotulo": "Tratamento Medicamentoso",
+      "texto": "O manejo inicial inclui o uso de benzodiazepínicos seguidos de fenitoína ou fenobarbital; se a crise for refratária, opta-se por intubação orotraqueal e sedação contínua com midazolam, tiopental ou propofol."
+    },
+    {
+      "rotulo": "Abordagem Pediátrica",
+      "texto": "Na pediatria, a principal hipótese em crianças de 6 meses a 6 anos é a convulsão febril, tratada inicialmente com benzodiazepínicos e suporte de manutenção quando necessário."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Como é definido o estado de mal epilético refratário segundo a apresentação?",
+      "opcoes": [
+        "Ocorrência de mais de três crises no mesmo dia em pacientes com epilepsia prévia",
+        "Crise associada exclusivamente a lesões estruturais agudas do sistema nervoso central",
+        "Ausência de resposta ao tratamento com pelo menos duas drogas antiepilépticas",
+        "Crise com duração superior a 5 minutos sem causa metabólica"
+      ],
+      "correta": 3,
+      "explicacao": "Na aula, o estado de mal epilético refratário é caracterizado pela ausência de resposta ao uso de 2 drogas antiepilépticas."
+    },
+    {
+      "pergunta": "Durante o atendimento imediato a um paciente em crise convulsiva, qual conduta é categoricamente contraindicada?",
+      "opcoes": [
+        "Manter a cabeça do paciente posicionada de lado",
+        "Introduzir objetos na boca para tentar desenrolar a língua",
+        "Afrouxar as roupas e afastar objetos perigosos",
+        "Garantir a permeabilidade das vias aéreas no pós-ictal"
+      ],
+      "correta": 2,
+      "explicacao": "A aula reforça que não se deve introduzir objetos na boca do paciente nem tentar desenrolar a língua durante a crise."
+    },
+    {
+      "pergunta": "Qual sedativo é indicado preferencialmente em pacientes com instabilidade hemodinâmica na falha do tratamento do mal epilético?",
+      "opcoes": [
+        "Midazolam",
+        "Fenobarbital",
+        "Propofol",
+        "Tiopental"
+      ],
+      "correta": 1,
+      "explicacao": "Segundo as opções de sedação apresentadas, o Midazolam é o preferido caso o paciente apresente instabilidade hemodinâmica."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-20",
+  "iaModelo": "gemini-3.6-flash"
 }

@@ -3,15 +3,75 @@
   "disciplina": "emergencia",
   "tema": "",
   "youtube": "kyLxUxPEVoA",
-  "professor": "",
+  "professor": "Celso Homero Siqueira dos Santos",
   "data": "",
   "views": null,
   "duracao": 509,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula apresenta os aspectos diagnósticos, etiologias clínicas e farmacológicas, quadros de abstinência e opções de tratamento para ansiedade e agitação psicomotora em pacientes na UTI.",
+  "resumo": [
+    {
+      "rotulo": "Definições e Manifestações",
+      "texto": "A ansiedade possui componentes psicológicos e fisiológicos, enquanto a agitação se caracteriza por atividade motora excessiva associada a fatores como dor e ansiedade."
+    },
+    {
+      "rotulo": "Causas Clínicas e Farmacológicas",
+      "texto": "Diversas condições médicas (como DPOC, arritmias, hipóxia e sepse) e medicações (estimulantes, anticolinérgicos e simpaticomiméticos) podem causar ou agravar sintomas de ansiedade."
+    },
+    {
+      "rotulo": "Acatisia e Abstinência de Substâncias",
+      "texto": "A acatisia é uma inquietação motora comum com o uso de bloqueadores dopaminérgicos. Síndromes de abstinência de álcool, sedativos, opióides e antidepressivos também devem ser diagnosticadas e tratadas precocemente."
+    },
+    {
+      "rotulo": "Manejo Terapêutico e Intervenções",
+      "texto": "O tratamento envolve abordagens farmacológicas (analgésicos, benzodiazepínicos, antipsicóticos) e medidas não farmacológicas, como controle de ruídos, iluminação e adequação do sono."
+    },
+    {
+      "rotulo": "Cuidados com Bloqueadores Neuromusculares",
+      "texto": "É fundamental prover sedação e analgesia adequadas a pacientes sob bloqueio neuromuscular, visto que essas drogas não possuem efeito analgésico nem amnésico."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Como a agitação psicomotora é definida no contexto de Terapia Intensiva?",
+      "opcoes": [
+        "Atividade motora excessiva que pode estar associada a fatores subjacentes como dor e ansiedade.",
+        "Incapacidade de comunicação verbal decorrente do uso de ventilação mecânica.",
+        "Comportamento caracterizado exclusivamente por delírios auditivos recorrentes.",
+        "Depressão do nível de consciência acompanhada de rigidez muscular involuntária."
+      ],
+      "correta": 1,
+      "explicacao": "Segundo as definições apresentadas, a agitação se caracteriza pela atividade motora excessiva ligada a causas subjacentes como dor e ansiedade."
+    },
+    {
+      "pergunta": "Qual cuidado é indispensável ao administrar bloqueadores neuromusculares a um paciente gravemente enfermo?",
+      "opcoes": [
+        "Interromper o uso de benzodiazepínicos para evitar parada cardiorrespiratória.",
+        "Garantir sedação e analgesia adequadas, pois o fármaco não tem efeito amnésico ou analgésico.",
+        "Substituir os analgésicos convencionais pela própria medicação bloqueadora.",
+        "Monitorar o aparecimento de convulsões parciais complexas."
+      ],
+      "correta": 2,
+      "explicacao": "Bloqueadores neuromusculares não possuem ação amnésica ou analgésica; logo, o paciente pode permanecer consciente sob dor intensa se não receber sedação e analgesia adequadas."
+    },
+    {
+      "pergunta": "Em pacientes com histórico de abuso de álcool, qual medida deve ser realizada antes da infusão de glicose para prevenir a Síndrome de Wernicke-Korsakoff?",
+      "opcoes": [
+        "Uso de Propranolol em altas doses.",
+        "Administração de Tiamina (Vitamina B1).",
+        "Aplicação imediata de Naloxona.",
+        "Infusão contínua de Propofol."
+      ],
+      "correta": 2,
+      "explicacao": "A aula reforça que a Tiamina (Vitamina B1) deve ser administrada antes de qualquer infusão de glicose em pacientes alcoolistas para evitar a Síndrome de Wernicke-Korsakoff."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-20",
+  "iaModelo": "gemini-3.6-flash"
 }

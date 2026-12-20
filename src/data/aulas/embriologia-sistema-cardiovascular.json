@@ -3,15 +3,90 @@
   "disciplina": "embriologia",
   "tema": "",
   "youtube": "ZGTlNNjruhA",
-  "professor": "",
+  "professor": "Maria Clara A. de Carvalho",
   "data": "",
   "views": null,
   "duracao": 1457,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula apresenta o desenvolvimento embrionário do sistema cardiovascular por meio de modelos tridimensionais e esquemas explicativos.",
+  "resumo": [
+    {
+      "rotulo": "Formação do Tubo Endocárdico",
+      "texto": "Demonstra-se como o dobramento do embrião desloca a área cardiogênica ventralmente e promove a fusão dos tubos endocárdicos na linha média."
+    },
+    {
+      "rotulo": "Dobramento Cardíaco Primitive",
+      "texto": "Apresentam-se as regiões do tubo cardíaco primitivo (tronco arterioso, bulbo cardíaco, ventrículo primitivo, átrio primitivo e seio venoso) e a dinâmica do seu dobramento espacial."
+    },
+    {
+      "rotulo": "Septação Atrial",
+      "texto": "Explica-se a formação do septo primo e do septo segundo, detalhando os forames de comunicação e o papel do fluxo sanguíneo fetal no desvio interatrial."
+    },
+    {
+      "rotulo": "Septação Ventricular",
+      "texto": "Detalha-se o surgimento da porção muscular do septo interventricular e seu fechamento final membranoso a partir das cristas conotruncais do bulbo e tronco arterioso."
+    },
+    {
+      "rotulo": "Desenvolvimento dos Arcos Aórticos",
+      "texto": "Aborda-se o destino dos arcos aórticos na formação dos grandes vasos, como a croça da aorta, o tronco braquiocefálico, as artérias carótidas e o ducto arterioso."
+    },
+    {
+      "rotulo": "Evolução do Sistema Venoso",
+      "texto": "Explicam-se as transformações dos sistemas venosos cardinal, vitelino e umbilical na formação da veia cava superior, veia cava inferior e veia porta."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual estrutura venosa é incorporada à parede do átrio direito para formar a sua porção lisa?",
+      "opcoes": [
+        "Ducto venoso",
+        "Seio venoso direito",
+        "Veia umbilical esquerda",
+        "Veia pulmonar primitiva"
+      ],
+      "correta": 2,
+      "explicacao": "Através do processo de intussuscepção, a parede do seio venoso direito é incorporada ao átrio direito, constituindo a sua porção lisa."
+    },
+    {
+      "pergunta": "Qual a importância funcional dos forames atriais (forame segundo e forame oval) durante a vida fetal?",
+      "opcoes": [
+        "Direcionar todo o fluxo sanguíneo diretamente para o ventrículo direito para oxigenação pulmonar",
+        "Bloquear o retorno venoso proveniente das veias cavas superior e inferior",
+        "Permitir que o sangue oxigenado pela placenta desvie dos pulmões em formação indo diretamente para o átrio esquerdo",
+        "Garantir a mistura completa de sangue venoso com o ar inspirado pelo feto"
+      ],
+      "correta": 3,
+      "explicacao": "Como os pulmões fetais não realizam hematose, o sangue vindo da placenta passa do átrio direito para o átrio esquerdo através desses forames para ser distribuído ao corpo pela aorta."
+    },
+    {
+      "pergunta": "Qual arco aórtico dá origem ao ducto arterioso (canal arterial)?",
+      "opcoes": [
+        "Quarto arco aórtico direito",
+        "Primeiro arco aórtico direito",
+        "Sexto arco aórtico esquerdo",
+        "Terceiro arco aórtico esquerdo"
+      ],
+      "correta": 3,
+      "explicacao": "O sexto arco aórtico esquerdo dá origem ao ducto arterioso, mantendo a comunicação entre o tronco pulmonar e a aorta durante o período fetal."
+    },
+    {
+      "pergunta": "Como se completa a formação da porção membranosa do septo interventricular?",
+      "opcoes": [
+        "Pela regressão completa do tronco pulmonar",
+        "Pela apoptose da parede do ventrículo esquerdo primitivo",
+        "Pela união direta dos septos vitelinos com as veias cavas",
+        "Pela fusão do septo conotruncal espiralado vindo do bulbo cardíaco e tronco arterioso com o septo muscular interventricular"
+      ],
+      "correta": 4,
+      "explicacao": "A septação em espiral do bulbo cardíaco e tronco arterioso cresce ao encontro do septo muscular interventricular, fechando o forame interventricular com a porção membranosa."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-20",
+  "iaModelo": "gemini-3.6-flash"
 }

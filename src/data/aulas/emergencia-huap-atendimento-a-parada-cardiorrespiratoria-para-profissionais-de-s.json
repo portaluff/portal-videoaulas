@@ -3,15 +3,94 @@
   "disciplina": "emergencia",
   "tema": "",
   "youtube": "eKDKJ1H6IDs",
-  "professor": "",
+  "professor": "Celso Homero Siqueira dos Santos",
   "data": "",
   "views": null,
   "duracao": 1455,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre o atendimento à parada cardiorrespiratória voltada a profissionais de saúde, abordando diagnósticos eletrocardiográficos, algoritmos de ACLS e suporte ventilatório.",
+  "resumo": [
+    {
+      "rotulo": "Histórico da Reanimação",
+      "texto": "Apresenta a evolução histórica das técnicas de reanimação cardiorrespiratória dos séculos XIX e XX, destacando marcos como a massagem cardíaca, desfibrilação externa e vasopressores."
+    },
+    {
+      "rotulo": "Definição e Incidência",
+      "texto": "Define a parada cardíaca como a interrupção súbita da atividade mecânica ventricular reversível e ressalta que a maioria dos casos ocorre fora do ambiente hospitalar."
+    },
+    {
+      "rotulo": "Tipos de Parada Cardíaca",
+      "texto": "Demonstra os ritmos de parada cardíaca através de traçados eletrocardiográficos, abordando Fibrilação Ventricular, Taquicardia Ventricular Sem Pulso, AESP e Assistolia."
+    },
+    {
+      "rotulo": "Algoritmos do ACLS",
+      "texto": "Detalia as diretrizes de atendimento avançado de vida em cardiologia (ACLS), separando o manejo entre ritmos chocáveis e não chocáveis, e enfatizando a qualidade da RCP."
+    },
+    {
+      "rotulo": "Tratamento Medicamentoso",
+      "texto": "Especifica as dosagens e indicações de medicamentos essenciais durante a RCP, como epinefrina, vasopressina e amiodarona."
+    },
+    {
+      "rotulo": "Causas Reversíveis (5H e 5T)",
+      "texto": "Enumera as dez causas reversíveis de parada cardiorrespiratória que devem ser investigadas e tratadas ativamente durante as manobras de ressuscitação."
+    },
+    {
+      "rotulo": "Dispositivos de Via Aérea",
+      "texto": "Exibe equipamentos e técnicas para manejo da via aérea básica e avançada, incluindo cânulas, tubos orotraqueais, máscara laríngea, combitube e cricotireoidostomia."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Quais são os ritmos de parada cardiorrespiratória considerados chocáveis no algoritmo do ACLS?",
+      "opcoes": [
+        "Flutter Ventricular e Taquicardia Sinusal",
+        "Assistolia e Atividade Elétrica Sem Pulso (AESP)",
+        "Fibrilação Ventricular e Taquicardia Ventricular Sem Pulso",
+        "Assistolia e Taquicardia Ventricular Com Pulso"
+      ],
+      "correta": 3,
+      "explicacao": "No algoritmo do ACLS, os ritmos indicados para aplicação de choque (desfibrilação) são a Fibrilação Ventricular (FV) e a Taquicardia Ventricular (TV) sem pulso."
+    },
+    {
+      "pergunta": "Qual é a dosagem e intervalo de administração de Epinefrina IV/IO recomendados no protocolo de ACLS?",
+      "opcoes": [
+        "150 mg a cada 10 minutos",
+        "3 mg a cada 1 a 2 minutos",
+        "1 mg a cada 3 a 5 minutos",
+        "300 mg em dose única"
+      ],
+      "correta": 3,
+      "explicacao": "O tratamento medicamentoso no ACLS orienta a administração de 1 mg de epinefrina por via intravenosa ou intraóssea a cada 3 a 5 minutos durante a PCR."
+    },
+    {
+      "pergunta": "Na ausência de via aérea avançada, qual é a relação compressão-ventilação recomendada durante a RCP?",
+      "opcoes": [
+        "30:2",
+        "Compressões contínuas sem ventilação",
+        "50:2",
+        "15:2"
+      ],
+      "correta": 1,
+      "explicacao": "A diretriz de qualidade da RCP estabelece a relação de 30 compressões para 2 ventilações até que uma via aérea avançada seja instalada."
+    },
+    {
+      "pergunta": "Quais fatores constituem o grupo das causas reversíveis conhecidas como '5H'?",
+      "opcoes": [
+        "Tamponamento cardíaco, Toxinas, Trombose pulmonar, Trombose coronária e Tensão no tórax",
+        "Hipovolemia, Hipóxia, Hidrogênio/Acidose, Hipo/Hipercalemia e Hipotermia",
+        "Hipovolemia, Tamponamento, Toxinas, Hipotermia e Trombose",
+        "Hipertensão, Hiperglicemia, Hipotireoidismo, Herniação e Hipoxia"
+      ],
+      "correta": 2,
+      "explicacao": "Os '5H' representam Hipovolemia, Hipóxia, Íon de Hidrogênio (Acidose), Hipocalemia/Hipercalemia e Hipotermia."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-20",
+  "iaModelo": "gemini-3.6-flash"
 }

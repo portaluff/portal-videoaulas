@@ -1,17 +1,94 @@
 {
-  "titulo": "ACLS",
+  "titulo": "Atendimento à Parada Cardiorrespiratória - ACLS",
   "disciplina": "emergencia",
   "tema": "",
   "youtube": "sujMgNmdlYA",
-  "professor": "",
+  "professor": "Celso Homero Siqueira dos Santos",
   "data": "",
   "views": null,
   "duracao": 1593,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Apresentação detalhada sobre o atendimento à Parada Cardiorrespiratória (ACLS/SAVC), abordando diagnósticos, algoritmos de ressuscitação, medicações e manuseio de bradicardias e taquicardias.",
+  "resumo": [
+    {
+      "rotulo": "Definição e causas da PCR",
+      "texto": "A Parada Cardiorrespiratória é a cessação súbita e inesperada da atividade mecânica ventricular, cujas causas reversíveis são descritas pela regra dos 5 Hs e 5 Ts."
+    },
+    {
+      "rotulo": "Diagnóstico clínico",
+      "texto": "O diagnóstico de PCR é estabelecido pela presença de inconsciência, apneia ou respiracão do tipo gasping e ausência de pulso carotídeo."
+    },
+    {
+      "rotulo": "Qualidade da RCP",
+      "texto": "Para uma ressuscitação eficaz, deve-se manter compressões torácicas adequadas, minimizar interrupções e monitorar a capnografia (PETCO2 > 10 mmHg)."
+    },
+    {
+      "rotulo": "Manejo dos ritmos chocáveis",
+      "texto": "Ritmos como Fibrilação Ventricular e Taquicardia Ventricular sem pulso exigem choque imediato, seguido de RCP contínua, epinefrina e amiodarona."
+    },
+    {
+      "rotulo": "Cuidados pós-PCR",
+      "texto": "Após o retorno da circulação espontânea, deve-se otimizar ventilação e oxigenação, tratar a hipotensão e investigar causas como infarto agudo do miocárdio."
+    },
+    {
+      "rotulo": "Bradicardias e Taquicardias",
+      "texto": "Arritmias com pulso são tratadas com base na estabilidade clínica, utilizando atropina ou marcapasso para bradicardias, e cardioversão ou antiarrítmicos para taquicardias."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Quais são os três achados clínicos fundamentais para o diagnóstico de Parada Cardiorrespiratória (PCR)?",
+      "opcoes": [
+        "Inconsciência, apneia ou gasping e ausência de pulso carotídeo",
+        "Hipertensão arterial, taquipneia e pulso radial filiforme",
+        "Dor torácica, hipotensão severa e sudorese fria",
+        "Coma, reação pupilar lenta e pulso femoral presente"
+      ],
+      "correta": 1,
+      "explicacao": "O diagnóstico de PCR baseia-se na constatação de inconsciência, ausência de respiração normal (apneia ou gasping) e ausência de pulso na artéria carótida."
+    },
+    {
+      "pergunta": "Durante a RCP, qual valor de PETCO2 indica a necessidade de melhorar a qualidade das compressões torácicas?",
+      "opcoes": [
+        "Entre 35 e 40 mmHg",
+        "Igual a 20 mmHg",
+        "Menor que 10 mmHg",
+        "Maior que 40 mmHg"
+      ],
+      "correta": 3,
+      "explicacao": "Conforme o protocolo do ACLS apresentado, se o PETCO2 na capnografia for menor que 10 mmHg, a equipe deve agir para melhorar a qualidade da RCP."
+    },
+    {
+      "pergunta": "Qual é a dose e a frequência recomendadas para a administração de Epinefrina na PCR?",
+      "opcoes": [
+        "5 mg IV/IO a cada 2 minutos",
+        "0,5 mg IV/IO a cada 10 minutos",
+        "1 mg IV/IO a cada 3 a 5 minutos",
+        "40 UI IV/IO a cada 3 minutos"
+      ],
+      "correta": 3,
+      "explicacao": "No tratamento medicamentoso da PCR, a epinefrina é administrada na dose de 1 mg por via intravenosa ou intraóssea a cada 3 a 5 minutos."
+    },
+    {
+      "pergunta": "No algoritmo de bradicardia sintomática com pulso, qual é a primeira medicação indicada?",
+      "opcoes": [
+        "Sotalol",
+        "Atropina",
+        "Amiodarona",
+        "Adenosina"
+      ],
+      "correta": 2,
+      "explicacao": "A atropina é a primeira droga indicada para o tratamento inicial da bradicardia sintomática com pulso, na dose inicial de 0,5 mg em bolus."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "tituloOriginal": "ACLS",
+  "tituloAutomatico": "Atendimento à Parada Cardiorrespiratória - ACLS",
+  "iaGeradoEm": "2026-12-20",
+  "iaModelo": "gemini-3.6-flash"
 }

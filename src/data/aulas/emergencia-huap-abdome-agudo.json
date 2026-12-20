@@ -3,15 +3,79 @@
   "disciplina": "emergencia",
   "tema": "",
   "youtube": "IMlgmM3flec",
-  "professor": "",
+  "professor": "Gustavo Zarour F. Portal",
   "data": "",
   "views": null,
   "duracao": 1011,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre os conceitos, investigação clínica, diagnóstico diferencial, exames complementares e tratamento do abdome agudo.",
+  "resumo": [
+    {
+      "rotulo": "Conceito de Abdome Agudo",
+      "texto": "Trata-se de uma síndrome caracterizada por dor abdominal súbita de intensidade variável que necessita de atendimento médico de urgência e frequentemente exige intervenção cirúrgica."
+    },
+    {
+      "rotulo": "Fisiopatologia da Dor",
+      "texto": "A dor abdominal se divide em somática (parietal, constante e agravada pelo movimento), visceral (imprecisa, tipo cólica, induz agitação) e referida (manifestada em sítios distantes por vias neurais compartilhadas)."
+    },
+    {
+      "rotulo": "Avaliação Clínica",
+      "texto": "Anamnese minuciosa e exame físico criterioso são mais determinantes para o diagnóstico precoce e manejo do que os exames complementares."
+    },
+    {
+      "rotulo": "Síndromes Clínicas",
+      "texto": "O abdome agudo é classificado em cinco grandes grupos sindrômicos: inflamatório/infeccioso, perfurativo, obstrutivo, vascular/isquêmico e hemorrágico."
+    },
+    {
+      "rotulo": "Exames Complementares",
+      "texto": "A solicitação de exames laboratoriais e exames de imagem (como radiografia, ultrassonografia e tomografia) deve ser estritamente direcionada pela suspeita clínica obtida na avaliação inicial."
+    },
+    {
+      "rotulo": "Tratamento das Etiologias",
+      "texto": "A definição da síndrome clínica permite o início precoce do tratamento, variando entre cirurgia (como na apendicite ou perfurações) e manejo clínico/suporte inicial."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual das alternativas caracteriza a dor de origem somática ou parietal no abdome agudo?",
+      "opcoes": [
+        "Manifesta-se em regiões distantes devido ao compartilhamento de circuitos neurais centrais.",
+        "É uma dor de localização imprecisa que melhora significativamente com a deambulação.",
+        "Tem origem no peritônio parietal, é constante e se acentua com movimentos, fazendo o paciente ficar imóvel.",
+        "É provocada por distensão de vísceras ocas e faz o paciente se movimentar constantemente."
+      ],
+      "correta": 3,
+      "explicacao": "A dor somática/parietal tem origem no peritônio parietal, é fixa, constante e se acentua com qualquer movimento, fazendo com que o paciente permaneça imóvel."
+    },
+    {
+      "pergunta": "Qual é o exame de imagem considerado padrão-ouro para o diagnóstico e classificação da diverticulite aguda?",
+      "opcoes": [
+        "Endoscopia digestiva alta.",
+        "Radiografia simples de abdome em ortostase.",
+        "Ultrassonografia abdominal total.",
+        "Tomografia computadorizada de abdome."
+      ],
+      "correta": 4,
+      "explicacao": "Conforme apresentado no material da aula, a tomografia computadorizada de abdome é o exame padrão-ouro para o diagnóstico e classificação da diverticulite."
+    },
+    {
+      "pergunta": "No contexto da investigação do abdome agudo hemorrágico, qual é o exame de imagem mais importante citado no vídeo?",
+      "opcoes": [
+        "Ressonância magnética da pelve.",
+        "Ultrassonografia de abdome (podendo ser necessária a transvaginal).",
+        "Angiotomografia arterial computadorizada.",
+        "Radiografia simples de abdome em decúbito e ortostase."
+      ],
+      "correta": 2,
+      "explicacao": "No abdome agudo hemorrágico, a ultrassonografia de abdome é apontada como o exame mais importante, podendo ser complementada pela via transvaginal."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-20",
+  "iaModelo": "gemini-3.6-flash"
 }

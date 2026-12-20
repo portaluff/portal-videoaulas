@@ -3,15 +3,75 @@
   "disciplina": "embriologia",
   "tema": "",
   "youtube": "o39-tYh1XiA",
-  "professor": "",
+  "professor": "Maria Clara A. de Carvalho",
   "data": "",
   "views": null,
   "duracao": 201,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula prática com modelos tridimensionais sobre a embriologia do estômago, suas rotações e o desenvolvimento de estruturas associadas.",
+  "resumo": [
+    {
+      "rotulo": "Formação Primitiva do Estômago",
+      "texto": "O primórdio do estômago surge como um abaulamento na porção caudal do intestino anterior, provocado pela proliferação de células do endoderma entre o mesoventral e o mesodorsal."
+    },
+    {
+      "rotulo": "Rotação Longitudinal",
+      "texto": "Durante a rotação do estômago, a curvatura menor passa de anterior para a direita e a curvatura maior passa de posterior para a esquerda, alterando também o posicionamento dos mesos ventral e dorsal."
+    },
+    {
+      "rotulo": "Posição dos Nervos Vagos",
+      "texto": "Em razão do giro do estômago, o nervo vago esquerdo passa a se posicionar anteriormente, enquanto o nervo vago direito desloca-se para a região posterior."
+    },
+    {
+      "rotulo": "Bolsa Omental e Baço",
+      "texto": "A bolsa omental forma-se por apoptose no mesodorsal atrás do estômago. O desenvolvimento do baço no mesodorsal o divide nos ligamentos gastrolienal e lienorrenal."
+    },
+    {
+      "rotulo": "Subdivisões do Intestino Anterior",
+      "texto": "O intestino anterior estende-se da membrana bucofaríngea ao broto hepatocístico, sendo dividido pelo broto respiratório em intestino faríngeo e porção caudal."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Como se alteram as posições das curvaturas menor e maior após a rotação longitudinal do estômago?",
+      "opcoes": [
+        "A curvatura menor vai para a direita e a curvatura maior vai para a esquerda.",
+        "A curvatura menor torna-se posterior e a curvatura maior torna-se anterior.",
+        "Ambas as curvaturas deslocam-se conjuntamente para o lado direito.",
+        "A curvatura menor vai para a esquerda e a curvatura maior vai para a direita."
+      ],
+      "correta": 1,
+      "explicacao": "A aula demonstra que a curvatura menor (originalmente anterior) roda para a direita, enquanto a curvatura maior (originalmente posterior) roda para a esquerda."
+    },
+    {
+      "pergunta": "Qual é o efeito da rotação do estômago sobre a posição dos nervos vagos esquerdo e direito?",
+      "opcoes": [
+        "Os dois nervos unem-se no mesoventral.",
+        "Ambos os nervos vagos deslocam-se para a parede lateral esquerda.",
+        "O nervo vago direito passa para a frente e o nervo vago esquerdo passa para trás.",
+        "O nervo vago esquerdo passa para a frente e o nervo vago direito passa para trás."
+      ],
+      "correta": 4,
+      "explicacao": "Na videoaula, é destacado que o giro gástrico leva o nervo vago esquerdo para a parede anterior e o nervo vago direito para a parede posterior."
+    },
+    {
+      "pergunta": "Em quais ligamentos o mesodorsal é dividido devido ao desenvolvimento do baço?",
+      "opcoes": [
+        "Ligamentos gastrolienal e lienorrenal.",
+        "Ligamentos gastrofrênico e gastrocólico.",
+        "Ligamentos falciforme e coronário.",
+        "Ligamentos hepatogástrico e hepatoduodenal."
+      ],
+      "correta": 1,
+      "explicacao": "O aparecimento do baço no mesodorsal divide esse meso nos ligamentos gastrolienal (ligando estômago ao baço) e lienorrenal (ligando o baço ao rim)."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-20",
+  "iaModelo": "gemini-3.6-flash"
 }
