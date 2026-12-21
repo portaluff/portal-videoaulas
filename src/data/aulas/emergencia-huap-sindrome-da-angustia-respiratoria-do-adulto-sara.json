@@ -3,15 +3,75 @@
   "disciplina": "emergencia",
   "tema": "",
   "youtube": "QTAGOffefiY",
-  "professor": "",
+  "professor": "Juliane B. Braziliano",
   "data": "",
   "views": null,
   "duracao": 441,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Apresentação acadêmica que aborda a Síndrome da Angústia Respiratória Aguda (SARA), incluindo definição, etiologias, fases fisiopatológicas, quadro clínico, critérios diagnósticos, complicações e estratégias terapêuticas.",
+  "resumo": [
+    {
+      "rotulo": "Definição e Etiologia",
+      "texto": "A SARA é uma lesão pulmonar difusa e aguda caracterizada por hipoxemia grave e infiltrado pulmonar bilateral na ausência de insuficiência cardíaca esquerda. Pode decorrer de causas diretas (como pneumonia e aspiração) ou indiretas (como sepse e traumatismos graves)."
+    },
+    {
+      "rotulo": "Fisiopatologia",
+      "texto": "A evolução temporal da lesão divide-se em três fases: exsudativa (edema alveolar, infiltrado neutrofílico e membranas hialinas), proliferativa (inflamação intersticial) e fibrótica (fibrose substancial e bolhas)."
+    },
+    {
+      "rotulo": "Quadro Clínico",
+      "texto": "Os sintomas incluem dispneia, taquicardia, taquipneia, cianose e estertores pulmonares, acompanhados por sinais de esforço ventilatório como tiragem intercostal e respiração abdominal."
+    },
+    {
+      "rotulo": "Critérios Diagnósticos",
+      "texto": "O diagnóstico baseia-se em início agudo, infiltrado misto bilateral no raio-X de tórax, pressão capilar pulmonar inferior a 18 mmHg e relação PaO2/FiO2 menor que 200."
+    },
+    {
+      "rotulo": "Tratamento e Prognóstico",
+      "texto": "O manejo envolve suporte ventilatório com volume corrente reduzido e PEEP elevada, posição prona e restrição hídrica, com taxas de mortalidade entre 41% e 65% associadas principalmente a causas não-pulmonares."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual dos seguintes parâmetros de oxigenação é um critério diagnóstico para a SARA?",
+      "opcoes": [
+        "Pressão capilar pulmonar > 25 mmHg",
+        "PaO2/FiO2 < 200",
+        "Presença de insuficiência cardíaca esquerda franca",
+        "PaO2/FiO2 > 300"
+      ],
+      "correta": 2,
+      "explicacao": "Segundo os critérios diagnósticos apresentados na aula, a oxigenação na SARA caracteriza-se por uma relação PaO2/FiO2 menor que 200."
+    },
+    {
+      "pergunta": "Quais são as três fases fisiopatológicas da SARA na sequência temporal correta?",
+      "opcoes": [
+        "Exsudativa, proliferativa e fibrótica",
+        "Inflamatória, congestiva e cicatricial",
+        "Proliferativa, exsudativa e necrótica",
+        "Fibrótica, proliferativa e exsudativa"
+      ],
+      "correta": 1,
+      "explicacao": "A fisiopatologia da SARA evolui sequencialmente da fase exsudativa (dias 0 a 7), para a proliferativa (dias 7 a 14) e finaliza na fase fibrótica (a partir do dia 21)."
+    },
+    {
+      "pergunta": "Qual é a orientação recomendada para a ventilação mecânica no tratamento da SARA?",
+      "opcoes": [
+        "Administração isolada de glicocorticóides em altas doses",
+        "Uso de volume corrente alto e PEEP baixa",
+        "Posicionamento exclusivo em decúbito dorsal sem ventilação",
+        "Uso de volume corrente mais baixo e PEEP mais alta"
+      ],
+      "correta": 4,
+      "explicacao": "A ventilação mecânica indicada para a SARA deve utilizar volume corrente reduzido associado a níveis mais elevados de PEEP."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-21",
+  "iaModelo": "gemini-3.6-flash"
 }

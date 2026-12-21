@@ -3,15 +3,75 @@
   "disciplina": "emergencia",
   "tema": "",
   "youtube": "LIB-Kta2Fuw",
-  "professor": "",
+  "professor": "Juliane B. Braziliano",
   "data": "",
   "views": null,
   "duracao": 635,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre a Insuficiência Renal Aguda, abordando suas definições, etiologia, fisiopatologia, diagnóstico diferencial, tratamento e complicações.",
+  "resumo": [
+    {
+      "rotulo": "Definição e Apresentação",
+      "texto": "A Insuficiência Renal Aguda (IRA) é caracterizada por um rápido declínio da taxa de filtração glomerular em horas ou dias. Frequentemente assintomática, manifesta-se por retenção de escórias nitrogenadas, oligúria e distúrbios eletrolíticos."
+    },
+    {
+      "rotulo": "Etiologia e Classificação",
+      "texto": "A IRA divide-se em pré-renal (55% dos casos, por hipoperfusão renal), intrínseca (40%, por lesão parenquimatosa) e pós-renal (5%, por obstrução do trato urinário)."
+    },
+    {
+      "rotulo": "Diagnóstico Diferencial",
+      "texto": "Exames de urina ajudam na diferenciação: a forma pré-renal apresenta fração de excreção de sódio inferior a 1% e alta osmolalidade, enquanto a forma renal intrínseca apresenta FE Na superior a 1%."
+    },
+    {
+      "rotulo": "Manifestações Clínicas",
+      "texto": "Envolvem alterações cardiopulmonares, hematológicas, neurológicas, gastrointestinais e metabólicas, além de elevação nos níveis séricos de uréia e creatinina."
+    },
+    {
+      "rotulo": "Tratamento e Profilaxia",
+      "texto": "O manejo inclui correção da volemia, controle eletrolítico e remoção de causas obstrutivas ou nefrotóxicas, reservando-se a diálise para complicações graves ou refratárias."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a etiologia mais frequente da Insuficiência Renal Aguda, responsável por cerca de 55% dos casos?",
+      "opcoes": [
+        "Glomerulonefrite aguda",
+        "IRA pré-renal",
+        "IRA pós-renal",
+        "IRA intrínseca"
+      ],
+      "correta": 2,
+      "explicacao": "A IRA pré-renal é a causa mais comum (55% dos casos) e ocorre devido à hipoperfusão renal."
+    },
+    {
+      "pergunta": "Qual achado laboratorial urinário sugere o diagnóstico de IRA pré-renal em vez de IRA renal intrínseca?",
+      "opcoes": [
+        "Concentração urinária de Na+ maior que 40 mEq/l",
+        "Osmolalidade urinária elevada (> 500 mOsm/kg)",
+        "Presença de cilindros granulosos pigmentares",
+        "Fração de excreção de sódio (FE Na) maior que 1%"
+      ],
+      "correta": 2,
+      "explicacao": "Na IRA pré-renal, os rins tentam reter água e sódio, resultando em osmolalidade urinária elevada (> 500 mOsm/kg) e FE Na < 1%."
+    },
+    {
+      "pergunta": "Qual das seguintes condições constitui uma indicação clara para intervenção dialítica na IRA?",
+      "opcoes": [
+        "Hipocalcemia leve isolada",
+        "Oligúria de início recente sem hipervolemia",
+        "Hipercalemia grave ou refratária",
+        "Elevação isolada de creatinina sérica"
+      ],
+      "correta": 3,
+      "explicacao": "A diálise é indicada em casos de hipercalemia grave ou refratária, hipervolemia grave, acidose metabólica grave ou síndrome urêmica ameaçadora."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-21",
+  "iaModelo": "gemini-3.6-flash"
 }

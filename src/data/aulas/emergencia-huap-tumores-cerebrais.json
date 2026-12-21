@@ -3,15 +3,75 @@
   "disciplina": "emergencia",
   "tema": "",
   "youtube": "9UqveuN5iGk",
-  "professor": "",
+  "professor": "Mariane Doelinger Barbosa",
   "data": "",
   "views": null,
   "duracao": 799,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Apresentação detalhada sobre a epidemiologia, manifestações clínicas, diagnóstico, classificação histológica e tratamento dos tumores cerebrais primários e metastáticos.",
+  "resumo": [
+    {
+      "rotulo": "Epidemiologia e Riscos",
+      "texto": "Os tumores cerebrais representam parcela relevante das neoplasias em adultos e crianças, apresentando fatores de risco como exposição à radiação, produtos químicos e imunossupressão."
+    },
+    {
+      "rotulo": "Quadro Clínico",
+      "texto": "Cefaleia e crises convulsivas são os sintomas iniciais mais frequentes, variando as demais manifestações neurológicas de acordo com a localização tumoral no encéfalo."
+    },
+    {
+      "rotulo": "Diagnóstico e Classificação",
+      "texto": "O diagnóstico fundamenta-se em exames de neuroimagem como ressonância magnética e tomografia, com graduação da OMS (graus 1 a 4) baseada em variáveis histopatológicas."
+    },
+    {
+      "rotulo": "Tumores Primários e GBM",
+      "texto": "Dentre os tumores primários, os gliomas são predominantes, destacando-se o glioblastoma multiforme pelo seu comportamento altamente invasivo e rápido crescimento."
+    },
+    {
+      "rotulo": "Meningiomas e Metástases",
+      "texto": "Os meningiomas representam as neoplasias não gliais mais comuns em adultos, enquanto as metástases secundárias originam-se com maior frequência a partir de neoplasias pulmonares."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a neoplasia sólida mais comum na faixa etária pediátrica apontada na aula?",
+      "opcoes": [
+        "Linfoma primário",
+        "Meningioma",
+        "Tumor encefálico",
+        "Schwannoma"
+      ],
+      "correta": 3,
+      "explicacao": "Segundo dados epidemiológicos apresentados, os tumores encefálicos constituem a neoplasia sólida mais comum em crianças e a segunda causa de morte por câncer nessa população."
+    },
+    {
+      "pergunta": "Quais sintomas representam as manifestações iniciais mais prevalentes nos tumores cerebrais?",
+      "opcoes": [
+        "Revolução comportamental pura e afasia",
+        "Cefaleia e crise convulsiva",
+        "Vertigem e disfagia",
+        "Amaurose e ataxia"
+      ],
+      "correta": 2,
+      "explicacao": "A cefaleia é o primeiro sintoma observado em 35% dos casos, seguida por crises convulsivas em 30% dos pacientes."
+    },
+    {
+      "pergunta": "Qual sítio primário é o responsável mais frequente pela ocorrência de metástases cerebrais?",
+      "opcoes": [
+        "Mama",
+        "Pulmão",
+        "Intestino",
+        "Próstata"
+      ],
+      "correta": 2,
+      "explicacao": "O câncer de pulmão é a origem primária mais frequente de metástases no sistema nervoso central, responsável por cerca de 40% das lesões secundárias."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-21",
+  "iaModelo": "gemini-3.6-flash"
 }

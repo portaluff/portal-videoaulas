@@ -3,15 +3,90 @@
   "disciplina": "emergencia",
   "tema": "",
   "youtube": "0zlbfS_Gx6I",
-  "professor": "",
+  "professor": "Celso Homero Siqueira dos Santos",
   "data": "",
   "views": null,
   "duracao": 869,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula apresentada pelo Dr. Celso Homero Siqueira dos Santos abordando a definição, histórico, pré-requisitos clínicos, testes de tronco encefálico e legislação da morte encefálica.",
+  "resumo": [
+    {
+      "rotulo": "Definição do Conceito",
+      "texto": "A morte encefálica é definida como a parada irreversível de todas as funções do cérebro, incluindo o tronco cerebral, ou o cessamento definitivo das funções circulatórias e respiratórias."
+    },
+    {
+      "rotulo": "Pré-requisitos Diagnósticos",
+      "texto": "É indispensável estabelecer a causa da lesão cerebral, afastar o uso de drogas depressoras do SNC e descartar hipotermia, mantendo a temperatura corporal acima de 32 °C."
+    },
+    {
+      "rotulo": "Exames Clínicos e Intervalos",
+      "texto": "São necessários dois exames clínicos realizados por médicos distintos, observando intervalos temporais específicos que variam conforme a faixa etária do paciente."
+    },
+    {
+      "rotulo": "Avaliação do Tronco Cerebral",
+      "texto": "Demonstra-se a ausência de reflexos do tronco encefálico por meio de exames de pupilas, reflexos córneo-palpebral e oculocefálico, prova calórica e o teste da apneia atingindo PaCO2 de no mínimo 55 mmHg."
+    },
+    {
+      "rotulo": "Exames Complementares",
+      "texto": "Exige-se a realização de pelo menos um exame complementar para comprovar inequivocamente a ausência de circulação sanguínea, atividade elétrica ou metabólica cerebral."
+    },
+    {
+      "rotulo": "Reatividade Espinal e Legislação",
+      "texto": "A presença de reflexos espinais (infraespinais) não invalida o diagnóstico, devendo o termo de declaração ser enviado obrigatoriamente ao órgão controlador estadual."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "De acordo com os critérios do Conselho Federal de Medicina (CFM), qual é a temperatura corporal mínima exigida para afastar a hipotermia durante o diagnóstico de morte encefálica?",
+      "opcoes": [
+        "Superior a 30 °C",
+        "Superior a 35 °C",
+        "Superior a 36 °C",
+        "Superior a 32 °C"
+      ],
+      "correta": 4,
+      "explicacao": "Segundo a Resolução CFM nº 1480/97 apresentada na aula, deve-se obrigatoriamente excluir a hipotermia mantendo a temperatura corporal acima de 32 °C."
+    },
+    {
+      "pergunta": "Qual é o intervalo de tempo mínimo exigido entre os dois exames clínicos para a constatação de morte encefálica em pacientes com mais de 2 anos de idade?",
+      "opcoes": [
+        "24 horas",
+        "12 horas",
+        "6 horas",
+        "48 horas"
+      ],
+      "correta": 3,
+      "explicacao": "Conforme a diretriz do CFM para exame clínico, para pacientes acima de 2 anos o intervalo mínimo entre as avaliações médicas é de 6 horas."
+    },
+    {
+      "pergunta": "Qual nível de PaCO2 deve ser atingido no teste da apneia para confirmar a ausência de estímulo respiratório de origem central?",
+      "opcoes": [
+        "Pelo menos 65 mmHg",
+        "Pelo menos 35 mmHg",
+        "Pelo menos 55 mmHg",
+        "Pelo menos 45 mmHg"
+      ],
+      "correta": 3,
+      "explicacao": "O protocolo do teste de apneia determina que a elevação da PaCO2 deve atingir no mínimo 55 mmHg para comprovar a inatividade do centro respiratório bulbar."
+    },
+    {
+      "pergunta": "Qual dos seguintes achados clínicos NÃO afasta o diagnóstico de morte encefálica?",
+      "opcoes": [
+        "Resposta motora à prova calórica",
+        "Presença de reflexos osteotendinosos espinais",
+        "Presença de reflexo oculocefálico",
+        "Presença de reflexo córneo-palpebral"
+      ],
+      "correta": 2,
+      "explicacao": "O diagnóstico de morte encefálica requer apenas a arreatividade supraespinal; portanto, a manutenção de reflexos de origem espinal (infraespinal) não exclui o diagnóstico."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-21",
+  "iaModelo": "gemini-3.6-flash"
 }

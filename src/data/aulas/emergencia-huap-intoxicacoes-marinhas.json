@@ -3,15 +3,75 @@
   "disciplina": "emergencia",
   "tema": "",
   "youtube": "w9aZWdk2bys",
-  "professor": "",
+  "professor": "Patrícia Nogueira Ferreira e Silva",
   "data": "",
   "views": null,
   "duracao": 599,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre os principais tipos de intoxicações e acidentes provocados por animais marinhos e fluviais, abordando sintomas, mecanismos de ação e condutas terapêuticas.",
+  "resumo": [
+    {
+      "rotulo": "Classificação das Intoxicações",
+      "texto": "As intoxicações marcam-se por características do agente intoxicante, como via e concentração, e características da vítima, como idade, peso e estado imunológico."
+    },
+    {
+      "rotulo": "Peixes Venenosos e Toxinas",
+      "texto": "O ictismo abrange envenenamentos por tetrodotoxinas e ciguatoxinas, enquanto peixes deteriorados geram acidentes escombróticos por liberação de histamina."
+    },
+    {
+      "rotulo": "Quadro Clínico e Toxicidade",
+      "texto": "A tetrodotoxina e a ciguatoxina provocam sintomas neurológicos precoces e gastrointestinais, podendo evoluir para paralisia muscular e insuficiência respiratória grave."
+    },
+    {
+      "rotulo": "Tratamento Geral e Específico",
+      "texto": "As condutas envolvem esvaziamento gástrico, suporte sintomático em UTI e uso de anti-histamínicos ou atropina conforme o agente causador, pois não há antídoto para a tetrodotoxina."
+    },
+    {
+      "rotulo": "Acidentes por Arraias e Cobras d'Água",
+      "texto": "Arraias causam lesões dolorosas e necrosantes tratadas com compressas mornas e profilaxia antitetânica, enquanto picadas de cobra d'água exigem apenas tratamento sintomático local."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Como são denominados os acidentes causados pela ingestão de peixes não venenosos que sofreram deterioração bacterial ou química?",
+      "opcoes": [
+        "Escombróticos",
+        "Cardiotóxicos",
+        "Ciguatóxicos",
+        "Tetrodontóxicos"
+      ],
+      "correta": 1,
+      "explicacao": "Peixes não venenosos que produzem manifestações clínicas devido à deterioração ou contaminação provocam acidentes conhecidos como escombróticos."
+    },
+    {
+      "pergunta": "Qual é a medida indicada para alívio da dor local em acidentes provocados por ferrão de arraia?",
+      "opcoes": [
+        "Compressas de água quente a cerca de 50 °C",
+        "Aplicação de bolsas de gelo na ferida",
+        "Lavagem exclusiva com álcool etílico",
+        "Uso imediato de antídoto específico para veneno cardiotóxico"
+      ],
+      "correta": 1,
+      "explicacao": "O alívio da dor no envenenamento por arraia é feito com compressas de água quente (aproximadamente 50 °C), tomando cuidado para evitar queimaduras."
+    },
+    {
+      "pergunta": "Qual das alternativas reflete corretamente o manejo no envenenamento por tetrodotoxina (baiacu)?",
+      "opcoes": [
+        "Administração imediata de antídoto proteico específico",
+        "Tratamento exclusivo com antialérgicos orais em domicílio",
+        "Suporte ventilatório artificial e atendimento sintomático, pois não há antídoto específico",
+        "Aplicação de soro antiofídico polivalente"
+      ],
+      "correta": 3,
+      "explicacao": "Não existe antídoto específico para a tetrodotoxina; o tratamento fundamenta-se no suporte sintomático e suporte de vida, como respiração artificial."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-21",
+  "iaModelo": "gemini-3.6-flash"
 }

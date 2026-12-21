@@ -3,15 +3,79 @@
   "disciplina": "empreendedorismo",
   "tema": "",
   "youtube": "GnYrat_dIFg",
-  "professor": "",
+  "professor": "Esther Hermes Lück",
   "data": "",
   "views": null,
   "duracao": 1356,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Apresentação da estrutura, premissas pedagógicas, matriz curricular e metodologia do Curso de Empreendedorismo e Inovação da UFF.",
+  "resumo": [
+    {
+      "rotulo": "Apresentação dos Tutores",
+      "texto": "Apresentação dos tutores do curso que atuam nos diferentes polos presenciais e a distância."
+    },
+    {
+      "rotulo": "Inserção Institucional",
+      "texto": "Detalhamento da criação do curso, seu vínculo com a Universidade Aberta do Brasil e parcerias institucionais."
+    },
+    {
+      "rotulo": "Premissas Pedagógicas",
+      "texto": "Exposição dos pilares pedagógicos focados na articulação teoria-prática, educação continuada e autonomia intelectual."
+    },
+    {
+      "rotulo": "Objetivos do Curso",
+      "texto": "Apresentação das metas de formação de profissionais autônomos com visão empreendedora e postura ativa perante o mercado."
+    },
+    {
+      "rotulo": "Matriz Curricular",
+      "texto": "Explicação sobre a estrutura de sete disciplinas integradas que convergem para a elaboração do plano de empreendimento."
+    },
+    {
+      "rotulo": "Metodologia e Equipe",
+      "texto": "Apresentação do funcionamento semipresencial no ambiente Moodle e do corpo docente responsável pelas disciplinas."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a orientação pedagógica do curso referente à relação entre teoria e prática?",
+      "opcoes": [
+        "Aprendizado prático apenas após a conclusão de todas as disciplinas.",
+        "Manual prático contendo receita de passos para abrir empresas.",
+        "Articulação contínua entre fundamentação teórica e vivência prática.",
+        "Focus exclusivo em teorias acadêmicas sem aplicação prática."
+      ],
+      "correta": 3,
+      "explicacao": "A aula destaca que o curso busca articular conceitos teóricos com abordagens práticas e dinâmicas."
+    },
+    {
+      "pergunta": "Qual disciplina marca o início da trajetória do curso e serve como base para o avanço nos estudos?",
+      "opcoes": [
+        "Finanças para Novos Empreendimentos",
+        "Criatividade e Atitude Empreendedora",
+        "Estratégia e Marketing para Empreendedores",
+        "Gestão da Inovação e do Conhecimento"
+      ],
+      "correta": 2,
+      "explicacao": "A disciplina de Criatividade e Atitude Empreendedora é a disciplina inicial exigida para o andamento do plano de empreendimento."
+    },
+    {
+      "pergunta": "O que é destacado sobre a exigência do estudo na modalidade a distância?",
+      "opcoes": [
+        "Concede diploma de graduação direta aos estudantes inscritos.",
+        "Dispensa o acompanhamento de tutores e atividades semanais.",
+        "Exige disciplina, planejamento de agenda e empenho constante do estudante.",
+        "É uma modalidade mais fácil e que exige menos tempo de dedicação do que o ensino presencial."
+      ],
+      "correta": 3,
+      "explicacao": "A professora ressalta que a educação a distância não é mais fácil que a presencial, exigindo organização e dedicação de tempo."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-21",
+  "iaModelo": "gemini-3.6-flash"
 }

@@ -3,15 +3,75 @@
   "disciplina": "emergencia",
   "tema": "",
   "youtube": "w8hhz6jorsw",
-  "professor": "",
+  "professor": "Eduardo Furtado",
   "data": "",
   "views": null,
   "duracao": 678,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula apresentando a etiologia, patogenia, quadro clínico, alterações laboratoriais e suporte terapêutico da Coagulação Intravascular Disseminada (CIVD).",
+  "resumo": [
+    {
+      "rotulo": "Definição e Etiologia",
+      "texto": "A Coagulação Intravascular Disseminada (CIVD) é uma síndrome clinicopatológica decorrente da formação intravascular de fibrina. Suas causas mais comuns incluem sepse bacteriana, traumas graves, neoplasias malignas e complicações obstétricas."
+    },
+    {
+      "rotulo": "Patogenia",
+      "texto": "A geração descontrolada de trombina leva ao depósito de fibrina na microcirculação, provocando isquemia tecidual e disfunção orgânica. Concomitantemente, ocorrem o consumo de plaquetas e fatores de coagulação e a ativação da fibrinólise secundária, resultando em diátese hemorrágica."
+    },
+    {
+      "rotulo": "Quadro Clínico",
+      "texto": "A hemorragia sistêmica não é obrigatoriamente a primeira manifestação clínica. O quadro varia de diátese hemorrágica (petéquias, equimoses e sangramentos em mucosas ou incisões) até alterações isquêmicas teciduais como cianose e oligúria."
+    },
+    {
+      "rotulo": "Perfil Laboratorial",
+      "texto": "Os exames mostram prolongamento do TP, TTPA e Tempo de Trombina, associados à redução do fibrinogênio e das plaquetas. Notam-se níveis elevados de PDF e D-dímero, além da presença de esquisócitos no esfregaço de sangue periférico."
+    },
+    {
+      "rotulo": "Suporte Terapêutico",
+      "texto": "A abordagem terapêutica primária é o tratamento da causa básica. O suporte hemoterápico (plasma fresco congelado, crioprecipitado, concentrados de plaquetas e hemácias) é guiado por metas laboratoriais e clínicas específicas."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a medida terapêutica considerada pilar fundamental no tratamento da CIVD?",
+      "opcoes": [
+        "Transfusão imediata de hemácias sem critérios laboratoriais",
+        "Uso profilático de heparina em todos os casos de sangramento ativo",
+        "Administração contínua de fibrinogênio sintético isolado",
+        "Tratamento da causa básica subjacente"
+      ],
+      "correta": 4,
+      "explicacao": "Conforme exposto na aula, o tratamento da causa básica primária é o objetivo fundamental no manejo da CIVD."
+    },
+    {
+      "pergunta": "Qual achado no esfregaço de sangue periférico é característico da microangiopatia associada à CIVD?",
+      "opcoes": [
+        "Presença de dacriócitos",
+        "Presença de drepanócitos",
+        "Presença de esquisócitos",
+        "Presença de acantócitos"
+      ],
+      "correta": 3,
+      "explicacao": "O esfregaço de sangue periférico na CIVD evidencia a presença de esquisócitos, resultantes do dano mecânico às hemácias ao passar por redes de fibrina."
+    },
+    {
+      "pergunta": "Quais alterações laboratoriais são tipicamente observadas num paciente com CIVD?",
+      "opcoes": [
+        "TP e TTPA prolongados, plaquetopenia, hipofibrinogenemia e D-dímero elevado",
+        "Hemograma normal com alteração isolada da contagem de leucócitos",
+        "TP e TTPA reduzidos, plaquetose e D-dímero normal",
+        "Fibrinogênio elevado, PDF normal e tempo de trombina encurtado"
+      ],
+      "correta": 1,
+      "explicacao": "Devido ao consumo de fatores de coagulação e ativação da fibrinólise, a CIVD apresenta prolungamento do TP e TTPA, queda do fibrinogênio e das plaquetas e elevação de D-dímero e PDF."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-21",
+  "iaModelo": "gemini-3.6-flash"
 }

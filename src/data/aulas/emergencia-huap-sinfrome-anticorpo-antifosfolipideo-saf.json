@@ -3,15 +3,90 @@
   "disciplina": "emergencia",
   "tema": "",
   "youtube": "b_qo--bzZlk",
-  "professor": "",
+  "professor": "Eduardo Furtado",
   "data": "",
   "views": null,
   "duracao": 481,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula expositiva sobre as definições, manifestações clínicas, patogenia, critérios diagnósticos e opções terapêuticas da Síndrome do Anticorpo Antifosfolipídeo.",
+  "resumo": [
+    {
+      "rotulo": "Introdução e Definição",
+      "texto": "A SAF é uma síndrome autoimune caracterizada por anticorpos que se ligam a epítopos de proteínas séricas expostos em fosfolipídeos aniônicos. Pode ser classificada em primária (sem doença de base) ou secundária (associada ao lúpus eritematoso sistêmico em 50% dos casos)."
+    },
+    {
+      "rotulo": "Quadro Clínico",
+      "texto": "As manifestações decorrem da hipercoagulabilidade e formação de trombos em vasos arteriais e venosos. A forma catastrófica é rara e grave, com tromboses agudas em múltiplos órgãos e mortalidade de aproximadamente 50%."
+    },
+    {
+      "rotulo": "Patogenia",
+      "texto": "Os anticorpos atuam na cascata de coagulação estimulando a trombose e afetando a proteína C e plaquetas. Também aumentam o tônus vascular, favorecendo aterosclerose, dano neural e perdas fetais."
+    },
+    {
+      "rotulo": "Critérios Diagnósticos",
+      "texto": "O diagnóstico baseia-se nos critérios de Sapporo revisados, exigindo ao menos um critério clínico (trombose vascular ou morbidade gestacional) e um critério laboratorial positivo. Manifestações como livedo reticularis e trombocitopenia não contam como critérios."
+    },
+    {
+      "rotulo": "Alterações Laboratoriais",
+      "texto": "Os critérios laboratoriais exigem detecção de anticorpo anticoagulante lúpico, anticardiolipina (IgG/IgM) ou anti-β2 glicoproteína. Podem ocorrer alterações secundárias como VDRL falsamente positivo e aumento in vitro do TTP."
+    },
+    {
+      "rotulo": "Tratamento",
+      "texto": "O tratamento utiliza heparina, warfarina e AAS, mantendo o INR alvo entre 2,0 e 3,0 na anticoagulação oral crônica. Na gestação, a warfarina deve ser substituída por heparina de baixo peso molecular."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Como é classificada a Síndrome do Anticorpo Antifosfolipídeo (SAF) quando ocorre em um paciente com Lúpus Eritematoso Sistêmico (LES)?",
+      "opcoes": [
+        "SAF Secundária",
+        "SAF Catastrófica",
+        "SAF Idiopática",
+        "SAF Primária"
+      ],
+      "correta": 1,
+      "explicacao": "Na aula é destacado que 50% dos pacientes com SAF possuem Lúpus Eritematoso Sistêmico como doença de base, configurando a SAF secundária."
+    },
+    {
+      "pergunta": "Qual requisito é necessário para fechar o diagnóstico de SAF pelos critérios de Sapporo revisados?",
+      "opcoes": [
+        "Presença de pelo menos um critério clínico e um critério laboratorial",
+        "Apenas a confirmação de livedo reticularis e trombocitopenia",
+        "Presença de pelo menos dois critérios clínicos e um histológico",
+        "Três episódios de trombose venosa superficial confirmados"
+      ],
+      "correta": 1,
+      "explicacao": "Conforme exposto na aula, o diagnóstico de SAF exige o preenchimento de pelo menos um critério clínico e um critério laboratorial."
+    },
+    {
+      "pergunta": "Qual das seguintes manifestações clínicas NÃO é considerada um critério diagnóstico para SAF?",
+      "opcoes": [
+        "Três ou mais abortos espontâneos consecutivos antes de 10 semanas sem causa aparente",
+        "Livedo reticularis",
+        "Trombose arterial ou venosa profunda confirmada por imagem",
+        "Morte fetal inexplicada com feto de mais de 10 semanas"
+      ],
+      "correta": 2,
+      "explicacao": "O livedo reticularis é uma manifestação clínica descrita na aula especificamente na lista das manifestações que não entram como critérios diagnósticos."
+    },
+    {
+      "pergunta": "Por que o exame de VDRL pode apresentar resultado falsamente positivo em pacientes com SAF?",
+      "opcoes": [
+        "Porque o VDRL mede diretamente o nível de heparina circulante",
+        "Devido ao uso contínuo de anticoagulantes orais como a warfarina",
+        "Pela presença de cardiolipina no reagente do teste, que reage com os anticorpos antifosfolipídeos",
+        "Devido à queda acentuada na contagem de plaquetas para menos de 50.000/mm³"
+      ],
+      "correta": 3,
+      "explicacao": "O teste VDRL utiliza cardiolipina misturada a cefalina e colesteróis em sua composição, o que permite a reação cruzada com anticorpos antifosfolipídeos do paciente."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-21",
+  "iaModelo": "gemini-3.6-flash"
 }

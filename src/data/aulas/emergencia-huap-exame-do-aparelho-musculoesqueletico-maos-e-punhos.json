@@ -3,15 +3,90 @@
   "disciplina": "emergencia",
   "tema": "",
   "youtube": "nBlR-i0Pm34",
-  "professor": "",
+  "professor": "Márcio Neves Bianchi",
   "data": "",
   "views": null,
   "duracao": 488,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Apresentação didática sobre a avaliação clínica de mãos e punhos no exame músculo-esquelético, abordando inspeção, palpação, movimentos e principais afecções reumatológicas.",
+  "resumo": [
+    {
+      "rotulo": "Tipos de exame",
+      "texto": "O exame músculo-esquelético pode ser de rastreamento, geral detalhado ou detalhado regional, devendo sempre seguir a sequência de inspeção, palpação e estudo dos movimentos."
+    },
+    {
+      "rotulo": "Inspeção e palpação",
+      "texto": "A inspeção busca por sinais inflamatórios, deformidades e nódulos, enquanto a palpação avalia articulações, tendões, pontos dolorosos e temperatura."
+    },
+    {
+      "rotulo": "Avaliação de movimentos",
+      "texto": "Os movimentos ativos são iniciados pelo paciente e testam a função integrada, enquanto os passivos são conduzidos pelo médico e testam a mobilidade articular."
+    },
+    {
+      "rotulo": "Tendinopatias e tenossinovites",
+      "texto": "São abordadas a tenossinovite de De Quervain, testada pela manobra de Finkelstein, e a tenossinovite palmar estenosante, conhecida como dedo em gatilho."
+    },
+    {
+      "rotulo": "Mão reumatóide",
+      "texto": "Apresenta sinovite, tenossinovite, atrofia muscular interóssea e deformidades como pescoço de cisne, botoeira e desvio ulnar."
+    },
+    {
+      "rotulo": "Outras afecções reumatológicas",
+      "texto": "Discutem-se o fenômeno de Raynaud, gota, osteoartrite nodal, síndrome do túnel do carpo, artrite psoriática, mão esclerodérmica e dermatomiosite."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a sequência recomendada para a realização do exame músculo-esquelético?",
+      "opcoes": [
+        "Palpação, inspeção e exames complementares",
+        "Estudo dos movimentos, palpação e inspeção",
+        "Radiografia, inspeção e palpação",
+        "Inspeção, palpação e estudo dos movimentos"
+      ],
+      "correta": 4,
+      "explicacao": "Conforme exposto na aula, o exame músculo-esquelético deverá sempre seguir a sequência de inspeção, palpação e estudo dos movimentos."
+    },
+    {
+      "pergunta": "A manobra de Finkelstein é utilizada para diagnosticar qual das seguintes condições?",
+      "opcoes": [
+        "Osteoartrite nodal",
+        "Tenossinovite de De Quervain",
+        "Síndrome do túnel do carpo",
+        "Contratura de Dupuytren"
+      ],
+      "correta": 2,
+      "explicacao": "A manobra de Finkelstein é utilizada na avaliação da tenossinovite de De Quervain, afecção dos tendões abdutor longo e extensor curto do polegar."
+    },
+    {
+      "pergunta": "A Síndrome do Túnel do Carpo decorre da compressão de qual estrutura nervosa?",
+      "opcoes": [
+        "Nervo mediano",
+        "Nervo radial",
+        "Nervo axilar",
+        "Nervo ulnar"
+      ],
+      "correta": 1,
+      "explicacao": "A Síndrome do Túnel do Carpo é uma síndrome compressiva do nervo mediano."
+    },
+    {
+      "pergunta": "Quais manobras semiológicas são indicadas para o exame da Síndrome do Túnel do Carpo?",
+      "opcoes": [
+        "Manobras de Dupuytren e Raynaud",
+        "Manobra de Finkelstein e sinal de Gottron",
+        "Manobras de Tinel e Phalen",
+        "Testes de Heberden e Bouchard"
+      ],
+      "correta": 3,
+      "explicacao": "De acordo com o material, as manobras de Tinel e Phalen são utilizadas para avaliar a Síndrome do Túnel do Carpo."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-21",
+  "iaModelo": "gemini-3.6-flash"
 }

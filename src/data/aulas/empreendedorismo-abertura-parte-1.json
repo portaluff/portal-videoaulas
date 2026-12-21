@@ -3,15 +3,75 @@
   "disciplina": "empreendedorismo",
   "tema": "",
   "youtube": "2hDdKIc4NR4",
-  "professor": "",
+  "professor": "Sandra Regina Mariano",
   "data": "",
   "views": null,
   "duracao": 1950,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Sessão solene de abertura da aula inaugural do curso de Empreendedorismo e Inovação da UFF, com pronunciamento da mesa de autoridades e coordenação.",
+  "resumo": [
+    {
+      "rotulo": "Boas-vindas da coordenação",
+      "texto": "A coordenação do curso destaca o impacto do programa de Empreendedorismo e Inovação, abrangendo turmas no polo presencial da UFF e na rede CEDERJ/UAB."
+    },
+    {
+      "rotulo": "Conceito amplo de empreender",
+      "texto": "A atitude empreendedora é apresentada como uma forma de agir e se realizar pessoal e profissionalmente, indo além da simples criação de empresas."
+    },
+    {
+      "rotulo": "Evolução do paradigma de inovação",
+      "texto": "Aborda-se a transição da economia industrial para a era do conhecimento, onde a capacidade de agir e inovar torna-se o fator crítico de sucesso."
+    },
+    {
+      "rotulo": "Consolidação da EAD na UFF",
+      "texto": "Apresentam-se os números da educação a distância na instituição, ressaltando o rigor de qualidade equivalente entre os cursos presenciais e remotos."
+    },
+    {
+      "rotulo": "Integração e pertencimento acadêmico",
+      "texto": "O reitor enfatiza o direito dos alunos de utilizarem os recursos da universidade e a importância da formação de grupos de estudo na modalidade EAD."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Segundo a apresentação do curso, como deve ser compreendido o conceito de ser empreendedor?",
+      "opcoes": [
+        "Exclusivamente como a gestão de recursos financeiros corporativos",
+        "Apenas como o ato formal de abrir uma empresa comercial",
+        "Como um comportamento de ação e intervenção levado para toda a vida",
+        "Como uma habilidade voltada apenas para o setor industrial tradicional"
+      ],
+      "correta": 3,
+      "explicacao": "A professora Sandra Mariano explica que o empreendedorismo vai além de abrir negócios, constituindo um comportamento e atitude diante da vida e da sociedade."
+    },
+    {
+      "pergunta": "Qual mudança de paradigma econômico é destacada no discurso sobre a gestão da inovação?",
+      "opcoes": [
+        "O abandono completo das tecnologias de informação no ambiente acadêmico",
+        "A transição da gestão de ativos físicos para a gestão do conhecimento como capacidade de agir",
+        "O retorno exclusivo aos modelos produtivos focados na manufatura artesanal",
+        "A substituição do ensino universitário por treinamentos puramente corporativos"
+      ],
+      "correta": 2,
+      "explicacao": "O vice-reitor Emmanuel Paiva destaca a mudança da lógica taylorista/industrial para a era da gestão do conhecimento e da capacidade empreendedora."
+    },
+    {
+      "pergunta": "Qual orientação é dada aos estudantes da modalidade a distância para garantirem o bom desempenho no curso?",
+      "opcoes": [
+        "Evitar contato direto com professores e bibliotecas da universidade",
+        "Aguardar o término das aulas presenciais para acessar o material didático",
+        "Organizar-se em grupos de estudo para incentivo mútuo e ritmo contínuo",
+        "Estudar individualmente apenas no dia da avaliação final"
+      ],
+      "correta": 3,
+      "explicacao": "Ressalta-se a relevância de os alunos formarem grupos de estudo e manterem um cronograma planejado, evitando deixar os estudos apenas para o fim do período."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-21",
+  "iaModelo": "gemini-3.6-flash"
 }
