@@ -3,15 +3,79 @@
   "disciplina": "emergencia",
   "tema": "",
   "youtube": "2hOuBYHYU1Q",
-  "professor": "",
+  "professor": "Celso Homero Siqueira dos Santos",
   "data": "",
   "views": null,
   "duracao": 403,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Apresentação didática sobre reposição volêmica, balanço hídrico, choque hemorrágico, cristaloides, coloides e manejo das disnatremias.",
+  "resumo": [
+    {
+      "rotulo": "Distribuição da Água Corporal",
+      "texto": "A água corporal total representa aproximadamente 60% da massa corporal nos homens e 50% nas mulheres, dividindo-se entre os compartimentos intracelular e extracelular."
+    },
+    {
+      "rotulo": "Balanço Hídrico e Perdas",
+      "texto": "O organismo apresenta perdas insensíveis pela pele e pulmões e perdas sensíveis na urina e fezes, demandando consumo hídrico diário adequado para manter o equilíbrio."
+    },
+    {
+      "rotulo": "Diagnóstico Volêmico",
+      "texto": "O déficit ou excesso de volume é um diagnóstico precipuamente clínico fundamentado no exame físico, e não apenas em exames laboratoriais."
+    },
+    {
+      "rotulo": "Choque Hemorrágico",
+      "texto": "O choque hemorrágico é classificado em quatro graus, aplicando-se a regra 3:1 de reposição de 3 ml de cristaloide para cada 1 ml de sangue perdido."
+    },
+    {
+      "rotulo": "Cristaloides vs. Coloides",
+      "texto": "O Ringer Lactato é a solução preferencial na ressuscitação volêmica para evitar a acidose metabólica hiperclorêmica induzida pelo uso prolongado de soro fisiológico."
+    },
+    {
+      "rotulo": "Manejo das Disnatremias",
+      "texto": "A correção da hipernatremia e hiponatremia deve ser calculada individualmente, respeitando a variação máxima de sódio de 10 mEq/l/dia."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "De acordo com a regra 3:1 para reposição volêmica pós-hemorragia aguda, qual a proporção de fluido recomendada?",
+      "opcoes": [
+        "1 ml de Ringer Lactato para cada 1 ml de sangue perdido.",
+        "3 ml de coloides para cada 1 ml de sangue perdido.",
+        "3 ml de cristaloides para cada 1 ml de sangue perdido.",
+        "1 ml de cristaloide para cada 3 ml de sangue perdido."
+      ],
+      "correta": 3,
+      "explicacao": "A regra 3:1 estabelece a administração de 3 ml de solução cristaloide para cada 1 ml de sangue perdido para compensar o extravasamento para o interstício e espaço intracelular."
+    },
+    {
+      "pergunta": "Qual complicação metabólica está associada ao uso excessivo de soro fisiológico a 0,9% na ressuscitação volêmica?",
+      "opcoes": [
+        "Acidose lática grave.",
+        "Alcalose metabólica hipoclorêmica.",
+        "Acidose metabólica hiperclorêmica.",
+        "Alcalose respiratória compensada."
+      ],
+      "correta": 3,
+      "explicacao": "Devido à alta concentração de cloro no soro fisiológico 0,9% (154 mEq/l), sua infusão em grandes volumes pode induzir acidose metabólica hiperclorêmica."
+    },
+    {
+      "pergunta": "Ao realizar a correção do sódio sérico no tratamento da hiponatremia, qual o limite de variação recomendado por dia?",
+      "opcoes": [
+        "Não ultrapassar 20 mEq/l/dia.",
+        "Não ultrapassar 15 mEq/l/dia.",
+        "Não ultrapassar 5 mEq/l/dia.",
+        "Não ultrapassar 10 mEq/l/dia."
+      ],
+      "correta": 4,
+      "explicacao": "Conforme apresentado na aula, a diferença entre o sódio desejado e o encontrado não deve ultrapassar 10 mEq/l por dia para evitar complicações neurológicas."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-22",
+  "iaModelo": "gemini-3.6-flash"
 }
