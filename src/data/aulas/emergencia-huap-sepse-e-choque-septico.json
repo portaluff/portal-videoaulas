@@ -3,15 +3,75 @@
   "disciplina": "emergencia",
   "tema": "",
   "youtube": "4tim8U1Zdus",
-  "professor": "",
+  "professor": "Celso Homero Siqueira dos Santos",
   "data": "",
   "views": null,
   "duracao": 967,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Apresentação didática sobre as definições, epidemiologia, fisiopatologia, diagnóstico e tratamento de sepse e choque séptico.",
+  "resumo": [
+    {
+      "rotulo": "Definições e SIRS",
+      "texto": "A sepse é caracterizada pela resposta inflamatória sistêmica (SIRS) provocada por etiologia microbiana, podendo evoluir para disfunção orgânica (sepse grave) e choque séptico."
+    },
+    {
+      "rotulo": "Etiologia e Método de Gram",
+      "texto": "O choque séptico pode ser causado por bactérias Gram-negativas, Gram-positivas, anaeróbias, fungos e vírus. O método de coloração de Gram permite identificar bactérias Gram-positivas (roxo) e Gram-negativas (rosa)."
+    },
+    {
+      "rotulo": "Epidemiologia e Fatores de Risco",
+      "texto": "O envelhecimento da população, doenças crônicas, procedimentos invasivos e imunossupressão aumentam a incidência e os fatores de risco para desenvolvimento de sepse."
+    },
+    {
+      "rotulo": "Fisiopatologia e Diagnóstico",
+      "texto": "O choque séptico cursa com vasodilatação arteriolar, redução da resistência vascular sistêmica e disfunção orgânica progressiva, exigindo avaliação clínica criteriosa e exames complementares."
+    },
+    {
+      "rotulo": "Monitoração e Tratamento",
+      "texto": "A abordagem terapêutica inclui reposição volêmica, monitoração hemodinâmica, uso de agentes vasopressores (como noradrenalina e dopamina) e antibioticoterapia precoce."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual das seguintes opções apresenta um critério correto para a Síndrome de Resposta Inflamatória Sistêmica (SIRS), conforme demonstrado na aula?",
+      "opcoes": [
+        "Frequência cardíaca (FC) > 70 batimentos por minuto",
+        "Frequência respiratória (FR) > 24 incursões por minuto",
+        "Temperatura corporal entre 36,5 °C e 37,5 °C",
+        "Leucócitos entre 5.000 e 10.000/mm³"
+      ],
+      "correta": 2,
+      "explicacao": "De acordo com o slide sobre SIRS, um dos critérios é a frequência respiratória maior que 24 incursões por minuto (ou FC > 90 bpm, temperatura > 38°C ou < 36°C, e leucócitos > 12.000 ou < 4.000/mm³)."
+    },
+    {
+      "pergunta": "Na coloração de Gram descrita na aula, como são distinguidas as bactérias Gram-positivas das Gram-negativas?",
+      "opcoes": [
+        "Ambas coram de roxo, variando apenas na intensidade do brilho",
+        "Gram-positivas coram de rosa e Gram-negativas coram de roxo",
+        "Gram-positivas coram de azul e Gram-negativas coram de verde",
+        "Gram-positivas coram de roxo e Gram-negativas coram de rosa"
+      ],
+      "correta": 4,
+      "explicacao": "O resultado do método de Gram apresentado na aula mostra que bactérias Gram (+) coram de roxo e Gram (-) coram de cor de rosa."
+    },
+    {
+      "pergunta": "Qual dos seguintes vasopressores é indicado como potente vasoconstrictor com efeito inotrópico moderado, sendo reservado para casos de hipotensão refratária?",
+      "opcoes": [
+        "Dobutamina",
+        "Dopamina",
+        "Noradrenalina",
+        "Fenilefrina"
+      ],
+      "correta": 3,
+      "explicacao": "No slide sobre tratamento com vasopressores, a noradrenalina é descrita como um vasoconstrictor potente com efeito inotrópico moderado, devendo em geral ser reservada para hipotensão refratária."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-23",
+  "iaModelo": "gemini-3.6-flash"
 }

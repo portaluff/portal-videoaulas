@@ -7,11 +7,70 @@
   "data": "",
   "views": null,
   "duracao": 2292,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula aborda a relação entre sonho, atitude empreendedora e os diferentes tipos de inovação que geram oportunidades no mercado.",
+  "resumo": [
+    {
+      "rotulo": "O Sonho Empreendedor",
+      "texto": "O empreendedorismo nasce de um sonho e da vontade de transformar uma realidade. A capacidade de questionar a realidade atual impulsiona a criação de novos projetos."
+    },
+    {
+      "rotulo": "Atitude e Responsabilidade",
+      "texto": "Ter atitude empreendedora significa assumir a responsabilidade direta pelas escolhas e pelos rumos da própria vida, em oposição a uma postura passiva."
+    },
+    {
+      "rotulo": "Tipos de Inovação",
+      "texto": "A inovação abrange desde a criação de produtos disruptivos inéditos até melhorias de processos e novas formas de organizar serviços."
+    },
+    {
+      "rotulo": "Inovação em Processos",
+      "texto": "Negócios inovadores podem surgir da recombinação de elementos já existentes para atender a demandas específicas de mercado com mais eficiência."
+    },
+    {
+      "rotulo": "Mudanças Sociais e Oportunidades",
+      "texto": "Transformações demográficas e culturais abrem espaço para novas necessidades de produtos e serviços, sendo impulsionadas pelo amplo acesso à informação."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "De acordo com a aula, como se caracteriza a atitude de um empreendedor em relação à própria vida?",
+      "opcoes": [
+        "Evitar assumir riscos diante das incertezas do mercado.",
+        "Transferir para terceiros a liderança de seus projetos pessoais.",
+        "Assumir a responsabilidade direta pelas escolhas e pelos rumos da sua vida.",
+        "Aguardar que o contexto externo defina suas oportunidades."
+      ],
+      "correta": 3,
+      "explicacao": "Ter atitude empreendedora envolve trazer para si a responsabilidade pelas próprias decisões e pela realização dos seus sonhos."
+    },
+    {
+      "pergunta": "Como a professora conceitua a inovação durante a aula?",
+      "opcoes": [
+        "Como um processo restrito ao desenvolvimento de patentes de alto custo.",
+        "Exclusivamente como a criação de invenções tecnológicas revolucionárias.",
+        "Como a reprodução idêntica de modelos de negócios já consolidados.",
+        "Como a ação de fazer algo de forma diferente e melhor, seja em produtos ou processos."
+      ],
+      "correta": 4,
+      "explicacao": "A aula enfatiza que inovar é fazer diferente e melhor, englobando tanto produtos totalmente novos quanto aprimoramentos de processos e serviços."
+    },
+    {
+      "pergunta": "Qual fator contemporâneo é apontado na aula como um facilitador para o surgimento de novos empreendimentos?",
+      "opcoes": [
+        "A redução da importância de pesquisas de mercado.",
+        "A estagnação dos hábitos de consumo da sociedade.",
+        "A exclusividade de conhecimentos restritos a grandes corporações.",
+        "O acesso facilitado a dados e conhecimentos por meio da internet."
+      ],
+      "correta": 4,
+      "explicacao": "A internet permite buscar conhecimentos e contatos a custos reduzidos, facilitando a identificação e o desenvolvimento de novas oportunidades de negócios."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-23",
+  "iaModelo": "gemini-3.6-flash"
 }

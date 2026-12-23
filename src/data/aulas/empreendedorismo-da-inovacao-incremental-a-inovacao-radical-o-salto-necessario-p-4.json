@@ -3,15 +3,90 @@
   "disciplina": "empreendedorismo",
   "tema": "",
   "youtube": "YoV-EWbVYdo",
-  "professor": "",
+  "professor": "Renato de Oliveira",
   "data": "",
   "views": null,
   "duracao": 1164,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula aborda as características do empresário segundo a perspectiva schumpeteriana, o conceito de destruição criativa e a dinâmica das ondas de inovação na economia globalizada.",
+  "resumo": [
+    {
+      "rotulo": "Características do Empresário",
+      "texto": "Na teoria de Schumpeter, o empresário não é um simples administrador ou pesquisador, mas sim um líder moral com força de vontade para transformar oportunidades de mercado em novas condições de oferta."
+    },
+    {
+      "rotulo": "Motivação Inovadora",
+      "texto": "A motivação do empresário nem sempre é puramente econômica, conectando-se a fatores ético-sociais e religiosos como a ética protestante analisada por Max Weber."
+    },
+    {
+      "rotulo": "O Empresário Devedor",
+      "texto": "Ao demandar investimento adicional em insumos acima da rotina de reprodução simples, o empresário torna-se o devedor típico da sociedade capitalista, apoiado pelo crédito financeiro e estatal."
+    },
+    {
+      "rotulo": "Destruição Criativa",
+      "texto": "A introdução de inovações desestrutura os padrões antigos e torna obsoletas as unidades de produção tradicionais, processo Schumpeteriano denominado destruição criativa."
+    },
+    {
+      "rotulo": "Ciclos Econômicos",
+      "texto": "O desenvolvimento econômico ocorre por meio de ondas de expansão e recessão resultantes dos impactos da difusão e competição tecnológica."
+    },
+    {
+      "rotulo": "Cadeias de Mercadorias",
+      "texto": "Na economia globalizada, a produção organiza-se em cadeias internacionais estruturadas entre núcleo orgânico (P&D e inovação), semiperiferia (manufatura) e periferia (insumos de baixo valor)."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a principal função que caracteriza o empresário segundo a teoria schumpeteriana?",
+      "opcoes": [
+        "Representar a classe social dominante focando apenas na redução de custos trabalhistas.",
+        "Gerenciar rotinas administrativas diárias mantendo o fluxo estável de vendas.",
+        "Desenvolver em laboratório o conhecimento técnico e científico original.",
+        "Identificar oportunidades no conhecimento e alterar as condições da oferta de bens."
+      ],
+      "correta": 4,
+      "explicacao": "O empresário schumpeteriano distingue-se por identificar oportunidades e alterar a oferta, atuando como um líder produtivo e não apenas como pesquisador ou administrador."
+    },
+    {
+      "pergunta": "Por que o empresário inovador é considerado o devedor típico do capitalismo?",
+      "opcoes": [
+        "Porque acumula dívidas fiscais recorrentes por desrespeitar normas regulatórias do governo.",
+        "Porque financia o consumo pessoal por meio de dívidas concedidas a fundo perdido pelo Estado.",
+        "Porque perde poder de compra ao pagar salários acima da média praticada pelo mercado.",
+        "Porque recorre ao crédito para adquirir insumos adicionais necessários para transformar a produção."
+      ],
+      "correta": 4,
+      "explicacao": "Ao introduzir uma nova combinação produtiva, o empresário precisa investir além do habitual para demandar mais insumos, tornando-se devedor ao captar recursos do sistema financeiro ou do Estado."
+    },
+    {
+      "pergunta": "O que caracteriza o conceito schumpeteriano de destruição criativa?",
+      "opcoes": [
+        "A obsolescência de velhas tecnologias e unidades produtivas para dar lugar a novas inovações.",
+        "O colapso repentino do sistema financeiro provocado pelo desemprego estrutural.",
+        "A destruição física de insumos descartados por falta de demanda nos centros urbanos.",
+        "A eliminação da concorrência através de acordos ilegais de monopólio de mercado."
+      ],
+      "correta": 1,
+      "explicacao": "A destruição criativa ocorre quando o surgimento de um novo padrão produtivo destrói as unidades baseadas em tecnologias ultrapassadas, criando espaço para combinações mais eficientes."
+    },
+    {
+      "pergunta": "Como se caracteriza o núcleo orgânico nas cadeias internacionais de mercadorias?",
+      "opcoes": [
+        "Pelo fornecimento primário de matérias-primas de baixíssimo valor agregado.",
+        "Pela execução de atividades intensivas em mão de obra e manufatura industrial.",
+        "Pela intermediação logística de transporte e distribuição de mercadorias no varejo.",
+        "Pela concentração de atividades cerebrais como pesquisa, desenvolvimento e design."
+      ],
+      "correta": 4,
+      "explicacao": "O núcleo orgânico responde pelas atividades de Pesquisa e Desenvolvimento (P&D), concepção e inovação tecnológica das cadeias globais de valor."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-23",
+  "iaModelo": "gemini-3.6-flash"
 }

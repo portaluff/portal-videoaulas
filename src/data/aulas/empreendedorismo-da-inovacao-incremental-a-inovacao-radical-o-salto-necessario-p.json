@@ -3,15 +3,75 @@
   "disciplina": "empreendedorismo",
   "tema": "",
   "youtube": "CNS1oVKkh2U",
-  "professor": "",
+  "professor": "Renato de Oliveira",
   "data": "",
   "views": null,
   "duracao": 3023,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Discutem-se as dificuldades para a inovação no ambiente acadêmico e empresarial brasileiro e o perfil da empresa inovadora em rede.",
+  "resumo": [
+    {
+      "rotulo": "Empresa tradicional",
+      "texto": "A empresa tradicional tem estrutura piramidal e verticalizada, na qual a base operacional possui nível nulo de informação estratégica e o ambiente externo é percebido como hostil."
+    },
+    {
+      "rotulo": "Ensino superior no Brasil",
+      "texto": "Historicamente, o ensino superior brasileiro iniciou-se com faculdades isoladas e teve uma formação universitária tardia, desvinculada dos processos de formação da identidade e economia nacional."
+    },
+    {
+      "rotulo": "Exemplo de Helsinque",
+      "texto": "O arranjo urbano da Praça do Senado em Helsinque simboliza a integração dos pilares nacionais: a universidade, o Estado e a igreja no centro da sociedade."
+    },
+    {
+      "rotulo": "Distribuição de pesquisadores",
+      "texto": "Diferente dos países desenvolvidos onde a indústria lidera o emprego de cientistas e engenheiros, no Brasil a universidade concentra disparadamente essa mão de obra qualificada."
+    },
+    {
+      "rotulo": "Perfil da empresa inovadora",
+      "texto": "A empresa inovadora em rede possui hierarquia funcional relativa, foco na gestão do conhecimento, descentralização de metas e ambiente colaborativo."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual a principal diferença na alocação de cientistas e engenheiros entre o Brasil e os países desenvolvidos?",
+      "opcoes": [
+        "O Brasil possui mais engenheiros atuando na indústria do que o Japão e os Estados Unidos.",
+        "No Brasil, a maioria está empregada no setor público federal.",
+        "Nos países desenvolvidos, a maioria dos engenheiros trabalha no setor bancário.",
+        "No Brasil, a grande maioria atua nas universidades, enquanto nos países desenvolvidos a concentração está na indústria."
+      ],
+      "correta": 4,
+      "explicacao": "Segundo os dados apresentados na aula, a universidade brasileira concentra a maior parte dos cientistas e engenheiros, enquanto nos países desenvolvidos a indústria é a principal empregadora desse contingente."
+    },
+    {
+      "pergunta": "Como se caracteriza a estrutura do setor de administração em uma empresa inovadora em rede?",
+      "opcoes": [
+        "Reduzido, focado na gestão do conhecimento e com alto nível de informação estratégica.",
+        "Extremamente burocrático e hierarquizado segundo o modelo de burocracia militar.",
+        "Nulo em relação à informação estratégica e focado apenas no controle operacional.",
+        "Totalmente focado em suprir demandas exclusivas do setor público."
+      ],
+      "correta": 1,
+      "explicacao": "Na empresa inovadora em rede, o setor administrativo é reduzido e concentrado na gestão do conhecimento, mantendo um nível elevado de informação estratégica."
+    },
+    {
+      "pergunta": "O que caracterizou o ensino superior brasileiro no período anterior a 1930?",
+      "opcoes": [
+        "Existência de faculdades isoladas voltadas a cursos profissionais como Direito, Medicina e Engenharia, sem tradição de pesquisa.",
+        "Estrutura descentralizada focada no ensino técnico para o setor industrial.",
+        "Predomínio de grandes universidades integradas com forte tradição em pesquisa científica.",
+        "Forte financiamento de empresas privadas internacionais aos centros de desenvolvimento tecnológico."
+      ],
+      "correta": 1,
+      "explicacao": "Antes de 1930, o modelo de ensino superior no Brasil era composto por faculdades isoladas focadas na formação profissional de elites, sem o desenvolvimento de pesquisa integrada."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-23",
+  "iaModelo": "gemini-3.6-flash"
 }

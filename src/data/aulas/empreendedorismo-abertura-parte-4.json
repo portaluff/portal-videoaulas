@@ -3,15 +3,79 @@
   "disciplina": "empreendedorismo",
   "tema": "",
   "youtube": "IMU65jg6VoU",
-  "professor": "",
+  "professor": "Eduardo Vilela",
   "data": "",
   "views": null,
   "duracao": 2292,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula aborda o encerramento da Aula Inaugural com avisos institucionais sobre inovação, recomendações de estudo a distância e o pronunciamento final da chefia de departamento.",
+  "resumo": [
+    {
+      "rotulo": "Ações de Inovação",
+      "texto": "O curso está integrado a um programa amplo da universidade que abrange a Agência de Inovação e a Incubadora de Empresas da UFF vinculadas à PROPPI."
+    },
+    {
+      "rotulo": "Formato a Distância",
+      "texto": "Destaca-se que a plataforma virtual funciona como a principal sala de aula, exigindo registro e acompanhamento frequente dos alunos."
+    },
+    {
+      "rotulo": "Recomendações de Saúde",
+      "texto": "Diante da situação epidemiológica da gripe Influenza A, recomenda-se evitar aglomerações desnecessárias até o mês de setembro."
+    },
+    {
+      "rotulo": "Uso Ético do Ambiente Virtual",
+      "texto": "Alerta-se para a importância da honestidade no uso da plataforma, ressaltando que o engajamento do aluno é monitorado e avaliado."
+    },
+    {
+      "rotulo": "Material Didático Exclusivo",
+      "texto": "O livro didático impresso e o conteúdo da plataforma funcionam de forma complementar, tendo sido desenvolvidos especificamente para o curso."
+    },
+    {
+      "rotulo": "Pronunciamento de Encerramento",
+      "texto": "O Chefe do Departamento de Turismo discursa sobre a importância do planejamento, da inovação e do compromisso com a criação de conhecimento no país."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Onde está alocada a Incubadora de Empresas da UFF mencionada na apresentação?",
+      "opcoes": [
+        "Na Superintendência de Tecnologia da Informação (STI)",
+        "Na Pró-Reitoria de Pesquisa e Pós-Graduação (PROPPI)",
+        "No Departamento de Turismo",
+        "Na Pró-Reitoria de Graduação (PROAC)"
+      ],
+      "correta": 2,
+      "explicacao": "A palestrante esclarece que a Incubadora de Empresas da UFF pertence à estrutura da PROPPI (Pró-Reitoria de Pesquisa e Pós-Graduação)."
+    },
+    {
+      "pergunta": "Qual diretriz foi dada sobre a realização das atividades diante do surto de Influenza A?",
+      "opcoes": [
+        "Manutenção do ensino via plataforma virtual e recomendação de evitar aglomerações até setembro",
+        "Transferência de todas as aulas virtuais para encontros diários presenciais",
+        "Cancelamento definitivo do curso e das atividades a distância",
+        "Substituição de todo o conteúdo da plataforma por provas presenciais semanais"
+      ],
+      "correta": 1,
+      "explicacao": "Como a sala de aula principal é a plataforma online, o curso não sofreu interrupções, orientando-se apenas evitar aglomerações até setembro."
+    },
+    {
+      "pergunta": "Qual é a relação entre o livro didático impresso e a plataforma virtual segundo a aula?",
+      "opcoes": [
+        "O livro impresso substitui integralmente o acesso à plataforma",
+        "O livro e a plataforma atuam de forma complementar e interdependente",
+        "O livro impresso é genérico e vendido em livrarias comuns",
+        "A plataforma virtual substitui a necessidade de leitura do livro"
+      ],
+      "correta": 2,
+      "explicacao": "A palestrante afirma expressamente que o livro não substitui a plataforma e vice-versa, devendo ser utilizados em conjunto."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-23",
+  "iaModelo": "gemini-3.6-flash"
 }

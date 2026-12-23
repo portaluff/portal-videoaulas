@@ -3,15 +3,75 @@
   "disciplina": "empreendedorismo",
   "tema": "",
   "youtube": "jXRSDMc-sEg",
-  "professor": "",
+  "professor": "Renato de Oliveira",
   "data": "",
   "views": null,
   "duracao": 1132,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Nesta aula, o professor discute como as cadeias internacionais de mercadorias redistribuem espacialmente os custos e benefícios da inovação tecnológica entre núcleo, semiperiferia e periferia.",
+  "resumo": [
+    {
+      "rotulo": "Declínio do Emprego Industrial",
+      "texto": "O professor ressalta que, nos EUA, a força de trabalho industrial caiu para menos de 10%, evidenciando que industrialização e fabricação direta deixaram de ser sinônimos exclusivos de desenvolvimento."
+    },
+    {
+      "rotulo": "Cadeias Globais de Mercadorias",
+      "texto": "A estrutura produtiva internacional divide-se em núcleo orgânico (P&D e atividade cerebral), semiperiferia (fabricação e montagem) e periferia (fornecimento de insumos primários)."
+    },
+    {
+      "rotulo": "Abordagem de Arrighi e Schumpeter",
+      "texto": "Giovanni Arrighi reinterpreta a teoria schumpeteriana ao substituir a dimensão temporal dos ciclos de prosperidade e depressão por uma distribuição geográfica entre regiões do mundo."
+    },
+    {
+      "rotulo": "Inovação Permanente e Custos",
+      "texto": "O núcleo orgânico mantém uma situação de inovação permanente, enquanto exporta os custos de adaptação e a estagnação/depressão econômica para a semiperiferia e periferia."
+    },
+    {
+      "rotulo": "Exemplo da Indústria Automotiva",
+      "texto": "Empresas sistemistas fornecedoras de peças precisam se modernizar continuamente para atender às exigências das montadoras, arcando com os custos da inovação sem deter a liderança da cadeia."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Como Giovanni Arrighi adapta a teoria schumpeteriana dos ciclos de inovação, segundo a aula?",
+      "opcoes": [
+        "Substituindo a dimensão temporal por uma divisão geográfica espacial entre núcleo, semiperiferia e periferia.",
+        "Defendendo que a fabricação material é a etapa que mais agrega valor ao produto final.",
+        "Negando a existência de qualquer tipo de impacto da inovação tecnológica na economia global.",
+        "Afirmando que os países periféricos são os principais responsáveis pelos investimentos em P&D."
+      ],
+      "correta": 1,
+      "explicacao": "Arrighi troca a ideia de fases no tempo ('enquanto') pela de localização espacial ('onde'), mostrando que o núcleo retém a prosperidade da inovação enquanto exporta os custos de depressão para a periferia."
+    },
+    {
+      "pergunta": "Qual é a função do 'Núcleo Orgânico' nas cadeias internacionais de mercadorias?",
+      "opcoes": [
+        "Arcar com todas as perdas e estagnações decorrentes de produtos obsoletos.",
+        "Executar exclusivamente os trabalhos manuais e de montagem de baixo custo.",
+        "Concentrar as atividades de Pesquisa e Desenvolvimento (P&D) e o controle intelectual do produto.",
+        "Fornecer matérias-primas brutas de baixíssimo valor agregado."
+      ],
+      "correta": 3,
+      "explicacao": "O núcleo orgânico desempenha a 'atividade cerebral' do sistema, focando em P&D e inovação, apropriando-se da maior parcela de valor gerado na cadeia."
+    },
+    {
+      "pergunta": "O que ocorre com as empresas fornecedoras (sistemistas) localizadas na semiperiferia quando a montadora inova?",
+      "opcoes": [
+        "Elas se tornam donas das patentes e da tecnologia desenvolvida.",
+        "Elas ficam isentas de realizar novos investimentos em seus processos produtivos.",
+        "Elas aumentam automaticamente sua margem de lucro por não precisarem fazer P&D.",
+        "Elas são obrigadas a investir constantemente para se adaptar aos novos padrões e custos, permanecendo economicamente dependentes."
+      ],
+      "correta": 4,
+      "explicacao": "As empresas fornecedoras precisam se modernizar continuamente para atender às exigências de qualidade e redução de preços da montadora, absorvendo os custos do processo de inovação."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-23",
+  "iaModelo": "gemini-3.6-flash"
 }

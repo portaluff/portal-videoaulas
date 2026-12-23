@@ -3,15 +3,90 @@
   "disciplina": "empreendedorismo",
   "tema": "",
   "youtube": "fG_8E1N3iX8",
-  "professor": "",
+  "professor": "Renato de Oliveira",
   "data": "",
   "views": null,
   "duracao": 1117,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula analisa modelos teóricos de inovação, como a Tríplice Hélice e a abordagem interacionista, além de abordar os Sistemas Nacionais de Inovação e as dificuldades do ambiente econômico brasileiro.",
+  "resumo": [
+    {
+      "rotulo": "Investimento Público em Inovação",
+      "texto": "O investimento público em P&D na iniciativa privada se justifica pela geração de externalidades positivas e pelo aumento da produtividade e da qualidade dos bens disponíveis."
+    },
+    {
+      "rotulo": "Modelo da Tríplice Hélice",
+      "texto": "O modelo tradicional apresenta a inovação como fruto da interação entre Governo, Empresas e Universidades, onde a empresa atua como o lócus da inovação."
+    },
+    {
+      "rotulo": "Limitações na Semiperiferia",
+      "texto": "Em economias semiperiféricas, o modelo tradicional tende a gerar apenas inovação incremental, limitando a demanda e a oferta de conhecimento à manutenção da posição no sistema global."
+    },
+    {
+      "rotulo": "Abordagem Interacionista",
+      "texto": "A visão interacionista propõe que a inovação resulta da intercomunicação constante entre a comunidade técnico-científica, agentes econômicos e operadores do sistema político."
+    },
+    {
+      "rotulo": "Sistemas Nacionais de Inovação",
+      "texto": "Exemplos como Finlândia e Coreia do Sul destacam a universidade como centro de suporte de conhecimento e a importância do planejamento estratégico em etapas."
+    },
+    {
+      "rotulo": "Ambiente Econômico Brasileiro",
+      "texto": "No Brasil, barreiras históricas como a busca por lucro extrativo imediato e o peso político de setores econômicos maduros dificultam a criação de um ambiente inovador."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "De acordo com a aula, qual é a principal justificativa econômica para o investimento de recursos públicos em inovação em empresas privadas?",
+      "opcoes": [
+        "A garantia de monopólio estatal sobre as novas tecnologias desenvolvidas.",
+        "A substituição imediata de todas as indústrias tradicionais por empresas tecnológicas.",
+        "A eliminação completa dos riscos financeiros associados às atividades empresariais.",
+        "A geração de externalidades positivas e o aumento da produtividade geral do sistema econômico."
+      ],
+      "correta": 4,
+      "explicacao": "O investimento público em P&D privado se justifica por gerar externalidades positivas e elevar a produtividade geral e a qualidade de bens oferecidos à população."
+    },
+    {
+      "pergunta": "Segundo a teoria da Tríplice Hélice (ou Triângulo de Sábato), qual é o papel específico atribuído ao Governo?",
+      "opcoes": [
+        "Prover um ambiente institucional e regulatório favorável que incentive a pesquisa e o desenvolvimento.",
+        "Atuar como o único ambiente onde a inovação propriamente dita é gerada.",
+        "Desenvolver diretamente produtos e tecnologias para comercialização no mercado.",
+        "Financiar integralmente o consumo de bens tecnológicos pela população."
+      ],
+      "correta": 1,
+      "explicacao": "No modelo da Tríplice Hélice, cabe ao Governo criar o ambiente institucional propício, estabelecendo leis e políticas públicas de incentivo à inovação."
+    },
+    {
+      "pergunta": "Qual crítica é feita na aula em relação à aplicação do modelo tradicional da Tríplice Hélice no contexto de economias semiperiféricas?",
+      "opcoes": [
+        "A tendência a gerar apenas inovações incrementais devido a demandas e ofertas limitadas de conhecimento.",
+        "A impossibilidade absoluta de formar pesquisadores nas universidades locais.",
+        "O desinteresse total do mercado internacional por produtos industrializados.",
+        "A falta de qualquer tipo de intervenção ou regulamentação por parte do Estado."
+      ],
+      "correta": 1,
+      "explicacao": "Em economias semiperiféricas, a demanda das empresas e a oferta das universidades tendem a se limitar à manutenção de competências locais, resultando em inovação incremental."
+    },
+    {
+      "pergunta": "Na visão sistêmica dos Sistemas Nacionais de Inovação apresentada na aula, qual instituição ocupa a posição central como suporte de conhecimento?",
+      "opcoes": [
+        "A universidade.",
+        "A grande empresa privada.",
+        "O poder legislativo.",
+        "O mercado financeiro internacional."
+      ],
+      "correta": 1,
+      "explicacao": "A universidade é apontada como a instituição central que dá suporte de conhecimento e fornece os influxos que estimulam a inovação no sistema."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-23",
+  "iaModelo": "gemini-3.6-flash"
 }
