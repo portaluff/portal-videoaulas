@@ -3,15 +3,75 @@
   "disciplina": "empreendedorismo",
   "tema": "",
   "youtube": "2FhkyhtwDUA",
-  "professor": "",
+  "professor": "Renato de Oliveira",
   "data": "",
   "views": null,
   "duracao": 1346,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre os conceitos de inovação e desenvolvimento econômico baseados na teoria schumpeteriana e na ruptura do fluxo circular da economia.",
+  "resumo": [
+    {
+      "rotulo": "Conceito de Inovação",
+      "texto": "Apresentação da definição de inovação contida na legislação brasileira (Lei nº 10.973/2004) como a introdução de novidades ou aperfeiçoamentos no ambiente produtivo ou social."
+    },
+    {
+      "rotulo": "Teoria de Schumpeter",
+      "texto": "Abordagem da obra clássica de Joseph Schumpeter, que posiciona a inovação como o motor essencial do desenvolvimento econômico."
+    },
+    {
+      "rotulo": "Fluxo Circular Econômico",
+      "texto": "Discussão do modelo em que o sistema econômico atua em equilíbrio estático, visando apenas à satisfação de demandas preexistentes sem criar riqueza nova."
+    },
+    {
+      "rotulo": "Desenvolvimento e Inovação",
+      "texto": "Identificação dos fatores de ruptura do equilíbrio econômico, como a introdução de novos bens, novos métodos de produção, novos mercados ou novas matérias-primas."
+    },
+    {
+      "rotulo": "Ruptura do Costume",
+      "texto": "Explicação de como a ação do indivíduo inovador altera as condições da oferta e rompe com a força do costume no mercado."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Segundo a aula, como a Lei nº 10.973/2004 define o conceito de inovação?",
+      "opcoes": [
+        "Introdução de novidade ou aperfeiçoamento no ambiente produtivo ou social resultando em novos produtos, processos ou serviços.",
+        "Acumulação contínua de capital produtivo por empresas consolidadas.",
+        "Reorganização financeira voltada para a redução de tributos estaduais.",
+        "Desenvolvimento exclusivo de patentes tecnológicas dentro de universidades públicas."
+      ],
+      "correta": 1,
+      "explicacao": "A aula cita o artigo 2º da Lei de Inovação, que a conceitua como a introdução de novidade ou aperfeiçoamento no ambiente produtivo ou social com impacto em produtos, processos ou serviços."
+    },
+    {
+      "pergunta": "O que caracteriza o 'fluxo circular da vida econômica' no modelo de Schumpeter?",
+      "opcoes": [
+        "Um ciclo de hiperinflação causado pela emissão desordenada de moeda.",
+        "Um sistema de rupturas constantes gerado por revoluções tecnológicas.",
+        "Um sistema em equilíbrio estático voltado a satisfazer a demanda existente sem gerar excedente nem desenvolvimento.",
+        "Um modelo dinâmico em que a oferta cria constantemente novas necessidades de consumo."
+      ],
+      "correta": 3,
+      "explicacao": "No fluxo circular schumpeteriano, a produção apenas repõe os fatores para satisfazer uma demanda estabelecida, mantendo a economia em um ciclo estático sem criação real de riqueza."
+    },
+    {
+      "pergunta": "Segundo a teoria apresentada, qual é o elemento fundamental para que haja desenvolvimento econômico?",
+      "opcoes": [
+        "O crescimento populacional constante acompanhado pelo aumento da demanda passiva.",
+        "A ação de um indivíduo que altera as condições da oferta e rompe com a força do costume.",
+        "A lentidão do processo de acumulação de poupança por parte dos consumidores.",
+        "O isolamento comercial dos mercados nacionais frente a inovações estrangeiras."
+      ],
+      "correta": 2,
+      "explicacao": "O desenvolvimento econômico ocorre quando um indivíduo toma a iniciativa de alterar as combinações produtivas e romper com o equilíbrio tradicional regido pelo costume."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-24",
+  "iaModelo": "gemini-3.6-flash"
 }

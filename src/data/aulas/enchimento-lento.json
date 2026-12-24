@@ -3,15 +3,86 @@
   "disciplina": "cardiologia",
   "tema": "",
   "youtube": "G3xez1tEb5w",
-  "professor": "",
+  "professor": "Antônio Alves de Couto",
   "data": "",
   "views": null,
   "duracao": 567,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Esta aula aborda as fases de enchimento lento e contração atrial do ciclo cardíaco, as repercussões clínicas da fibrilação atrial e os mecanismos bioquímicos e moleculares do acoplamento excitação-contração.",
+  "resumo": [
+    {
+      "rotulo": "Enchimento Lento e Contração Atrial",
+      "texto": "Após a fase de enchimento rápido, ocorre o enchimento lento com a redução do gradiente de pressão entre o átrio e o ventrículo. Em seguida, a contração atrial ativa com gasto de ATP contribui com cerca de 30% do débito cardíaco normal."
+    },
+    {
+      "rotulo": "Fibrilação Atrial e Embolias",
+      "texto": "Na fibrilação atrial, a perda da contração atrial efetiva reduz o débito cardíaco e pode provocar estase sanguínea atrial, favorecendo a formação de trombos que levam a embolia pulmonar ou sistêmica."
+    },
+    {
+      "rotulo": "Pressão PD2 e Quarta Bulha",
+      "texto": "A PD2 é a pressão no ventrículo após a contração atrial, equivalente à pressão capilar pulmonar. O aumento da PD2 gera a quarta bulha, a qual não ocorre em casos de fibrilação atrial ou estenose mitral devido ao bloqueio da transmissão vibratória."
+    },
+    {
+      "rotulo": "Acoplamento Excitação-Contração",
+      "texto": "O potencial de ação nos túbulos T atua no receptor ryanodina (RyR2) auxiliado pela calstabina 2, promovendo a liberação de cálcio estocado no retículo sarcoplasmático para o citoplasma."
+    },
+    {
+      "rotulo": "Dinâmica do Cálcio e Ejeção",
+      "texto": "O influxo de cálcio afasta a troponina e a tropomiosina, permitindo a interação entre actina, miosina e titina para a contração. A enzima Serca2 regula essa cinética do cálcio, determinando a fração de ejeção ventricular."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a contribuição percentual aproximada da contração atrial para o débito cardíaco em condições de frequência cardíaca normal?",
+      "opcoes": [
+        "10%",
+        "70%",
+        "30%",
+        "50%"
+      ],
+      "correta": 3,
+      "explicacao": "Conforme explicado pelo professor, a contração atrial ativa corresponde a 30% do débito cardíaco em frequências cardíacas normais."
+    },
+    {
+      "pergunta": "Por que a quarta bulha (B4) não pode ser auscultada em um paciente com fibrilação atrial?",
+      "opcoes": [
+        "Porque a pressão arterial diastólica cai a zero na fibrilação.",
+        "Porque a válvula mitral permanece permanentemente imóvel.",
+        "Porque a B4 depende da vibração provocada por uma contração atrial efetiva.",
+        "Porque não há relaxamento isovolumétrico ventricular."
+      ],
+      "correta": 3,
+      "explicacao": "A quarta bulha é resultado da vibração da parede ventricular decorrente da contração atrial; na fibrilação atrial não existe contração atrial efetiva."
+    },
+    {
+      "pergunta": "Qual proteína atua em conjunto com o receptor ryanodina (RyR2) para permitir a liberação de cálcio no acoplamento excitação-contração?",
+      "opcoes": [
+        "Calstabina 2",
+        "Troponina C",
+        "Tropomiosina",
+        "Titina"
+      ],
+      "correta": 1,
+      "explicacao": "A aula destaca a calstabina 2 como a molécula essencial que participa com o receptor RyR2 na liberação do cálcio do retículo sarcoplasmático."
+    },
+    {
+      "pergunta": "Qual enzima desempenha papel fundamental no transporte e cinética do cálcio do retículo sarcoplasmático durante a contração muscular cardíaca?",
+      "opcoes": [
+        "Fosfolipase C",
+        "Miosina ATPase",
+        "Adenilato ciclase",
+        "Serca2"
+      ],
+      "correta": 4,
+      "explicacao": "A enzima Serca2 é apontada como a responsável pela regulação da cinética do cálcio no retículo sarcoplasmático para as proteínas contráteis."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-24",
+  "iaModelo": "gemini-3.6-flash"
 }

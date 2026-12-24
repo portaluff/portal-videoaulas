@@ -1,19 +1,84 @@
 {
-  "titulo": "Fisiologia endócrina 1 - Introdução à fisiologia endócrina",
-  "disciplina": "a-classificar",
+  "titulo": "Fisiologia Endócrina 1 - Introdução à Fisiologia Endócrina",
+  "disciplina": "fisiologia",
   "tema": "",
   "youtube": "_9iQ53no4oo",
-  "professor": "",
+  "professor": "Ronald Marques dos Santos",
   "data": "",
   "views": null,
   "duracao": 2381,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Uma aula introdutória sobre os conceitos fundamentais da fisiologia endócrina, abordando classificação, síntese, transporte, regulação por feedback e mecanismos de ação dos hormônios.",
+  "resumo": [
+    {
+      "rotulo": "Conceito e Sinalização",
+      "texto": "Os hormônios são mediadores químicos que garantem a integração e coordenação em organismos multicelulares. A sinalização hormonal pode ocorrer de forma endócrina, neuroócrina, parácrina ou autócrina."
+    },
+    {
+      "rotulo": "Áreas Fisiológicas",
+      "texto": "Os hormônios atuam em quatro grandes áreas: reprodução, crescimento e desenvolvimento, manutenção do ambiente interno e regulação do equilíbrio energético."
+    },
+    {
+      "rotulo": "Natureza Química",
+      "texto": "Classificam-se em proteínas/peptídeos, aminas, iodotironinas e esteroides, característica que define a forma de síntese, armazenamento, transporte e mecanismo de ação."
+    },
+    {
+      "rotulo": "Síntese e Liberação",
+      "texto": "Hormônios peptídicos e aminas são estocados em grânulos secretores e liberados por exocitose, enquanto hormônios esteroides e iodotironinas passam diretamente pela membrana citoplasmática por difusão."
+    },
+    {
+      "rotulo": "Transporte e Regulação",
+      "texto": "Hormônios hidrossolúveis circulam predominantemente livres no plasma, enquanto os lipossolúveis viajam ligados a proteínas plasmáticas. A secreção hormonal é regulada por alças de retroalimentação (feedback) negativa ou positiva."
+    },
+    {
+      "rotulo": "Mecanismos de Ação",
+      "texto": "Hormônios hidrossolúveis ligam-se a receptores de membrana (acoplados à proteína G ou catalíticos) ativando segundos mensageiros, enquanto hormônios lipossolúveis atuam em receptores intracelulares modulando a transcrição gênica."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "De acordo com a aula, qual é a definição clássica de um hormônio?",
+      "opcoes": [
+        "Substância produzida por um órgão em pequenas quantidades, liberada no sangue para atuar em um órgão distante.",
+        "Molécula enzimática excretada no trato digestório para degradar nutrientes da dieta.",
+        "Componente lipídico estático presente na bicamada plasmática de células receptoras.",
+        "Sinal elétrico de alta velocidade transmitido por neurônios para gerar contração muscular."
+      ],
+      "correta": 1,
+      "explicacao": "Conforme apresentado no slide sobre hormônios, a definição clássica estabelece que o hormônio é produzido em pequenas quantidades por um órgão/glândula, liberado na corrente sanguínea e transportado até um órgão distante para exercer sua ação."
+    },
+    {
+      "pergunta": "Como se diferenciam os hormônios lipossolúveis (como esteroides e iodotironinas) dos hidrossolúveis quanto ao transporte na circulação sanguínea?",
+      "opcoes": [
+        "Os lipossolúveis viajam exclusivamente livres, enquanto os hidrossolúveis dependem de vesículas extracelulares.",
+        "Ambos dependem obrigatoriamente de transporte ativo vesicular para circular no sangue.",
+        "Os lipossolúveis navegam associados a proteínas plasmáticas, enquanto a maioria dos hidrossolúveis circula na forma livre.",
+        "Os hidrossolúveis necessitam de proteínas carreadoras como albumina, enquanto os lipossolúveis dissolvem-se livremente no plasma."
+      ],
+      "correta": 3,
+      "explicacao": "Pela sua natureza hidrofóbica, hormônios esteroides e iodotironinas são transportados na circulação associados a proteínas plasmáticas (como albumina, TBG, CBG), enquanto peptídeos e aminas (hidrossolúveis) circulam em sua maior parte na forma livre."
+    },
+    {
+      "pergunta": "Qual é a principal diferença observada entre os receptores de membrana e os receptores intracelulares?",
+      "opcoes": [
+        "Receptores de membrana atuam apenas no núcleo celular, enquanto intracelulares ficam ancorados na parede celular.",
+        "Receptores intracelulares dependem de exocitose para enviar seus sinais, enquanto os de membrana dependem de difusão simples.",
+        "Receptores de membrana recebem hormônios hidrossolúveis e geram sinalização via segundos mensageiros ou atividade catalítica, enquanto receptores intracelulares recebem hormônios lipossolúveis e alteram a transcrição gênica.",
+        "Receptores de membrana são ativados por hormônios lipossolúveis e receptores intracelulares por peptídeos."
+      ],
+      "correta": 3,
+      "explicacao": "Hormônios hidrossolúveis não atravessam a membrana e dependem de receptores na superfície celular que desencadeiam cascatas citoplasmáticas. Já hormônios lipossolúveis atravessam a membrana plasmática e ligam-se a receptores intracelulares, atuando diretamente no controle da transcrição gênica."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
   "tituloOriginal": "Endocrine Physiology 1 - Introduction to Endocrine Physiology",
-  "tituloAutomatico": "Fisiologia endócrina 1 - Introdução à fisiologia endócrina"
+  "tituloAutomatico": "Fisiologia Endócrina 1 - Introdução à Fisiologia Endócrina",
+  "disciplinaPelaIA": true,
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-24",
+  "iaModelo": "gemini-3.6-flash"
 }

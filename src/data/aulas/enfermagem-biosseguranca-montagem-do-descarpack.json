@@ -7,11 +7,85 @@
   "data": "",
   "views": null,
   "duracao": 108,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Vídeo instrucional que demonstra o passo a passo correto para a montagem da caixa coletora de perfurocortantes (Descarpack), visando à biossegurança na enfermagem.",
+  "resumo": [
+    {
+      "rotulo": "Importância da montagem",
+      "texto": "A montagem correta do coletor de resíduos é essencial para a biossegurança, pois a maioria dos acidentes ocorre com materiais perfurocortantes."
+    },
+    {
+      "rotulo": "Retirada dos componentes",
+      "texto": "Inicia-se retirando a caixa coletora e as peças internas de papelão de dentro do saco plástico amarelo."
+    },
+    {
+      "rotulo": "Inserção do fundo rígido",
+      "texto": "O fundo rígido deve ser posicionado dentro do saco plástico para proteger a base da caixa coletora."
+    },
+    {
+      "rotulo": "Posicionamento da fita interna",
+      "texto": "A fita interna de papelão deve ser dobrada em formato triangular e inserida no saco plástico logo acima do fundo rígido."
+    },
+    {
+      "rotulo": "Acomodação do saco e bandeja",
+      "texto": "O conjunto do saco plástico é inserido no coletor, abrindo a fita para proteger as laterais, e a sobra do saco é dobrada para dentro antes da inserção da bandeja."
+    },
+    {
+      "rotulo": "Montagem das alças e transporte",
+      "texto": "As alças duplas devem ser dobradas adequadamente para permitir o fechamento e o transporte seguro da caixa após o uso."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Por que a montagem correta da caixa coletora de perfurocortantes é fundamental na enfermagem?",
+      "opcoes": [
+        "Porque substitui a necessidade do uso de Equipamentos de Proteção Individual.",
+        "Porque evita o ressecamento do papelão durante o armazenamento.",
+        "Porque a maioria dos acidentes ocupacionais ocorre com materiais perfurocortantes.",
+        "Porque reduz o peso total dos resíduos descartados."
+      ],
+      "correta": 3,
+      "explicacao": "Segundo a apresentação, a atenção na montagem do coletor é crucial porque a maioria dos acidentes de trabalho acontece com materiais perfurocortantes."
+    },
+    {
+      "pergunta": "Qual é a função da inserção do fundo rígido dentro do saco plástico?",
+      "opcoes": [
+        "Travar as alças superiores da caixa de papelão.",
+        "Permitir o fechamento hermético do saco plástico.",
+        "Manter a bandeja de papelão suspensa no topo do coletor.",
+        "Proteger o fundo da caixa coletora contra perfurações e vazamentos."
+      ],
+      "correta": 4,
+      "explicacao": "O fundo rígido é colocado no fundo do saco plástico para proteger a base da caixa contra perfurações."
+    },
+    {
+      "pergunta": "De que forma a fita interna de papelão deve ser montada e inserida no saco plástico?",
+      "opcoes": [
+        "Dobrada em forma de triângulo, logo acima do fundo rígido.",
+        "Dobrada em formato quadrado cobrindo a bandeja.",
+        "Enrolada em formato cilíndrico nas bordas superiores.",
+        "Inserida de forma plana no fundo do saco plástico."
+      ],
+      "correta": 1,
+      "explicacao": "A fita interna de papelão deve ser dobrada em formato de triângulo e inserida no saco plástico logo acima do fundo rígido."
+    },
+    {
+      "pergunta": "Como as alças duplas da caixa coletora devem ser preparadas e utilizadas?",
+      "opcoes": [
+        "Devem ser cortadas antes de inserir os materiais descartáveis.",
+        "Devem ser mantidas dentro do saco plástico junto com os resíduos.",
+        "Devem ser coladas na fita interna para reforçar as laterais.",
+        "Devem ser dobradas para servir ao transporte seguro e fechamento do coletor."
+      ],
+      "correta": 4,
+      "explicacao": "As alças duplas são dobradas para servir ao transporte e manuseio seguro da caixa após o uso."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-24",
+  "iaModelo": "gemini-3.6-flash"
 }

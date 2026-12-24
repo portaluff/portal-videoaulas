@@ -1,19 +1,95 @@
 {
-  "titulo": "Fisiologia endócrina 4 - Regulação do cálcio e do fosfato",
-  "disciplina": "a-classificar",
+  "titulo": "Fisiologia Endócrina 4 - Regulação do Cálcio e Fosfato",
+  "disciplina": "fisiologia",
   "tema": "",
   "youtube": "Wns1vFH7rHw",
-  "professor": "",
+  "professor": "Ronald Marques dos Santos",
   "data": "",
   "views": null,
   "duracao": 1162,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula apresenta os mecanismos hormonais de regulação da homeostase do cálcio e do fosfato, abordando o paratormônio, a vitamina D e a calcitonina.",
+  "resumo": [
+    {
+      "rotulo": "Importância do Cálcio",
+      "texto": "O cálcio é o mineral mais abundante e o quinto elemento em quantidade no corpo humano, participando da sinalização intracelular, exocitose e transmissão sináptica."
+    },
+    {
+      "rotulo": "Paratormônio (PTH)",
+      "texto": "Secretado pelas células principais da paratireoide, o PTH é um hormônio hipercalcemiante cujo principal estímulo de liberação é a hipocalcemia."
+    },
+    {
+      "rotulo": "Ações do PTH",
+      "texto": "O PTH promove a reabsorção óssea de cálcio e fosfato e, nos rins, aumenta a reabsorção de cálcio ao mesmo tempo em que inibe a de fosfato."
+    },
+    {
+      "rotulo": "Vitamina D",
+      "texto": "Sintetizada na pele com o auxílio da luz solar e calor, a vitamina D é ativada no fígado e nos rins, atuando na absorção intestinal de cálcio e fosfato."
+    },
+    {
+      "rotulo": "Calcitonina",
+      "texto": "Secretada pelas células parafoliculares (células C) da tireoide em resposta à hipercalcemia, a calcitonina inibe a reabsorção óssea e estimula a excreção renal de cálcio e fosfato."
+    },
+    {
+      "rotulo": "Balanço do Cálcio",
+      "texto": "A homeostase corporal do cálcio envolve o equilíbrio entre a ingestão dietética, absorção intestinal, remodelação óssea e excreção renal e fecal."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é o principal estímulo para a secreção do paratormônio (PTH) pelas glândulas paratireoides?",
+      "opcoes": [
+        "Elevada incidência de raios UV-B",
+        "Hipercalcemia",
+        "Aumento do fosfato plasmático",
+        "Hipocalcemia"
+      ],
+      "correta": 4,
+      "explicacao": "A redução da concentração de cálcio plasmático ionizado (hipocalcemia) desinibe a sinalização do receptor de cálcio, estimulando a síntese e secreção de PTH."
+    },
+    {
+      "pergunta": "Qual é o efeito do paratormônio (PTH) na função renal?",
+      "opcoes": [
+        "Aumentar a reabsorção de cálcio e inibir a reabsorção de fosfato.",
+        "Inibir a reabsorção de cálcio e de fosfato.",
+        "Aumentar a excreção de cálcio e a reabsorção de fosfato.",
+        "Estimular a excreção de cálcio e de sódio simultaneamente."
+      ],
+      "correta": 1,
+      "explicacao": "Nos rins, o PTH estimula a reabsorção de cálcio para elevar a calcemia e inibe a reabsorção de fosfato (causando fosfatúria) para evitar a precipitação de fosfato de cálcio no plasma."
+    },
+    {
+      "pergunta": "Em qual órgão ocorre a etapa final de síntese que produz a forma biologicamente mais ativa da vitamina D (calcitriol)?",
+      "opcoes": [
+        "Rins",
+        "Intestino delgado",
+        "Pele",
+        "Fígado"
+      ],
+      "correta": 1,
+      "explicacao": "A hidroxilação final que converte o calcidiol em calcitriol (1,25-dihidroxivitamina D) ocorre nos rins pela ação da enzima 1-alfa-hidroxilase."
+    },
+    {
+      "pergunta": "Qual hormônio é produzido pelas células parafoliculares (células C) da tireoide e apresenta efeito hipocalcemiante?",
+      "opcoes": [
+        "Calcitriol",
+        "Calcitonina",
+        "Aldosterona",
+        "Paratormônio (PTH)"
+      ],
+      "correta": 2,
+      "explicacao": "A calcitonina é sintetizada pelas células C da tireoide em resposta ao aumento da calcemia, atuando para reduzir os níveis plasmáticos de cálcio e fosfato."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
   "tituloOriginal": "Endocrine Physiology 4 - Calcium and Phosphate Regulation",
-  "tituloAutomatico": "Fisiologia endócrina 4 - Regulação do cálcio e do fosfato"
+  "tituloAutomatico": "Fisiologia Endócrina 4 - Regulação do Cálcio e Fosfato",
+  "disciplinaPelaIA": true,
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-24",
+  "iaModelo": "gemini-3.6-flash"
 }
