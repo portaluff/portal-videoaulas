@@ -1,19 +1,91 @@
 {
-  "titulo": "Intestino grosso do equino",
-  "disciplina": "a-classificar",
+  "titulo": "Intestino de Equinos",
+  "disciplina": "anatomia-veterinaria",
   "tema": "",
   "youtube": "oF-GXiLIRV0",
-  "professor": "",
+  "professor": "Marco Barbosa",
   "data": "",
   "views": null,
   "duracao": 285,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula prática de anatomia veterinária demonstrando a topografia, a divisão anatômica e as pregas do intestino grosso de equinos.",
+  "resumo": [
+    {
+      "rotulo": "Topografia do Ceco e Íleo",
+      "texto": "Demonstração da porção terminal do intestino delgado (íleo) e da localização do ceco no lado direito do equino."
+    },
+    {
+      "rotulo": "Cólon Ventral e Saculações",
+      "texto": "Identificação do cólon ventral direito e das estruturas características da porção ventral, como as tênias e os haustros."
+    },
+    {
+      "rotulo": "Flexuras e Segmentos do Cólon",
+      "texto": "Descrição do percurso anatômico do cólon através das flexuras esternal, pélvica e diafragmática."
+    },
+    {
+      "rotulo": "Divisões do Ceco",
+      "texto": "Revisão das partes anatômicas do ceco, dividido em ápice, corpo e base."
+    },
+    {
+      "rotulo": "Pregas e Ligamentos do Intestino",
+      "texto": "Identificação prática das pregas íleo-cecal, íleo-cólica e ceco-cólica, além do ligamento mesocólon ascendente."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Em qual lado do corpo do equino se localiza anatomicamente o ceco?",
+      "opcoes": [
+        "Lado direito",
+        "Lado esquerdo",
+        "Região pélvica dorsal",
+        "Linha média ventral"
+      ],
+      "correta": 1,
+      "explicacao": "Na explicação prática da peça anatômica, é demonstrado que o ceco fica localizado no lado direito do equino."
+    },
+    {
+      "pergunta": "Qual estrutura anatômica está presente na porção ventral do cólon e ausente na porção dorsal?",
+      "opcoes": [
+        "Ápice cecal",
+        "Haustros",
+        "Prega ceco-cólica",
+        "Flexura pélvica"
+      ],
+      "correta": 2,
+      "explicacao": "A aula destaca que as saculações denominadas haustros existem apenas na parte ventral do cólon."
+    },
+    {
+      "pergunta": "Qual flexura realiza a transição entre o cólon ventral esquerdo e o cólon esquerdo dorsal?",
+      "opcoes": [
+        "Flexura diafragmática",
+        "Flexura esternal",
+        "Flexura pélvica",
+        "Flexura íleo-cecal"
+      ],
+      "correta": 3,
+      "explicacao": "O cólon ventral esquerdo segue até a pélvis, onde faz a flexura pélvica e sobe como cólon esquerdo dorsal."
+    },
+    {
+      "pergunta": "Qual é a prega que une a porção do íleo diretamente ao ceco?",
+      "opcoes": [
+        "Ligamento mesocólon ascendente",
+        "Prega ceco-cólica",
+        "Prega íleo-cecal",
+        "Prega íleo-cólica"
+      ],
+      "correta": 3,
+      "explicacao": "A prega íleo-cecal faz a ligação anatômica entre o íleo e o ceco."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
   "origem": "youtube",
   "tituloOriginal": "Equine Large Intestine",
-  "tituloAutomatico": "Intestino grosso do equino"
+  "tituloAutomatico": "Intestino de Equinos",
+  "disciplinaPelaIA": true,
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-25",
+  "iaModelo": "gemini-3.6-flash"
 }

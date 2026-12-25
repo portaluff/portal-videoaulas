@@ -3,15 +3,79 @@
   "disciplina": "enfermagem",
   "tema": "",
   "youtube": "5QMuDcJh_Sg",
-  "professor": "",
+  "professor": "Bárbara M. Petruzzi",
   "data": "",
   "views": null,
   "duracao": 428,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A videoaula apresenta o conceito de diabetes mellitus, suas principais classificações (Tipo 1, Tipo 2 e Gestacional) e os pilares de seu tratamento.",
+  "resumo": [
+    {
+      "rotulo": "Conceito de Diabetes",
+      "texto": "O diabetes mellitus é um distúrbio metabólico caracterizado pelo aumento dos níveis de glicose no sangue devido à falta ou redução da insulina."
+    },
+    {
+      "rotulo": "Diabetes Tipo 1",
+      "texto": "Ocorre quando o pâncreas não produz insulina, afetando principalmente crianças e adolescentes e exigindo a administração diária do hormônio."
+    },
+    {
+      "rotulo": "Diabetes Tipo 2",
+      "texto": "Corresponde a 90% dos casos e se caracteriza pela produção insuficiente de insulina ou resistência à sua ação, relacionando-se ao estilo de vida e fatores genéticos."
+    },
+    {
+      "rotulo": "Diabetes Gestacional",
+      "texto": "Surge durante a gestação e eleva o risco de a mulher desenvolver diabetes tipo 2 posteriormente."
+    },
+    {
+      "rotulo": "Complicações Sistêmicas",
+      "texto": "O excesso de glicose no sangue pode causar danos a órgãos importantes como coração, rins, olhos e vasos sanguíneos."
+    },
+    {
+      "rotulo": "Tratamento",
+      "texto": "O controle do diabetes tipo 2 inicia-se com planejamento alimentar, exercícios e perda de peso, podendo requerer hipoglicemiantes orais ou insulina."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Como é conceituado o Diabetes Mellitus na videoaula?",
+      "opcoes": [
+        "Um distúrbio metabólico caracterizado pelo aumento de glicose no sangue decorrente da falta ou diminuição da insulina.",
+        "Uma infecção pancreática provocada pelo excesso de consumo de doces.",
+        "Uma insuficiência vascular periférica temporária de causa hereditária.",
+        "Uma alteração renal que impede a excreção adequada de sódio e água."
+      ],
+      "correta": 1,
+      "explicacao": "A aula define o diabetes como um distúrbio metabólico caracterizado pelo aumento da glicose no sangue decorrente da falta de insulina ou da diminuição de sua ação."
+    },
+    {
+      "pergunta": "Qual das alternativas descreve corretamente o Diabetes Tipo 1?",
+      "opcoes": [
+        "Pode ser completamente revertido apenas evitando o consumo de doces.",
+        "Ocorre quando o pâncreas não produz insulina, sendo mais frequente em crianças e adolescentes.",
+        "Está associado principalmente ao sedentarismo e à obesidade na terceira idade.",
+        "É a forma mais comum da doença, representando 90% de todos os diagnósticos."
+      ],
+      "correta": 2,
+      "explicacao": "No diabetes tipo 1, o pâncreas não produz insulina e a doença se manifesta principalmente em crianças e adolescentes, necessitando de insulina diária."
+    },
+    {
+      "pergunta": "Quais são as medidas iniciais recomendadas para o tratamento do Diabetes Tipo 2?",
+      "opcoes": [
+        "Aplicação de calor local e ingestão exclusiva de alimentos gordurosos.",
+        "Uso obrigatório de insulina injetável desde a primeira consulta.",
+        "Cirurgia bariátrica e repouso absoluto.",
+        "Planejamento das refeições, perda de peso e prática de exercícios físicos."
+      ],
+      "correta": 4,
+      "explicacao": "O primeiro passo do tratamento do diabetes tipo 2 envolve o controle da glicose por meio de planejamento alimentar, perda de peso e atividade física."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-25",
+  "iaModelo": "gemini-3.6-flash"
 }

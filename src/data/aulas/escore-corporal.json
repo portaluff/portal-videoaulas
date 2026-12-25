@@ -1,17 +1,81 @@
 {
   "titulo": "Escore Corporal",
-  "disciplina": "a-classificar",
+  "disciplina": "nutricao-animal",
   "tema": "",
   "youtube": "igqyVoElEig",
   "professor": "",
   "data": "",
   "views": null,
   "duracao": 420,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre a avaliação do escore de condição corporal em pequenos ruminantes e sua aplicação nas diferentes fases produtivas.",
+  "resumo": [
+    {
+      "rotulo": "Conceito de Escore Corporal",
+      "texto": "O escore corporal é um método prático para aferir a condição nutricional do rebanho por meio da palpação da região dorsal da coluna vertebral."
+    },
+    {
+      "rotulo": "Técnica de Palpação",
+      "texto": "Com as mãos no dorso do animal, exerce-se pressão para estimar a cobertura de gordura subcutânea e a massa muscular sobre os processos espinhosos e transversos."
+    },
+    {
+      "rotulo": "Escala de Pontuação",
+      "texto": "Os valores variam de 1 (caquético) a 5 (obeso), com incrementos intermediários de 0,5 e 0,25 para maior precisão."
+    },
+    {
+      "rotulo": "Escores 1 a 5",
+      "texto": "Detalham-se a visibilidade e a palpabilidade dos processos espinhosos e transversos, do músculo lombar e da deposição de gordura na cauda em cada nível da escala."
+    },
+    {
+      "rotulo": "Exigências por Fase Produtiva",
+      "texto": "Apresentam-se as recomendações de escore ótimo para reprodução, gestação, parição simples ou gemelar e desmame em ovelhas."
+    },
+    {
+      "rotulo": "Aplicações no Manejo",
+      "texto": "A avaliação auxilia nas decisões de manejo reprodutivo, sanitário e alimentar, devendo considerar fatores como época do ano e parasitoses."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Como é realizada a avaliação prática do escore corporal descrita na aula?",
+      "opcoes": [
+        "Apenas pela inspeção visual da cavidade abdominal e do pescoço.",
+        "Pela pesagem diária dos animais em balança digital.",
+        "Pela palpação da região dorsal da coluna vertebral, avaliando gordura e musculatura nos processos espinhosos e transversos.",
+        "Pela medição da circunferência torácica com fita métrica."
+      ],
+      "correta": 3,
+      "explicacao": "A avaliação baseia-se na palpação da região dorsal da coluna vertebral para verificar a quantidade de gordura e músculo encontrada no ângulo formado pelos processos dorsais e transversos."
+    },
+    {
+      "pergunta": "Qual valor da escala de escore corporal corresponde a um animal considerado em condição corporal normal e ótima para a produção?",
+      "opcoes": [
+        "Escore 5",
+        "Escore 1",
+        "Escore 3",
+        "Escore 2"
+      ],
+      "correta": 3,
+      "explicacao": "No escore corporal 3, o animal está em condição corporal normal, considerada ótima para a produção."
+    },
+    {
+      "pergunta": "No escore corporal 5, qual é a principal característica anatômica observada na palpação?",
+      "opcoes": [
+        "Processos espinhosos e transversos não detectáveis devido à espessa camada de gordura e musculatura volumosa.",
+        "Músculo lombar com pouco volume e formato côncavo.",
+        "Fácil colocação dos dedos sob a extremidade dos processos transversos.",
+        "Processos espinhosos e transversos altamente proeminentes e sem gordura."
+      ],
+      "correta": 1,
+      "explicacao": "No escore corporal 5 (animal obeso), os processos espinhosos e transversos não são detectáveis à palpação pela espessa camada de gordura e grande volume muscular."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "disciplinaPelaIA": true,
+  "idioma": "pt",
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-25",
+  "iaModelo": "gemini-3.6-flash"
 }

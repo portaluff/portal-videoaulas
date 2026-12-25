@@ -1,17 +1,88 @@
 {
   "titulo": "Estômago de Suínos",
-  "disciplina": "a-classificar",
+  "disciplina": "anatomia-veterinaria",
   "tema": "",
   "youtube": "spN1CgOpY_Y",
   "professor": "",
   "data": "",
   "views": null,
   "duracao": 105,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Demonstração prática das estruturas anatômicas do estômago de suínos em peça anatômica.",
+  "resumo": [
+    {
+      "rotulo": "Entrada do Estômago",
+      "texto": "O bolo alimentar chega ao estômago pelo esôfago através do óstio cárdico ou esfíncter cárdico."
+    },
+    {
+      "rotulo": "Divertículo Gástrico",
+      "texto": "Localizado próximo ao esfíncter cárdico, o divertículo gástrico pode ser identificado tanto por fora quanto por dentro da peça."
+    },
+    {
+      "rotulo": "Saída do Estômago",
+      "texto": "A passagem do alimento do estômago para a sequência do trato digestório ocorre pelo óstio pilórico ou esfíncter pilórico."
+    },
+    {
+      "rotulo": "Torus Pilórico",
+      "texto": "Próximo ao esfíncter pilórico encontra-se o torus pilórico, uma projeção saliente perto do óstio."
+    },
+    {
+      "rotulo": "Porções Internas e Margo Plicatus",
+      "texto": "Internamente, o estômago apresenta a porção aglandular e a porção glandular, delimitadas pela prega margo plicatus."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual estrutura permite a entrada do bolo alimentar no estômago a partir do esôfago em suínos?",
+      "opcoes": [
+        "Óstio pilórico",
+        "Óstio cárdico",
+        "Torus pilórico",
+        "Prega margo plicatus"
+      ],
+      "correta": 2,
+      "explicacao": "Na videoaula é explicado que o bolo alimentar chega ao estômago pelo esôfago através do óstio cárdico (ou esfíncter cárdico)."
+    },
+    {
+      "pergunta": "Em qual região do estômago do suíno está localizado o divertículo gástrico?",
+      "opcoes": [
+        "Junto ao torus pilórico",
+        "Próximo ao óstio pilórico",
+        "Na borda da porção glandular",
+        "Próximo ao esfíncter cárdico"
+      ],
+      "correta": 4,
+      "explicacao": "O divertículo gástrico fica localizado próximo ao esfíncter cárdico e pode ser visualizado interna e externamente."
+    },
+    {
+      "pergunta": "Como é caracterizado o torus pilórico na anatomia gástrica do suíno?",
+      "opcoes": [
+        "Um estreitamento esofágico antes da cárdia",
+        "Uma bolsa externa localizada na curvatura maior do estômago",
+        "Uma elevação no interior da mucosa, situada próxima ao óstio pilórico",
+        "Uma prega que separa a mucosa glandular da aglandular"
+      ],
+      "correta": 3,
+      "explicacao": "O torus pilórico é demonstrado como uma saliência anatômica em formato arredondado/projetado situada perto do óstio pilórico."
+    },
+    {
+      "pergunta": "Qual estrutura delimita a separação entre a porção aglandular e a porção glandular no estômago do suíno?",
+      "opcoes": [
+        "Divertículo gástrico",
+        "Esfíncter cárdico",
+        "Torus pilórico",
+        "Prega margo plicatus"
+      ],
+      "correta": 4,
+      "explicacao": "A divisão entre as porções aglandular e glandular no estômago é feita pela prega margo plicatus."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "disciplinaPelaIA": true,
+  "idioma": "pt",
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-25",
+  "iaModelo": "gemini-3.6-flash"
 }

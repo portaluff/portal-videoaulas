@@ -3,15 +3,86 @@
   "disciplina": "engenharia-agricola",
   "tema": "",
   "youtube": "iRYa_9r2bug",
-  "professor": "",
+  "professor": "Marcos A. Teixeira",
   "data": "",
   "views": null,
   "duracao": 949,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula apresenta os fundamentos, a estruturação do tableau, as limitações e a aplicação prática do Método Simplex para problemas de maximização e minimização.",
+  "resumo": [
+    {
+      "rotulo": "Histórico do Método Simplex",
+      "texto": "Desenvolvido por George Dantzig, o Método Simplex utiliza uma abordagem geométrica percorrendo os vértices do politopo para resolver problemas de otimização de recursos."
+    },
+    {
+      "rotulo": "Limitações do Método Padrão",
+      "texto": "O método exige restrições no formato de menor ou igual, a adição de variáveis de folga para formar igualdades e a origem como solução inicial viável."
+    },
+    {
+      "rotulo": "Construção do Tableau",
+      "texto": "Estrutura-se o tableau organizando coeficientes das variáveis de decisão, variáveis de folga, termos constantes do vetor B e a linha da função objetivo."
+    },
+    {
+      "rotulo": "Processo de Pivotamento",
+      "texto": "A coluna pivô é selecionada pelo coeficiente mais negativo da função objetivo e a linha pivô pelo menor quociente positivo entre o vetor B e a coluna pivô."
+    },
+    {
+      "rotulo": "Adaptação para Minimização",
+      "texto": "Problemas de minimização ou com restrições do tipo maior ou igual são adaptados multiplicando-se as equações por -1 para ajustá-las ao formato padrão."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Quem desenvolveu o Método Simplex e qual é a sua abordagem fundamental?",
+      "opcoes": [
+        "Carl Friedrich Gauss, utilizando o método de eliminação gaussiana direta.",
+        "Isaac Newton, utilizando cálculo diferencial e derivadas parciais.",
+        "Blaise Pascal, utilizando análise combinatória e matrizes quadradas.",
+        "George Dantzig, utilizando uma aproximação geométrica através dos vértices do politopo."
+      ],
+      "correta": 4,
+      "explicacao": "O Método Simplex foi elaborado por George Dantzig como uma aproximação geométrica que percorre os vértices do politopo para resolver sistemas de otimização."
+    },
+    {
+      "pergunta": "Como as inequações de restrição são convertidas em equações no Método Simplex?",
+      "opcoes": [
+        "Multiplicando toda a matriz por zero.",
+        "Adicionando variáveis de folga a cada restrição.",
+        "Dividindo todos os termos pelo maior coeficiente da linha.",
+        "Eliminando os termos constantes do vetor B."
+      ],
+      "correta": 2,
+      "explicacao": "Para transformar as inequações do tipo menor ou igual em equações de igualdade necessárias ao tableau, incluem-se variáveis de folga."
+    },
+    {
+      "pergunta": "Como é escolhida a coluna pivô na etapa de pivotamento para um problema de maximização?",
+      "opcoes": [
+        "Pela coluna com maior número de elementos nulos.",
+        "Pela coluna da variável de decisão que possui o maior valor no vetor B.",
+        "Pela primeira coluna de variável de folga do tableau.",
+        "Pelo coeficiente mais negativo presente na linha da função objetivo."
+      ],
+      "correta": 4,
+      "explicacao": "A coluna pivô é definida pelo elemento mais negativo na linha da função objetivo, pois representa a variável com maior potencial de aumento no lucro ou objetivo."
+    },
+    {
+      "pergunta": "Qual procedimento é realizado para tratar problemas de minimização no formato padrão do Simplex?",
+      "opcoes": [
+        "Divide-se a função objetivo pelo número de variáveis de decisão.",
+        "Invertem-se todas as colunas de variáveis de folga no tableau.",
+        "Multiplica-se a função objetivo por -1 para transformá-la em um problema de maximização.",
+        "Subtrai-se o valor total do vetor B da linha da função objetivo."
+      ],
+      "correta": 3,
+      "explicacao": "Em problemas de minimização, multiplica-se a função objetivo por -1 para que ela seja resolvida como um problema de maximização equivalente."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-25",
+  "iaModelo": "gemini-3.6-flash"
 }

@@ -1,17 +1,89 @@
 {
   "titulo": "Esfregaço Sanguíneo",
-  "disciplina": "a-classificar",
+  "disciplina": "clinica-medica",
   "tema": "",
   "youtube": "DbJTYyuK7iU",
-  "professor": "",
+  "professor": "Isabela Resende Pereira",
   "data": "",
   "views": null,
   "duracao": 259,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula prática que apresenta a técnica correta de confecção do esfregaço sanguíneo, suas regiões e os fatores que comprometem a qualidade da lâmina.",
+  "resumo": [
+    {
+      "rotulo": "Regiões do Esfregaço",
+      "texto": "Uma extensão sanguínea adequada apresenta cabeça, corpo e franja (ou cauda). A hematoscopia deve ser feita na região da franja, onde ocorre uma separação satisfatória das células."
+    },
+    {
+      "rotulo": "Materiais Utilizados",
+      "texto": "Para a confecção da distensão, utilizam-se amostra de sangue homogeneizada, pipetador, lâmina extensora e lâminas de microscopia limpas."
+    },
+    {
+      "rotulo": "Técnica de Extensão",
+      "texto": "Deposita-se de 5 a 10 µL de sangue na lâmina, toca-se a gota com a lâmina extensora inclinada a 30° em movimento retrógrado e realiza-se a extensão de forma sutil e progressiva."
+    },
+    {
+      "rotulo": "Erros Comuns",
+      "texto": "Fatores como sangue seco na extensoras, lâminas sujas ou úmidas, excesso de sangue e ângulo ou movimento incorretos comprometem a qualidade do esfregaço."
+    },
+    {
+      "rotulo": "Outras Aplicações",
+      "texto": "Além do sangue, a técnica de distensão em lâmina pode ser aplicada em outros materiais biológicos processados, como amostras de esperma para citomorfologia."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Em qual região do esfregaço sanguíneo é recomendada a realização da hematoscopia?",
+      "opcoes": [
+        "No corpo",
+        "Na franja ou cauda",
+        "Na cabeça",
+        "Na borda fosca"
+      ],
+      "correta": 2,
+      "explicacao": "A hematoscopia é feita na franja (ou cauda) porque nessa área as células ficam adequadamente separadas."
+    },
+    {
+      "pergunta": "Qual deve ser a inclinação da lâmina extensora ao realizar a distensão sanguínea?",
+      "opcoes": [
+        "90°",
+        "10°",
+        "60°",
+        "30°"
+      ],
+      "correta": 4,
+      "explicacao": "A técnica orienta posicionar a lâmina extensora em um ângulo de 30° em relação à lâmina de suporte."
+    },
+    {
+      "pergunta": "Qual volume aproximado de sangue deve ser aplicado na lâmina para obter um esfregaço adequado?",
+      "opcoes": [
+        "20 a 30 µL",
+        "1 a 2 µL",
+        "5 a 10 µL",
+        "50 a 100 µL"
+      ],
+      "correta": 3,
+      "explicacao": "O volume recomendado é de 5 a 10 µL para garantir que a distensão fique delgada e homogênea."
+    },
+    {
+      "pergunta": "Qual das opções abaixo representa um fator de prejuízo à qualidade da distensão sanguínea?",
+      "opcoes": [
+        "Presença de água ou álcool na lâmina (lâmina úmida)",
+        "Usar volume de 5 a 10 µL de sangue",
+        "Homogeneizar o sangue antes da aplicação",
+        "Realizar o movimento retrógrado antes de estender"
+      ],
+      "correta": 1,
+      "explicacao": "A lâmina estar úmida com água ou álcool é um dos fatores indicados que comprometem a qualidade do esfregaço."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "disciplinaPelaIA": true,
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-25",
+  "iaModelo": "gemini-3.6-flash"
 }

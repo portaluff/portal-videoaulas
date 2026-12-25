@@ -3,15 +3,90 @@
   "disciplina": "cardiologia",
   "tema": "",
   "youtube": "5_YROAxqScE",
-  "professor": "",
+  "professor": "Antônio Alves de Couto",
   "data": "",
   "views": null,
   "duracao": 432,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula explica os mecanismos fisiopatológicos, auscultatórios e clínicos do estalido meso ou telessistólico associado ao prolapso da valva mitral e à Síndrome de Barlow.",
+  "resumo": [
+    {
+      "rotulo": "Prolapso da Valva Mitral",
+      "texto": "Ocorre por degeneração mixomatosa que acomete principalmente o folheto posterior da valva mitral."
+    },
+    {
+      "rotulo": "Alterações nas Cordoalhas",
+      "texto": "As cordoalhas tendíneas sofrem espessamento e tornam-se frágeis, podendo se romper e causar insuficiência mitral grave após os 50 anos."
+    },
+    {
+      "rotulo": "Mecanismo do Click/Estalido",
+      "texto": "A vibração aumentada das cordoalhas espessadas durante a sístole gera o ruído chamado estalido ou click meso/telessistólico entre B1 e B2."
+    },
+    {
+      "rotulo": "Sintomas e Enzima MAO",
+      "texto": "A deficiência da enzima monoamina oxidase (MAO) resulta em maior nível de catecolaminas, explicando sintomas como palpitação, dor no peito e dispneia."
+    },
+    {
+      "rotulo": "Síndrome de Barlow e AVC",
+      "texto": "A Síndrome de Barlow pode promover a formação de grumos de plaquetas nas cordoalhas, constituindo causa de AVC isquêmico em pacientes jovens."
+    },
+    {
+      "rotulo": "Tratamento e Achados",
+      "texto": "O manejo inclui o uso de beta-bloqueadores para reduzir a força contrátil e profilaxia antibiótica dentária, sendo comum haver sopro telessistólico associado."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a principal alteração estrutural na valva mitral responsável pelo prolapso descrito na aula?",
+      "opcoes": [
+        "Rotura traumática isolada do músculo papilar",
+        "Estenose calcificada do folheto anterior",
+        "Degeneração mixomatosa acometendo principalmente o folheto posterior",
+        "Espessamento fibroso exclusivo do átrio esquerdo"
+      ],
+      "correta": 3,
+      "explicacao": "Segundo o professor, o prolapso da valva mitral decorre de degeneração mixomatosa que acomete de forma predominante o folheto posterior."
+    },
+    {
+      "pergunta": "O que gera o som de estalido ou click meso/telessistólico na ausculta cardíaca?",
+      "opcoes": [
+        "A vibração exagerada das cordoalhas tendíneas espessadas na sístole",
+        "A abertura de uma valva aórtica estenosada",
+        "O choque do fluxo sanguíneo no septo interventricular",
+        "O refluxo de sangue no átrio direito durante a diástole"
+      ],
+      "correta": 1,
+      "explicacao": "A contração ventricular faz vibrar intensamente as cordoalhas espessadas, gerando o estalido característico entre B1 e B2."
+    },
+    {
+      "pergunta": "Por que o prolapso da valva mitral em jovens deve ser lembrado no diagnóstico de AVC?",
+      "opcoes": [
+        "Pelo descolamento mecânico do músculo papilar para as carótidas",
+        "Pela presença obrigatória de estenose aórtica grave",
+        "Pelo excesso de monoamina oxidase (MAO) circulante na artéria cerebral",
+        "Pela agregação e liberação de grumos de plaquetas formados nas cordoalhas valvares"
+      ],
+      "correta": 4,
+      "explicacao": "Agrupamentos de plaquetas formados nas cordoalhas podem se desprender e embolizar para o cérebro, causando AVC em pacientes jovens."
+    },
+    {
+      "pergunta": "Qual a razão apresentada na aula para a indicação de beta-bloqueadores nesses pacientes?",
+      "opcoes": [
+        "Reduzir a força de contração ventricular para prevenir a ruptura das cordoalhas",
+        "Erradicar infecções bacterianas nos folhetos valvares",
+        "Aumentar a atividade da enzima monoamina oxidase no cérebro",
+        "Estimular o crescimento de novas cordoalhas tendíneas"
+      ],
+      "correta": 1,
+      "explicacao": "Os beta-bloqueadores reduzem a força contrátil do coração, o que diminui a tensão e previne a ruptura das cordoalhas fragilizadas."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-25",
+  "iaModelo": "gemini-3.6-flash"
 }

@@ -3,15 +3,79 @@
   "disciplina": "engenharia-agricola",
   "tema": "",
   "youtube": "rXyEDPEP5Rw",
-  "professor": "",
+  "professor": "Marcos A. Teixeira",
   "data": "",
   "views": null,
   "duracao": 676,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula ensina a equacionar problemas de programação linear no Microsoft Excel e a utilizar o suplemento Solver para encontrar soluções ótimas.",
+  "resumo": [
+    {
+      "rotulo": "Uso de pacotes computacionais",
+      "texto": "Explica a importância de utilizar programas computacionais quando os problemas de programação linear fogem do modelo padrão Simplex e possuem restrições dinâmicas."
+    },
+    {
+      "rotulo": "Opções de softwares",
+      "texto": "Apresenta alternativas de programas de otimização disponíveis no mercado, ressaltando o Excel Solver e o LINDO como ferramentas abordadas no curso."
+    },
+    {
+      "rotulo": "Modelagem do problema",
+      "texto": "Demonstra o equacionamento algébrico do problema do incorporador, definindo variáveis de decisão, restrições de área, capital e mão de obra, além da função objetivo."
+    },
+    {
+      "rotulo": "Ativação do Solver no Excel",
+      "texto": "Mostra o caminho nas opções do Excel para ativar o suplemento Solver caso ele ainda não esteja visível na aba de Dados."
+    },
+    {
+      "rotulo": "Configuração dos parâmetros",
+      "texto": "Detalha como inserir as fórmulas das inequações nas células e configurar a função objetivo, variáveis e restrições na janela de parâmetros do Solver com o método LP Simplex."
+    },
+    {
+      "rotulo": "Resolução e recomendações",
+      "texto": "Exibe a solução ótima obtida pelo Solver e alerta sobre a impossibilidade de desfazer as alterações na planilha após confirmar a solução."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Por que o uso de pacotes computacionais como o Solver é recomendado para a maioria dos problemas reais de programação linear?",
+      "opcoes": [
+        "Porque o algoritmo Simplex manual não consegue resolver problemas de otimização.",
+        "Porque os pacotes impedem a inclusão de restrições de limitação física.",
+        "Porque os problemas reais raramente seguem o padrão clássico e exigem análises dinâmicas de restrições.",
+        "Porque o Excel elimina a necessidade de definir uma função objetivo para otimizar."
+      ],
+      "correta": 3,
+      "explicacao": "Segundo a aula, a grande maioria dos problemas do mundo real está fora do padrão simples e exige testar variações nas restrições para avaliar os impactos na solução."
+    },
+    {
+      "pergunta": "Qual método de solução deve ser selecionado na janela de Parâmetros do Solver para resolver um problema de programação linear?",
+      "opcoes": [
+        "Evolucionário",
+        "GRG Não Linear",
+        "Análise de Dados",
+        "LP Simplex"
+      ],
+      "correta": 4,
+      "explicacao": "O professor orienta alterar o método de solução padrão do Solver de GRG Não Linear para LP Simplex ao resolver problemas lineares."
+    },
+    {
+      "pergunta": "Qual é a principal recomendação preventiva feita ao aplicar o Solver a uma planilha?",
+      "opcoes": [
+        "Inserir apenas restrições do tipo igualdade perfeita nas células.",
+        "Desinstalar o suplemento após cada uso para não travar o Excel.",
+        "Manter um backup da planilha, pois o comando desfazer (Ctrl+Z) não reverte a solução aplicada pelo Solver.",
+        "Evitar o uso de fórmulas de multiplicação nas células de restrição."
+      ],
+      "correta": 3,
+      "explicacao": "O professor destaca que, após confirmar e manter os resultados do Solver, o Excel não permite utilizar o atalho Ctrl+Z para desfazer as alterações na planilha."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-25",
+  "iaModelo": "gemini-3.6-flash"
 }

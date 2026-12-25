@@ -3,15 +3,75 @@
   "disciplina": "engenharia-agricola",
   "tema": "",
   "youtube": "XybCdnVHqsI",
-  "professor": "",
+  "professor": "Talita Reis Antunes Pereira",
   "data": "",
   "views": null,
   "duracao": 216,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula apresenta a resolução passo a passo de um exercício do livro de Cálculo de James Stewart, calculando a derivada de uma função quadrática por meio da definição de limite.",
+  "resumo": [
+    {
+      "rotulo": "Enunciado do problema",
+      "texto": "Apresentação do exercício 21 do capítulo 2 (seção 2.8) do livro James Stewart Vol. 1, que pede para encontrar a derivada de f(t) = 5t - 9t² pela definição e determinar seus domínios."
+    },
+    {
+      "rotulo": "Aplicação da definição",
+      "texto": "Substituição da função f(t) na expressão do limite do quociente de diferenças que define a derivada."
+    },
+    {
+      "rotulo": "Desenvolvimento algébrico",
+      "texto": "Expansão do quadrado da soma no numerador, distribuição dos termos e simplificação algébrica."
+    },
+    {
+      "rotulo": "Cancelamento de termos",
+      "texto": "Eliminação dos termos opostos no numerador e fatoração do h em evidência para simplificar o quociente com o denominador."
+    },
+    {
+      "rotulo": "Cálculo do limite e domínio",
+      "texto": "Aplicação do limite quando h tende a zero para obter a derivada f'(t) = 5 - 18t, concluindo que o domínio de ambas as funções é o conjunto dos números reais."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a função cuja derivada se deseja encontrar no exercício?",
+      "opcoes": [
+        "f(t) = 5t - 9t",
+        "f(t) = 5t - 9t²",
+        "f(t) = 5 - 18t",
+        "f(t) = 9t² - 5t"
+      ],
+      "correta": 2,
+      "explicacao": "O exercício solicita explicitamente o cálculo da derivada da função f(t) = 5t - 9t² utilizando a definição de derivada."
+    },
+    {
+      "pergunta": "Qual é o resultado obtido para a derivada f'(t) ao final dos cálculos?",
+      "opcoes": [
+        "f'(t) = 18t - 5",
+        "f'(t) = 5t - 18",
+        "f'(t) = 5 - 18t",
+        "f'(t) = 5 - 9t"
+      ],
+      "correta": 3,
+      "explicacao": "Após colocar h em evidência, cancelar com o denominador e tomar o limite quando h tende a zero, resulta f'(t) = 5 - 18t."
+    },
+    {
+      "pergunta": "Quais são os domínios da função f(t) e de sua derivada f'(t)?",
+      "opcoes": [
+        "Ambos são o conjunto de todos os números reais.",
+        "Ambos estão restritos aos números reais positivos.",
+        "O domínio de f(t) é os reais e de f'(t) exclui o zero.",
+        "O domínio de f(t) é R e de f'(t) é R-."
+      ],
+      "correta": 1,
+      "explicacao": "Como f(t) e f'(t) são polinômios, o domínio de ambas as funções é o conjunto dos números reais (R)."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-25",
+  "iaModelo": "gemini-3.6-flash"
 }

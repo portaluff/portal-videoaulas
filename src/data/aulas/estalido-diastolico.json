@@ -3,15 +3,86 @@
   "disciplina": "cardiologia",
   "tema": "",
   "youtube": "ZK05CU3Layo",
-  "professor": "",
+  "professor": "Antônio Alves de Couto",
   "data": "",
   "views": null,
   "duracao": 276,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula aborda a gênese, a fisiopatologia e as condições clínicas associadas ao estalido diastólico de abertura valvar.",
+  "resumo": [
+    {
+      "rotulo": "Definição do Estalido",
+      "texto": "O estalido diastólico é um ruído de alta vibração que ocorre logo após a segunda bulha cardíaca quando uma válvula se abre sob forte gradiente de pressão."
+    },
+    {
+      "rotulo": "Mecanismo na Estenose Mitral",
+      "texto": "Com o estreitamento da válvula mitral, a pressão atriorial esquerda eleva-se muito em relação à ventricular, fazendo a válvula abrir-se ruidosa e turbulentamente."
+    },
+    {
+      "rotulo": "Requisitos Estruturais",
+      "texto": "Para que haja estalido, a válvula precisa preservar mobilidade estrutural, com pouca fibrose e ausência de calcificação acentuada."
+    },
+    {
+      "rotulo": "Significado do Desaparecimento",
+      "texto": "A redução da intensidade do estalido ao longo do tempo reflete o enrijecimento valvar por calcificação e fibrose, indicando agravamento da doença."
+    },
+    {
+      "rotulo": "Características Auscultatórias",
+      "texto": "O estalido de abertura é um ruído pancardíaco que difere do desdobramento da segunda bulha por ser audível em todos os focos do coração."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Em qual momento do ciclo cardíaco surge o estalido de abertura valvar?",
+      "opcoes": [
+        "Logo após a segunda bulha cardíaca",
+        "Antes da primeira bulha cardíaca",
+        "Imediatamente antes da sístole ventricular",
+        "Durante o meio da sístole"
+      ],
+      "correta": 1,
+      "explicacao": "O estalido diastólico de abertura ocorre na diástole, posicionando-se logo após a segunda bulha cardíaca."
+    },
+    {
+      "pergunta": "Quais características da válvula mitral são necessárias para gerar o estalido de abertura?",
+      "opcoes": [
+        "Rigidez completa dos folhetos valvares",
+        "Mobilidade preservada, pouca fibrose e ausência de calcificação grave",
+        "Fibrose difusa intensa com imobilidade valvar",
+        "Presença de calcificação maciça e ausência de mobilidade"
+      ],
+      "correta": 2,
+      "explicacao": "Para que a abertura seja ruidosa e produza o estalido, a válvula deve ser móvel e flexível, sem fibrose acentuada ou calcificação expressiva."
+    },
+    {
+      "pergunta": "O que indica a diminuição ou o desaparecimento do estalido diastólico na estenose mitral?",
+      "opcoes": [
+        "Cura espontânea da estenose",
+        "Diminuição do gradiente de pressão entre o átrio e o ventrículo",
+        "Piora clínica com avanço da fibrose e calcificação da válvula",
+        "Normalização do fluxo sanguíneo atrioventricular"
+      ],
+      "correta": 3,
+      "explicacao": "Conforme a válvula se calcifica e endurece ao longo dos anos, diminui sua mobilidade e o estalido deixa de ser audível, sinalizando piora da lesão."
+    },
+    {
+      "pergunta": "Como é caracterizada a propagação auscultatória do estalido de abertura valvar?",
+      "opcoes": [
+        "Pancardíaco, audível em todos os focos do coração",
+        "Inaudível no foco mitral",
+        "Audível exclusivamente no foco pulmonar",
+        "Restrito apenas à ponta do coração"
+      ],
+      "correta": 1,
+      "explicacao": "O estalido diastólico costuma ser um ruído pancardíaco, podendo ser auscultado em todos os focos cardíacos."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-25",
+  "iaModelo": "gemini-3.6-flash"
 }

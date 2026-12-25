@@ -3,15 +3,75 @@
   "disciplina": "engenharia-agricola",
   "tema": "",
   "youtube": "nUfMS9vqHSk",
-  "professor": "",
+  "professor": "Marcos A. Teixeira",
   "data": "",
   "views": null,
   "duracao": 496,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre a formulação de modelos de programação linear e sua resolução computacional no software LINDO.",
+  "resumo": [
+    {
+      "rotulo": "Uso de pacotes computacionais",
+      "texto": "Explica a importância do uso de pacotes computacionais para resolver problemas de otimização que estão fora do formato padrão do algoritmo Simplex."
+    },
+    {
+      "rotulo": "Opções de programas",
+      "texto": "Apresenta softwares disponíveis para programação linear, como o Excel Solver, LINDO, GAMS e APMonitor."
+    },
+    {
+      "rotulo": "Problema do incorporador",
+      "texto": "Modela o problema prático de um incorporador com restrições de área, capital e mão de obra, definindo a função objetivo e as inequivocações."
+    },
+    {
+      "rotulo": "Sintaxe no LINDO",
+      "texto": "Demonstra as regras de sintaxe do programa LINDO, incluindo as palavras-chave MAX/MIN, SUBJECT TO e END, além da formatação de números decimais."
+    },
+    {
+      "rotulo": "Interpretação dos resultados",
+      "texto": "Exibe a janela de relatórios do LINDO para identificar o valor ótimo da função objetivo, os valores das variáveis de decisão e a sobra de recursos."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual termo é utilizado na sintaxe do software LINDO para indicar o início da lista de restrições do modelo?",
+      "opcoes": [
+        "LIMITS",
+        "CONSTRAINTS",
+        "SUBJECT TO",
+        "RESTRICTIONS"
+      ],
+      "correta": 3,
+      "explicacao": "Na sintaxe do LINDO, o bloco de restrições deve ser precedido pelos comandos SUBJECT TO, ST ou S.T.."
+    },
+    {
+      "pergunta": "Qual regra de formatação numérica deve ser seguida ao digitar os dados de um modelo no LINDO?",
+      "opcoes": [
+        "Utilizar vírgula para separação de decimais.",
+        "Utilizar ponto decimal e evitar separadores de milhar.",
+        "Incluir unidades de medida como ha ou HH ao lado dos números.",
+        "Inserir frações diretamente sem converter em decimais."
+      ],
+      "correta": 2,
+      "explicacao": "Por ser um programa de padrão americano, o LINDO requer ponto para separar decimais, não aceita vírgulas, separadores de milhar nem unidades ao lado dos números."
+    },
+    {
+      "pergunta": "No relatório final de solução apresentado pelo LINDO para o problema do incorporador, qual o resultado ótimo da função objetivo?",
+      "opcoes": [
+        "1080000",
+        "2880",
+        "72",
+        "240"
+      ],
+      "correta": 1,
+      "explicacao": "O valor da função objetivo (Objective Function Value) retornado pelo LINDO ao resolver o problema foi 1080.000 (equivalente a R$ 1.080.000,00 de lucro)."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-25",
+  "iaModelo": "gemini-3.6-flash"
 }

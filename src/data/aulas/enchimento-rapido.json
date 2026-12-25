@@ -3,15 +3,71 @@
   "disciplina": "cardiologia",
   "tema": "",
   "youtube": "YBC2TexMmjk",
-  "professor": "",
+  "professor": "Antônio Alves de Couto",
   "data": "",
   "views": null,
   "duracao": 76,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre a fase de enchimento rápido do ciclo cardíaco, a pressão ventricular PD1 e a presença de terceira bulha (B3).",
+  "resumo": [
+    {
+      "rotulo": "Enchimento Rápido",
+      "texto": "O sangue passa abruptamente do átrio para o ventrículo porque o átrio apresenta pressão maior que o ventrículo."
+    },
+    {
+      "rotulo": "Conceito de PD1",
+      "texto": "A PD1 é a pressão reinante no ventrículo ao término da fase de enchimento rápido."
+    },
+    {
+      "rotulo": "Gênese da B3",
+      "texto": "Quando a pressão PD1 ventricular está aumentada, o paciente apresenta a terceira bulha cardíaca (B3)."
+    },
+    {
+      "rotulo": "Diferenciação das Bulhas",
+      "texto": "A B3 esquerda aumenta de intensidade com o handgrip, enquanto a B3 direita aumenta com a manobra de Rivero-Carvallo."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "O que motiva a passagem abrupta de sangue do átrio para o ventrículo na fase de enchimento rápido?",
+      "opcoes": [
+        "O refluxo de sangue proveniente das veias cavas",
+        "A contração ativa dos ventrículos durante a sístole",
+        "A pressão do átrio ser maior do que a do ventrículo",
+        "O fechamento das valvas semilunares aórticas"
+      ],
+      "correta": 3,
+      "explicacao": "O sangue desce abruptamente para o ventrículo porque o átrio possui uma pressão maior em relação ao ventrículo no início da fase."
+    },
+    {
+      "pergunta": "Como é definida a pressão denominada PD1 pelo professor?",
+      "opcoes": [
+        "Pressão reinante no ventrículo após o enchimento rápido",
+        "Pressão sistólica de pico medida na artéria aorta",
+        "Pressão reinante no átrio antes da sístole atrial",
+        "Pressão máxima atingida durante a ejeção ventricular"
+      ],
+      "correta": 1,
+      "explicacao": "PD1 é a pressão reinante no ventrículo ao final da fase de enchimento rápido."
+    },
+    {
+      "pergunta": "Qual manobra aumenta a intensidade da terceira bulha (B3) do ventrículo direito?",
+      "opcoes": [
+        "Handgrip",
+        "Manobra de Valsalva",
+        "Manobra de Rivero-Carvallo",
+        "Decúbito lateral esquerdo"
+      ],
+      "correta": 3,
+      "explicacao": "Segundo a aula, a B3 do ventrículo direito aumenta com a manobra de Rivero-Carvallo, enquanto a B3 esquerda aumenta com o handgrip."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-25",
+  "iaModelo": "gemini-3.6-flash"
 }
