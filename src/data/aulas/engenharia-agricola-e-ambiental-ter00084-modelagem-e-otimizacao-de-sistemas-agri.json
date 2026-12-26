@@ -3,15 +3,83 @@
   "disciplina": "engenharia-agricola",
   "tema": "",
   "youtube": "SKdFtjb43rs",
-  "professor": "",
+  "professor": "Marcos A. Teixeira",
   "data": "",
   "views": null,
   "duracao": 1430,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre a modelagem e os métodos de resolução de problemas de transporte na programação linear.",
+  "resumo": [
+    {
+      "rotulo": "Problemas de Transporte e Redes",
+      "texto": "Apresenta-se o problema de transporte como uma categoria especial de programação linear com representação em redes entre origens e destinos."
+    },
+    {
+      "rotulo": "Formulação do Modelo de Transporte",
+      "texto": "Mostra-se como estruturar as restrições de oferta e demanda e a função objetivo de custo, organizando os dados em formato de tabela."
+    },
+    {
+      "rotulo": "Regra do Canto Noroeste",
+      "texto": "Apresenta-se um método simples para obter uma solução inicial alocando a quantidade máxima possível a partir da célula superior esquerda."
+    },
+    {
+      "rotulo": "Método do Menor Custo",
+      "texto": "Explica-se como obter uma solução inicial heurística alocando prioritariamente recursos nas células de menor custo unitário de transporte."
+    },
+    {
+      "rotulo": "Aproximação de Vogel",
+      "texto": "Demonstra-se o cálculo de penalidades por linha e coluna para priorizar a alocação nas células que evitam maiores custos adicionais."
+    },
+    {
+      "rotulo": "Método Stepping-Stone",
+      "texto": "Explica-se como testar e otimizar uma solução inicial avaliando o impacto no custo ao fechar circuitos de alocação em células vazias."
+    },
+    {
+      "rotulo": "Casos Especiais e Aplicações",
+      "texto": "Discutem-se problemas não balanceados, rotas proibidas e diversas aplicações práticas da modelagem de transporte em redes reais."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "O que deve ser feito em um problema de transporte quando o total de oferta é superior ao total de demanda?",
+      "opcoes": [
+        "Eliminar a fábrica que possui a maior capacidade produtiva do modelo",
+        "Reduzir proporcionalmente a demanda de todos os depósitos até igualar a oferta",
+        "Aumentar artificialmente os custos de transporte das fábricas com maior produção",
+        "Criar um destino fictício com custo zero de transporte para absorver o excedente de oferta"
+      ],
+      "correta": 4,
+      "explicacao": "Quando o problema não está balanceado, cria-se uma origem ou destino fictício com custo zero de transporte para absorver o desequilíbrio mantendo o modelo balanceado."
+    },
+    {
+      "pergunta": "Como é calculada a penalidade no Método da Aproximação de Vogel?",
+      "opcoes": [
+        "Pela diferença entre a oferta total da linha e a demanda total da coluna",
+        "Pela razão entre o maior e o menor custo de transporte da tabela",
+        "Pela soma de todos os custos de transporte presentes naquela linha ou coluna",
+        "Pela diferença entre os dois menores custos de transporte de cada linha ou coluna"
+      ],
+      "correta": 4,
+      "explicacao": "A penalidade no método de Vogel representa a diferença entre a melhor e a segunda melhor opção de custo em cada linha ou coluna."
+    },
+    {
+      "pergunta": "Como o Método Stepping-Stone determina se uma solução atual é a solução ótima?",
+      "opcoes": [
+        "Verificando se o custo total é igual a zero",
+        "Comprovando que nenhuma célula vazia apresenta valor de variação de custo negativo ao fechar um circuito",
+        "Garantindo que todas as penalidades de Vogel sejam iguais a zero",
+        "Verificando se todas as células da tabela contêm valores inteiros positivos"
+      ],
+      "correta": 2,
+      "explicacao": "O teste pelo método Stepping-Stone indica a solução ótima quando todas as células vazias avaliadas apresentam variações de custo não negativas (zero ou positivas)."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-26",
+  "iaModelo": "gemini-3.6-flash"
 }

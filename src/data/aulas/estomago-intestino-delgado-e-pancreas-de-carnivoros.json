@@ -1,17 +1,89 @@
 {
   "titulo": "Estômago, intestino delgado e pâncreas de carnívoros.",
-  "disciplina": "a-classificar",
+  "disciplina": "anatomia-veterinaria",
   "tema": "",
   "youtube": "x-Jdjxci-Fk",
-  "professor": "",
+  "professor": "Marco Barbosa",
   "data": "",
   "views": null,
   "duracao": 204,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula apresenta a anatomia macroscópica do estômago, do intestino delgado e do pâncreas em carnívoros com o uso de peças anatômicas.",
+  "resumo": [
+    {
+      "rotulo": "Estrutura do estômago",
+      "texto": "O estômago de carnívoros possui formato em C, evidenciando a curvatura maior, a curvatura menor e a incisura angular."
+    },
+    {
+      "rotulo": "Fundo cego e esfíncter",
+      "texto": "A incisura cárdica limita superiormente o fundo cego do estômago, enquanto o esfíncter pilórico separa o estômago do intestino."
+    },
+    {
+      "rotulo": "Trajeto do duodeno",
+      "texto": "O duodeno se organiza na flexura cranial, porção descendente, flexura caudal, porção ascendente e flexura duodeno-jejunal."
+    },
+    {
+      "rotulo": "Jejuno, íleo e ceco",
+      "texto": "Após a flexura duodeno-jejunal inicia-se o jejuno, que se estende até o íleo na transição com o ceco e o intestino grosso."
+    },
+    {
+      "rotulo": "Anatomia do pâncreas",
+      "texto": "O pâncreas possui uma parte esquerda associada ao estômago, uma parte direita próxima ao duodeno e o corpo na junção de ambas."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual estrutura delimita a região superior denominada fundo cego no estômago de carnívoros?",
+      "opcoes": [
+        "Esfíncter pilórico",
+        "Flexura cranial",
+        "Incisura cárdica",
+        "Incisura angular"
+      ],
+      "correta": 3,
+      "explicacao": "Na explicação demonstrada na peça anatômica, a incisura cárdica delimita superiormente o fundo cego."
+    },
+    {
+      "pergunta": "Qual estrutura anatômica é responsável por separar o estômago do intestino delgado?",
+      "opcoes": [
+        "Ceco",
+        "Flexura duodeno-jejunal",
+        "Incisura angular",
+        "Esfíncter pilórico"
+      ],
+      "correta": 4,
+      "explicacao": "O esfíncter pilórico faz a transição e separação do estômago para o intestino delgado."
+    },
+    {
+      "pergunta": "Qual é a sequência correta dos segmentos e flexuras do duodeno descritos na aula?",
+      "opcoes": [
+        "Flexura cranial, porção descendente, flexura caudal, porção ascendente, flexura duodeno-jejunal",
+        "Flexura caudal, porção ascendente, flexura cranial, porção descendente",
+        "Flexura duodeno-jejunal, porção descendente, flexura cranial, porção ascendente",
+        "Flexura cranial, flexura duodeno-jejunal, porção ascendente, flexura caudal"
+      ],
+      "correta": 1,
+      "explicacao": "Conforme apresentado no vídeo, o duodeno segue da flexura cranial para a porção descendente, flexura caudal, porção ascendente e flexura duodeno-jejunal."
+    },
+    {
+      "pergunta": "Como se denomina a junção entre a parte esquerda e a parte direita do pâncreas dos carnívoros?",
+      "opcoes": [
+        "Flexura cranial",
+        "Ceco",
+        "Incisura cárdica",
+        "Corpo"
+      ],
+      "correta": 4,
+      "explicacao": "A união em formato de V entre a parte esquerda (junto ao estômago) e a parte direita (junto ao duodeno) chama-se corpo do pâncreas."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "disciplinaPelaIA": true,
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-26",
+  "iaModelo": "gemini-3.6-flash"
 }

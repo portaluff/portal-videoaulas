@@ -3,15 +3,75 @@
   "disciplina": "engenharia-agricola",
   "tema": "",
   "youtube": "FOd3-Xp1DZw",
-  "professor": "",
+  "professor": "Marcos A. Teixeira",
   "data": "",
   "views": null,
   "duracao": 2011,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula aborda os conceitos e aplicações da Análise de Sensibilidade na programação linear, exemplificando o cálculo com o método Simplex, o Solver do Excel e o programa LINDO.",
+  "resumo": [
+    {
+      "rotulo": "Conceito de Sensibilidade",
+      "texto": "A análise de sensibilidade determina o quanto as restrições ou os coeficientes da função objetivo podem variar sem alterar a solução ótima encontrada."
+    },
+    {
+      "rotulo": "Cálculo via Simplex",
+      "texto": "A partir do tableau final do método Simplex, utilizam-se as submatrizes e vetores não pertencentes à matriz identidade para calcular os limites de variação (deltas)."
+    },
+    {
+      "rotulo": "Relatório do Solver",
+      "texto": "Demonstra como interpretar o relatório de sensibilidade gerado pelo Excel Solver, identificando preço sombra, custos reduzidos e limites permitidos de variação."
+    },
+    {
+      "rotulo": "Exemplo Prático Gerencial",
+      "texto": "Apresenta a modelagem de produção de laranjas, suco e geleia para demonstrar como o preço sombra orienta decisões de financiamento e compra de matéria-prima."
+    },
+    {
+      "rotulo": "Relatório no LINDO",
+      "texto": "Compara os resultados obtidos no Solver com a saída de sensibilidade do software LINDO, ressaltando a equivalência das informações fornecidas."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "O que representa o Preço Sombra (ou Preço Dual) no relatório de sensibilidade de um modelo de otimização?",
+      "opcoes": [
+        "O custo marginal para introduzir uma nova variável de decisão no modelo.",
+        "O limite máximo de variação que a função objetivo pode sofrer antes de perder a otimização.",
+        "O impacto gerado na função objetivo a cada unidade acrescentada à limitação de uma restrição.",
+        "A quantidade de sobra de recurso não utilizado na solução ótima do problema."
+      ],
+      "correta": 3,
+      "explicacao": "O preço sombra representa a variação no valor da função objetivo (como o lucro) para cada unidade adicional disponibilizada do recurso de uma restrição."
+    },
+    {
+      "pergunta": "O que indica um preço sombra igual a zero para uma determinada restrição?",
+      "opcoes": [
+        "Que o recurso associado a essa restrição sobrou na solução ótima e seu aumento não altera a função objetivo.",
+        "Que a variável associada a essa restrição deve ser removida da produção.",
+        "Que a restrição é a mais limitante do sistema e precisa ser ampliada com urgência.",
+        "Que houve um erro de modelagem matemática ou de execução no algoritmo Simplex."
+      ],
+      "correta": 1,
+      "explicacao": "Recursos que não tiveram seu limite totalmente atingido na solução ótima (folga positiva) possuem preço sombra zero, pois adicionar mais desse recurso não trará ganho à função objetivo."
+    },
+    {
+      "pergunta": "Em relação às variáveis de decisão, qual é o significado do Custo Reduzido em um relatório de sensibilidade?",
+      "opcoes": [
+        "O quanto o custo ou coeficiente da variável precisa ser reduzido para que ela passe a compor a solução ótima.",
+        "O percentual de desconto no preço de venda necessário para escoar a produção excedente.",
+        "O limite de tolerância para alteração na quantidade produzida sem necessidade de recalcular o modelo.",
+        "O lucro total obtido com a comercialização das unidades produzidas na solução ótima."
+      ],
+      "correta": 1,
+      "explicacao": "Para produtos/variáveis que não entraram na solução ótima (quantidade zero), o custo reduzido indica o valor exato pelo qual o custo deve diminuir (ou o lucro aumentar) para que valha a pena produzi-los."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-26",
+  "iaModelo": "gemini-3.6-flash"
 }
