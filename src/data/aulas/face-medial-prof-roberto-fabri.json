@@ -7,11 +7,85 @@
   "data": "",
   "views": null,
   "duracao": 658,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "O professor Roberto Fabri demonstra a neuroanatomia da face medial e inferior do hemisfério cerebral em espécime anatômico, destacando giros, sulcos e estruturas comissurais.",
+  "resumo": [
+    {
+      "rotulo": "Fórnix e Corpo Caloso",
+      "texto": "Identificação das comissuras inter-hemisféricas e conjuntos de fibras brancas, ressaltando a continuidade do terceiro ventrículo com as estruturas telencefálicas."
+    },
+    {
+      "rotulo": "Divisões do Corpo Caloso",
+      "texto": "Descrição anatômica das porções do corpo caloso, incluindo o esplênio, o tronco, o joelho, o rostro e a lâmina rostral."
+    },
+    {
+      "rotulo": "Área Septal e Septo Pelúcido",
+      "texto": "Localização da área septal e do septo pelúcido, estrutura ependimária responsável por separar os ventrículos laterais direito e esquerdo."
+    },
+    {
+      "rotulo": "Giro do Cíngulo e Lóbulo Paracentral",
+      "texto": "Apresentação do giro do cíngulo, pertencente ao circuito de Papez, e do lóbulo paracentral, responsável pelo controle motor e sensorial dos membros inferiores."
+    },
+    {
+      "rotulo": "Precúneo, Cúneo e Córtex Visual",
+      "texto": "Delimitação do precúneo, do cúneo entre os sulcos parietocipital e calcarino, e da área visual primária nas bordas do sulco calcarino."
+    },
+    {
+      "rotulo": "Face Inferior e Giro Parahipocampal",
+      "texto": "Exposição dos sulcos e giros da face inferior, destacando o giro parahipocampal, a área entorrenal e o úncus associados ao sistema límbico."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual estrutura formada por fibras transversais une ponto a ponto os dois hemisférios cerebrais?",
+      "opcoes": [
+        "Septo pelúcido",
+        "Fórnix",
+        "Corpo caloso",
+        "Comissura anterior"
+      ],
+      "correta": 3,
+      "explicacao": "O corpo caloso é a grande comissura neocortical composta por fibras transversais que conectam os dois hemisférios cerebrais."
+    },
+    {
+      "pergunta": "O lóbulo paracentral corresponde à projeção medial de quais giros da face superolateral?",
+      "opcoes": [
+        "Giro do cíngulo e giro lingual",
+        "Giros occipitotemporais medial e lateral",
+        "Giros frontais médio e inferior",
+        "Giros pré-central e pós-central"
+      ],
+      "correta": 4,
+      "explicacao": "O lóbulo paracentral é a representação medial dos giros pré-central (motor) e pós-central (sensorial), relacionada à motricidade e sensibilidade dos membros inferiores."
+    },
+    {
+      "pergunta": "A área visual primária (córtex calcarino) localiza-se na anatomia do hemisfério cerebral em torno de qual sulco?",
+      "opcoes": [
+        "Sulco calcarino",
+        "Sulco do cíngulo",
+        "Sulco colateral",
+        "Sulco parietocipital"
+      ],
+      "correta": 1,
+      "explicacao": "A área visual primária fica situada ao longo das bordas e lábios do sulco calcarino, no lobo occipital."
+    },
+    {
+      "pergunta": "A projeção anterior em forma de gancho do giro parahipocampal, relacionada ao sistema límbico e olfato, é chamada de:",
+      "opcoes": [
+        "Esplênio",
+        "Rostro",
+        "Precúneo",
+        "Úncus"
+      ],
+      "correta": 4,
+      "explicacao": "O úncus é a extremidade anterior curva do giro parahipocampal, envolvida em funções olfatórias e no sistema límbico."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-27",
+  "iaModelo": "gemini-3.6-flash"
 }

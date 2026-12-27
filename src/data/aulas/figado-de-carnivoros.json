@@ -1,17 +1,77 @@
 {
   "titulo": "Fígado de Carnívoros",
-  "disciplina": "a-classificar",
+  "disciplina": "anatomia-veterinaria",
   "tema": "",
   "youtube": "qKQPvxNt3DU",
   "professor": "",
   "data": "",
   "views": null,
   "duracao": 128,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula prática demonstrando as faces e a divisão dos lobos anatômicos do fígado de carnívoros.",
+  "resumo": [
+    {
+      "rotulo": "Faces hepáticas",
+      "texto": "O fígado de carnívoro apresenta a face parietal (ou diafragmática), voltada para o diafragma, e a face visceral, direcionada para as vísceras abdominais."
+    },
+    {
+      "rotulo": "Orientação anatômica",
+      "texto": "A localização da vesícula biliar serve como referência anatômica principal para determinar o lado direito do fígado."
+    },
+    {
+      "rotulo": "Lobos direito e esquerdo",
+      "texto": "Os lobos hepáticos direito e esquerdo dividem-se, cada um, em porções medial e lateral."
+    },
+    {
+      "rotulo": "Lobo quadrado",
+      "texto": "O lobo quadrado situa-se na face visceral, localizado centralmente entre os lobos principais e contornando a vesícula biliar."
+    },
+    {
+      "rotulo": "Lobo caudado",
+      "texto": "O lobo caudado é constituído pelo processo caudado, mais à direita e contendo a impressão renal, e pelo processo papilar, mais à esquerda."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual estrutura é utilizada como referência anatômica para identificar o lado direito do fígado de carnívoro?",
+      "opcoes": [
+        "Impressão renal",
+        "Diafragma",
+        "Vesícula biliar",
+        "Processo papilar"
+      ],
+      "correta": 3,
+      "explicacao": "Na aula é destacado que, para orientar os lados direito e esquerdo do fígado, observa-se a vesícula biliar, que fica do lado direito."
+    },
+    {
+      "pergunta": "Como são subdivididos os lobos hepáticos direito e esquerdo nos carnívoros?",
+      "opcoes": [
+        "Em lobo anterior e lobo posterior",
+        "Em lobo medial e lobo lateral",
+        "Em lobo dorsal e lobo ventral",
+        "Em lobo cranial e lobo caudal"
+      ],
+      "correta": 2,
+      "explicacao": "Tanto o lobo direito quanto o lobo esquerdo possuem divisões medial e lateral."
+    },
+    {
+      "pergunta": "Quais processos constituem o lobo caudado do fígado de carnívoro?",
+      "opcoes": [
+        "Processo medial e processo lateral",
+        "Processo visceral e processo parietal",
+        "Processo renal e processo biliar",
+        "Processo caudado e processo papilar"
+      ],
+      "correta": 4,
+      "explicacao": "O lobo caudado divide-se no processo caudado (onde fica a impressão renal) e no processo papilar."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "disciplinaPelaIA": true,
+  "idioma": "pt",
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-27",
+  "iaModelo": "gemini-3.6-flash"
 }

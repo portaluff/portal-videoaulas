@@ -1,17 +1,73 @@
 {
   "titulo": "Figado de suíno",
-  "disciplina": "a-classificar",
+  "disciplina": "anatomia-veterinaria",
   "tema": "",
   "youtube": "221F6qlev3g",
   "professor": "",
   "data": "",
   "views": null,
   "duracao": 120,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Esta videoaula aborda os aspectos anatômicos da peça do fígado de suíno, detalhando suas faces, divisões lobares e o trajeto dos ductos biliares.",
+  "resumo": [
+    {
+      "rotulo": "Faces Hepáticas",
+      "texto": "O fígado de suíno apresenta uma face parietal (ou diafragmática) e uma face visceral."
+    },
+    {
+      "rotulo": "Lobos Direito e Esquerdo",
+      "texto": "Na face parietal, o lobo direito se divide em direito medial e direito lateral, enquanto o lobo esquerdo se divide em esquerdo medial e esquerdo lateral."
+    },
+    {
+      "rotulo": "Face Visceral e Processos",
+      "texto": "Na face visceral observa-se o lobo quadrado e o processo caudado do lobo caudado. No suíno, não há o processo papilar nem a impressão renal."
+    },
+    {
+      "rotulo": "Ductos Biliares",
+      "texto": "Os ductos hepáticos direito e esquerdo se unem formando o ducto hepático comum, que por sua vez se liga ao ducto cístico para formar o ducto colédoco."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Como são subdivididos os lobos direito e esquerdo no fígado do suíno?",
+      "opcoes": [
+        "Lobo direito medial, direito lateral, esquerdo medial e esquerdo lateral",
+        "Lobo direito anterior e lobo esquerdo posterior",
+        "Lobo direito superficial e lobo esquerdo profundo",
+        "Lobo direito cranial e lobo esquerdo caudal"
+      ],
+      "correta": 1,
+      "explicacao": "Tanto o lobo direito quanto o lobo esquerdo do fígado do suíno são subdivididos em partes medial e lateral."
+    },
+    {
+      "pergunta": "Qual estrutura do lobo caudado está ausente no fígado do suíno?",
+      "opcoes": [
+        "Lobo quadrado",
+        "Vesícula biliar",
+        "Processo papilar",
+        "Processo caudado"
+      ],
+      "correta": 3,
+      "explicacao": "O fígado de suíno possui apenas o processo caudado do lobo caudado, não apresentando o processo papilar."
+    },
+    {
+      "pergunta": "Qual a sequência correta de junção dos ductos biliares descrita na aula?",
+      "opcoes": [
+        "Ductos hepáticos direito e esquerdo formam o ducto hepático comum, que se junta ao ducto cístico para formar o ducto colédoco",
+        "Ductos hepáticos direito e esquerdo formam o ducto cístico, que se junta ao colédoco",
+        "Ducto hepático direito e ducto cístico formam diretamente o ducto colédoco",
+        "Ducto cístico e ducto colédoco formam o ducto hepático comum"
+      ],
+      "correta": 1,
+      "explicacao": "Os ductos hepáticos direito e esquerdo unem-se no ducto hepático comum, que se liga ao ducto cístico vindo da vesícula biliar para dar origem ao ducto colédoco."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "disciplinaPelaIA": true,
+  "idioma": "pt",
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-27",
+  "iaModelo": "gemini-3.6-flash"
 }

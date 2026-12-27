@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Física Moderna",
   "youtube": "AR1pOzgUtdU",
-  "professor": "",
+  "professor": "Jorge Sá Martins",
   "data": "",
   "views": null,
   "duracao": 1019,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula apresenta a extensão da equação de Schrödinger para 2 e 3 dimensões espaciais e demonstra a resolução da caixa rígida bidimensional usando separação de variáveis.",
+  "resumo": [
+    {
+      "rotulo": "Formulação em 2 e 3 Dimensões",
+      "texto": "A equação de Schrödinger é estendida para duas e três dimensões introduzindo derivadas parciais de segunda ordem para cada coordenada espacial, associadas ao operador Laplaciano."
+    },
+    {
+      "rotulo": "Equação Independente do Tempo",
+      "texto": "Ao buscar soluções separáveis no tempo e no espaço, obtém-se a equação de Schrödinger independente do tempo para os estados estacionários do sistema."
+    },
+    {
+      "rotulo": "Caixa Rígida Bidimensional",
+      "texto": "Modelam-se os estados de uma partícula confinada em uma região plana por um potencial nulo em seu interior e infinito nas suas fronteiras e exterior."
+    },
+    {
+      "rotulo": "Separação de Variáveis Espaciais",
+      "texto": "A função de onda espacial bidimensional é escrita como o produto de duas funções de uma única variável, reduzindo a equação diferencial parcial a duas equações diferenciais ordinárias idênticas à do oscilador harmônico."
+    },
+    {
+      "rotulo": "Condições de Contorno e Quantização",
+      "texto": "A imposição de nulo da função de onda nas paredes da caixa determina os autovalores de energia, os quais dependem de dois números quânticos inteiros independentes."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Como a equação de Schrödinger é modificada ao passar de 1 para 2 ou 3 dimensões espaciais?",
+      "opcoes": [
+        "Com a limitação de que a energia potencial deve ser estritamente constante em todo o espaço.",
+        "Com a inclusão do operador Laplaciano, que soma as derivadas parciais de segunda ordem em relação às coordenadas espaciais.",
+        "Com o surgimento de um potencial vetorial imaginário obrigatoriamente dependente da massa.",
+        "Com a eliminação completa dos termos de derivada em relação ao tempo."
+      ],
+      "correta": 2,
+      "explicacao": "Na extensão espacial para 2 ou 3 dimensões, surgem termos de derivadas parciais de ordem 2 para cada coordenada espacial adicional, representados pelo operador Laplaciano."
+    },
+    {
+      "pergunta": "Qual técnica matemática é utilizada na aula para resolver a equação diferencial parcial no interior da caixa rígida bidimensional?",
+      "opcoes": [
+        "Separação de variáveis, propondo que a função de onda espacial é o produto de duas funções de uma variável só.",
+        "Transformada de Laplace aplicada exclusivamente à variável temporal.",
+        "Aproximação de campo médio para partículas de massa nula.",
+        "Desenvolvimento em série de potências sem aplicação de condições de contorno."
+      ],
+      "correta": 1,
+      "explicacao": "Ao propor que a função espacial psi(x,y) pode ser escrita como o produto X(x)Y(y), transforma-se a equação diferencial parcial em duas equações diferenciais ordinárias."
+    },
+    {
+      "pergunta": "Qual é o resultado da aplicação das condições de contorno nas paredes da caixa rígida bidimensional de lado a?",
+      "opcoes": [
+        "A eliminação dos termos em seno, restando apenas contribuições exponenciais complexas.",
+        "A restrição de que ambos os números quânticos devam ter obrigatoriamente o mesmo valor.",
+        "A eliminação dos termos em cosseno e a quantização das componentes do vetor de onda em múltiplos inteiros de pi/a.",
+        "A continuidade da energia, permitindo qualquer valor positivo para o estado fundamental."
+      ],
+      "correta": 3,
+      "explicacao": "Para anular a função de onda nas bordas x=0, y=0, x=a e y=a, os termos em cosseno são anulados e as componentes kx e ky ficam restritas a nx*pi/a e ny*pi/a."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-27",
+  "iaModelo": "gemini-3.6-flash"
 }

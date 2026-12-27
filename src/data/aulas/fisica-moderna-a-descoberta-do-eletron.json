@@ -3,15 +3,79 @@
   "disciplina": "fisica",
   "tema": "Física Moderna",
   "youtube": "b38uMu55V-A",
-  "professor": "",
+  "professor": "Jorge Simões De Sá Martins",
   "data": "",
   "views": null,
   "duracao": 829,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula aborda o contexto histórico e experimental da descoberta do elétron por J.J. Thomson a partir dos estudos com raios catódicos e descargas elétricas em gases rarefeitos.",
+  "resumo": [
+    {
+      "rotulo": "Hipótese Atômica e Dalton",
+      "texto": "Com as leis das proporções definidas e múltiplas de Dalton, a matéria parecia ser formada por átomos indivisíveis, confirmando a intuição dos antigos gregos."
+    },
+    {
+      "rotulo": "Experimentos de Faraday",
+      "texto": "Faraday observou descargas elétricas em tubos com gases rarefeitos, identificando uma luminosidade catódica constante que respondia a objetos eletrizados."
+    },
+    {
+      "rotulo": "Raios Catódicos e Crookes",
+      "texto": "Crookes aperfeiçoou as ampolas de vácuo e demonstrou a deflexão dos raios catódicos por campos magnéticos, indicando comportamento de cargas negativas."
+    },
+    {
+      "rotulo": "O Impasse do Campo Elétrico",
+      "texto": "Inicialmente, os raios catódicos pareciam ser afetados por campos magnéticos, mas não por campos elétricos, gerando uma aparente contradição teórica."
+    },
+    {
+      "rotulo": "Solução por J.J. Thomson",
+      "texto": "Utilizando bombas de vácuo mais eficientes para remover o gás residual, Thomson conseguiu demonstrar a deflexão dos raios catódicos por um campo elétrico."
+    },
+    {
+      "rotulo": "Razão Carga-Massa e o Elétron",
+      "texto": "Thomson determinou a razão carga-massa (e/m) dos raios catódicos, constatando ser cerca de 2.000 vezes maior do que a do íon de hidrogênio e independente do material do catodo."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual observação inicial de Faraday sugeriu que a luminosidade catódica estava associada a cargas elétricas negativas?",
+      "opcoes": [
+        "O desaparecimento total da luminosidade ao aumentar a voltagem da pilha",
+        "A variação da cor da luminosidade conforme o tipo de gás utilizado",
+        "A atração ou repulsão da luminosidade ao aproximar um objeto eletrizado",
+        "A emissão de calor intenso no eletrodo positivo da ampola"
+      ],
+      "correta": 3,
+      "explicacao": "Faraday notou que a luminosidade catódica era atraída por objetos carregados positivamente e repelida por objetos carregados negativamente."
+    },
+    {
+      "pergunta": "Por que os experimentos iniciais não conseguiam demonstrar a deflexão dos raios catódicos por um campo elétrico?",
+      "opcoes": [
+        "Porque a voltagem aplicada aos eletrodos era excessivamente baixa",
+        "Porque o gás residual na ampola impedia a ação do campo elétrico sobre o feixe",
+        "Porque o campo magnético terrestre neutralizava a carga elétrica das partículas",
+        "Porque os raios catódicos não possuíam massa nem carga elétrica"
+      ],
+      "correta": 2,
+      "explicacao": "A presença de gás residual na ampola criava um efeito que impedia a deflexão elétrica; ao produzir um vácuo superior com novas bombas, Thomson obteve o desvio esperado."
+    },
+    {
+      "pergunta": "O que Thomson concluiu ao observar que a razão carga-massa (e/m) dos raios catódicos era independente do metal usado no catodo?",
+      "opcoes": [
+        "Que o elétron é uma partícula subatômica presente no átomo de qualquer substância",
+        "Que os raios catódicos eram ondas eletromagnéticas puras sem partículas",
+        "Que a massa do elétron variava de acordo com a voltagem do circuito",
+        "Que o átomo de hidrogênio não possuía carga elétrica positiva em sua estrutura"
+      ],
+      "correta": 1,
+      "explicacao": "Como a razão e/m permanecia rigorosamente a mesma para qualquer material metálico utilizado no catodo, Thomson concluiu que os elétrons são constituintes universais de todos os átomos."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-27",
+  "iaModelo": "gemini-3.6-flash"
 }

@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Física Moderna",
   "youtube": "FOdzJ-NPqg4",
-  "professor": "",
+  "professor": "Jorge Sá Martins",
   "data": "",
   "views": null,
   "duracao": 536,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula associa a visão corpuscular e a visão ondulatória da radiação eletromagnética para introduzir o conceito de densidade de probabilidade na mecânica quântica.",
+  "resumo": [
+    {
+      "rotulo": "Aspectos Corpuscular e Ondulatório",
+      "texto": "O professor estabelece uma ponte entre o aspecto corpuscular da radiação, relacionado à contagem de fótons, e o ondulatório, associado à intensidade da função de onda."
+    },
+    {
+      "rotulo": "Potência e Contagem de Fótons",
+      "texto": "A potência da radiação em uma determinada região do anteparo é calculada multiplicando a intensidade pela área, permitindo determinar o número de fótons dividindo a potência pela energia de um fóton individual."
+    },
+    {
+      "rotulo": "Frequência Relativa e Probabilidade",
+      "texto": "Ao calcular a razão entre o número de fótons em um trecho do anteparo e o número total de fótons, o limite quando o número total tende ao infinito fornece a probabilidade de detecção do fóton naquela região."
+    },
+    {
+      "rotulo": "Conceito Geral de Densidade",
+      "texto": "Revisam-se os conceitos de densidade linear de massa e densidade de carga em uma corda ou fio, destacando como distribuições não uniformes variam com a posição x."
+    },
+    {
+      "rotulo": "Densidade de Probabilidade",
+      "texto": "Define-se a densidade de probabilidade P(x) como sendo proporcional à intensidade I(x) da onda e, portanto, ao quadrado da amplitude da função de onda."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Como o número de fótons incidente em um trecho de largura Delta x do anteparo é determinado a partir da intensidade I(x)?",
+      "opcoes": [
+        "Multiplicando a intensidade pela frequência da onda e pela constante de Planck.",
+        "Dividindo a potência total incidente no trecho pela energia de um único fóton.",
+        "Subtraindo a energia do fóton da intensidade luminosa total.",
+        "Dividindo a área do trecho pela velocidade da luz."
+      ],
+      "correta": 2,
+      "explicacao": "A energia total enviada ao trecho por unidade de tempo (potência) é dividida pela energia individual de cada fóton (hf) para obter a taxa de chegada de fótons."
+    },
+    {
+      "pergunta": "O que resulta do limite da frequência relativa de detecção de fótons em um determinado trecho quando o número total de fótons enviados tende ao infinito?",
+      "opcoes": [
+        "A velocidade de propagação do pacote de ondas.",
+        "A constante de Planck dividida pela frequência.",
+        "A densidade linear de massa do anteparo.",
+        "A probabilidade de encontrar um fóton naquele trecho."
+      ],
+      "correta": 4,
+      "explicacao": "Na abordagem estatística apresentada, a probabilidade é definida como o limite da frequência relativa de fótons detectados no trecho quando a amostragem N cresce infinitamente."
+    },
+    {
+      "pergunta": "A densidade de probabilidade P(x) de detecção de um fóton no anteparo é proporcional a qual grandeza ondulatória?",
+      "opcoes": [
+        "À intensidade da onda e ao quadrado da amplitude de sua função de onda.",
+        "Ao comprimento de onda elevado à terceira potência.",
+        "À velocidade de fase da onda eletromagnética.",
+        "À densidade linear de massa da fonte emissora."
+      ],
+      "correta": 1,
+      "explicacao": "Conforme deduzido na aula, a densidade de probabilidade P(x) é proporcional à intensidade I(x), que é proporcional ao quadrado da amplitude [A(x)]^2 da função de onda."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-27",
+  "iaModelo": "gemini-3.6-flash"
 }
