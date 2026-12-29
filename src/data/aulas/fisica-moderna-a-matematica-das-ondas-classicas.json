@@ -3,15 +3,71 @@
   "disciplina": "fisica",
   "tema": "Física Moderna",
   "youtube": "chSTdYfwpOg",
-  "professor": "",
+  "professor": "Jorge Simões De Sá Martins",
   "data": "",
   "views": null,
   "duracao": 543,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre a caracterização matemática de ondas clássicas e sua relação com a equação de onda unidimensional.",
+  "resumo": [
+    {
+      "rotulo": "Forma funcional da onda",
+      "texto": "Uma onda unidimensional que se propaga com velocidade v é descrita por uma função cujo argumento depende da combinação (x - vt) ou (x + vt)."
+    },
+    {
+      "rotulo": "Equação de onda clássica",
+      "texto": "A equação diferencial de onda unidimensional conecta a derivada segunda espacial com a derivada segunda temporal dividida pelo quadrado da velocidade de propagação."
+    },
+    {
+      "rotulo": "Teoria quântica não-relativística",
+      "texto": "A formulação quântica da matéria pode ser iniciada de forma não-relativística, ao contrário da radiação eletromagnética que exige abordagem relativística simultânea."
+    },
+    {
+      "rotulo": "Energia do campo eletromagnético",
+      "texto": "A energia contida em um elemento de volume para uma onda eletromagnética é proporcional ao quadrado da intensidade do campo elétrico."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a forma funcional matemática que descreve uma onda unidimensional propagando-se no sentido positivo do eixo x?",
+      "opcoes": [
+        "f(x + vt)",
+        "f(x - vt)",
+        "f(x · vt)",
+        "f(x / vt)"
+      ],
+      "correta": 2,
+      "explicacao": "O sinal de menos no argumento f(x - vt) indica que a onda está se propagando no sentido positivo do eixo x."
+    },
+    {
+      "pergunta": "Como a velocidade v aparece na equação de onda clássica unidimensional?",
+      "opcoes": [
+        "Multiplicando a derivada espacial como v²",
+        "Dividindo a derivada espacial como 1/v",
+        "Multiplicando a derivada temporal como v",
+        "Dividindo a derivada temporal como 1/v²"
+      ],
+      "correta": 4,
+      "explicacao": "A equação de onda é dada por ∂²f/∂x² = (1/v²) ∂²f/∂t², garantindo a consistência dimensional entre espaço e tempo."
+    },
+    {
+      "pergunta": "A energia contida em um determinado volume dV sob a ação de uma onda eletromagnética é proporcional a qual quantidade?",
+      "opcoes": [
+        "À derivada primeira do campo elétrico",
+        "Ao quadrado do campo elétrico",
+        "Ao cubo do tempo de propagação",
+        "À frequência da onda"
+      ],
+      "correta": 2,
+      "explicacao": "A densidade de energia eletromagnética no vácuo é proporcional ao quadrado da amplitude do campo elétrico [E(r,t)]²."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-29",
+  "iaModelo": "gemini-3.6-flash"
 }

@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Física Moderna",
   "youtube": "dGmyxDPJNRQ",
-  "professor": "",
+  "professor": "Jorge Sá Martins",
   "data": "",
   "views": null,
   "duracao": 580,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula introdutória sobre mecânica quântica, abordando a função de onda, a dualidade onda-partícula e a hipótese de de Broglie.",
+  "resumo": [
+    {
+      "rotulo": "Função de onda",
+      "texto": "O professor introduz a função de onda quântica como o conceito fundamental que os estudantes devem dominar conceitualmente e operacionalmente."
+    },
+    {
+      "rotulo": "Dualidade onda-partícula",
+      "texto": "As equações E = hf e p = h/λ conectam propriedades corpusculares e ondulatórias da radiação através da constante de Planck."
+    },
+    {
+      "rotulo": "Princípio de simplicidade",
+      "texto": "A física se baseia no princípio epistemológico da simplicidade (navalha de Ockham) e na busca por simetria na natureza para construir hipóteses teoricamente sólidas."
+    },
+    {
+      "rotulo": "Hipótese de de Broglie",
+      "texto": "Louis de Broglie propôs estender a dualidade onda-partícula, observada na radiação eletromagnética, para partículas materiais como elétrons e prótons."
+    },
+    {
+      "rotulo": "Quantização do momento angular",
+      "texto": "A hipótese de de Broglie permite deduzir a regra de quantização do momento angular proposta intuitivamente por Bohr para o átomo de hidrogênio."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual conceito é apontado pelo professor como fundamental para o entendimento conceitual e operacional da mecânica quântica?",
+      "opcoes": [
+        "O efeito fotoelétrico",
+        "A experiência de Young",
+        "A função de onda quântica",
+        "A constante de Rydberg"
+      ],
+      "correta": 3,
+      "explicacao": "O professor enfatiza que o principal objetivo do capítulo é garantir que os estudantes compreendam o significado conceitual e operacional da função de onda."
+    },
+    {
+      "pergunta": "Quais relações matemáticas expressam a dualidade onda-partícula para a radiação eletromagnética segundo a aula?",
+      "opcoes": [
+        "E = hf e p = h/λ",
+        "E = mc² e p = mv",
+        "L = nħ e 2πr = nλ",
+        "F = ma e W = Fd"
+      ],
+      "correta": 1,
+      "explicacao": "As igualdades E = hf e p = h/λ relacionam grandezas típicas de corpúsculos (energia e momento) a grandezas de natureza ondulatória (frequência e comprimento de onda)."
+    },
+    {
+      "pergunta": "Qual foi a principal ideia proposta por Louis de Broglie discutida pelo professor?",
+      "opcoes": [
+        "O elétron não possui momento angular ao girar ao redor do núcleo.",
+        "A constante de Planck varia conforme o sistema de referência.",
+        "Apenas fótons possuem comportamento ondulatório na natureza.",
+        "A dualidade onda-partícula se aplica também a corpos materiais, e não apenas à radiação."
+      ],
+      "correta": 4,
+      "explicacao": "De Broglie propôs que a dualidade onda-partícula não era restrita à radiação eletromagnética, devendo ser estendida também às partículas materiais."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-29",
+  "iaModelo": "gemini-3.6-flash"
 }

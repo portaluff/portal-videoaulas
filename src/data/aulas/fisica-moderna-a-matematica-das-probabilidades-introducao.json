@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Física Moderna",
   "youtube": "VcCemHGuzJw",
-  "professor": "",
+  "professor": "Jorge Sá Martins",
   "data": "",
   "views": null,
   "duracao": 600,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "O professor discute o caráter probabilístico da física quântica a partir da experiência da dupla fenda e revisa os conceitos fundamentais de probabilidade.",
+  "resumo": [
+    {
+      "rotulo": "Caráter Corpuscular e Onda",
+      "texto": "Ao reduzir a intensidade de um feixe de luz na experiência da dupla fenda, os fótons chegam individualmente aos detectores como partículas inteiras, embora sua propagação seja descrita por uma onda."
+    },
+    {
+      "rotulo": "Impossibilidade Determinística",
+      "texto": "Não é possível prever com exatidão a posição final de chegada de um fóton individual no anteparo, sendo necessário recorrer a uma descrição probabilística."
+    },
+    {
+      "rotulo": "Frequência Relativa",
+      "texto": "A frequência relativa de um evento é calculada pela razão entre o número de ocorrências observadas desse evento e o número total de experimentos realizados."
+    },
+    {
+      "rotulo": "Definição de Probabilidade",
+      "texto": "A probabilidade de ocorrência de um evento é definida formalmente como o limite da frequência relativa quando o número de experimentos tende ao infinito."
+    },
+    {
+      "rotulo": "Condição de Normalização",
+      "texto": "Para um conjunto de eventos mutuamente exclusivos que cobrem todo o universo de possibilidades, a soma de suas probabilidades é igual a 1."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "O que ocorre ao diminuir a intensidade do feixe de radiação incidente na experiência da dupla fenda?",
+      "opcoes": [
+        "O padrão de interferência é completamente destruído de forma irreversível.",
+        "A radiação passa a ser detectada na forma de fótons individuais em momentos distintos.",
+        "A frequência da radiação diminui proporcionalmente.",
+        "Os fótons se dividem ao meio para passar simultaneamente pelas duas fendas."
+      ],
+      "correta": 2,
+      "explicacao": "Diminuir a intensidade reduz a quantidade de fótons no feixe sem alterar a frequência, fazendo com que a chegada ao anteparo seja observada evento por evento."
+    },
+    {
+      "pergunta": "Como a probabilidade de um evento é definida segundo a aula?",
+      "opcoes": [
+        "Como o limite da frequência relativa quando o número de experimentos tende ao infinito.",
+        "Como a razão fixa de 50% para qualquer evento mutuamente exclusivo.",
+        "Como a proporção direta entre a velocidade de propagação e o tempo.",
+        "Como a média aritmética simples das frequências absolutas."
+      ],
+      "correta": 1,
+      "explicacao": "A probabilidade é formalmente definida como o valor limite para o qual a frequência relativa converge à medida que o número total de tentativas cresce infinitamente."
+    },
+    {
+      "pergunta": "O que estabelece a condição de normalização na teoria das probabilidades?",
+      "opcoes": [
+        "As probabilidades de dois eventos quaisquer devem ser sempre iguais.",
+        "A soma das probabilidades de todos os eventos mutuamente exclusivos e exaustivos deve ser igual a 1.",
+        "A probabilidade de qualquer evento isolado deve ser sempre maior que 1.",
+        "A probabilidade do evento nulo deve ser igual a 0,5."
+      ],
+      "correta": 2,
+      "explicacao": "Quando um conjunto de eventos cobre todas as possibilidades existentes e eles não podem ocorrer ao mesmo tempo, a soma de suas probabilidades é 1."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-29",
+  "iaModelo": "gemini-3.6-flash"
 }

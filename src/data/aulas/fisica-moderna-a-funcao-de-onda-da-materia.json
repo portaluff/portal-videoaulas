@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Física Moderna",
   "youtube": "aRS_yOKukIA",
-  "professor": "",
+  "professor": "Jorge Simões De Sá Martins",
   "data": "",
   "views": null,
   "duracao": 558,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre a determinação da densidade de probabilidade e a introdução do conceito de função de onda da matéria na mecânica quântica.",
+  "resumo": [
+    {
+      "rotulo": "Dimensão da Densidade",
+      "texto": "A densidade de probabilidade no problema da dupla fenda possui dimensão de inverso de comprimento, garantindo que o produto pela largura resulte em probabilidade adimensional."
+    },
+    {
+      "rotulo": "Exemplo Prático de Frequência",
+      "texto": "Em um experimento com 600.000 fótons no total e 6.000 fótons em uma faixa de 1,0 mm, a frequência relativa e aproximação para a probabilidade é de 1% (10⁻²)."
+    },
+    {
+      "rotulo": "Densidade de Probabilidade",
+      "texto": "Dividindo-se a probabilidade calculada pela largura do intervalo de 1,0 mm, obtém-se a densidade de probabilidade de 10⁻² mm⁻¹."
+    },
+    {
+      "rotulo": "Efeito da Largura do Intervalo",
+      "texto": "Se a largura da faixa for duplicada para 2,0 mm, a probabilidade de encontrar a partícula também dobra, tornando-se 2%."
+    },
+    {
+      "rotulo": "Conceito de Função de Onda",
+      "texto": "A função de onda da matéria, representada pela letra grega psi, Ψ(x), é definida de modo que seu módulo ao quadrado seja igual à densidade de probabilidade P(x)."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a unidade/dimensão física da densidade de probabilidade em um problema unidimensional?",
+      "opcoes": [
+        "Comprimento ao quadrado",
+        "Inverso de área",
+        "Adimensional",
+        "Inverso de comprimento"
+      ],
+      "correta": 4,
+      "explicacao": "A densidade de probabilidade deve ter dimensão de inverso de comprimento para que, ao multiplicar pela largura (comprimento), a probabilidade resultante seja adimensional."
+    },
+    {
+      "pergunta": "No exemplo numérico da aula, qual é a densidade de probabilidade obtida para uma faixa de 1,0 mm que recebeu 6.000 fótons de um total de 600.000?",
+      "opcoes": [
+        "10⁻⁴ mm⁻¹",
+        "10⁻² mm⁻¹",
+        "10⁻³ mm⁻¹",
+        "10⁻¹ mm⁻¹"
+      ],
+      "correta": 2,
+      "explicacao": "A probabilidade é 6.000 / 600.000 = 10⁻². Ao dividir por 1,0 mm, obtém-se a densidade de probabilidade de 10⁻² mm⁻¹."
+    },
+    {
+      "pergunta": "Como a densidade de probabilidade P(x) se relaciona com a função de onda da matéria Ψ(x)?",
+      "opcoes": [
+        "P(x) = dΨ(x)/dx",
+        "P(x) = 1 / Ψ(x)",
+        "P(x) = |Ψ(x)|²",
+        "P(x) = Ψ(x)"
+      ],
+      "correta": 3,
+      "explicacao": "A função de onda da matéria Ψ(x) é um objeto matemático definido de forma que o seu módulo ao quadrado |Ψ(x)|² seja igual à densidade de probabilidade P(x)."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-29",
+  "iaModelo": "gemini-3.6-flash"
 }

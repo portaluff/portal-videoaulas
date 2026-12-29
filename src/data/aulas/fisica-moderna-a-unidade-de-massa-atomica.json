@@ -3,15 +3,86 @@
   "disciplina": "fisica",
   "tema": "Física Moderna",
   "youtube": "EyU_9DxgToc",
-  "professor": "",
+  "professor": "Jorge Simões De Sá Martins",
   "data": "",
   "views": null,
   "duracao": 497,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula analisa a necessidade e a definição da unidade de massa atômica, considerando a equivalência entre massa e energia de ligação nuclear.",
+  "resumo": [
+    {
+      "rotulo": "Unidades Convencionais",
+      "texto": "Unidades de massa como o quilograma são inadequadas para a física atômica devido às potências numéricas extremamente pequenas necessárias para descrever partículas."
+    },
+    {
+      "rotulo": "Defeito de Massa",
+      "texto": "A massa de um núcleo composto e estável é menor do que a soma das massas de seus prótons e nêutrons isolados."
+    },
+    {
+      "rotulo": "Energia de Ligação",
+      "texto": "Essa diferença de massa corresponde à energia de ligação do núcleo dividida pelo quadrado da velocidade da luz, de acordo com a teoria da relatividade."
+    },
+    {
+      "rotulo": "Importância da Correção",
+      "texto": "No núcleo de hélio-4, a correção relativística devida ao defeito de massa é sete vezes maior do que a diferença entre a massa do próton e a do nêutron."
+    },
+    {
+      "rotulo": "Padrão Carbono-12",
+      "texto": "Definiu-se a unidade de massa atômica como um doze avos da massa do átomo de carbono-12, equivalente a aproximadamente 931,5 MeV/c²."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Por que o quilograma não é uma unidade prática para medir a massa de objetos na escala atômica?",
+      "opcoes": [
+        "Porque varia conforme a temperatura ambiente.",
+        "Porque invalida a aplicação das leis de conservação de energia.",
+        "Porque resulta em potências altamente negativas de base 10.",
+        "Porque se aplica somente a partículas desprovidas de carga elétrica."
+      ],
+      "correta": 3,
+      "explicacao": "Na escala microscópica, expressar massas em quilogramas gera valores extremamente pequenos (como 10^-31 kg), tornando mais conveniente uma escala específica."
+    },
+    {
+      "pergunta": "O que ocorre com a massa de repouso de um núcleo atômico formado e estável em relação aos seus nucleões isolados?",
+      "opcoes": [
+        "Flutua periodicamente de acordo com o número atômico.",
+        "É menor do que a soma das massas de seus constituintes.",
+        "Permanece exatamente idêntica à soma dos constituintes.",
+        "Aumenta devido ao ganho de massa cinética dos prótons."
+      ],
+      "correta": 2,
+      "explicacao": "A massa do núcleo estável é menor do que a soma das massas dos nucleões livres em razão do defeito de massa (Δm = B/c²), associado à energia de ligação liberada."
+    },
+    {
+      "pergunta": "Por que o hidrogênio não foi adotado como padrão ideal para definir a unidade de massa atômica?",
+      "opcoes": [
+        "Porque sua massa varia dependendo da velocidade orbital do elétron.",
+        "Porque possui carga elétrica nula em seu núcleo.",
+        "Porque seu núcleo consiste em um único próton, não apresentando defeito de massa nuclear.",
+        "Porque tem uma energia de ligação nuclear excessivamente alta."
+      ],
+      "correta": 3,
+      "explicacao": "O átomo de hidrogênio (protônio) possui apenas um próton no núcleo, sendo o único elemento sem energia de ligação nuclear nem efeito relativístico associado à ligação entre nucleões."
+    },
+    {
+      "pergunta": "Como é definida oficialmente a unidade de massa atômica (u)?",
+      "opcoes": [
+        "Como a média aritmética das massas do próton e do nêutron.",
+        "Como a massa exata de um próton livre em repouso.",
+        "Como 1/12 da massa do átomo de carbono-12.",
+        "Como 1/4 da massa do núcleo de hélio-4."
+      ],
+      "correta": 3,
+      "explicacao": "A convenção internacional estabeleceu a unidade de massa atômica como exatamente 1/12 da massa do átomo de carbono-12."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-29",
+  "iaModelo": "gemini-3.6-flash"
 }

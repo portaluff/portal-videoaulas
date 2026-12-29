@@ -3,15 +3,86 @@
   "disciplina": "fisica",
   "tema": "Física Moderna",
   "youtube": "eeQCSgnpSxY",
-  "professor": "",
+  "professor": "Jorge Sá Martins",
   "data": "",
   "views": null,
   "duracao": 618,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula apresenta o conceito clássico de função de onda a partir de exemplos físicos como cordas vibrantes, ondas sonoras e ondas eletromagnéticas, contextualizados pela comprovação experimental da hipótese de de Broglie.",
+  "resumo": [
+    {
+      "rotulo": "Comprovação experimental",
+      "texto": "Em 1927, os físicos Davisson e Germer demonstraram experimentalmente a difração de elétrons, confirmando a hipótese de de Broglie proposta alguns anos antes."
+    },
+    {
+      "rotulo": "Desafios experimentais",
+      "texto": "A observação do caráter ondulatório dos elétrons exigiu o desenvolvimento de um vácuo de alta qualidade para minimizar o espalhamento das partículas pelo gás residual."
+    },
+    {
+      "rotulo": "Conceito de função de onda",
+      "texto": "A função de onda é um objeto matemático utilizado para descrever como uma determinada perturbação ondulatória varia no espaço e no tempo."
+    },
+    {
+      "rotulo": "Onda transversal em corda",
+      "texto": "No caso de uma corda esticada, a função de onda y(x,t) representa o deslocamento transversal de um ponto em relação à sua posição de equilíbrio x no instante t."
+    },
+    {
+      "rotulo": "Ondas sonoras e eletromagnéticas",
+      "texto": "Para ondas sonoras tridimensionais, a função de onda descreve as variações locais de pressão, enquanto para ondas eletromagnéticas representa os campos elétrico e magnético."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Quais físicos foram responsáveis pela primeira comprovação experimental do caráter ondulatório dos elétrons em 1927?",
+      "opcoes": [
+        "Bohr e de Broglie",
+        "Rutherford e Thomson",
+        "Davisson e Germer",
+        "Einstein e Planck"
+      ],
+      "correta": 3,
+      "explicacao": "Os físicos americanos Davisson e Germer observaram experimentalmente a figura de difração produzida por elétrons em 1927, confirmando o comportamento ondulatório da matéria."
+    },
+    {
+      "pergunta": "Qual foi a principal limitação experimental superada para conseguir observar a difração de elétrons?",
+      "opcoes": [
+        "A ausência de modelos matemáticos para representar perturbações transversais",
+        "A impossibilidade teórica de calcular o comprimento de onda na faixa de raios X",
+        "A necessidade de produzir um vácuo elevado para reduzir o espalhamento por gás residual",
+        "A falta de equipamentos para acelerar elétrons a velocidades relativísticas"
+      ],
+      "correta": 3,
+      "explicacao": "Como os elétrons sofrem espalhamento significativo ao colidir com o gás residual dentro da ampola de vidro, foi necessário obter um vácuo superior para evidenciar a difração."
+    },
+    {
+      "pergunta": "No contexto de uma onda transversal em uma corda esticada, o que a função de onda y(x,t) descreve?",
+      "opcoes": [
+        "O deslocamento transversal do ponto de coordenada de equilíbrio x no instante t",
+        "A variação temporal da massa linear em cada trecho da corda",
+        "A velocidade de deslocamento da matéria ao longo do comprimento da corda",
+        "A alteração de pressão atmosférica gerada ao redor da corda"
+      ],
+      "correta": 1,
+      "explicacao": "A função de onda y(x,t) associa a cada ponto da corda (rotulado por sua posição de equilíbrio x) o valor do seu deslocamento transversal num determinado instante t."
+    },
+    {
+      "pergunta": "Qual grandeza física atua como função de onda para a descrição de uma onda sonora no ar?",
+      "opcoes": [
+        "A oscilação do vetor campo elétrico no espaço",
+        "A variação da constante de gravitação local",
+        "A diferença de pressão em relação à pressão de equilíbrio",
+        "O deslocamento transversal maciço das partículas de ar"
+      ],
+      "correta": 3,
+      "explicacao": "Nas ondas sonoras, a perturbação ondulatória é representada pela diferença de pressão em cada ponto do espaço e instante de tempo comparada à pressão de equilíbrio."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-29",
+  "iaModelo": "gemini-3.6-flash"
 }

@@ -3,15 +3,86 @@
   "disciplina": "fisica",
   "tema": "Física Moderna",
   "youtube": "KrBjTIbY0GM",
-  "professor": "",
+  "professor": "Jorge Sá Martins",
   "data": "",
   "views": null,
   "duracao": 658,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Nesta aula, o professor faz uma análise ondulatória do experimento de interferência de fenda dupla de Young e demonstra a matemática envolvida na superposição de duas ondas harmônicas.",
+  "resumo": [
+    {
+      "rotulo": "Experiência da Fenda Dupla",
+      "texto": "Para observar o fenômeno de interferência na experiência de Young, a distância entre as fendas deve ser da ordem do comprimento de onda da radiação."
+    },
+    {
+      "rotulo": "Fontes de Huygens",
+      "texto": "Ao atingirem o anteparo, as fendas funcionam como fontes secundárias de ondas (fontes de Huygens) que se propagam com simetria em relação a cada fenda."
+    },
+    {
+      "rotulo": "Parâmetros Ondulatórios",
+      "texto": "O número de onda é definido por k = 2π/λ e a frequência angular por ω = 2πf, relacionando-se com o comprimento de onda e a frequência."
+    },
+    {
+      "rotulo": "Velocidade de Propagação",
+      "texto": "A relação entre a velocidade de propagação v da onda, a frequência angular ω e o número de onda k é dada por v = ω/k."
+    },
+    {
+      "rotulo": "Identidade Trigonométrica",
+      "texto": "Para somar duas ondas senoidais de mesma amplitude e descrever a interferência, utiliza-se a identidade trigonométrica que transforma a soma de senos num produto de cosseno e seno."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual condição é necessária para observar a interferência na experiência da fenda dupla de Young?",
+      "opcoes": [
+        "A frequência angular deve ser inversamente proporcional ao tempo.",
+        "A distância entre as fendas deve ser da ordem do comprimento de onda da radiação.",
+        "A distância entre as fendas deve ser muito maior que o comprimento de onda.",
+        "A amplitude das ondas deve ser nula nas fendas."
+      ],
+      "correta": 2,
+      "explicacao": "Segundo a aula, para que o fenômeno de interferência ocorra e produza efeitos observáveis, a distância entre as fendas precisa ser da ordem do comprimento de onda da radiação incidente."
+    },
+    {
+      "pergunta": "Como é definido matematicamente o número de onda k?",
+      "opcoes": [
+        "k = λ / f",
+        "k = 2πf",
+        "k = ω / 2π",
+        "k = 2π / λ"
+      ],
+      "correta": 4,
+      "explicacao": "Por definição matemática apresentada na aula, o número de onda k é igual a 2π dividido pelo comprimento de onda λ."
+    },
+    {
+      "pergunta": "Qual é a relação entre a velocidade de propagação v da onda, a frequência angular ω e o número de onda k?",
+      "opcoes": [
+        "v = ω · k",
+        "v = ω / k",
+        "v = k / ω",
+        "v = 2π · (ω / k)"
+      ],
+      "correta": 2,
+      "explicacao": "Fatorando k na expressão da onda harmônica, observa-se diretamente que a velocidade v corresponde à razão ω/k."
+    },
+    {
+      "pergunta": "Qual identidade trigonométrica é utilizada para calcular a superposição de duas ondas harmônicas de mesma amplitude?",
+      "opcoes": [
+        "sen(α) + sen(β) = sen(α + β) / 2",
+        "cos(α) - cos(β) = 2 sen((α + β)/2) sen((α - β)/2)",
+        "sen(α) + sen(β) = 2 cos((α - β)/2) sen((α + β)/2)",
+        "sen(α) + sen(β) = cos(α) · sen(β)"
+      ],
+      "correta": 3,
+      "explicacao": "O professor demonstra detalhadamente a identidade sen(α) + sen(β) = 2 cos((α - β)/2) sen((α + β)/2) para transformar a soma algébrica das duas ondas senoidais em um produto."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-29",
+  "iaModelo": "gemini-3.6-flash"
 }

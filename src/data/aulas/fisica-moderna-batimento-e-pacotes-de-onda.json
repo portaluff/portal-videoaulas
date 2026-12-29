@@ -3,15 +3,86 @@
   "disciplina": "fisica",
   "tema": "Física Moderna",
   "youtube": "rUxxEV9GCeY",
-  "professor": "",
+  "professor": "Jorge Simões De Sá Martins",
   "data": "",
   "views": null,
   "duracao": 880,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula aborda a limitação das ondas harmônicas na representação de partículas localizadas, a formação de pacotes de onda via superposição e a relação entre largura de banda e duração do pulso.",
+  "resumo": [
+    {
+      "rotulo": "Limitação de ondas harmônicas",
+      "texto": "Uma onda harmônica pura possui extensão e duração infinitas, implicando uma densidade de probabilidade uniforme no espaço, o que a torna inadequada para descrever partículas materiais localizadas como o elétron."
+    },
+    {
+      "rotulo": "Conceito de pacote de onda",
+      "texto": "Para representar uma partícula com comportamento oscilatório e ao mesmo tempo localizada no tempo e no espaço, utiliza-se a superposição de ondas com frequências próximas, formando um pacote de ondas."
+    },
+    {
+      "rotulo": "Fenômeno de batimento",
+      "texto": "A interferência de duas ondas de frequências angulares muito próximas gera uma onda de frequência média modulada por uma envoltória de baixa frequência, resultando em ciclos de batimento."
+    },
+    {
+      "rotulo": "Relação entre largura de banda e tempo",
+      "texto": "A superposição de ondas demonstra que o produto da faixa de frequências pelo tempo de duração do pulso é da ordem da unidade, ou seja, $\\Delta f \\cdot \\Delta t = 1$."
+    },
+    {
+      "rotulo": "Largura de banda e transmissão",
+      "texto": "Para transmitir informações com rapidez utilizando pulsos curtos, é necessário dispor de uma grande largura de banda no meio de transmissão, como ocorre nas fibras ópticas."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Por que uma onda harmônica pura não é conveniente para representar um elétron isolado?",
+      "opcoes": [
+        "Porque ela tem amplitude nula em quase todo o espaço.",
+        "Porque sua frequência altera-se continuamente com o tempo.",
+        "Porque sua velocidade de propagação é sempre superior à da luz.",
+        "Porque tem duração e tamanho infinitos, prevendo probabilidade uniforme de encontrar o elétron em qualquer lugar."
+      ],
+      "correta": 4,
+      "explicacao": "Uma onda harmônica pura estende-se por todo o espaço, o que significaria uma probabilidade igual de encontrar o elétron em qualquer posição, contradizendo a situação física de um elétron localizado."
+    },
+    {
+      "pergunta": "Como se obtém um pacote de onda (ou pulso) a partir de ondas senoidais?",
+      "opcoes": [
+        "Refletindo uma onda em uma extremidade fixa de um meio.",
+        "Fazendo a superposição de ondas que possuem uma faixa de frequências próximas.",
+        "Aumentando indefinidamente a amplitude de uma única onda harmônica.",
+        "Zerando a frequência angular média das ondas componentes."
+      ],
+      "correta": 2,
+      "explicacao": "A superposição de ondas com frequências ligeiramente diferentes produz interferência que confina o comportamento oscilatório a uma região finita do espaço e do tempo."
+    },
+    {
+      "pergunta": "Qual é a relação entre a faixa de frequências ($\\Delta f$) de um pacote de ondas e sua duração no tempo ($\\Delta t$)?",
+      "opcoes": [
+        "A razão $\\Delta f / \\Delta t$ é constante e igual à frequência fundamental.",
+        "O produto $\\Delta f \\cdot \\Delta t$ deve ser sempre zero para pulsos físicos.",
+        "O produto $\\Delta f \\cdot \\Delta t$ é da ordem de 1, mostrando que quanto menor a duração do pulso, maior deve ser a faixa de frequências.",
+        "A faixa de frequências é diretamente proporcional ao quadrado do tempo de duração do pulso."
+      ],
+      "correta": 3,
+      "explicacao": "Na aula é demonstrado que $\\Delta f \\cdot \\Delta t = 1$, indicando uma relação inversa entre a duração temporal do pulso e a largura da faixa de frequências necessária para formá-lo."
+    },
+    {
+      "pergunta": "Qual é a implicação prática de transmitir informações por meio de pulsos muito curtos no tempo?",
+      "opcoes": [
+        "Exigir um meio de transmissão com grande largura de banda (banda larga).",
+        "Aumentar o tempo necessário para enviar cada bit de informação.",
+        "Eliminar a necessidade de superpor diferentes frequências.",
+        "Reduzir a velocidade de transmissão de dados."
+      ],
+      "correta": 1,
+      "explicacao": "Pulsos com pequena duração ($\\Delta t$ pequeno) requerem uma grande faixa de frequências ($\\Delta f$ grande), exigindo meios de comunicação com grande largura de banda, como a fibra óptica."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-29",
+  "iaModelo": "gemini-3.6-flash"
 }

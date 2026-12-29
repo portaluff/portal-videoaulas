@@ -3,15 +3,90 @@
   "disciplina": "fisica",
   "tema": "Física Moderna",
   "youtube": "7Qej_Z1edyU",
-  "professor": "",
+  "professor": "Jorge Simões De Sá Martins",
   "data": "",
   "views": null,
   "duracao": 530,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Videoaula sobre a definição matemática, análise dimensional e normalização da função de onda para determinar a probabilidade de encontrar uma partícula confinada.",
+  "resumo": [
+    {
+      "rotulo": "Partícula confinada",
+      "texto": "Apresentação de uma partícula confinada no intervalo de 0 a 1,0 nm, o que implica probabilidade nula de encontrá-la fora dessa região."
+    },
+    {
+      "rotulo": "Função de onda por partes",
+      "texto": "Definição matemática da função de onda, dividida em três regiões, onde o trecho interno é representado pela reta -Cx + C."
+    },
+    {
+      "rotulo": "Densidade e unidades",
+      "texto": "Obtenção da densidade de probabilidade pelo módulo quadrado da função de onda e dedução de suas unidades em nm^-1/2 para a função de onda."
+    },
+    {
+      "rotulo": "Probabilidade em vizinhança",
+      "texto": "Cálculo da probabilidade aproximada em um pequeno intervalo delta x = 0,01 nm ao redor de x = 0,50 nm, expressa em função da constante C."
+    },
+    {
+      "rotulo": "Condição de normalização",
+      "texto": "Aplicação da integral da densidade de probabilidade igual a 1 sobre todo o espaço, resultando em C² = 3."
+    },
+    {
+      "rotulo": "Resultado percentual",
+      "texto": "Substituição do valor normalizado de C² para encontrar a probabilidade final de 0,75% de localizar a partícula na região especificada."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "O que significa dizer que uma partícula está confinada no intervalo entre 0 e 1,0 nm?",
+      "opcoes": [
+        "A função de onda assume valor infinito nas extremidades do intervalo.",
+        "A partícula se move com velocidade constante exclusivamente nas bordas.",
+        "A probabilidade de encontrar a partícula fora desse intervalo é zero.",
+        "A densidade de probabilidade é nula dentro do intervalo especificado."
+      ],
+      "correta": 3,
+      "explicacao": "Uma partícula confinada em um intervalo tem probabilidade zero de ser encontrada em qualquer posição fora desse limite."
+    },
+    {
+      "pergunta": "Em uma dimensão, qual é a unidade de medida da função de onda quando a posição x é dada em nanômetros (nm)?",
+      "opcoes": [
+        "nm^2",
+        "nm^-1/2",
+        "nm^-1",
+        "nm"
+      ],
+      "correta": 2,
+      "explicacao": "Como a densidade de probabilidade tem unidade de inverso de comprimento (nm^-1), a função de onda possui unidade de nm^-1/2."
+    },
+    {
+      "pergunta": "Qual valor foi determinado para C² a partir da condição de normalização da função de onda?",
+      "opcoes": [
+        "1",
+        "2,5",
+        "0,75",
+        "3"
+      ],
+      "correta": 4,
+      "explicacao": "A integração da densidade de probabilidade de 0 a 1 resulta em C²/3 = 1, o que fornece C² = 3."
+    },
+    {
+      "pergunta": "Qual é a probabilidade percentual de encontrar a partícula na vizinhança de 0,01 nm ao redor de x = 0,50 nm?",
+      "opcoes": [
+        "2,5%",
+        "1,0%",
+        "0,75%",
+        "7,5%"
+      ],
+      "correta": 3,
+      "explicacao": "Multiplicando a densidade de probabilidade na posição 0,50 nm pelo tamanho do intervalo (0,01 nm) e aplicando C² = 3, obtém-se 0,75%."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-29",
+  "iaModelo": "gemini-3.6-flash"
 }

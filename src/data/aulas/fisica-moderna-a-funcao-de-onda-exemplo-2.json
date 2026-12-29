@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Física Moderna",
   "youtube": "ChMXp6SMggc",
-  "professor": "",
+  "professor": "Jorge Sá Martins",
   "data": "",
   "views": null,
   "duracao": 303,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Nesta aula, o professor resolve um exemplo de normalização de uma função de onda exponencial decrescente e calcula a probabilidade de encontrar a partícula em uma determinada região.",
+  "resumo": [
+    {
+      "rotulo": "Densidade de probabilidade",
+      "texto": "A densidade de probabilidade P(x) é obtida elevando o módulo da função de onda ao quadrado, resultando em uma função exponencial decrescente."
+    },
+    {
+      "rotulo": "Normalização da função",
+      "texto": "A constante C é determinada ao impor que a integral da densidade de probabilidade de zero a mais infinito seja igual a 1."
+    },
+    {
+      "rotulo": "Cálculo da constante C",
+      "texto": "Após resolver a integral imprópria da exponencial, obtém-se o valor de C como sendo mais ou menos a raiz quadrada de 2 sobre L."
+    },
+    {
+      "rotulo": "Probabilidade na região x >= L",
+      "texto": "A probabilidade de encontrar a partícula em posições maiores ou iguais a L é calculada integrando P(x) no intervalo de L a mais infinito."
+    },
+    {
+      "rotulo": "Resultado e interpretação",
+      "texto": "A integração de L a mais infinito resulta em e elevado a -2, o que equivale a aproximadamente 0,15 ou 15% de probabilidade."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Como é realizada a normalização da função de onda apresentada na aula?",
+      "opcoes": [
+        "Derivando a função de onda em relação a x e igualando a zero.",
+        "Integrando a função de onda original de menos infinito a mais infinito sem elevar ao quadrado.",
+        "Multiplicando a constante C por L e igualando a zero.",
+        "Igualando a integral da densidade de probabilidade de 0 a mais infinito a 1."
+      ],
+      "correta": 4,
+      "explicacao": "A normalização exige que a probabilidade total de encontrar a partícula em todo o espaço permitido [0, +infinito) seja igual a 1, isto é, a integral de P(x) dx de 0 a +infinito deve ser igual a 1."
+    },
+    {
+      "pergunta": "Qual foi o valor encontrado para a constante de normalização C no exemplo?",
+      "opcoes": [
+        "C = +/- sqrt(2/L)",
+        "C = 3",
+        "C = +/- sqrt(L/2)",
+        "C = L/2"
+      ],
+      "correta": 1,
+      "explicacao": "Ao resolver a integral e impor a condição de normalização C^2 * (L/2) = 1, encontra-se C = +/- sqrt(2/L)."
+    },
+    {
+      "pergunta": "Qual a probabilidade obtida de encontrar a partícula para x >= L?",
+      "opcoes": [
+        "e^(-1), aproximadamente 37%",
+        "0,75, ou seja, 75%",
+        "0,5, ou seja, 50%",
+        "e^(-2), aproximadamente 15%"
+      ],
+      "correta": 4,
+      "explicacao": "A integração da densidade de probabilidade de L até mais infinito resulta em e^(-2), correspondendo a aproximadamente 0,15 ou 15%."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-29",
+  "iaModelo": "gemini-3.6-flash"
 }

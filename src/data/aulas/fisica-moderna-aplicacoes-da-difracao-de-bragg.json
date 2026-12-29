@@ -3,15 +3,82 @@
   "disciplina": "fisica",
   "tema": "Física Moderna",
   "youtube": "rS_4Q5pfiJ4",
-  "professor": "",
+  "professor": "Jorge Sá Martins",
   "data": "",
   "views": null,
   "duracao": 324,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula aborda as principais aplicações científicas da difração de Bragg em redes cristalinas, como a medição de comprimentos de onda, espectrometria e caracterização de materiais.",
+  "resumo": [
+    {
+      "rotulo": "Determinação de comprimento de onda",
+      "texto": "Com um feixe monocromático e um cristal de espaçamento interplanos conhecido, mede-se o ângulo do máximo de Bragg para determinar o comprimento de onda dos raios X."
+    },
+    {
+      "rotulo": "Espectrometria de raios X",
+      "texto": "Usando um feixe branco composto por vários comprimentos de onda, a variação do ângulo do detector permite identificar os comprimentos de onda presentes e suas intensidades relativas."
+    },
+    {
+      "rotulo": "Caracterização de materiais",
+      "texto": "Ao incidir raios X monocromáticos de comprimento de onda conhecido sobre uma estrutura cristalina desconhecida, determina-se o espaçamento entre seus planos atômicos."
+    },
+    {
+      "rotulo": "Estudo de estruturas biológicas",
+      "texto": "A técnica de difração de raios X permitiu a Watson e Crick elucidar a estrutura tridimensional da molécula de DNA em 1953."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Como a difração de Bragg permite determinar o comprimento de onda de um feixe monocromático de raios X?",
+      "opcoes": [
+        "Medindo a variação de massa atômica do cristal espalhador.",
+        "Acelerando elétrons no tubo emissor até atingirem a velocidade da luz.",
+        "Utilizando um cristal com espaçamento interplanos conhecido e medindo o ângulo do máximo de difração.",
+        "Calculando a refração da luz visível refletida na superfície do material."
+      ],
+      "correta": 3,
+      "explicacao": "Sabendo o espaçamento d entre os planos cristalinos e descobrindo o ângulo theta do máximo de Bragg com o detector, calcula-se diretamente o comprimento de onda lambda."
+    },
+    {
+      "pergunta": "Qual é a função de um espectrômetro de raios X baseado na difração de Bragg ao analisar um feixe 'branco'?",
+      "opcoes": [
+        "Identificar os diferentes comprimentos de onda presentes e suas respectivas intensidades.",
+        "Determinar a velocidade de difusão de elétrons em um meio líquido.",
+        "Filtrar todos os raios X para produzir radiação visível monocromática.",
+        "Medir a densidade eletrônica absoluta dentro do catodo de emissão."
+      ],
+      "correta": 1,
+      "explicacao": "Um feixe 'branco' contém diversos comprimentos de onda; a medição da difração em vários ângulos permite mapear quais comprimentos de onda estão presentes e a intensidade de cada um."
+    },
+    {
+      "pergunta": "De que forma a lei de Bragg é aplicada na caracterização de novos materiais cristalinos?",
+      "opcoes": [
+        "Mede-se a condutividade elétrica gerada no detector de radiação.",
+        "Calcula-se a temperatura de fusão do cristal pela absorção térmica dos raios X.",
+        "Usa-se um feixe monocromático de comprimento de onda conhecido para determinar o espaçamento entre os planos atômicos.",
+        "Destrói-se a amostragem por bombardeamento para análise química."
+      ],
+      "correta": 3,
+      "explicacao": "Conhecendo o comprimento de onda lambda do feixe monocromático e descobrindo o ângulo theta de difração, determina-se o espaçamento d entre os planos do cristal desconhecido."
+    },
+    {
+      "pergunta": "Qual importante estrutura biológica teve sua conformação tridimensional identificada em 1953 com o auxílio da difração de raios X?",
+      "opcoes": [
+        "A molécula de DNA.",
+        "O complexo ribossômico.",
+        "A membrana plasmática celular.",
+        "A hemoglobina humana."
+      ],
+      "correta": 1,
+      "explicacao": "Watson e Crick utilizaram os dados obtidos por difração de raios X em 1953 para deduzir a estrutura espacial do DNA."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-29",
+  "iaModelo": "gemini-3.6-flash"
 }

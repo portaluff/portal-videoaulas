@@ -3,15 +3,79 @@
   "disciplina": "fisica",
   "tema": "Física Moderna",
   "youtube": "QIIiVHEoHjY",
-  "professor": "",
+  "professor": "Jorge Sá Martins",
   "data": "",
   "views": null,
   "duracao": 813,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Nesta aula, o professor Jorge Sá Martins deduz a matemática da interferência de duas ondas, determinando a amplitude espacial, a intensidade e o padrão de franjas.",
+  "resumo": [
+    {
+      "rotulo": "Superposição de Ondas",
+      "texto": "A soma de duas ondas senoidais resulta em uma expressão composta por um termo temporal oscilatório e um termo de amplitude que depende apenas da posição."
+    },
+    {
+      "rotulo": "Condições de Interferência",
+      "texto": "A amplitude espacial varia entre valores nulos (interferência destrutiva) e máximos (interferência construtiva), dependendo da diferença de caminho entre as fontes."
+    },
+    {
+      "rotulo": "Aproximação de Ângulos Pequenos",
+      "texto": "Considerando o anteparo distante em relação ao espaçamento entre as fendas, a diferença de caminho é aproximada por d vezes o seno ou a tangente do ângulo de observação."
+    },
+    {
+      "rotulo": "Amplitude em Função da Posição",
+      "texto": "Com as aproximações geométricas e a relação do número de onda k, a amplitude ao longo do anteparo é dada por A(x) = 2A cos(pi * d * x / (lambda * L))."
+    },
+    {
+      "rotulo": "Intensidade Luminosa e Franjas",
+      "texto": "A intensidade observada é proporcional ao quadrado da amplitude, gerando um padrão de franjas claras e escuras alternadas no anteparo."
+    },
+    {
+      "rotulo": "Generalização para Ondas de Matéria",
+      "texto": "A dedução matemática da interferência de fenda dupla se aplica tanto a ondas eletromagnéticas quanto a ondas de matéria, como feixes de elétrons."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Como a intensidade luminosa se relaciona com a amplitude da onda resultante no padrão de interferência?",
+      "opcoes": [
+        "A intensidade é diretamente proporcional à amplitude.",
+        "A intensidade é proporcional ao quadrado da amplitude.",
+        "A intensidade é inversamente proporcional à amplitude.",
+        "A intensidade independe da amplitude da onda."
+      ],
+      "correta": 2,
+      "explicacao": "Segundo a aula, a intensidade luminosa I(x) observada no anteparo é proporcional ao quadrado da amplitude A(x)^2."
+    },
+    {
+      "pergunta": "Qual aproximação é utilizada para expressar sen(theta) quando o anteparo está distante das fendas?",
+      "opcoes": [
+        "sen(theta) é aproximado por (lambda / d).",
+        "sen(theta) é aproximado por cos(theta).",
+        "sen(theta) é aproximado por 1.",
+        "sen(theta) é aproximado por theta e por tg(theta), resultando em x/L."
+      ],
+      "correta": 4,
+      "explicacao": "Para ângulos pequenos, a aproximação sen(theta) ~ theta ~ tg(theta) permite relacionar a diferença de caminho à coordenada x dividida pela distância L."
+    },
+    {
+      "pergunta": "O que ocorre na intensidade quando a amplitude A(x) atinge seu valor mínimo negativo?",
+      "opcoes": [
+        "A intensidade atinge um valor máximo positivo.",
+        "A intensidade se torna nula.",
+        "A intensidade permanece inalterada em relação ao ponto médio.",
+        "A intensidade atinge um valor negativo."
+      ],
+      "correta": 1,
+      "explicacao": "Como a intensidade depende do quadrado da amplitude, tanto o máximo positivo quanto o mínimo negativo de A(x) resultam em um máximo de intensidade (franja clara)."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-29",
+  "iaModelo": "gemini-3.6-flash"
 }

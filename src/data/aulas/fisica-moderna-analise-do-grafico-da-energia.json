@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Física Moderna",
   "youtube": "QOaXtlbs5dY",
-  "professor": "",
+  "professor": "Jorge Sá Martins",
   "data": "",
   "views": null,
   "duracao": 641,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "O professor analisa os gráficos de energia potencial e total para relacionar a energia cinética com o comprimento de onda de De Broglie da função de onda.",
+  "resumo": [
+    {
+      "rotulo": "Partícula Livre",
+      "texto": "Uma partícula livre de forças é modelada por uma energia potencial constante, cuja derivada é zero, indicando ausência de força acting sobre a partícula."
+    },
+    {
+      "rotulo": "Comprimento de Onda Constante",
+      "texto": "Para a partícula livre com energia cinética e momento constantes, a relação de De Broglie resulta em um comprimento de onda oscilatório constante ao longo da posição."
+    },
+    {
+      "rotulo": "Potencial Linear",
+      "texto": "Em um potencial que cresce linearmente com a posição, a força atuante é constante e aponta no sentido negativo do eixo x."
+    },
+    {
+      "rotulo": "Variação do Comprimento de Onda",
+      "texto": "À medida que a energia potencial aumenta e a energia cinética diminui, o momento diminui e o comprimento de onda da função de onda aumenta."
+    },
+    {
+      "rotulo": "Regiões Permitidas e Proibidas",
+      "texto": "Na mecânica clássica, a partícula fica confinada à região onde a energia cinética é positiva, delimitada pelos pontos de retorno onde a energia potencial se iguala à energia total."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "O que indica um gráfico de energia potencial representado por uma linha reta constante paralela ao eixo x?",
+      "opcoes": [
+        "Que a força sobre a partícula é nula, caracterizando uma partícula livre.",
+        "Que a partícula está submetida a uma força restauradora elástica.",
+        "Que a energia cinética da partícula varia com a posição.",
+        "Que a força sobre a partícula é constante e diferente de zero."
+      ],
+      "correta": 1,
+      "explicacao": "Como a força é dada pela derivada negativa da energia potencial, uma energia potencial constante resulta em força igual a zero."
+    },
+    {
+      "pergunta": "Segundo a relação de De Broglie, o que acontece com o comprimento de onda espacial da função de onda quando a energia cinética da partícula diminui ao longo da posição?",
+      "opcoes": [
+        "O comprimento de onda diminui.",
+        "O comprimento de onda se torna nulo.",
+        "O comprimento de onda aumenta.",
+        "O comprimento de onda permanece inalterado."
+      ],
+      "correta": 3,
+      "explicacao": "Quando a energia cinética diminui, o momento p diminui; como o comprimento de onda lambda é proporcional a h/p, ele aumenta."
+    },
+    {
+      "pergunta": "Na mecânica clássica, como são determinados os pontos de retorno do movimento de uma partícula confinada em um potencial conservativo?",
+      "opcoes": [
+        "Pelos pontos onde a energia cinética assume seu valor máximo.",
+        "Pelos pontos onde a força sobre a partícula é máxima.",
+        "Pelos pontos de intersecção entre o gráfico da energia total e o da energia potencial.",
+        "Pelos pontos onde a energia potencial é nula."
+      ],
+      "correta": 3,
+      "explicacao": "Nos pontos onde o gráfico da energia total cruza o da energia potencial, a energia cinética é zero, definindo os limites do movimento clássico."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-29",
+  "iaModelo": "gemini-3.6-flash"
 }
