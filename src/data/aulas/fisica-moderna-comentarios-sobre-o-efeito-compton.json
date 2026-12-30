@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Física Moderna",
   "youtube": "J2Wm9YNh8P8",
-  "professor": "",
+  "professor": "Jorge Sá Martins",
   "data": "",
   "views": null,
   "duracao": 496,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "O professor explica os motivos pelos quais o efeito Compton não é observado na luz visível, justifica a presença do pico com o comprimento de onda original no espalhamento e discute a dualidade onda-partícula.",
+  "resumo": [
+    {
+      "rotulo": "Efeito Compton e luz visível",
+      "texto": "O desvio fracionário do comprimento de onda na luz visível é extremamente pequeno devido ao grande comprimento de onda da luz incidente quando comparado aos raios X."
+    },
+    {
+      "rotulo": "Energia do fóton e elétrons",
+      "texto": "Na luz visível, a energia do fóton é da mesma ordem da energia dos elétrons atômicos, o que impede tratar o elétron como estacionário na colisão."
+    },
+    {
+      "rotulo": "Surgimento de dois picos",
+      "texto": "Além da radiação com comprimento de onda deslocado, o experimento de Compton também detecta raios X espalhados com o comprimento de onda original."
+    },
+    {
+      "rotulo": "Interação com o núcleo",
+      "texto": "A radiação não deslocada surge quando o fóton interage com elétrons internos ou com o núcleo atômico, cuja massa elevada torna a variação do comprimento de onda desprezível."
+    },
+    {
+      "rotulo": "Dualidade onda-partícula",
+      "texto": "A radiação exibe comportamentos de onda ou de partícula conforme o experimento, sendo unificada pelas relações de Planck-Einstein e de de Broglie."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Por que o efeito Compton não é facilmente observado na luz visível?",
+      "opcoes": [
+        "Porque o desvio fracionário do comprimento de onda é extremamente pequeno para a luz visível.",
+        "Porque a luz visível não sofre espalhamento pela matéria.",
+        "Porque a constante de Planck tem valor diferente para a luz visível.",
+        "Porque fótons de luz visível não possuem momento linear."
+      ],
+      "correta": 1,
+      "explicacao": "Como o comprimento de onda da luz visível é muito maior do que o dos raios X, o desvio fracionário torna-se insignificante e difícil de medir."
+    },
+    {
+      "pergunta": "O que causa o surgimento da radiação espalhada com o comprimento de onda original no efeito Compton?",
+      "opcoes": [
+        "A interação do fóton com elétrons internos ou com o núcleo atômico como um todo.",
+        "A produção de pares de elétrons e pósitrons durante o choque.",
+        "A colisão elástica com elétrons livres de alta energia.",
+        "O aumento de frequência da radiação incidente após a colisão."
+      ],
+      "correta": 1,
+      "explicacao": "Ao interagir com o núcleo ou elétrons internos fortemente ligados, a massa efetiva no cálculo do desvio é a do átomo inteiro, tornando a variação do comprimento de onda praticamente nula."
+    },
+    {
+      "pergunta": "Quais expressões matemáticas estabelecem formalmente a dualidade onda-partícula para o fóton na aula?",
+      "opcoes": [
+        "E = h c / lambda e p = h f",
+        "E = m c² e p = m v",
+        "E = h / f e p = h lambda",
+        "E = h f e p = h / lambda"
+      ],
+      "correta": 4,
+      "explicacao": "As equações E = h f e p = h / lambda conectam propriedades corpusculares (energia e momento) a propriedades ondulatórias (frequência e comprimento de onda)."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-30",
+  "iaModelo": "gemini-3.6-flash"
 }

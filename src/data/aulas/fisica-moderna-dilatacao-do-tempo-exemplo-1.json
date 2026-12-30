@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Física Moderna",
   "youtube": "YZgtPhW-CX4",
-  "professor": "",
+  "professor": "Jorge Simões De Sá Martins",
   "data": "",
   "views": null,
   "duracao": 382,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "O professor resolve um exemplo prático referente ao cálculo das coordenadas de espaço e tempo do evento de emissão de um sinal luminoso entre dois observadores.",
+  "resumo": [
+    {
+      "rotulo": "Enunciado do problema",
+      "texto": "Dois observadores, A (na origem, x = 0 m) e B (em x = 900 m), encontram-se em repouso no mesmo referencial inercial S com relógios sincronizados."
+    },
+    {
+      "rotulo": "Recepção dos pulsos",
+      "texto": "O observador A recebe o pulso de luz no instante t = 3,0 µs e o observador B recebe o mesmo pulso no instante t = 4,0 µs."
+    },
+    {
+      "rotulo": "Localização do emissor",
+      "texto": "A diferença de recepção é de 1,0 µs, o que corresponde a uma diferença de percurso de 300 m na velocidade da luz (300 m/µs), situando a fonte entre A e B."
+    },
+    {
+      "rotulo": "Cálculo da posição",
+      "texto": "Considerando a distância de A à fonte como x e a de B como x + 300 m, a soma das distâncias resulta em 900 m, obtendo-se x = 300 m."
+    },
+    {
+      "rotulo": "Determinação do instante",
+      "texto": "Como a luz leva 1,0 µs para percorrer os 300 m até A, o evento de emissão da luz ocorre no instante t = 2,0 µs."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a distância entre os observadores A e B segundo o enunciado apresentado na aula?",
+      "opcoes": [
+        "600 metros",
+        "1200 metros",
+        "300 metros",
+        "900 metros"
+      ],
+      "correta": 4,
+      "explicacao": "Conforme descrito na aula, o observador A está em x = 0 m e o observador B está localizado em x = 900 m no referencial S."
+    },
+    {
+      "pergunta": "Qual é a velocidade da luz expressa em termos de metros por microssegundo utilizada na resolução?",
+      "opcoes": [
+        "150 m/µs",
+        "600 m/µs",
+        "900 m/µs",
+        "300 m/µs"
+      ],
+      "correta": 4,
+      "explicacao": "O professor lembra que a velocidade da luz c equivale a 300 metros por microssegundo (300 m/µs)."
+    },
+    {
+      "pergunta": "Quais são as coordenadas (posição e tempo) do evento de emissão da luz calculadas na aula?",
+      "opcoes": [
+        "x = 300 m e t = 2,0 µs",
+        "x = 600 m e t = 2,0 µs",
+        "x = 300 m e t = 1,0 µs",
+        "x = 450 m e t = 1,5 µs"
+      ],
+      "correta": 1,
+      "explicacao": "A posição da emissão resulta em x = 300 m e, como a luz leva 1,0 µs para chegar a A (que a recebe às 3,0 µs), a luz foi emitida no instante t = 2,0 µs."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-30",
+  "iaModelo": "gemini-3.6-flash"
 }

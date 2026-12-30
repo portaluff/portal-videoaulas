@@ -3,15 +3,71 @@
   "disciplina": "fisica",
   "tema": "Física Moderna",
   "youtube": "2dsgXlejQBk",
-  "professor": "",
+  "professor": "Jorge Sá Martins",
   "data": "",
   "views": null,
   "duracao": 567,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre o efeito relativístico da variação de massa e energia em sistemas com interações repulsivas e atrativas.",
+  "resumo": [
+    {
+      "rotulo": "Interação repulsiva",
+      "texto": "Em um sistema composto sob interação repulsiva, a massa do sistema unido é maior do que a soma das massas de seus componentes isolados."
+    },
+    {
+      "rotulo": "Defeito de massa",
+      "texto": "A diferença entre a massa do sistema composto e a soma das massas dos constituintes é denominada variação ou defeito de massa."
+    },
+    {
+      "rotulo": "Interação atrativa",
+      "texto": "Em sistemas sob interação atrativa, como o átomo de hidrogênio, a massa do sistema ligado resulta menor do que a soma das massas de seus constituintes separados."
+    },
+    {
+      "rotulo": "Decaimento radiativo",
+      "texto": "O decaimento espontâneo do Tório em Radônio e Hélio evidencia experimentalmente que a diferença de massa entre reagentes e produtos se converte em energia cinética."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "O que ocorre com a massa total de um sistema composto sob interação repulsiva quando comparada à soma de seus componentes isolados?",
+      "opcoes": [
+        "É igual à soma das massas dos componentes.",
+        "É menor do que a soma das massas dos componentes.",
+        "Reduz-se a zero devido à energia repulsiva.",
+        "É maior do que a soma das massas dos componentes."
+      ],
+      "correta": 4,
+      "explicacao": "Na interação repulsiva, a energia injetada no sistema para mantê-lo unido resulta em uma massa total composta maior do que a soma das massas isoladas dos constituintes."
+    },
+    {
+      "pergunta": "No átomo de hidrogênio (sistema atrativo), qual é a relação entre a massa do átomo ligado e a soma das massas do próton e do elétron separados?",
+      "opcoes": [
+        "A massa do átomo é maior do que a soma das massas dos constituintes separados.",
+        "A massa do átomo dobra após a adição da energia de ionização.",
+        "A massa do átomo é idêntica à soma das massas dos constituintes.",
+        "A massa do átomo é menor do que a soma das massas dos constituintes separados."
+      ],
+      "correta": 4,
+      "explicacao": "Para separar os constituintes em uma interação atrativa, é necessário injetar a energia de ionização, de modo que a massa do conjunto ligado é menor do que a soma das massas dos constituintes separados."
+    },
+    {
+      "pergunta": "No decaimento espontâneo do Tório em Radônio e Hélio, em qual forma a variação de massa (defeito de massa) se manifesta no estado final?",
+      "opcoes": [
+        "Na forma de energia cinética dos produtos resultantes.",
+        "Como perda total de momento linear do sistema.",
+        "Em ganho de energia potencial gravitacional.",
+        "Em aumento da massa do núcleo de Radônio."
+      ],
+      "correta": 1,
+      "explicacao": "O defeito de massa resultante da decomposição do Tório se converte na energia cinética com a qual os produtos de decaimento (Radônio e Hélio) se movimentam."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-30",
+  "iaModelo": "gemini-3.6-flash"
 }

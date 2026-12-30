@@ -3,15 +3,82 @@
   "disciplina": "fisica",
   "tema": "Física Moderna",
   "youtube": "21ObPuira28",
-  "professor": "",
+  "professor": "Jorge Sá Martins",
   "data": "",
   "views": null,
   "duracao": 671,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "O professor analisa as relações entre a energia cinética, o comprimento de onda e a amplitude de funções de onda quânticas em diferentes perfis de poço de potencial.",
+  "resumo": [
+    {
+      "rotulo": "Comprimento de Onda e Energia Cinética",
+      "texto": "Pela relação de de Broglie, o momento linear é inversamente proporcional ao comprimento de onda. Em regiões onde a energia cinética é menor, o comprimento de onda da função de onda é maior."
+    },
+    {
+      "rotulo": "Amplitude e Densidade de Probabilidade",
+      "texto": "A amplitude ao quadrado da função de onda representa a densidade de probabilidade de encontrar a partícula. Assim como no caso clássico, a probabilidade é maior nas regiões em que a partícula se move mais devagar, ou seja, onde a energia cinética é menor."
+    },
+    {
+      "rotulo": "Construção Qualitativa da Função de Onda",
+      "texto": "Ao desenhar estados estacionários em poços de potencial não uniformes, considera-se a variação da amplitude e do comprimento de onda entre regiões de energias potenciais distintas, respeitando as condições de contorno."
+    },
+    {
+      "rotulo": "Resolução do Problema Inverso",
+      "texto": "Dada a forma gráfica de uma função de onda, é possível identificar a ordem do estado estacionário contando o número de nós e deduzir a forma do poço de potencial analisando as variações de amplitude e comprimento de onda ao longo do espaço."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "De acordo com a relação de de Broglie, o que ocorre com o comprimento de onda da função de onda de uma partícula quando sua energia cinética diminui?",
+      "opcoes": [
+        "O comprimento de onda aumenta.",
+        "O comprimento de onda diminui.",
+        "O comprimento de onda anula-se imediatamente.",
+        "O comprimento de onda permanece constante."
+      ],
+      "correta": 1,
+      "explicacao": "Como a energia cinética K é inversamente proporcional ao quadrado do comprimento de onda lambda, uma diminuição na energia cinética leva a um aumento no comprimento de onda."
+    },
+    {
+      "pergunta": "Em quais regiões do poço de potencial a amplitude da função de onda de um estado estacionário tende a ser maior?",
+      "opcoes": [
+        "Nas regiões onde a energia cinética da partícula é máxima.",
+        "Nas regiões onde a energia cinética é menor e a partícula se move mais devagar.",
+        "Exclusivamente fora do poço de potencial, na região proibida.",
+        "A amplitude é sempre constante ao longo de todo o espaço em qualquer poço."
+      ],
+      "correta": 2,
+      "explicacao": "Tanto na física clássica quanto na quântica, a partícula passa mais tempo nas regiões de menor velocidade (menor energia cinética), o que se traduz em maior probabilidade de presença e maior amplitude da função de onda."
+    },
+    {
+      "pergunta": "Qual condição de contorno é imposta à função de onda na borda de um poço de potencial onde o potencial torna-se infinito?",
+      "opcoes": [
+        "A função de onda deve ter derivada nula, mantendo valor constante.",
+        "A função de onda deve atingir o seu valor máximo.",
+        "A função de onda deve tornar-se puramente imaginária.",
+        "A função de onda deve ser obrigatoriamente igual a zero nessa borda."
+      ],
+      "correta": 4,
+      "explicacao": "Um potencial infinito confina completamente a partícula no interior do poço, tornando nula a probabilidade de encontrá-la no limite e forçando a função de onda a valer zero nesse ponto."
+    },
+    {
+      "pergunta": "Como é possível deduzir o perfil de um poço de potencial a partir do gráfico de sua função de onda?",
+      "opcoes": [
+        "Observando as variações espaciais do comprimento de onda e da amplitude para inferir a variação da energia cinética.",
+        "Medindo a distância exata entre as cristas da função de onda, mantendo o potencial constante.",
+        "Multiplicando o número de nós pelo valor da amplitude máxima.",
+        "Apenas contando o número total de picos, sem analisar o comprimento de onda."
+      ],
+      "correta": 1,
+      "explicacao": "As variações no comprimento de onda e na amplitude revelam como a energia cinética da partícula varia no espaço, o que permite determinar qualitativamente a forma da energia potencial correspondente."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-30",
+  "iaModelo": "gemini-3.6-flash"
 }

@@ -3,15 +3,79 @@
   "disciplina": "fisica",
   "tema": "Física Moderna",
   "youtube": "R0AR2RTt7k8",
-  "professor": "",
+  "professor": "Jorge Sá Martins",
   "data": "",
   "views": null,
   "duracao": 694,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Nesta aula, o professor apresenta a fundamentação teórica e a dedução matemática do Efeito Compton, explicando a colisão entre um fóton e um elétron e a conservação do momento e da energia relativísticos.",
+  "resumo": [
+    {
+      "rotulo": "Introdução ao Efeito Compton",
+      "texto": "O físico Arthur Compton propos que o quântum de radiação eletromagnética possui tanto energia quanto momento linear relativístico."
+    },
+    {
+      "rotulo": "Divergência da Física Clássica",
+      "texto": "Pela teoria clássica, a radiação espalhada deveria ter a mesma frequência da radiação incidente, mas experimentos mostraram frequências espalhadas menores."
+    },
+    {
+      "rotulo": "Interpretação como Colisão",
+      "texto": "O espalhamento é tratado como uma colisão entre duas partículas: o fóton incidente de raios X e um elétron do material."
+    },
+    {
+      "rotulo": "Aproximação do Elétron em Repouso",
+      "texto": "Como a energia dos fótons de raios X é muito maior que a energia de ligação do elétron, considera-se em primeira aproximação que o elétron está inicialmente em repouso."
+    },
+    {
+      "rotulo": "Aplicação das Leis de Conservação",
+      "texto": "Utilizam-se as leis de conservação de momento linear vetorial e de energia total relativística para equacionar a colisão."
+    },
+    {
+      "rotulo": "Dedução do Comprimento de Onda",
+      "texto": "Obtém-se a equação do efeito Compton, demonstrando que a variação do comprimento de onda depende apenas do ângulo de espalhamento do fóton."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Segundo a visão clássica do eletromagnetismo, qual deveria ser a frequência da radiação espalhada por um material?",
+      "opcoes": [
+        "Igual à frequência incidente",
+        "Nula, pois a radiação seria absorvida",
+        "Menor do que a frequência incidente",
+        "Maior do que a frequência incidente"
+      ],
+      "correta": 1,
+      "explicacao": "Na visão clássica, o campo elétrico incidente faz os elétrons oscilarem na mesma frequência e reemitirem radiação com essa mesma frequência."
+    },
+    {
+      "pergunta": "Por que é possível considerar o elétron inicialmente em repouso na dedução do efeito Compton?",
+      "opcoes": [
+        "Porque o elétron absorve totalmente a massa do fóton incidente",
+        "Porque a energia do fóton de raios X é ordens de grandeza maior que a energia de ligação do elétron",
+        "Porque os elétrons não possuem energia cinética no átomo",
+        "Porque a massa do elétron é nula antes da colisão"
+      ],
+      "correta": 2,
+      "explicacao": "A energia dos raios X é da ordem de dezenas de keV, enquanto a energia dos elétrons mais externos é da ordem de eV, tornando a energia inicial do elétron desprezível em primeira aproximação."
+    },
+    {
+      "pergunta": "Qual é o valor máximo da variação do comprimento de onda (Delta lambda) no efeito Compton e para qual ângulo ele ocorre?",
+      "opcoes": [
+        "2 * h / (m * c), para o ângulo theta = pi",
+        "h / (m * c), para o ângulo theta = pi / 2",
+        "Zero, para o ângulo theta = 0",
+        "Infinito, para o ângulo theta = 2 * pi"
+      ],
+      "correta": 1,
+      "explicacao": "A variação é dada por Delta lambda = (h / (m * c)) * (1 - cos theta). Quando theta = pi (retroespalhamento), cos theta = -1, resultando no valor máximo de 2 * h / (m * c)."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-30",
+  "iaModelo": "gemini-3.6-flash"
 }

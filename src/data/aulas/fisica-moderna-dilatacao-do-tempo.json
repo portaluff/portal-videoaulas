@@ -3,15 +3,90 @@
   "disciplina": "fisica",
   "tema": "Física Moderna",
   "youtube": "DtpoeUHw7ig",
-  "professor": "",
+  "professor": "Jorge Sá Martins",
   "data": "",
   "views": null,
   "duracao": 813,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula de Física Moderna demonstrando quantitativamente a dilatação do tempo entre dois referenciais inerciais a partir de um experimento mental com relógio de luz.",
+  "resumo": [
+    {
+      "rotulo": "Referenciais Inerciais",
+      "texto": "Apresentação dos referenciais S e S' em configuração padrão, onde S' se move com velocidade constante v em relação a S."
+    },
+    {
+      "rotulo": "O Relógio de Luz",
+      "texto": "Descrição de um relógio formado por uma fonte/detector e um espelho, onde o tempo é medido pelas idas e voltas do pulso de luz (tic e tac)."
+    },
+    {
+      "rotulo": "Trajetórias da Luz",
+      "texto": "Comparação entre a trajetória vertical observada em S' e a trajetória triangular percebida pelo observador em S devido ao movimento."
+    },
+    {
+      "rotulo": "O Fator Gamma",
+      "texto": "Introdução do fator de Lorentz γ = 1/√(1 - β²), demonstrando que seu valor é sempre maior ou igual a 1."
+    },
+    {
+      "rotulo": "Conceito de Tempo Próprio",
+      "texto": "Definição de tempo próprio (Δt₀) como o intervalo de tempo entre eventos que acontecem na mesma posição espacial em um dado referencial."
+    },
+    {
+      "rotulo": "Dilatação do Tempo",
+      "texto": "Conclusão de que o intervalo de tempo é mínimo no referencial de tempo próprio e se dilata (aumenta) em qualquer outro referencial em movimento."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Como o observador no referencial S' enxerga a trajetória do feixe de luz no relógio de luz?",
+      "opcoes": [
+        "Uma curva parabólica contínua.",
+        "Uma trajetória em formato de triângulo retângulo.",
+        "Uma linha reta vertical subindo e descendo.",
+        "Um movimento circular uniforme."
+      ],
+      "correta": 3,
+      "explicacao": "Para o observador em S', que se move junto com o relógio de luz, o feixe apenas sobe verticalmente até o espelho e retorna na mesma linha reta."
+    },
+    {
+      "pergunta": "O que define o conceito de 'tempo próprio' (Δt₀)?",
+      "opcoes": [
+        "O tempo medido por relógios de ponteiros mecânicos.",
+        "O tempo medido por um observador em repouso absoluto no universo.",
+        "O tempo gasto pela luz para percorrer um metro no vácuo.",
+        "O intervalo de tempo entre eventos que ocorrem no mesmo lugar do espaço."
+      ],
+      "correta": 4,
+      "explicacao": "O tempo próprio é definido como o intervalo de tempo medido no referencial no qual os dois eventos comparados ocorrem na mesma posição espacial."
+    },
+    {
+      "pergunta": "Qual é o valor mínimo que o fator de Lorentz (γ) pode assumir?",
+      "opcoes": [
+        "Infinito",
+        "1",
+        "0,5",
+        "0"
+      ],
+      "correta": 2,
+      "explicacao": "Como a velocidade v é menor que c, o termo √(1 - β²) é menor ou igual a 1, tornando o fator γ = 1/√(1 - β²) sempre maior ou igual a 1, sendo 1 quando v = 0."
+    },
+    {
+      "pergunta": "Qual é a relação final obtida entre o tempo Δt e o tempo próprio Δt₀?",
+      "opcoes": [
+        "Δt é sempre maior ou igual a Δt₀.",
+        "Δt depende do tipo de relógio utilizado.",
+        "Δt é sempre menor que Δt₀.",
+        "Δt é igual a zero para velocidades altas."
+      ],
+      "correta": 1,
+      "explicacao": "Como Δt = γ · Δt₀ e γ ≥ 1, o intervalo de tempo Δt medido em qualquer referencial no qual os eventos ocorram em posições distintas é sempre maior ou igual ao tempo próprio Δt₀."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-30",
+  "iaModelo": "gemini-3.6-flash"
 }

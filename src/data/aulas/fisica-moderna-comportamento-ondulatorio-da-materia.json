@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Física Moderna",
   "youtube": "ahNT-KTnTq8",
-  "professor": "",
+  "professor": "Jorge Simões De Sá Martins",
   "data": "",
   "views": null,
   "duracao": 827,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula de Física Moderna sobre a hipótese de de Broglie, o comportamento ondulatório da matéria e a justificativa para a quantização do momento angular de Bohr.",
+  "resumo": [
+    {
+      "rotulo": "Dualidade da radiação",
+      "texto": "A relação entre energia e frequência, e entre momento e comprimento de onda, expressa a dualidade onda-partícula para a radiação eletromagnética."
+    },
+    {
+      "rotulo": "Limitações de Bohr",
+      "texto": "O modelo de Bohr explicou com sucesso o espectro do átomo de hidrogênio, mas não funcionou para átomos mais complexos e impôs a quantização do momento angular de forma arbitrária."
+    },
+    {
+      "rotulo": "Hipótese de de Broglie",
+      "texto": "Em 1923, Louis de Broglie propôs por razões de simetria que partículas microscópicas de matéria também possuem um comportamento ondulatório associado."
+    },
+    {
+      "rotulo": "Justificativa de Bohr",
+      "texto": "Ao associar ondas estacionárias às órbitas eletrônicas circulares, de Broglie deduziu teoricamente a regra de quantização do momento angular imposta por Bohr."
+    },
+    {
+      "rotulo": "Comprimento de onda",
+      "texto": "O cálculo do comprimento de onda de Broglie para elétrons revela dimensões na faixa de nanômetros, explicando a dificuldade experimental inicial para observar a difração eletrônica."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual foi a motivação principal de Louis de Broglie ao propor a hipótese das ondas de matéria?",
+      "opcoes": [
+        "A busca por simetria na natureza entre os comportamentos da radiação e da matéria.",
+        "A derivação direta a partir das equações clássicas de Maxwell.",
+        "A necessidade de explicar a difração de prótons em redes cristalinas.",
+        "A comprovação experimental obtida no efeito fotoelétrico por Einstein."
+      ],
+      "correta": 1,
+      "explicacao": "De Broglie argumentou que, como a radiação apresenta características corporais, a matéria também deveria apresentar características ondulatórias para manter a simetria na natureza."
+    },
+    {
+      "pergunta": "De que forma a hipótese de de Broglie justifica a condição de quantização de Bohr?",
+      "opcoes": [
+        "Assumindo que o elétron perde energia continuamente ao orbitar o núcleo.",
+        "Considerando o elétron como uma onda tridimensional de amplitude constante.",
+        "Exigindo que o perímetro da órbita circular contenha um número inteiro de comprimentos de onda.",
+        "Igualando a velocidade do elétron à velocidade da luz no vácuo."
+      ],
+      "correta": 3,
+      "explicacao": "Ao igualar o perímetro da órbita circular a um número inteiro de comprimentos de onda, obtém-se exatamente a quantização do momento angular postulada por Bohr."
+    },
+    {
+      "pergunta": "Por que a difração de elétrons de baixa energia é difícil de ser observada em condições ambientais normais?",
+      "opcoes": [
+        "Porque a constante de Planck varia conforme a velocidade do elétron.",
+        "Porque elétrons de baixa energia são facilmente espalhados pelas moléculas da atmosfera, exigindo vácuo elevado.",
+        "Porque elétrons perdem a carga elétrica ao serem acelerados.",
+        "Porque seu comprimento de onda é muito maior que o diâmetro atômico."
+      ],
+      "correta": 2,
+      "explicacao": "Elétrons de baixa energia sofrem colisão e espalhamento pelas moléculas do ar, sendo necessário realizar o experimento em alto vácuo."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-30",
+  "iaModelo": "gemini-3.6-flash"
 }

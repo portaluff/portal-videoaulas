@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Física Moderna",
   "youtube": "nlfqOzsBT0U",
-  "professor": "",
+  "professor": "Jorge Sá Martins",
   "data": "",
   "views": null,
   "duracao": 405,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula aborda a solução da equação de Schrödinger para um degrau de potencial no regime onde a energia da partícula é menor que a altura do degrau.",
+  "resumo": [
+    {
+      "rotulo": "Degrau de Potencial",
+      "texto": "Apresenta-se a definição do degrau de potencial, no qual a energia potencial possui um valor constante U0 para x maiores que zero e valor nulo para x menores que zero."
+    },
+    {
+      "rotulo": "Comportamento da Solução",
+      "texto": "Discute-se a concavidade e o perfil da função de onda nas regiões x < 0 e x > 0 para o caso em que a energia E é menor que U0."
+    },
+    {
+      "rotulo": "Formulação da Função de Onda",
+      "texto": "A função de onda é escrita como a soma de exponenciais imaginárias na região permitida (x < 0) e como uma exponencial decrescente real na região classicamente proibida (x > 0)."
+    },
+    {
+      "rotulo": "Condições de Fronteira",
+      "texto": "Aplica-se a continuidade da função de onda e de sua primeira derivada no ponto x = 0 para estabelecer relações entre os coeficientes A, B e C."
+    },
+    {
+      "rotulo": "Reflexão Total",
+      "texto": "Demonstra-se que o módulo ao quadrado do coeficiente refletido (|B|²) é igual ao da onda incidente (|A|²), confirmando a reflexão total da partícula."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Como se comporta a função de onda na região x > 0 para uma energia E < U0 em um degrau de potencial?",
+      "opcoes": [
+        "Decai exponencialmente com a posição, penetrando na região proibida.",
+        "Anula-se instantaneamente no ponto x = 0.",
+        "Apresenta um comportamento puramente oscilatório sem perda de amplitude.",
+        "Cresce exponencialmente tendendo ao infinito."
+      ],
+      "correta": 1,
+      "explicacao": "Na região x > 0 com E < U0, a solução da equação de Schrödinger é uma exponencial decrescente real, o que indica que a probabilidade de encontrar a partícula decai com a distância."
+    },
+    {
+      "pergunta": "Quais condições de continuidade são impostas no ponto x = 0 para resolver o degrau de potencial?",
+      "opcoes": [
+        "Apenas que a função de onda seja nula em x = 0.",
+        "A continuidade da função de onda e de sua primeira derivada.",
+        "A descontinuidade da função de onda proporcional à altura do degrau.",
+        "Apenas a continuidade da derivada segunda da função de onda."
+      ],
+      "correta": 2,
+      "explicacao": "Para garantir uma solução bem-comportada na equação de Schrödinger, exige-se a continuidade tanto da função de onda quanto da sua primeira derivada no ponto de descontinuidade do potencial (x = 0)."
+    },
+    {
+      "pergunta": "Qual a relação obtida entre as amplitudes da onda incidente (A) e da onda refletida (B) quando E < U0?",
+      "opcoes": [
+        "|B|² é zero, pois toda a partícula é transmitida pela barreira.",
+        "|B|² é igual a |A|², indicando probabilidade total de reflexão.",
+        "|B|² é menor que |A|², pois a partícula perde energia na colisão.",
+        "|B|² é maior que |A|², devido ao acoplamento com o degrau de potencial."
+      ],
+      "correta": 2,
+      "explicacao": "A análise matemática mostra que os coeficientes complexos B e A têm o mesmo módulo, o que significa que a probabilidade de reflexão é de 100%."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-30",
+  "iaModelo": "gemini-3.6-flash"
 }

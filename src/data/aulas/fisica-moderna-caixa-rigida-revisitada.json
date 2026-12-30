@@ -3,15 +3,90 @@
   "disciplina": "fisica",
   "tema": "Física Moderna",
   "youtube": "qQ1McL6EhpA",
-  "professor": "",
+  "professor": "Jorge Simões De Sá Martins",
   "data": "",
   "views": null,
   "duracao": 791,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula apresenta a resolução da equação de Schrödinger para a partícula confinada em uma caixa rígida unidimensional, determinando a quantização da energia e a normalização da função de onda.",
+  "resumo": [
+    {
+      "rotulo": "Modelo da caixa rígida",
+      "texto": "A energia potencial U(x) é definida como zero no interior da caixa, entre x=0 e x=a, e infinita fora dela para garantir o confinamento completo da partícula."
+    },
+    {
+      "rotulo": "Condições de contorno",
+      "texto": "Como a partícula não pode existir fora da caixa, a função de onda deve ser contínua e anular-se nas fronteiras, ou seja, psi(0) = 0 e psi(a) = 0."
+    },
+    {
+      "rotulo": "Solução da equação",
+      "texto": "A equação de Schrödinger independente do tempo na região interna reduz-se à equação do oscilador harmônico simples, cuja solução geral é uma combinação de seno e cosseno."
+    },
+    {
+      "rotulo": "Quantização do vetor de onda",
+      "texto": "A aplicação das condições de contorno anula o termo em cosseno e impõe que o vetor de onda k seja quantizado como k = n*pi/a, com n sendo um número inteiro positivo."
+    },
+    {
+      "rotulo": "Quantização da energia",
+      "texto": "A relação entre o vetor de onda e a energia resulta em níveis discretos En proporcionais ao quadrado do número quântico n, sendo n=1 o estado fundamental."
+    },
+    {
+      "rotulo": "Normalização da função de onda",
+      "texto": "Ao impor que a probabilidade total de encontrar a partícula dentro da caixa seja 1, determina-se a constante de amplitude como A = raiz(2/a)."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a definição da energia potencial U(x) no interior de uma caixa rígida de largura a?",
+      "opcoes": [
+        "U(x) é constante e igual a zero para 0 <= x <= a.",
+        "U(x) é proporcional ao quadrado da posição.",
+        "U(x) varia linearmente de 0 a a.",
+        "U(x) é infinita para 0 < x < a."
+      ],
+      "correta": 1,
+      "explicacao": "No interior da caixa rígida, a partícula é livre de forças, definindo-se o potencial como constante e igual a zero na região 0 <= x <= a."
+    },
+    {
+      "pergunta": "Quais são as condições de contorno para a função de onda psi(x) nas paredes da caixa rígida em x = 0 e x = a?",
+      "opcoes": [
+        "psi(0) = 0 e psi(a) = 0",
+        "psi(0) = 1 e psi(a) = 0",
+        "psi'(0) = 0 e psi'(a) = 0",
+        "psi(0) = psi(a) = 1"
+      ],
+      "correta": 1,
+      "explicacao": "Como a probabilidade de encontrar a partícula fora da caixa é nula, a continuidade exige que a função de onda seja igual a zero nas fronteiras x = 0 e x = a."
+    },
+    {
+      "pergunta": "Como variam os níveis discretos de energia En da partícula na caixa rígida em relação ao número quântico n?",
+      "opcoes": [
+        "Crescem de forma estritamente linear com n.",
+        "São inversamente proporcionais a n.",
+        "São independentes de n.",
+        "São diretamente proporcionais ao quadrado de n."
+      ],
+      "correta": 4,
+      "explicacao": "A quantização do vetor de onda leva a níveis de energia dados por En = n^2 * E1, onde a energia é proporcional ao quadrado do número quântico n."
+    },
+    {
+      "pergunta": "Qual é o valor da constante de normalização A da função de onda espacial psi_n(x) = A * sen(n*pi*x/a)?",
+      "opcoes": [
+        "A = 2/a",
+        "A = raiz(a/2)",
+        "A = raiz(2/a)",
+        "A = 1/a"
+      ],
+      "correta": 3,
+      "explicacao": "A integração da probabilidade |psi(x)|^2 no intervalo de 0 a a resulta em |A|^2 * (a/2) = 1, o que determina A = raiz(2/a)."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2026-12-30",
+  "iaModelo": "gemini-3.6-flash"
 }
