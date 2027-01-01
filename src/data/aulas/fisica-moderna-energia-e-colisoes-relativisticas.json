@@ -3,15 +3,86 @@
   "disciplina": "fisica",
   "tema": "Física Moderna",
   "youtube": "kbbHU5CX9f4",
-  "professor": "",
+  "professor": "Jorge Simões De Sá Martins",
   "data": "",
   "views": null,
   "duracao": 714,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula aborda a definição de energia relativística, as relações entre momento e energia, exemplos práticos comparando física clássica e relativística, e a análise de colisões relativísticas através das leis de conservação.",
+  "resumo": [
+    {
+      "rotulo": "Relação momento-energia",
+      "texto": "Demonstra-se a relação pitagórica para a energia relativística E² = (pc)² + (mc²)² e prova-se que pc = Eβ, onde β é a velocidade adimensional v/c."
+    },
+    {
+      "rotulo": "Exemplo não relativístico",
+      "texto": "Para um objeto macroscópico como uma bola de 100g a 100 m/s, calcula-se a energia de repouso (E₀ = mc²) e a energia cinética, mostrando que a energia cinética é extremamente menor que a energia de repouso."
+    },
+    {
+      "rotulo": "Amostra em repouso",
+      "texto": "Anisa-se o caso de 1 kg de metal parado, cuja velocidade é zero, resultando em energia cinética nula e energia de repouso equivalente a 9 x 10¹⁶ Joules."
+    },
+    {
+      "rotulo": "Exemplo relativístico",
+      "texto": "Para um elétron a 0,999c, calcula-se o fator gama e demonstra-se que a energia cinética é cerca de 20 vezes maior que a energia de repouso, caracterizando o regime relativístico (K > E₀)."
+    },
+    {
+      "rotulo": "Colisões relativísticas",
+      "texto": "Apresenta-se a formulação do sistema de equações para colisão unidimensional entre partículas, aplicando a conservação do momento relativístico (γmv) e da energia total (γmc²)."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual relação matemática apresentada no início da aula conecta o momento relativístico p, a energia total E e o fator velocidade β?",
+      "opcoes": [
+        "pc = E / β",
+        "p = E c β",
+        "E = pc / β",
+        "pc = E β"
+      ],
+      "correta": 4,
+      "explicacao": "Substituindo a expressão do momento relativístico p = γmv na energia E = γmc², obtém-se pc = γmvc = (γmc²)(v/c) = Eβ."
+    },
+    {
+      "pergunta": "Qual é a relação característica entre a energia cinética (K) e a energia de repouso (E₀) para um objeto macroscópico em regime não relativístico?",
+      "opcoes": [
+        "K é aproximadamente igual a E₀",
+        "K é sempre exatamente igual a zero",
+        "K é muito menor do que E₀",
+        "K é significativamente maior que E₀"
+      ],
+      "correta": 3,
+      "explicacao": "Em velocidades baixas (não relativísticas), a energia cinética calculada por meio da mecânica clássica resulta em valores ordens de grandeza menores do que a energia contida na massa de repouso (E₀ = mc²)."
+    },
+    {
+      "pergunta": "Segundo a aula, qual é o critério que indica a necessidade de utilizar as equações da relatividade para tratar a dinâmica de uma partícula?",
+      "opcoes": [
+        "A energia cinética ser maior ou comparável à energia de repouso (K ≥ E₀)",
+        "A massa do objeto ser superior a 1 kg",
+        "A constante de Lorentz ser igual a zero",
+        "A partícula estar completamente em repouso"
+      ],
+      "correta": 1,
+      "explicacao": "Ao contrário dos corpos não relativísticos (onde K << E₀), nos objetos relativísticos a energia cinética K torna-se igual ou muito maior que a energia de repouso E₀."
+    },
+    {
+      "pergunta": "Ao equacionar uma colisão relativística unidimensional, quais duas leis de conservação são impostas para formar o sistema de equações?",
+      "opcoes": [
+        "Conservação do momento relativístico e da energia total relativística",
+        "Conservação da energia cinética clássica e da aceleração",
+        "Conservação da carga elétrica e do momento angular",
+        "Conservação da velocidade média e da massa de repouso"
+      ],
+      "correta": 1,
+      "explicacao": "A análise da colisão é feita igualando o momento relativístico inicial ao final (γmv) e a energia total relativística inicial à final (γmc²)."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2027-01-01",
+  "iaModelo": "gemini-3.6-flash"
 }

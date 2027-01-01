@@ -3,15 +3,90 @@
   "disciplina": "fisica",
   "tema": "Física Moderna",
   "youtube": "KII3yKeShko",
-  "professor": "",
+  "professor": "Jorge Sá Martins",
   "data": "",
   "views": null,
   "duracao": 559,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula aborda a formulação e o significado físico da equação de Schrödinger independente do tempo, destacando a modelagem da energia potencial, as condições de contorno e a quantização.",
+  "resumo": [
+    {
+      "rotulo": "Função de Onda e Densidade",
+      "texto": "A função de onda completa depende da posição e do tempo, sendo o quadrado do seu módulo interpretado como uma densidade de probabilidade."
+    },
+    {
+      "rotulo": "Estados Estacionários",
+      "texto": "Em estados estacionários, a dependência temporal da função de onda é dada por um fator exponencial complexo associado à energia do sistema."
+    },
+    {
+      "rotulo": "Equação de Schrödinger",
+      "texto": "A equação de Schrödinger independente do tempo relaciona os termos análogos à energia cinética, energia potencial e energia total."
+    },
+    {
+      "rotulo": "Modelagem Física",
+      "texto": "A interação quântica é modelada inserindo-se a função de energia potencial clássica correspondente, como o potencial elástico ou coulombiano."
+    },
+    {
+      "rotulo": "Quantização e Contorno",
+      "texto": "A quantização dos níveis de energia surge como resultado da imposição de condições de contorno físicas às soluções da equação diferencial."
+    },
+    {
+      "rotulo": "Continuidade e Normalização",
+      "texto": "Para ser fisicamente válida, a função de onda deve ser contínua e possuir quadrado integrável, permitindo a interpretação probabilística."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Como é determinada a probabilidade de encontrar uma partícula em uma região do espaço segundo a aula?",
+      "opcoes": [
+        "Pelo produto do quadrado do módulo da função de onda pela largura do intervalo.",
+        "Pelo valor exato da constante de proporcionalidade da energia total.",
+        "Pela soma da energia cinética com a energia potencial do sistema.",
+        "Pela derivada temporal da parte espacial da função de onda."
+      ],
+      "correta": 1,
+      "explicacao": "A densidade de probabilidade é dada pelo quadrado do módulo da função de onda, devendo ser multiplicada pelo comprimento do intervalo para obter a probabilidade."
+    },
+    {
+      "pergunta": "Na equação de Schrödinger independente do tempo apresentada, a qual grandeza corresponde a parcela que contém a derivada segunda?",
+      "opcoes": [
+        "À energia total.",
+        "À energia potencial.",
+        "À energia cinética.",
+        "À densidade de probabilidade."
+      ],
+      "correta": 3,
+      "explicacao": "Ao analisar os termos da equação, a parcela com a derivada segunda em relação à posição corresponde analogamente à energia cinética do sistema."
+    },
+    {
+      "pergunta": "De acordo com o professor, de onde decorre o fenômeno da quantização da energia nos sistemas quânticos?",
+      "opcoes": [
+        "Do uso exclusivo do modelo newtoniano de forças restauradoras.",
+        "Da suposição de que a constante de Planck é variável no tempo.",
+        "Da imposição de condições de contorno às soluções da equação diferencial.",
+        "Da substituição direta da frequência angular por valores negativos."
+      ],
+      "correta": 3,
+      "explicacao": "O fenômeno da quantização emerge como consequência da imposição de condições de contorno sobre as soluções da equação diferencial."
+    },
+    {
+      "pergunta": "Por que a função de onda precisa ser contínua em todo o espaço?",
+      "opcoes": [
+        "Para garantir que a densidade de probabilidade seja infinitamente grande.",
+        "Porque a energia potencial deve ser sempre nula em qualquer sistema quântico.",
+        "Porque as forças clássicas impedem qualquer variação espacial da partícula.",
+        "Porque a equação diferencial é de segunda ordem, exigindo que a função seja derivável."
+      ],
+      "correta": 4,
+      "explicacao": "Sendo uma equação diferencial de segunda ordem, a função de onda precisa ser derivável e, consequentemente, contínua."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2027-01-01",
+  "iaModelo": "gemini-3.6-flash"
 }

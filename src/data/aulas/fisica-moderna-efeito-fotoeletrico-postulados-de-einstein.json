@@ -3,15 +3,90 @@
   "disciplina": "fisica",
   "tema": "Física Moderna",
   "youtube": "uRzSzlMxBbg",
-  "professor": "",
+  "professor": "Jorge Sá Martins",
   "data": "",
   "views": null,
   "duracao": 791,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre a explicação teórica de Albert Einstein para o efeito fotoelétrico por meio dos postulados da quantização da luz.",
+  "resumo": [
+    {
+      "rotulo": "Hipótese de Planck",
+      "texto": "Einstein fundamentou sua explicação nos trabalhos prévios de Max Planck sobre a radiação de corpo negro, em que as trocas de energia eram quantizadas em múltiplos de hf."
+    },
+    {
+      "rotulo": "Postulados de Einstein",
+      "texto": "Einstein propôs que a própria luz é composta por um conjunto de pacotes energéticos (quanta de luz) com energia hf, que a energia é transferida de forma 'tudo ou nada' e que a interação ocorre na razão de um fóton para um elétron."
+    },
+    {
+      "rotulo": "Tempo de emissão nulo",
+      "texto": "O atraso temporal entre a iluminação e a emissão de fotoelétrons é praticamente nulo porque basta a colisão de um único fóton com energia suficiente para ejetar o elétron instantaneamente."
+    },
+    {
+      "rotulo": "Frequência de corte",
+      "texto": "A frequência de corte depende da função trabalho do metal, sendo o valor mínimo de frequência em que a energia do fóton é igual ou superior à energia necessária para ejetar o elétron."
+    },
+    {
+      "rotulo": "Potencial de corte",
+      "texto": "O potencial de corte varia linearmente com a frequência da luz e independe da intensidade luminosa, pois cada elétron interage com apenas um fóton individualmente."
+    },
+    {
+      "rotulo": "Confirmação de Millikan",
+      "texto": "Em 1916, Robert Millikan confirmou experimentalmente a relação linear prevista por Einstein entre o potencial de corte e a frequência, permitindo a determinação independente da constante de Planck."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual foi o primeiro postulado de Einstein em sua explicação do efeito fotoelétrico?",
+      "opcoes": [
+        "A própria energia luminosa é quantizada em pacotes com energia hf.",
+        "A intensidade da luz altera a energia de cada fóton individualmente.",
+        "Um fóton transfere metade da sua energia a dois elétrons distintos.",
+        "A radiação luminosa é contínua e se espalha por todo o espaço."
+      ],
+      "correta": 1,
+      "explicacao": "Einstein postulou que a própria luz é quantizada em pequenos aglomerados de energia chamados quanta de luz (fótons), cada qual contendo energia hf."
+    },
+    {
+      "pergunta": "Como os postulados de Einstein explicam o fato de a emissão de fotoelétrons ocorrer sem atraso perceptível?",
+      "opcoes": [
+        "A intensidade da iluminação aumenta a velocidade de deslocamento dos fótons no circuito.",
+        "A energia se acumula lentamente no elétron até atingir a função trabalho.",
+        "Basta uma única colisão entre um fóton com energia suficiente e um elétron para que ocorra a ejeção imediata.",
+        "Os elétrons absorvem energia continuamente de múltiplos fótons até escaparem do metal."
+      ],
+      "correta": 3,
+      "explicacao": "Como a transferência de energia ocorre de um único fóton para um único elétron de forma imediata, não é preciso esperar acúmulo contínuo de energia no metal."
+    },
+    {
+      "pergunta": "Por que o potencial de corte não depende da intensidade luminosa?",
+      "opcoes": [
+        "Porque a função trabalho diminui quando a intensidade da iluminação aumenta.",
+        "Porque a intensidade da luz afeta apenas a frequência dos fótons incidentes.",
+        "Porque a constante de Planck varia conforme o número de fótons emitidos pela fonte.",
+        "Porque cada elétron recebe energia de apenas um fóton, independentemente de quantos fótons estejam incidindo por segundo."
+      ],
+      "correta": 4,
+      "explicacao": "Na relação de um fóton para um elétron, aumentar a intensidade amplia apenas o número de fótons (e de elétrons ejetados), mas não a energia máxima de cada fotoelétron."
+    },
+    {
+      "pergunta": "Qual cientista confirmou experimentalmente a predição linear de Einstein para o potencial de corte em função da frequência em 1916?",
+      "opcoes": [
+        "Max Planck.",
+        "Robert Millikan.",
+        "Philipp Lenard.",
+        "Albert Einstein."
+      ],
+      "correta": 2,
+      "explicacao": "Robert Millikan realizou os experimentos em 1916 que confirmaram a relação linear prevista por Einstein e permitiram medir de forma independente a constante de Planck."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2027-01-01",
+  "iaModelo": "gemini-3.6-flash"
 }

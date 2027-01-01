@@ -3,15 +3,90 @@
   "disciplina": "fisica",
   "tema": "Física Moderna",
   "youtube": "k4x-wb7_m3A",
-  "professor": "",
+  "professor": "Jorge Sá Martins",
   "data": "",
   "views": null,
   "duracao": 720,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula analisa o experimento de Philipp Lenard sobre o efeito fotoelétrico e destaca as observações que não podiam ser explicadas pela física clássica.",
+  "resumo": [
+    {
+      "rotulo": "Experimento de Lenard",
+      "texto": "Philipp Lenard utilizou um tubo de gás rarefeito contendo um catodo e um anodo conectados a uma bateria ajustável para investigar detalhadamente o efeito fotoelétrico."
+    },
+    {
+      "rotulo": "Dependência da intensidade",
+      "texto": "Observou-se que a intensidade da corrente elétrica produzida depende da intensidade da luz incidente, o que está de acordo com a teoria clássica."
+    },
+    {
+      "rotulo": "Instantaneidade da corrente",
+      "texto": "A corrente elétrica surge quase instantaneamente ao se aplicar a luz, independentemente da sua intensidade, algo inexplicável pela física clássica."
+    },
+    {
+      "rotulo": "Frequência de corte",
+      "texto": "A emissão de elétrons só ocorre se a frequência da luz for superior a um valor mínimo de corte, o qual varia de acordo com o metal do catodo."
+    },
+    {
+      "rotulo": "Potencial positivo e saturação",
+      "texto": "Ao aplicar uma diferença de potencial positiva, a corrente elétrica cresce até se estabilizar em um valor constante de saturação."
+    },
+    {
+      "rotulo": "Potencial de corte (V_stop)",
+      "texto": "Aplicando-se uma diferença de potencial negativa, a corrente diminui até se anular em um potencial de corte que impede a chegada dos elétrons mais energéticos ao anodo."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual das seguintes observações da experiência de Lenard concorda com as previsões da física clássica?",
+      "opcoes": [
+        "A dependência da intensidade da corrente em relação à intensidade luminosa.",
+        "A emissão de fotoelétrons ser praticamente instantânea.",
+        "A variação da frequência de corte de acordo com o metal utilizado.",
+        "A existência de uma frequência de corte mínima para ocorrência do efeito."
+      ],
+      "correta": 1,
+      "explicacao": "Na física clássica, maior intensidade luminosa transfere mais energia, ejetando mais elétrons e aumentando a corrente, o que coincide com os dados experimentais."
+    },
+    {
+      "pergunta": "O que caracteriza a frequência de corte (f0) observada no efeito fotoelétrico?",
+      "opcoes": [
+        "É a frequência mínima que a luz deve ter para que ocorra a emissão de elétrons.",
+        "É uma frequência que depende da intensidade da luz incidente.",
+        "É um valor constante universal idêntico para qualquer material.",
+        "É a frequência máxima na qual os fotoelétrons são ejetados."
+      ],
+      "correta": 1,
+      "explicacao": "A frequência de corte representa o limite inferior de frequência necessária para haver ejeção de elétrons do metal."
+    },
+    {
+      "pergunta": "O que ocorre com a corrente elétrica quando se aumenta a diferença de potencial positiva (ΔV > 0) no circuito?",
+      "opcoes": [
+        "A corrente cresce indefinidamente sem atingir um limite.",
+        "A corrente atinge um valor máximo constante de saturação.",
+        "A corrente diminui até se anular completamente.",
+        "A corrente inverte seu sentido no amparímetro."
+      ],
+      "correta": 2,
+      "explicacao": "Quando o potencial positivo é suficiente para atrair todos os elétrons ejetados por unidade de tempo, a corrente atinge a saturação e não aumenta mais."
+    },
+    {
+      "pergunta": "Como é definido o potencial de corte (V_stop)?",
+      "opcoes": [
+        "É a diferença de potencial gerada apenas pela iluminação no catodo sem bateria.",
+        "É a voltagem positiva necessária para acelerar os fotoelétrons ao máximo.",
+        "É a frequência mínima de iluminação convertida em unidades de voltagem.",
+        "É a voltagem negativa que anula a corrente ao repelir até mesmo os fotoelétrons mais energéticos."
+      ],
+      "correta": 4,
+      "explicacao": "O potencial de corte é o valor de voltagem retardadora (negativa) necessário para impedir que qualquer fotoelétron alcance o anodo."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2027-01-01",
+  "iaModelo": "gemini-3.6-flash"
 }

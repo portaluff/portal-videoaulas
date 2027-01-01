@@ -3,15 +3,71 @@
   "disciplina": "fisica",
   "tema": "Física Moderna",
   "youtube": "I6cQmTc4CFk",
-  "professor": "",
+  "professor": "Jorge Sá Martins",
   "data": "",
   "views": null,
   "duracao": 430,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "O professor apresenta um exemplo prático da aplicação do Efeito Doppler relativístico em átomos de vapor de sódio e explica seu uso nos radares de velocidade.",
+  "resumo": [
+    {
+      "rotulo": "Alargamento Doppler",
+      "texto": "Utiliza-se como exemplo os átomos de vapor de sódio aquecidos, que possuem um comprimento de onda característico em repouso de 589 nm e velocidades na faixa de 300 m/s."
+    },
+    {
+      "rotulo": "Aproximação de Lorentz",
+      "texto": "Como a velocidade dos átomos em relação à velocidade da luz é extremamente pequena (da ordem de 10^-6), o fator gama pode ser aproximado para 1, mas o efeito binomial em beta é conservado."
+    },
+    {
+      "rotulo": "Largura da Linha Espectral",
+      "texto": "A aproximação e o afastamento dos átomos geram uma faixa de frequências ao redor da frequência central, produzindo uma largura espectral mensurável por espectrômetros."
+    },
+    {
+      "rotulo": "Radares de Trânsito",
+      "texto": "Os radares usam a formulação relativística do Efeito Doppler para medir a velocidade dos carros com alta precisão através do acréscimo de frequência da onda refletida."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "No exemplo do vapor de sódio aquecido, por que o fator de Lorentz (γ) é aproximado para 1?",
+      "opcoes": [
+        "Porque a frequência observada é totalmente constante.",
+        "Porque o efeito Doppler não afeta gases em alta temperatura.",
+        "Porque a razão v/c é da ordem de 10^-6, tornando o termo ao quadrado (10^-12) desprezível para γ.",
+        "Porque os átomos se movem com velocidade próxima à da luz."
+      ],
+      "correta": 3,
+      "explicacao": "A razão entre a velocidade dos átomos (300 m/s) e a velocidade da luz resulta em v/c próximo de 10^-6. Ao calcular o fator gama, o termo v²/c² é da ordem de 10^-12, podendo ser desprezado."
+    },
+    {
+      "pergunta": "O que ocorre com a linha espectral emitida pelos átomos de vapor de sódio em movimento térmico?",
+      "opcoes": [
+        "Ela perde a capacidade de ser medida por espectrômetros.",
+        "Ela desaparece devido à alta velocidade dos átomos.",
+        "Ela se transforma em uma faixa de frequências centrada na frequência de repouso.",
+        "Ela desloca-se completamente sem alterar sua largura original."
+      ],
+      "correta": 3,
+      "explicacao": "Como os átomos se movem em várias direções (uns se aproximando e outros se afastando), a linha espectral se alarga, formando uma faixa de frequências centrada na frequência de repouso."
+    },
+    {
+      "pergunta": "De acordo com a aula, qual é o princípio de funcionamento dos radares de medição de velocidade de veículos?",
+      "opcoes": [
+        "Dedução gráfica por interferometria de campo elétrico estático.",
+        "Uso do Efeito Doppler relativístico a partir da variação de frequência da radiação eletromagnética refletida pelo carro.",
+        "Emissão de ultrassom captado por receptores de pressão nas vias públicas.",
+        "Medição direta da massa mecânica do veículo em movimento."
+      ],
+      "correta": 2,
+      "explicacao": "Os radares emitindo radiação eletromagnética utilizam o Efeito Doppler relativístico, aproveitando a alteração na frequência da onda refletida pela lataria do veículo para determinar sua velocidade."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2027-01-01",
+  "iaModelo": "gemini-3.6-flash"
 }

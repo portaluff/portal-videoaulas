@@ -3,15 +3,90 @@
   "disciplina": "fisica",
   "tema": "Física Moderna",
   "youtube": "TZq2mvTPSes",
-  "professor": "",
+  "professor": "Jorge Sá Martins",
   "data": "",
   "views": null,
   "duracao": 856,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "A aula apresenta a motivação, a dedução e a formulação da Equação de Schrödinger dependente do tempo, aplicando a técnica de separação de variáveis para caracterizar estados estacionários.",
+  "resumo": [
+    {
+      "rotulo": "Motivação da Equação",
+      "texto": "O professor parte da Equação de Schrödinger independente do tempo para mostrar sua consistência com a versão dependente do tempo em estados estacionários."
+    },
+    {
+      "rotulo": "Operador de Energia Temporal",
+      "texto": "Utilizando a relação de de Broglie E = ħω e a dependência temporal exponencial e^(-iωt), associa-se a energia ao operador iħ ∂/∂t."
+    },
+    {
+      "rotulo": "Postulado da Equação Geral",
+      "texto": "Postula-se a Equação de Schrödinger dependente do tempo como a equação fundamental que rege a evolução de qualquer função de onda quântica."
+    },
+    {
+      "rotulo": "Separação de Variáveis",
+      "texto": "Assume-se uma solução da forma Ψ(x,t) = X(x)T(t) para transformar a equação de derivadas parciais em termos isolados para espaço e tempo."
+    },
+    {
+      "rotulo": "Constante de Separação",
+      "texto": "Ao igualar os termos que dependem apenas de x àqueles que dependem apenas de t, demonstra-se que ambos devem ser iguais à energia E do sistema."
+    },
+    {
+      "rotulo": "Estados Estacionários",
+      "texto": "A resolução da equação para T(t) resulta em uma exponencial imaginária, confirmando que soluções separáveis possuem densidade de probabilidade independente do tempo."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Como a energia E é relacionada à variação temporal da função de onda na dedução da Equação de Schrödinger dependente do tempo?",
+      "opcoes": [
+        "Pela multiplicação direta da função de onda por ω².",
+        "Através do operador de derivada parcial temporal iħ ∂/∂t.",
+        "Por meio do produto entre a massa da partícula e a derivada espacial primeira.",
+        "Por meio de uma derivada segunda em relação ao tempo multiplicada por ħ²."
+      ],
+      "correta": 2,
+      "explicacao": "A aplicação da derivada parcial em relação ao tempo na parte exponencial e^(-iωt) gera o fator -iω, permitindo relacionar a energia E = ħω ao operador iħ ∂/∂t."
+    },
+    {
+      "pergunta": "Ao aplicar a técnica de separação de variáveis Ψ(x,t) = X(x)T(t) na Equação de Schrödinger dependente do tempo, qual é o resultado obtido?",
+      "opcoes": [
+        "A equação torna-se uma equação polinomial de segundo grau.",
+        "A dependência espacial é eliminada, restando apenas uma equação algébrica temporal.",
+        "A equação é transformada em duas equações diferenciais ordinárias independentes, igualadas a uma constante.",
+        "As variáveis x e t continuam acopladas em uma derivada parcial mista."
+      ],
+      "correta": 3,
+      "explicacao": "A separação de variáveis permite isolar os termos que dependem exclusivamente de x em um lado e de t no outro, forçando ambos a serem iguais a uma mesma constante de separação."
+    },
+    {
+      "pergunta": "Qual é o significado físico da constante de separação obtida no processo de separação de variáveis?",
+      "opcoes": [
+        "Representa a frequência angular ao quadrado (ω²).",
+        "Representa a energia potencial nula no infinito.",
+        "Representa o momento linear da partícula.",
+        "Representa a energia total do sistema quântico (E)."
+      ],
+      "correta": 4,
+      "explicacao": "Ao comparar a solução temporal T(t) obtida a partir da constante de separação com a dependência exponencial e^(-iωt), identifica-se a constante de separação como a energia E = ħω."
+    },
+    {
+      "pergunta": "Por que as soluções separáveis da Equação de Schrödinger correspondem a estados estacionários?",
+      "opcoes": [
+        "Porque a função de onda espacial X(x) torna-se nula.",
+        "Porque o módulo ao quadrado da função de onda |Ψ(x,t)|² é independente do tempo.",
+        "Porque a partícula para de se movimentar no espaço.",
+        "Porque o potencial U(x) precisa ser constante em todo o espaço."
+      ],
+      "correta": 2,
+      "explicacao": "Como a parte temporal T(t) é uma exponencial imaginária e^(-i(E/ħ)t), o seu módulo é unitário, fazendo com que a densidade de probabilidade |Ψ(x,t)|² seja constante ao longo do tempo."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2027-01-01",
+  "iaModelo": "gemini-3.6-flash"
 }

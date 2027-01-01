@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Física Moderna",
   "youtube": "v7pwm4d9mro",
-  "professor": "",
+  "professor": "Jorge Sá Martins",
   "data": "",
   "views": null,
   "duracao": 657,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre níveis de energia, estado fundamental, degenerescência e densidade de probabilidade em um problema quântico bidimensional.",
+  "resumo": [
+    {
+      "rotulo": "Estado fundamental em 2D",
+      "texto": "O professor discute o menor valor de energia possível para uma partícula em uma caixa bidimensional, obtido com os números quânticos nx = 1 e ny = 1."
+    },
+    {
+      "rotulo": "Primeiro estado excitado e degenerescência",
+      "texto": "Explicam-se as combinações de números quânticos que resultam na mesma energia, introduzindo o conceito de degenerescência de níveis de energia."
+    },
+    {
+      "rotulo": "Níveis de degenerescência superior",
+      "texto": "Demonstra-se como diferentes pares de somas de quadrados podem produzir a mesma energia, gerando níveis com múltiplos estados degenerados."
+    },
+    {
+      "rotulo": "Densidade de probabilidade e curvas de nível",
+      "texto": "Analisa-se a distribuição espacial e as curvas de nível para a probabilidade de encontrar a partícula na caixa bidimensional."
+    },
+    {
+      "rotulo": "Linhas nodais",
+      "texto": "Mostra-se que os pontos nodais do problema unidimensional se tornam linhas nodais no caso bidimensional, onde a densidade de probabilidade é nula."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a condição para obter a menor energia possível (estado fundamental) em uma caixa rígida bidimensional?",
+      "opcoes": [
+        "nx = 1 e ny = 2",
+        "nx = 2 e ny = 2",
+        "nx = 0 e ny = 0",
+        "nx = 1 e ny = 1"
+      ],
+      "correta": 4,
+      "explicacao": "Os números quânticos nx e ny devem começar no valor 1, pois se fossem 0 a função de onda seria nula. Logo, a menor energia ocorre quando nx = ny = 1."
+    },
+    {
+      "pergunta": "O que caracteriza a degenerescência de um nível de energia em sistemas quânticos?",
+      "opcoes": [
+        "A ocorrência de energia nula para números quânticos inteiros.",
+        "Uma única função de onda associada a múltiplos valores de energia.",
+        "Dois ou mais estados quânticos distintos com a mesma energia.",
+        "A inexistência de linhas nodais nos estados excitados."
+      ],
+      "correta": 3,
+      "explicacao": "Degenerescência ocorre quando estados quânticos descritos por funções de onda distintas possuem o mesmo nível energético."
+    },
+    {
+      "pergunta": "O que substitui os nós pontuais do problema unidimensional ao passar para a caixa bidimensional?",
+      "opcoes": [
+        "Regiões de energia infinita.",
+        "Pontos de densidade máxima constante.",
+        "Curvas de nível de 100% de probabilidade.",
+        "Linhas nodais onde a densidade de probabilidade é zero."
+      ],
+      "correta": 4,
+      "explicacao": "No caso bidimensional, a anulação da função de onda gera linhas nodais ao longo da caixa, em contraste com os pontos nodais do caso unidimensional."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2027-01-01",
+  "iaModelo": "gemini-3.6-flash"
 }

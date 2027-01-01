@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Física Moderna",
   "youtube": "8bN9EafjTC4",
-  "professor": "",
+  "professor": "Jorge Simões De Sá Martins",
   "data": "",
   "views": null,
   "duracao": 885,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Esta aula apresenta a dedução e a interpretação do efeito Doppler relativístico para a luz, comparando-o com o efeito Doppler sonoro e aplicando-o à expansão do universo.",
+  "resumo": [
+    {
+      "rotulo": "Desvio para o vermelho",
+      "texto": "Edwin Hubble observou que o espectro de luz emitido por galáxias distantes apresenta um desvio para o vermelho, indicando frequências mais baixas recebidas na Terra."
+    },
+    {
+      "rotulo": "Lei de Hubble",
+      "texto": "A velocidade com que as galáxias distantes se afastam é proporcional à distância que as separa de nós, demonstrando a expansão do universo."
+    },
+    {
+      "rotulo": "Diferenças em relação ao som",
+      "texto": "Ao contrário do som, a luz se propaga sem a necessidade de um meio material e possui velocidade constante c em qualquer referencial inercial."
+    },
+    {
+      "rotulo": "Dedução da frequência",
+      "texto": "Utilizando a dilatação do tempo relativística, determina-se a distância espacial entre frentes de onda sucessivas no referencial do observador."
+    },
+    {
+      "rotulo": "Fórmula do Efeito Doppler",
+      "texto": "Para uma fonte que se aproxima do observador, a frequência recebida é f_e multiplicada pela raiz quadrada de (1 + beta)/(1 - beta), resultando em uma frequência maior que a emitida."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "O que o desvio para o vermelho (redshift) das galáxias distantes indica segundo a aula?",
+      "opcoes": [
+        "Que as galáxias estão se afastando da Terra, demonstrando a expansão do universo.",
+        "Que o universo está em processo de contração mecânica.",
+        "Que as galáxias estão se aproximando da Via Láctea com alta velocidade.",
+        "Que a velocidade da luz diminui com a distância percorrida no vácuo."
+      ],
+      "correta": 1,
+      "explicacao": "O desvio para frequências mais baixas (região do vermelho) indica o afastamento das fontes luminosas em relação ao observador, evidenciando a expansão do universo."
+    },
+    {
+      "pergunta": "Por que o efeito Doppler relativístico da luz é mais simples em termos de simetria do que o efeito Doppler sonoro?",
+      "opcoes": [
+        "Porque o som se propaga no vácuo sem interferência de referenciais.",
+        "Porque a luz não sofre alterações de frequência ao se deslocar.",
+        "Porque o efeito Doppler sonoro não depende do movimento da fonte.",
+        "Porque a velocidade da luz é idêntica em qualquer referencial inercial e não depende de um meio de propagação."
+      ],
+      "correta": 4,
+      "explicacao": "No som existe um meio material em relação ao qual a velocidade é medida, gerando assimetria entre fonte e observador. Na luz, por não existir meio e a velocidade c ser a mesma em qualquer referencial, a relação é simétrica."
+    },
+    {
+      "pergunta": "Quando uma fonte luminosa se aproxima de um observador, como se comporta a frequência recebida (f_r) em relação à frequência emitida (f_e)?",
+      "opcoes": [
+        "A frequência recebida f_r é maior do que a emitida f_e.",
+        "A frequência recebida f_r é menor do que a emitida f_e.",
+        "A frequência recebida independe do parâmetro beta.",
+        "A frequência recebida f_r é igual à frequência emitida f_e."
+      ],
+      "correta": 1,
+      "explicacao": "Na aproximação, o fator sob a raiz é maior que 1, fazendo com que a frequência observada seja maior do que a frequência original emitida pela fonte."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2027-01-01",
+  "iaModelo": "gemini-3.6-flash"
 }

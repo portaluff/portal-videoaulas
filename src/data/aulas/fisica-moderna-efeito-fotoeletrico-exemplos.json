@@ -3,15 +3,75 @@
   "disciplina": "fisica",
   "tema": "Física Moderna",
   "youtube": "BEKeyLcYEGE",
-  "professor": "",
+  "professor": "Jorge Simões De Sá Martins",
   "data": "",
   "views": null,
   "duracao": 573,
-  "descricao": "",
-  "resumo": [],
+  "descricao": "Aula sobre exercícios numéricos e exemplos conceituais de aplicação do efeito fotoelétrico, incluindo o cálculo da energia do fóton, função trabalho e velocidade dos fotoelétrons.",
+  "resumo": [
+    {
+      "rotulo": "Energia do fóton visível",
+      "texto": "Cálculo da energia associada a um fóton de luz visível (500 nm), demonstrando que o valor é de aproximadamente 2,48 elétron-volts."
+    },
+    {
+      "rotulo": "Escalas microscópica e macroscópica",
+      "texto": "Comparação entre a unidade elétron-volt, adequada a processos microscópicos como a ionização, e o Joule, adequado para a escala macroscópica."
+    },
+    {
+      "rotulo": "Função trabalho e frequência de corte",
+      "texto": "Exemplificação da função trabalho para o sódio e o alumínio, demonstrando a relação para determinar a frequência de corte a partir da constante de Planck."
+    },
+    {
+      "rotulo": "Gráfico corrente versus frequência",
+      "texto": "Análise da dependência da corrente elétrica com a frequência da radiação, destacando que a corrente é nula abaixo da frequência de corte e constante acima dela."
+    },
+    {
+      "rotulo": "Velocidade máxima dos fotoelétrons",
+      "texto": "Determinação da energia cinética máxima e da velocidade limite dos elétrons ejetados de uma placa de sódio sob incidência de luz ultravioleta."
+    }
+  ],
   "resumoRevisado": false,
-  "quiz": [],
+  "quiz": [
+    {
+      "pergunta": "Qual é a energia aproximada de um quanta de luz visível com comprimento de onda de 500 nm?",
+      "opcoes": [
+        "2,48 eV",
+        "13,6 eV",
+        "1,03 eV",
+        "4,28 eV"
+      ],
+      "correta": 1,
+      "explicacao": "Utilizando E = hc/lambda, onde o produto hc vale aproximadamente 1240 eV·nm, obtém-se 1240 / 500 = 2,48 eV."
+    },
+    {
+      "pergunta": "O que ocorre com a corrente fotovoltaica (i) quando a frequência da radiação incidente é menor que a frequência de corte (f0)?",
+      "opcoes": [
+        "A corrente atinge o valor máximo de saturação.",
+        "A corrente cresce linearmente com a frequência.",
+        "A corrente permanece igual a zero.",
+        "A corrente depende apenas da intensidade da luz."
+      ],
+      "correta": 3,
+      "explicacao": "Quando a frequência é inferior à frequência de corte, a energia de cada fóton é insuficiente para superar a função trabalho do metal, não havendo emissão de fotoelétrons e tornando a corrente nula."
+    },
+    {
+      "pergunta": "Acima da frequência de corte, a intensidade da corrente fotoelétrica mantida sob iluminação constante depende de qual fator?",
+      "opcoes": [
+        "Do valor do comprimento de onda da radiação.",
+        "Da intensidade da iluminação (taxa de fótons incidentes).",
+        "Apenas da energia cinética máxima dos elétrons.",
+        "Da constante de Planck dividida pela carga do elétron."
+      ],
+      "correta": 2,
+      "explicacao": "Acima de f0, a corrente elétrica atinge um valor constante que depende da intensidade da iluminação, ou seja, da quantidade de fótons fornecidos por unidade de tempo."
+    }
+  ],
   "quizRevisado": false,
   "referencias": [],
-  "origem": "youtube"
+  "origem": "youtube",
+  "idioma": "pt",
+  "professorPelaIA": true,
+  "iaProfessorVerificado": true,
+  "iaGeradoEm": "2027-01-01",
+  "iaModelo": "gemini-3.6-flash"
 }
